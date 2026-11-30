@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-11-29T07:02:09.532Z
+ * Son güncelleme: 2026-11-30T07:02:59.889Z
  */
 export interface Girisim {
   ad: string;
@@ -39,8 +39,8 @@ export interface Yakinda {
 }
 
 export const BULTEN = {
-  tarih: '29 Kasım 2026',
-  sayi: 1573,
+  tarih: '30 Kasım 2026',
+  sayi: 1574,
   girisimler: [
     {
         "ad": "LOOPYON",
@@ -56,12 +56,12 @@ export const BULTEN = {
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 0,
-        "alinan": 1260150,
-        "kalan": 3739850,
+        "bugun": 21000,
+        "alinan": 1281150,
+        "kalan": 3718850,
         "degerleme": 50000000,
-        "yuzde": 25.2,
-        "durum": "son 46 gün",
+        "yuzde": 25.62,
+        "durum": "son 45 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
@@ -94,17 +94,17 @@ export const BULTEN = {
         "kalan": 2495000,
         "degerleme": 71389000,
         "yuzde": 0.2,
-        "durum": "son 57 gün",
+        "durum": "son 56 gün",
         "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/"
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 0,
-    toplam: 15269150,
+    bugun: 21000,
+    toplam: 15290150,
     liste: [
     {
         "ad": "fonangels",
-        "toplam": 13998550,
+        "toplam": 14019550,
         "girisim": 3,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
@@ -159,6 +159,7 @@ export const BULTEN = {
     "platform": 18,
     "sirket": 180,
     "yatirimci": 47235,
-    "fon": "₺1,61 Milyar"
+    "fon": "₺1,61 Milyar",
+    "bayat": true
 },
 };
