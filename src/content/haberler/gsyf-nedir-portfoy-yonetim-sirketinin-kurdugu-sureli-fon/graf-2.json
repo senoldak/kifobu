@@ -1,0 +1,22 @@
+{
+ "tittel": "Kurulun listesinde ihraç belgesi onaylanmış yüzlerce GSYF yer alıyor",
+ "under": "İhraç belgesi Kurulca onaylanan girişim sermayesi yatırım fonu sayısı, SPK listesi",
+ "enhet": "İhraç belgesi Kurulca onaylanan girişim sermayesi yatırım fonu sayısı, SPK listesi",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SPK"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Onaylı GSYF",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "Şubat 2026",
+     "y": 546
+    }
+   ]
+  }
+ ]
+}

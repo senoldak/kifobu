@@ -1,0 +1,31 @@
+{
+ "tittel": "GSYF'nin girişimlere ayırması gereken asgari pay GSYO'nunkinden yüksek",
+ "under": "Girişim sermayesi yatırımlarının asgari payı, yüzde; GSYF'de fon toplam değerine, GSYO'da aktif toplamına oranla",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SPK"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Asgari pay",
+   "punkter": [
+    {
+     "x": "GSYF",
+     "y": 80
+    },
+    {
+     "x": "GSYO",
+     "y": 51
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "GSYF"
+  ]
+ }
+}
