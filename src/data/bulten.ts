@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-11-30T07:02:59.889Z
+ * Son güncelleme: 2026-11-30T09:01:12.651Z
  */
 export interface Girisim {
   ad: string;
@@ -159,7 +159,6 @@ export const BULTEN = {
     "platform": 18,
     "sirket": 180,
     "yatirimci": 47235,
-    "fon": "₺1,61 Milyar",
-    "bayat": true
+    "fon": "₺1,61 Milyar"
 },
 };
