@@ -1,6 +1,6 @@
 ---
 title: "Avustralyalı sekiz girişim, yeni finansman turlarında toplam 111,2 milyon dolar aldı"
-description: "Avustralya merkezli sekiz girişim, yeni finansman turlarinda toplu hâlde 111,2 milyon doların üzerinde yatırım topladı."
+description: "Avustralya merkezli sekiz girişim, yeni finansman turlarında toplu hâlde 111,2 milyon doların üzerinde yatırım topladı."
 date: 2026-11-30T00:20:48+03:00
 category: yatirimlar
 girisim: "Myriota, Safewill, P3 State, WearOptimo, Puralink, On The House, Laronix"

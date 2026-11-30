@@ -21,7 +21,7 @@ Otonom kentsel lojistik sistemleri geliştiren Port, yeni yatırım turunda 14,5
 
 Port, teslimat otomasyonunda dikey entegre bir yaklaşım benimsiyor. Otonom araçları ayrı bir yapıda geliştirmek yerine, hâlihazırda hizmet veren mevcut bir lojistik sistem üzerine odaklanıyor. Londra, Manchester ve Birmingham gibi önemli merkezlerde faaliyet gösteren bu operasyonel ağ; 24 merkez, yaklaşık 3.500 elektrikli bisiklet ve 50.000'den fazla kuryeden oluşuyor.
 
-Elde edilen bu operasyonel altyapı, şirketin yapay zekâ sürücüsünü eğitmesi ve test etmesi için temel oluşturuyor. Elektrikli bisiklet filosuna monte edilen kameralar ve lidar sensörler aracılığıyla toplanan veriler, gerçek dünya koşullarında test imkânı sunuyor. Bu sayede sistem, yoğun şehir içi trafiğinde karşılaşlabilecek engelleri ve değişen yol koşullarını öğreniyor.
+Elde edilen bu operasyonel altyapı, şirketin yapay zekâ sürücüsünü eğitmesi ve test etmesi için temel oluşturuyor. Elektrikli bisiklet filosuna monte edilen kameralar ve lidar sensörler aracılığıyla toplanan veriler, gerçek dünya koşullarında test imkânı sunuyor. Bu sayede sistem, yoğun şehir içi trafiğinde karşılaşılabilecek engelleri ve değişen yol koşullarını öğreniyor.
 
 Şirket, elde ettiği yeni kaynakla birlikte Birleşik Krallık dışındaki coğrafi varlığını da artırmayı hedefliyor. Bu kapsamda Paris'te ilk mikro merkezini açmaya hazırlanan şirket, Avrupa pazarlarındaki fiziksel ayak izini genişletiyor. Yatırım turunun ardından yeni ortaklar veya şirketin değerlemesine ilişkin detaylar paylaşılmadı.
 

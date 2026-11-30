@@ -18,7 +18,7 @@ haberDegeri: 70
 uretim: yapay-zeka
 ---
 
-San Diego merkezli biyoteknoloji şirketi Seawolf Therapeutics, tohum ve Seri A turlarında toplam 100 milyon dolar finansman elde ederek gizlilik aşamasından çıktığını duyurdu. Şirket aynı zamanda Sanofi ile potansiyel kilometre taşı ödemeleri 1,2 milyar dolara ulaşabilen çok hedefli bir araştırma iş birliği ve özel lisans anlaşması imzaladi.
+San Diego merkezli biyoteknoloji şirketi Seawolf Therapeutics, tohum ve Seri A turlarında toplam 100 milyon dolar finansman elde ederek gizlilik aşamasından çıktığını duyurdu. Şirket aynı zamanda Sanofi ile potansiyel kilometre taşı ödemeleri 1,2 milyar dolara ulaşabilen çok hedefli bir araştırma iş birliği ve özel lisans anlaşması imzaladı.
 
 Tohum yatırım turuna Versant Ventures liderlik ederken, Seri A turunda Versant Ventures, MPM BioImpact ve Novartis Venture Fund yer aldı. Yatırımcı konsorsiyumunda ayrıca Eli Lilly, CRISPR Therapeutics, Sixty Degree Capital, Alexandria Venture Investments ve National Bleeding Disorders Foundation bünyesindeki hayırsever girişim kolu Pathway to Cures yer alıyor. Sağlanan sermaye, şirketin metabolik hastalıkları hedefleyen öncelikli programı başta olmak üzere tedavi ürün gamının geliştirilmesinde kullanılacak.
 

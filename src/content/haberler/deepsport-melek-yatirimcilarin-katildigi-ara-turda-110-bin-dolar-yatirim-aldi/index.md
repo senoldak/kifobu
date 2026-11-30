@@ -24,6 +24,6 @@ Yapay zekâya dayalı görüntü işleme teknolojileri sunan şirket, çözümle
 
 Fizyoterapistlerin kullanımı için tasarlanan DeepClinic yazılımı ise danışanların değerlendirilmesinde önemli bir rol üstleniyor. Yalnızca telefon kamerası vasıtasıyla yapılan analizler sayesinde kişilerin vücut duruşları ile eklem hareket açıklıkları hassas bir şekilde ölçülebiliyor. Uzmanlar, farklı dönemlerde kaydedilen verileri karşılaştırarak yürütülen tedavi süreçlerinin ilerleyişini takip edebiliyor.
 
-Girişimin geliştirdiği dijital ölçüm teknolojisi akademik araştırmalara da konu oldu. Dikey sıçrama üzerine gerçekleştirilen iki ayrı testte, platformun kaydettiği veriler optik sensörlere sahip referans ekipmanların değerleriyle yüksek korelasyon sergilereyerek tutarlılığını ortaya koydu. Yapılan yinelemeli testlerde de sistemin doğru sonuçlar ürettiği kaydedildi.
+Girişimin geliştirdiği dijital ölçüm teknolojisi akademik araştırmalara da konu oldu. Dikey sıçrama üzerine gerçekleştirilen iki ayrı testte, platformun kaydettiği veriler optik sensörlere sahip referans ekipmanların değerleriyle yüksek korelasyon sergileyerek tutarlılığını ortaya koydu. Yapılan yinelemeli testlerde de sistemin doğru sonuçlar ürettiği kaydedildi.
 
 Platformunda 27 ayrı spor disiplinine özel 138'in üzerinde performans testi bulunduran teknoloji şirketi, Türkiye'de 4 binden fazla spor kulübüne hizmet sağlıyor. Toplamda 10 ülkede aktif olarak faaliyet gösteren DeepSport, yeni dönemde küresel pazardaki varlığını büyütmeyi hedefliyor.
