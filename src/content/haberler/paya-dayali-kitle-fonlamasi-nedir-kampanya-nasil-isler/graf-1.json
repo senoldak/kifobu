@@ -1,0 +1,32 @@
+{
+ "tittel": "Kurul listesindeki platformların tamamı paya dayalı faaliyet türüyle yer alıyor",
+ "under": "SPK listesindeki kitle fonlaması platformları, Mayıs 2026",
+ "enhet": "SPK listesindeki kitle fonlaması platformları, Mayıs 2026",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Sermaye Piyasası Kurulu (SPK)"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Listedeki platformlar",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "Mayıs 2026",
+     "y": 18
+    }
+   ]
+  },
+  {
+   "navn": "Faaliyet türü",
+   "rol": "sammenligning",
+   "punkter": [
+    {
+     "x": "Paya dayalı kitle fonlaması",
+     "y": 18
+    }
+   ]
+  }
+ ]
+}

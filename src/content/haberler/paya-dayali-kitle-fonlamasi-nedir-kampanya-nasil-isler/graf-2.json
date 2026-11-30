@@ -1,0 +1,44 @@
+{
+ "tittel": "Nitelikli olmayan yatırımcının yıllık sınırı her yıl yükseldi",
+ "under": "Paya dayalı kitle fonlaması, nitelikli yatırımcı sayılmayan gerçek kişi için takvim yılında azami yatırım",
+ "enhet": "Paya dayalı kitle fonlaması, nitelikli yatırımcı sayılmayan gerçek kişi için takvim yılında azami yatırım",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Sermaye Piyasası Kurulu (SPK)"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Yıllık sınır",
+   "punkter": [
+    {
+     "x": "2021",
+     "y": 50000
+    },
+    {
+     "x": "2022",
+     "y": 68100
+    },
+    {
+     "x": "2023",
+     "y": 150000
+    },
+    {
+     "x": "2024",
+     "y": 250000
+    },
+    {
+     "x": "2025",
+     "y": 400000
+    },
+    {
+     "x": "2026",
+     "y": 500000
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "trapp": true
+ }
+}
