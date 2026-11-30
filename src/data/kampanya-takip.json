@@ -135,6 +135,29 @@
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
+  },
+  {
+   "ad": "YENİ NESİL TARIM",
+   "platform": "fonbulucu",
+   "url": "https://invest.fonbulucu.com/#yakinda-yeni-nesil-tarim",
+   "durum": "yakinda",
+   "hedef": null,
+   "arzOrani": null,
+   "degerleme": null,
+   "baslangic": null,
+   "bitis": null,
+   "toplanan": null,
+   "yatirimci": null,
+   "nitelikli": null,
+   "fonlandi": null,
+   "onTalep": null,
+   "onTalepKisi": null,
+   "ilkGorulme": "2026-11-30",
+   "sonGorulme": "2026-11-30",
+   "bittiGorulme": null,
+   "eksik": [],
+   "kayipTur": 0,
+   "detaysiz": true
   }
  ],
  "alarmlar": {

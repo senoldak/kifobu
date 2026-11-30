@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-11-30T09:01:12.651Z
+ * Son güncelleme: 2026-11-30T15:02:05.365Z
  */
 export interface Girisim {
   ad: string;
@@ -142,6 +142,12 @@ export const BULTEN = {
         "ad": "MEDICALTEX",
         "platform": "fonbulucu",
         "url": "https://invest.fonbulucu.com/#yakinda-giyilebilir-saglik",
+        "renk": "#e5243e"
+    },
+    {
+        "ad": "YENİ NESİL TARIM",
+        "platform": "fonbulucu",
+        "url": "https://invest.fonbulucu.com/#yakinda-yeni-nesil-tarim",
         "renk": "#e5243e"
     },
     {
