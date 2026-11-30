@@ -6,7 +6,9 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const rootDir = path.resolve(__dirname, '..');
 
-const accessToken = process.env.LINKEDIN_ACCESS_TOKEN;
+// Yenileme token'ı varsa her çalışmada taze token alınır (linkedin-erisim.mjs).
+const { linkedinErisim } = await import('./linkedin-erisim.mjs');
+const accessToken = await linkedinErisim(process.env);
 // Öncelik Şirket Sayfası (organization), yoksa profil (person)
 const authorUrn = process.env.LINKEDIN_ORGANIZATION_URN || process.env.LINKEDIN_PERSON_URN;
 

@@ -81,6 +81,8 @@ jobs:
           LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
           LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
           LINKEDIN_ORGANIZATION_URN: ${{ secrets.LINKEDIN_ORGANIZATION_URN }}
+          LINKEDIN_REFRESH_TOKEN: ${{ secrets.LINKEDIN_REFRESH_TOKEN }}
+          LINKEDIN_CLIENT_SECRET: ${{ secrets.LINKEDIN_CLIENT_SECRET }}
         run: |
           # Giriş doğrulama (Allowlist): Script injection önlemi
           GECERLI_MOD="canli"
@@ -165,6 +167,8 @@ jobs:
           LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
           LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
           LINKEDIN_ORGANIZATION_URN: ${{ secrets.LINKEDIN_ORGANIZATION_URN }}
+          LINKEDIN_REFRESH_TOKEN: ${{ secrets.LINKEDIN_REFRESH_TOKEN }}
+          LINKEDIN_CLIENT_SECRET: ${{ secrets.LINKEDIN_CLIENT_SECRET }}
           # Kifobu Facebook Sayfası ve @kifobu Instagram kimlikleri (gizli değil); token kifobu-paylasim sistem kullanıcısının.
           META_PAGE_ID: '1362769116928478'
           INSTAGRAM_USER_ID: '17841456470366778'
@@ -199,7 +203,7 @@ jobs:
           if [ -n "$TELEGRAM_BOT_TOKEN" ] && [ -n "$TELEGRAM_CHAT_ID" ]; then
             paylas telegram Telegram npm run bulten:telegram
           fi
-          if [ -n "$LINKEDIN_ACCESS_TOKEN" ] && [ -n "$LINKEDIN_PERSON_URN" ]; then
+          if { [ -n "$LINKEDIN_ACCESS_TOKEN" ] || [ -n "$LINKEDIN_REFRESH_TOKEN" ]; } && [ -n "$LINKEDIN_ORGANIZATION_URN" ]; then
             paylas linkedin LinkedIn npm run bulten:linkedin
           fi
           if [ -n "$META_TOKEN" ]; then
