@@ -1,0 +1,46 @@
+{
+ "tittel": "Paya dayalı kitle fonlamasında Tebliğ'in koyduğu süreler",
+ "under": "Tebliğ'de düzenlenen adımların azami tamamlanma süreleri",
+ "enhet": "Tebliğ'de düzenlenen adımların azami tamamlanma süreleri",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SPK"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Süre",
+   "punkter": [
+    {
+     "x": "Kampanya süresi üst sınırı",
+     "y": 60
+    },
+    {
+     "x": "Yatırımcı cayma hakkı",
+     "y": 48
+    },
+    {
+     "x": "Girişimci: anonim şirket kuruluşu",
+     "y": 90
+    },
+    {
+     "x": "Limited şirket: anonim şirkete dönüşüm",
+     "y": 90
+    },
+    {
+     "x": "Sermaye artırımı",
+     "y": 30
+    },
+    {
+     "x": "Bilgi formu değişikliği onayı",
+     "y": 2
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Kampanya süresi üst sınırı"
+  ]
+ }
+}

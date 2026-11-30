@@ -1,0 +1,38 @@
+{
+ "tittel": "Yıllık yatırım sınırı her yeniden belirlemede yükseldi",
+ "under": "Nitelikli yatırımcı olmayan gerçek kişinin bir takvim yılında paya dayalı kitle fonlamasıyla yapabileceği azami yatırım",
+ "enhet": "Nitelikli yatırımcı olmayan gerçek kişinin bir takvim yılında paya dayalı kitle fonlamasıyla yapabileceği azami yatırım",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SPK"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Yıllık yatırım sınırı",
+   "punkter": [
+    {
+     "x": "Tebliğ metni (2021)",
+     "y": 50000
+    },
+    {
+     "x": "2024",
+     "y": 250000
+    },
+    {
+     "x": "2025",
+     "y": 400000
+    },
+    {
+     "x": "2026",
+     "y": 500000
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2026"
+  ]
+ }
+}
