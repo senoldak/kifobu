@@ -1,0 +1,32 @@
+{
+ "tittel": "Genel kuralda aktif toplamının yarısından fazlası girişim sermayesi yatırımı olmalı",
+ "under": "Tebliğ'e göre girişim sermayesi yatırımlarının asgari oranı, aktif toplamına yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SPK"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Genel kural",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "Genel kural",
+     "y": 51
+    }
+   ]
+  },
+  {
+   "navn": "KOBİ eşiği aşılırsa",
+   "rol": "sammenligning",
+   "punkter": [
+    {
+     "x": "KOBİ'lere doğrudan yatırım eşiği aşılırsa uygulanan oran",
+     "y": 35
+    }
+   ]
+  }
+ ]
+}

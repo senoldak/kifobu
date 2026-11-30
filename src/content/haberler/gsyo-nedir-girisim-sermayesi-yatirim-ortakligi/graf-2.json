@@ -1,0 +1,39 @@
+{
+ "tittel": "En yüksek tavan yurtdışındaki kolektif yatırım kuruluşlarına tanınıyor",
+ "under": "Tebliğ'e göre azami oran, aktif toplamına yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SPK"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Azami oran",
+   "punkter": [
+    {
+     "x": "Yurtdışı kolektif yatırım kuruluşları",
+     "y": 49
+    },
+    {
+     "x": "Mevduat ve katılma hesabı",
+     "y": 20
+    },
+    {
+     "x": "Tek ihraççının araçları",
+     "y": 10
+    },
+    {
+     "x": "Danışmanlık ve portföy yönetim şirketi iştiraki",
+     "y": 10
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Yurtdışı kolektif yatırım kuruluşları"
+  ]
+ }
+}
