@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-11-30T15:02:05.365Z
+ * Son güncelleme: 2026-12-01T07:02:09.153Z
  */
 export interface Girisim {
   ad: string;
@@ -39,8 +39,8 @@ export interface Yakinda {
 }
 
 export const BULTEN = {
-  tarih: '30 Kasım 2026',
-  sayi: 1574,
+  tarih: '1 Aralık 2026',
+  sayi: 1575,
   girisimler: [
     {
         "ad": "LOOPYON",
@@ -56,12 +56,12 @@ export const BULTEN = {
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 21000,
+        "bugun": 0,
         "alinan": 1281150,
         "kalan": 3718850,
         "degerleme": 50000000,
         "yuzde": 25.62,
-        "durum": "son 45 gün",
+        "durum": "son 44 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
@@ -94,12 +94,12 @@ export const BULTEN = {
         "kalan": 2495000,
         "degerleme": 71389000,
         "yuzde": 0.2,
-        "durum": "son 56 gün",
+        "durum": "son 55 gün",
         "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/"
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 21000,
+    bugun: 0,
     toplam: 15290150,
     liste: [
     {
@@ -151,13 +151,19 @@ export const BULTEN = {
         "renk": "#e5243e"
     },
     {
+        "ad": "ŞİMDİ DAHA YÜKSEĞE!",
+        "platform": "fonbulucu",
+        "url": "https://invest.fonbulucu.com/#yakinda-simdi-daha-yuksege",
+        "renk": "#e5243e"
+    },
+    {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5",
         "hedef": 25000000,
         "degerleme": 192307692,
-        "onTalep": 4386500,
-        "onTalepKisi": 130,
+        "onTalep": 4391500,
+        "onTalepKisi": 131,
         "renk": "#4f46e5"
     }
 ] as Yakinda[],
