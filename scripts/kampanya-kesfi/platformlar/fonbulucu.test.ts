@@ -127,3 +127,23 @@ test('detay: tarihler yalnız fonlama penceresinden (kampanya kapanış tarihi d
   assert.equal(d.baslangic, null);
   assert.equal(d.bitis, null);
 });
+
+// 2 Aralık 2026: ana sayfada "Ön Yatırım Talebi" bölümü (AirCar, /on-talep/ bağlantısı) ve beş bağlantısız "Yakında" kartı.
+const anasayfaOnTalep = oku('fonbulucu-anasayfa-ontalep.html');
+const aircar = oku('fonbulucu-ontalep-aircar.html');
+
+test('liste: "Ön Yatırım Talebi" kartı /on-talep/ adresiyle yakında kaydı olur, detay sayfası okunur', () => {
+  const k = fonbulucu.liste(anasayfaOnTalep, LISTE);
+  const onTalep = k.filter((x) => x.url.includes('/on-talep/'));
+  assert.deepEqual(onTalep, [
+    { ad: 'aircar-on-talep-topluyor-42', url: `${LISTE}on-talep/aircar-on-talep-topluyor-42`, bolum: 'yakinda' },
+  ]);
+  assert.ok(k.some((x) => x.url === `${LISTE}#yakinda-yeni-nesil-tarim` && x.detaysiz), 'bağlantısız yakında kartları da sürer');
+});
+
+test('detay: ön talep sayfasından ad (duyuru eki atılmış) ve toplam ön talep tutarı okunur', () => {
+  const d = fonbulucu.detay(aircar);
+  assert.equal(d.ad, 'AirCar');
+  assert.equal(d.onTalep, 10_789_171);
+  assert.equal(d.bitti, false);
+});

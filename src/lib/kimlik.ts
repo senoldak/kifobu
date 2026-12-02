@@ -57,6 +57,16 @@ export function kapandiMi(durum: string): boolean {
   return (KAPANIS_DURUMLARI as readonly string[]).includes(durum.trim().toLocaleUpperCase('tr-TR'));
 }
 
+/**
+ * Bülten kampanya sırası: yatırıma açık kampanyalar hedefe ulaşma yüzdesine göre büyükten küçüğe, ardından
+ * kapanmışlar kendi sıralarıyla. Eşit yüzdede gelen sıra korunur.
+ */
+export function bultenSirasi<T extends { durum: string; yuzde: number }>(girisimler: readonly T[]): T[] {
+  const aciklar = girisimler.filter((g) => !kapandiMi(g.durum));
+  const bitenler = girisimler.filter((g) => kapandiMi(g.durum));
+  return [...aciklar.sort((a, b) => (b.yuzde || 0) - (a.yuzde || 0)), ...bitenler];
+}
+
 const ALTIN_ACI = Math.PI * (3 - Math.sqrt(5));
 
 // Üç kademe: tam (64 px ve üstü), küçük (33–63 px), minik (32 px ve altı: favicon, alt bilgi logosu).

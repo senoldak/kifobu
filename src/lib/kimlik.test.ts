@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { KIMLIK, cubukOlcegi, durumEtiketi, platformRengi, tohumIsaretiSvg, tutarKisa, yuzdeKesik } from './kimlik.ts';
+import { KIMLIK, bultenSirasi, cubukOlcegi, durumEtiketi, platformRengi, tohumIsaretiSvg, tutarKisa, yuzdeKesik } from './kimlik.ts';
 
 test('marka ve veri renkleri BRAND.md ile aynı', () => {
   assert.deepEqual(KIMLIK, {
@@ -84,4 +84,16 @@ test('kapanmış kampanya: sona eren, iptal edilen ve geri çekilen; büyük-kü
   const { kapandiMi } = await import('./kimlik.ts');
   for (const d of ['SONA ERDİ', 'İPTAL EDİLDİ', 'GERİ ÇEKİLDİ', 'sona erdi', 'iptal edildi', 'geri çekildi']) assert.equal(kapandiMi(d), true, d);
   for (const d of ['son 18 gün', 'SON GÜN', 'ÖN TALEP', 'Aktif', '']) assert.equal(kapandiMi(d), false, d);
+});
+
+test('bultenSirasi: açık kampanyalar yüzdeye göre büyükten küçüğe, kapananlar arkada kendi sırasıyla', () => {
+  const g = (ad: string, yuzde: number, durum: string) => ({ ad, yuzde, durum });
+  const sira = bultenSirasi([
+    g('LOOPYON', 3.61, 'SONA ERDİ'),
+    g('GOVITO', 0.2, 'son 55 gün'),
+    g('OYLİO', 102, 'SONA ERDİ'),
+    g('VISITEXTRA', 25.62, 'son 44 gün'),
+    g('YENI', 60, 'SON GÜN'),
+  ]);
+  assert.deepEqual(sira.map((x) => x.ad), ['YENI', 'VISITEXTRA', 'GOVITO', 'LOOPYON', 'OYLİO']);
 });

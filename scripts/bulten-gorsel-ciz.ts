@@ -3,7 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { create, type Font } from 'fontkitten';
 import { BULTEN, type Girisim, type Platform, type Yakinda } from '../src/data/bulten.ts';
-import { KIMLIK, kapandiMi, tohumIsaretiSvg, yuzdeSonda } from '../src/lib/kimlik.ts';
+import { KIMLIK, bultenSirasi, kapandiMi, tohumIsaretiSvg, yuzdeSonda } from '../src/lib/kimlik.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -155,15 +155,20 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
   // rakamsızlar "ön talep & yakında" kutularında kalır. Aynı kampanya hem şerit hem kutu olmaz.
   const seritler = b.yakinda.filter((y) => y.onTalep || y.hedef);
   const kutular = b.yakinda.filter((y) => !(y.onTalep || y.hedef));
-  // Kartlar önce açık kampanyalar, sonra bitenler (her grup kendi sırasıyla).
-  const aciklar = b.girisimler.filter((g) => !kapandiMi(g.durum));
+  // Kartlar önce açık kampanyalar (hedefe ulaşma yüzdesine göre büyükten küçüğe), sonra bitenler (kendi sırasıyla).
+  const aciklar = bultenSirasi(b.girisimler).filter((g) => !kapandiMi(g.durum));
   const bitenler = b.girisimler.filter((g) => kapandiMi(g.durum));
   const nKutu = kutular.length;
 
   // ── KUTU IZGARASI: en az satır, satırlara eşit dağılım ─────────────────
-  // Sütun sayısı (post en çok 6, story 4), en uzun ad ve platform tam boyutta sığacak kadar olur; sığmazsa satır eklenir.
+  // Sütun sayısı (post en çok 6, story 4), en uzun ad ve platform sığacak kadar olur; ad gerekirse en az T.enAzAd
+  // boyutuna kadar küçültülerek sığdırılır (çizimdeki sigdir ile aynı sınır). Yine sığmazsa satır eklenir.
   const kutuGerekenW = kutular.reduce(
-    (m, y) => Math.max(m, genislik(y.ad, { agirlik: 'kalin', boyut: T.ad }), genislik(y.platform, { agirlik: 'orta', boyut: T.etiket })),
+    (m, y) => Math.max(
+      m,
+      genislik(y.ad, { agirlik: 'kalin', boyut: T.ad }) * (T.enAzAd / T.ad),
+      genislik(y.platform, { agirlik: 'orta', boyut: T.etiket }),
+    ),
     0,
   ) + O.kutuIcPay * 2;
   const kutuW = (sutun: number) => (icGenislik - (sutun - 1) * O.yatayAralik) / sutun;
@@ -182,15 +187,15 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
   const butce = footerY - paddingTop - ustBilgiH;
 
   // ── SIĞDIRMA ADAYLARI (öncelik sırası) ─────────────────────────────────
-  // Yer yetmezse en düşük öncelikten başlayarak eksiltilir: önce yakında kutuları (en az bir satır kalır,
-  // sığmayanların yerine "+N kampanya" kutusu), sonra biten kampanyalar (sondan), sonra ikiden fazla şerit,
-  // en son kalan şeritler ("+N ön talep daha" satırı). Açık kampanyalar hiçbir zaman düşmez.
+  // Yer yetmezse en düşük öncelikten başlayarak eksiltilir: önce biten kampanyalar (sondan), sonra yakında kutuları
+  // (en az bir satır kalır, sığmayanların yerine "+N kampanya" kutusu), sonra ikiden fazla şerit, en son kalan
+  // şeritler ("+N ön talep daha" satırı). Açık kampanyalar hiçbir zaman düşmez; yakındakiler bitenlerden önce gelir.
   interface Aday { biten: number; serit: number; kutuSatir: number }
   const adaylar: Aday[] = [];
   const aday: Aday = { biten: bitenler.length, serit: seritler.length, kutuSatir: kutuSatirTam };
   adaylar.push({ ...aday });
-  while (aday.kutuSatir > 1) { aday.kutuSatir--; adaylar.push({ ...aday }); }
   while (aday.biten > 0) { aday.biten--; adaylar.push({ ...aday }); }
+  while (aday.kutuSatir > 1) { aday.kutuSatir--; adaylar.push({ ...aday }); }
   if (aday.serit > 2) { aday.serit = 2; adaylar.push({ ...aday }); }
   while (aday.serit > 0) { aday.serit--; adaylar.push({ ...aday }); }
 

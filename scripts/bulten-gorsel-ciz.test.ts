@@ -265,6 +265,26 @@ test('taşma: ikiden fazla şerit sığmazsa kalanlar "+N ön talep daha" satır
   assert.equal(ozellik(s, 'gizlenen'), tasma);
 });
 
+test('yakında önceliği: beş kart (üç biten) + şerit + uzun adlı beş kutu — kutuların hepsi çizilir, "+N kampanya" yok', () => {
+  // 2 Aralık 2026 18:00 bülteni: "ŞİMDİ DAHA YÜKSEĞE!" kutuları iki satıra bölüyor, kutular bitenlerden önce kesiliyordu.
+  const bes = [
+    { ...uc, ad: 'LOOPYON', durum: 'SONA ERDİ', kalan: 33720400, yuzde: 3.65 },
+    { ...uc, ad: 'VISITEXTRA', durum: 'son 44 gün', kalan: 4804400, yuzde: 4 },
+    { ...uc, ad: 'ATHLETICLABS', durum: 'SONA ERDİ', kalan: null, yuzde: 101 },
+    { ...uc, ad: 'OYLİO', durum: 'SONA ERDİ', kalan: null, yuzde: 102 },
+    { ...uc, ad: 'GOVITO', durum: 'son 55 gün', kalan: 2_000_000, yuzde: 10 },
+  ];
+  const adlar = ['TWINUP', 'DEXCOOK', 'MEDICALTEX', 'YENİ NESİL TARIM', 'ŞİMDİ DAHA YÜKSEĞE!'];
+  const yakinda = [quadSerit, ...adlar.map((ad) => ({ ad, platform: 'fonbulucu' }))];
+  for (const mod of ['post', 'story'] as const) {
+    const s = bultenSvgCiz(mod, { ...BULTEN, girisimler: bes, yakinda });
+    for (const ad of adlar) assert.match(s, new RegExp(`data-yakinda="${ad}"`), `${mod} ${ad}`);
+    assert.doesNotMatch(s, /data-yakinda-arti=/, mod);
+    for (const ad of ['VISITEXTRA', 'GOVITO']) assert.match(s, new RegExp(`kart:${ad};`), `${mod} açık ${ad}`);
+    assert.ok(ozellik(s, 'mkk-alt') + 24 <= ozellik(s, 'alt-ust'), mod);
+  }
+});
+
 test('ön talep şeridi: sağda "ön talep" durumu, tutar etiketi "talep tutarı"', () => {
   for (const mod of ['post', 'story'] as const) {
     const s = bultenSvgCiz(mod, { ...BULTEN, girisimler: ucGirisim, yakinda: [quadSerit, ...kutular] });

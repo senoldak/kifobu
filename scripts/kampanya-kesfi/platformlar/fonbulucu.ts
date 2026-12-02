@@ -40,17 +40,25 @@ function tutar(s: string | null): number | null {
   return para(s);
 }
 
-/** Girişim adı: önce <h1>, yoksa <title>; ikisi de yoksa null. (Sayfadaki "kampanya-adi" şirket unvanıdır, kullanılmaz.) */
+/** Ön talep sayfası/kartı başlığının sonundaki duyuru ("AirCar Ön Talep Topluyor!" → "AirCar"). */
+const ON_TALEP_EKI = /\s*ön\s+talep\s+topluyor\s*!?\s*$/iu;
+
+/**
+ * Girişim adı: önce <h1>, yoksa <title>; ikisi de yoksa null. (Sayfadaki "kampanya-adi" şirket unvanıdır, kullanılmaz.)
+ * Ön talep sayfasında başlık "<Ad> Ön Talep Topluyor!" biçimindedir, ek atılır.
+ */
 function girisimAdi(html: string): string | null {
   const h1 = html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
   const h1Ad = h1 ? metne(h1[1]) : '';
-  if (h1Ad) return h1Ad;
   const baslik = html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i);
-  return (baslik ? metne(baslik[1]) : '') || null;
+  const ad = (h1Ad || (baslik ? metne(baslik[1]) : '')).replace(ON_TALEP_EKI, '').trim();
+  return ad || null;
 }
 
 function detay(html: string): KampanyaDetay {
   const t = metne(html);
+  // Ön talep sayfası (/on-talep/...): yalnız toplam ön talep tutarı yazar.
+  const onTalep = tutar(alan(t, /Toplam Ön Talep Tutarı:\s*([\d.,]+)\s*₺/));
   const durum = alan(t, /Kampanya Durumu:\s*(.+?)\s+Kampanya Kodu:/);
   const d = durum !== null ? kucuk(durum) : null;
   const bitti = d !== null && icerir(d, BITEN_DURUMLAR);
@@ -67,7 +75,7 @@ function detay(html: string): KampanyaDetay {
 
   return {
     ad: girisimAdi(html),
-    onTalep: null,
+    onTalep,
     onTalepKisi: null,
     hedef,
     arzOrani: oran(alan(t, /Pay Arz Oranı\s*(%\s*[\d.,]+)/)),
@@ -118,6 +126,14 @@ function liste(html: string, listeUrl: string): ListeKaydi[] {
         const adres = kampanyaAdresi(kart.match(/<a\b[^>]*href="([^"]*)"[^>]*simple-cards-w-button-card_button/i)?.[1], listeUrl);
         if (adres) ekle({ ad: adres.kod, url: adres.url, bolum: 'yakinda' });
         else if (ad && slugTr(ad)) ekle({ ad, url: `${listeUrl}#yakinda-${slugTr(ad)}`, bolum: 'yakinda', detaysiz: true });
+      }
+      continue;
+    }
+    // "Ön Yatırım Talebi" bölümü (2 Aralık'ta görüldü): kartlar /on-talep/<slug> sayfasına gider; ad sayfadan okunur.
+    if (/tale[pb]/.test(baslik)) {
+      for (const m of icerik.matchAll(/href="([^"]*\/on-talep\/[A-Za-z0-9-]+)[^"]*"/gi)) {
+        const url = new URL(m[1], listeUrl).href;
+        ekle({ ad: url.split('/on-talep/')[1], url, bolum: 'yakinda' });
       }
       continue;
     }

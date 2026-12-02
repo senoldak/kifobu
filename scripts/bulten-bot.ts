@@ -1,4 +1,4 @@
-import { hedefeOran } from '../src/lib/kimlik.ts';
+import { bultenSirasi, hedefeOran } from '../src/lib/kimlik.ts';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -295,7 +295,7 @@ export interface Yakinda {
 export const BULTEN = {
   tarih: '${tarih}',
   sayi: ${sayi},
-  girisimler: ${JSON.stringify(girisimlerSonuc, null, 4)} as Girisim[],
+  girisimler: ${JSON.stringify(bultenSirasi(girisimlerSonuc), null, 4)} as Girisim[],
   platformlar: {
     bugun: ${bugunGenelToplam},
     toplam: ${genelToplam},

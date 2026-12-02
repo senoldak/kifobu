@@ -47,7 +47,6 @@ export const PLATFORM_AYARLARI: Record<string, PlatformAyar> = {
 export const EL_LISTESI: ElListesi = {
   ekle: [
     // Biten kampanyalar bültende "SONA ERDİ" olarak bir süre kalsın (sahibinin isteği, 18 Kasım). Arşiv kaydı ayrı, etkilenmez.
-    { ad: 'ATHLETICLABS', platform: 'fonangels', url: 'https://fonangels.com/kampanyalar/projehakkinda/athleticlabs?pid=1689', bolum: 'aktif', hedef: 7_500_000, degerleme: 75_000_000 },
     { ad: 'OYLİO', platform: 'fonangels', url: 'https://fonangels.com/kampanyalar/projehakkinda/oylio?pid=1778', bolum: 'aktif', hedef: 5_000_000, degerleme: 50_000_000 },
     { ad: 'LOOPYON', platform: 'ecofolio', url: 'https://ecofolio.com.tr/kampanyalar/loopyon', bolum: 'aktif', hedef: 35_000_000, degerleme: 385_000_000 },
   ],
@@ -55,12 +54,16 @@ export const EL_LISTESI: ElListesi = {
   cikar: [
     'https://yatirim.fongogo.com/ProjectDetail/PreliminaryInformation?URLKey=esebze-2',
     'https://yatirim.fongogo.com/ProjectDetail/PreliminaryInformation?URLKey=BioCoderTeknoloji',
+    // fonbulucu "Şimdi Daha Yükseğe!" yakında kartı AIRCAR'ın; AIRCAR "Ön Yatırım Talebi" bölümünden şerit olarak geliyor
+    // (2 Aralık, sahibinin bildirimi). Aynı girişim iki kez çizilmesin.
+    'https://invest.fonbulucu.com/#yakinda-simdi-daha-yuksege',
   ],
   // fonbulucu "yakında" kartlarında girişim adı yalnız logoda; kart başlığı kategori (18 Kasım, sahibinin ekran görüntüsünden).
   duzelt: {
     'https://invest.fonbulucu.com/#yakinda-dijital-ikiz-platformu': { ad: 'TWINUP' },
     'https://invest.fonbulucu.com/#yakinda-akilli-yuzeyler': { ad: 'DEXCOOK' },
     'https://invest.fonbulucu.com/#yakinda-giyilebilir-saglik': { ad: 'MEDICALTEX' },
+    'https://invest.fonbulucu.com/#yakinda-yeni-nesil-tarim': { ad: 'AGROBRAIN' }, // 2 Aralık, sahibinin bildirimi
     // LOOPYON'un sayfası bitti demiyor ama bitişi 15 Kasım'da geçti.
     'https://ecofolio.com.tr/kampanyalar/loopyon': { durum: 'bitti' },
   },
