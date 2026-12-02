@@ -11,8 +11,8 @@
    "degerleme": 50000000,
    "baslangic": "2026-11-16",
    "bitis": "2027-01-14",
-   "toplanan": 1281150,
-   "yatirimci": 138,
+   "toplanan": 1281250,
+   "yatirimci": 139,
    "nitelikli": 22,
    "fonlandi": null,
    "onTalep": 4087000,
@@ -181,6 +181,31 @@
    "eksik": [],
    "kayipTur": 0,
    "detaysiz": true
+  },
+  {
+   "ad": "AİRCAR",
+   "platform": "fonbulucu",
+   "url": "https://invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42",
+   "durum": "yakinda",
+   "hedef": null,
+   "arzOrani": null,
+   "degerleme": null,
+   "baslangic": null,
+   "bitis": null,
+   "toplanan": null,
+   "yatirimci": null,
+   "nitelikli": null,
+   "fonlandi": null,
+   "onTalep": 11298171,
+   "onTalepKisi": null,
+   "ilkGorulme": "2026-12-02",
+   "sonGorulme": "2026-12-02",
+   "bittiGorulme": null,
+   "eksik": [
+    "hedef",
+    "degerleme"
+   ],
+   "kayipTur": 0
   }
  ],
  "alarmlar": {

@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-02T13:01:15.795Z
+ * Son güncelleme: 2026-12-02T15:02:19.199Z
  */
 export interface Girisim {
   ad: string;
@@ -43,17 +43,6 @@ export const BULTEN = {
   sayi: 1576,
   girisimler: [
     {
-        "ad": "LOOPYON",
-        "platform": "ecofolio",
-        "bugun": 0,
-        "alinan": 1265600,
-        "kalan": 33734400,
-        "degerleme": 385000000,
-        "yuzde": 3.61,
-        "durum": "SONA ERDİ",
-        "url": "https://ecofolio.com.tr/kampanyalar/loopyon"
-    },
-    {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
         "bugun": 100,
@@ -65,15 +54,26 @@ export const BULTEN = {
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
-        "ad": "ATHLETICLABS",
-        "platform": "fonangels",
+        "ad": "GOVITO",
+        "platform": "trinkfon",
         "bugun": 0,
-        "alinan": 7602500,
-        "kalan": null,
-        "degerleme": 75000000,
-        "yuzde": 101.36,
+        "alinan": 5000,
+        "kalan": 2495000,
+        "degerleme": 71389000,
+        "yuzde": 0.2,
+        "durum": "son 54 gün",
+        "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/"
+    },
+    {
+        "ad": "LOOPYON",
+        "platform": "ecofolio",
+        "bugun": 0,
+        "alinan": 1265600,
+        "kalan": 33734400,
+        "degerleme": 385000000,
+        "yuzde": 3.61,
         "durum": "SONA ERDİ",
-        "url": "https://fonangels.com/kampanyalar/projehakkinda/athleticlabs?pid=1689"
+        "url": "https://ecofolio.com.tr/kampanyalar/loopyon"
     },
     {
         "ad": "OYLİO",
@@ -85,27 +85,16 @@ export const BULTEN = {
         "yuzde": 102.71,
         "durum": "SONA ERDİ",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/oylio?pid=1778"
-    },
-    {
-        "ad": "GOVITO",
-        "platform": "trinkfon",
-        "bugun": 0,
-        "alinan": 5000,
-        "kalan": 2495000,
-        "degerleme": 71389000,
-        "yuzde": 0.2,
-        "durum": "son 54 gün",
-        "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/"
     }
 ] as Girisim[],
   platformlar: {
     bugun: 100,
-    toplam: 15290250,
+    toplam: 7687750,
     liste: [
     {
         "ad": "fonangels",
-        "toplam": 14019650,
-        "girisim": 3,
+        "toplam": 6417150,
+        "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
     },
@@ -145,15 +134,16 @@ export const BULTEN = {
         "renk": "#e5243e"
     },
     {
-        "ad": "YENİ NESİL TARIM",
+        "ad": "AGROBRAIN",
         "platform": "fonbulucu",
         "url": "https://invest.fonbulucu.com/#yakinda-yeni-nesil-tarim",
         "renk": "#e5243e"
     },
     {
-        "ad": "ŞİMDİ DAHA YÜKSEĞE!",
+        "ad": "AİRCAR",
         "platform": "fonbulucu",
-        "url": "https://invest.fonbulucu.com/#yakinda-simdi-daha-yuksege",
+        "url": "https://invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42",
+        "onTalep": 11298171,
         "renk": "#e5243e"
     },
     {
