@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-03T07:02:13.576Z
+ * Son güncelleme: 2026-12-03T15:02:06.798Z
  */
 export interface Girisim {
   ad: string;
@@ -45,11 +45,11 @@ export const BULTEN = {
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 1000,
-        "alinan": 1282250,
-        "kalan": 3717750,
+        "bugun": 16000,
+        "alinan": 1297250,
+        "kalan": 3702750,
         "degerleme": 50000000,
-        "yuzde": 25.64,
+        "yuzde": 25.94,
         "durum": "son 42 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
@@ -88,12 +88,12 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 1000,
-    toplam: 7688750,
+    bugun: 16000,
+    toplam: 7703750,
     liste: [
     {
         "ad": "fonangels",
-        "toplam": 6418150,
+        "toplam": 6433150,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
@@ -143,7 +143,7 @@ export const BULTEN = {
         "ad": "AİRCAR",
         "platform": "fonbulucu",
         "url": "https://invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42",
-        "onTalep": 14175871,
+        "onTalep": 15382497,
         "renk": "#e5243e"
     },
     {
