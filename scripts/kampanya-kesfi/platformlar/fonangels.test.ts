@@ -112,3 +112,26 @@ test('detay: ön talep tutarı ve kişi sayısı (VisitExtra); etiket silinince 
   assert.equal(e.onTalep, null);
   assert.equal(e.onTalepKisi, null);
 });
+
+// 4 Aralık: Neurox kartı "yakinda" sınıfından "ontalep" sınıfına geçti; bağlantısı girişe yönleniyor.
+const onTalepKarti = (pid: string) =>
+  '<div class="invest-box ontalep"><div class="fw-bold">&#x200B;Yang&#x131;n G&#xFC;venli&#x11F;inde Dijital D&#xF6;n&#xFC;&#x15F;&#xFC;m</div>' +
+  '<div class="genislige-x-satir x-5">Neurox, yapay zeka odakl&#x131; yang&#x131;n Ar-Ge &#xE7;&#xF6;z&#xFC;mleri</div>' +
+  `<span class="basarili-baslik">Toplam &#xD6;n Talep</span><a href="/Kampanyalar/ontalep?pid=${pid}" class="btn">&#xD6;N TALEP VER</a></div>`;
+
+test('liste: ön talep kartı yakında bölümüne, herkese açık proje adresiyle gelir', () => {
+  const k = fonangels.liste(onTalepKarti('1982'), 'https://fonangels.com/kampanyalar');
+  assert.deepEqual(k, [{ ad: 'Neurox', url: 'https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982', bolum: 'yakinda' }]);
+});
+
+test('detay: ön talepteki proje sayfası (Neurox, 4 Aralık örneği)', () => {
+  const d = fonangels.detay(oku('fonangels-neurox-ontalep.html'));
+  assert.equal(d.ad, 'Neurox');
+  assert.equal(d.onTalep, 9440160);
+  assert.equal(d.onTalepKisi, 246);
+  assert.equal(d.hedef, 12000000);
+  assert.equal(d.baslangic, '2026-12-07');
+  assert.equal(d.bitis, '2027-02-04');
+  assert.equal(d.toplanan, null);
+  assert.equal(d.bitti, false);
+});

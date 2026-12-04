@@ -80,14 +80,23 @@ function yakindaKartAdi(parca: string): string | null {
   return kartMetni(parca.match(/<div class="[^"]*fw-bold[^"]*"[^>]*>([\s\S]*?)<\/div>/i)?.[1]) || null;
 }
 
-/** Liste kartları `invest-box <durum>` sınıfıyla ayrılır: acik, yakinda, basarili, basarisiz, iptal. */
+/** Liste kartları `invest-box <durum>` sınıfıyla ayrılır: acik, yakinda, ontalep, basarili, basarisiz, iptal. */
 function liste(html: string, listeUrl: string): ListeKaydi[] {
   const sonuc: ListeKaydi[] = [];
   const parcalar = html.split(/<div class="invest-box\s+/).slice(1);
   for (const parca of parcalar) {
     const sinif = parca.match(/^([a-z]+)/)?.[1];
-    const bolum = sinif === 'acik' ? 'aktif' : sinif === 'yakinda' ? 'yakinda' : null;
+    const bolum = sinif === 'acik' ? 'aktif' : sinif === 'yakinda' || sinif === 'ontalep' ? 'yakinda' : null;
     if (!bolum) continue;
+    // Ön talep kartı (4 Aralık'ta görüldü) /Kampanyalar/ontalep?pid=N adresine gider; o adres girişe yönlenir.
+    // Herkese açık proje sayfası aynı pid ile açılır, slug önemsizdir; ön talep tutarı ve kişi sayısı orada yazar.
+    const onTalepPid = sinif === 'ontalep' ? parca.match(/href="\/Kampanyalar\/ontalep\?pid=(\d+)"/i)?.[1] : undefined;
+    if (onTalepPid) {
+      const ad = yakindaKartAdi(parca);
+      const slug = (ad && slugTr(ad)) || 'proje';
+      sonuc.push({ ad: ad ?? slug, url: new URL(`/kampanyalar/projehakkinda/${slug}?pid=${onTalepPid}`, listeUrl).href, bolum });
+      continue;
+    }
     const href = parca.match(/href="(\/[^"]*projehakkinda\/[^"]*\?pid=\d+)"/i)?.[1];
     if (!href) {
       // Bağlantısız "YAKINDA" kartının kendi sayfası yok: liste adresi + ad parçasıyla detaysiz kayıt olarak döner.
