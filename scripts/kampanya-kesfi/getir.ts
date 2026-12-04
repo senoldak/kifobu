@@ -42,7 +42,7 @@ function isSafeUrl(rawUrl: string): boolean {
 }
 
 // Güvenlik & İnsansı Davranış: Bekleme fonksiyonu
-const uyut = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
+const uyut = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
 export const rastgeleBekle = (minMs = 1200, maxMs = 2800): Promise<void> => {
   const sure = Math.floor(Math.random() * (maxMs - minMs + 1)) + minMs;
   return uyut(sure);

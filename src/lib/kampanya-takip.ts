@@ -259,8 +259,8 @@ export function kesfiUygula(a: {
     }
   };
 
-  /** Takipteki kayda okunan detayı işler: boş olmayan alanlar yazılır, sonra bitiş kuralları. */
-  const detayiIsle = (k: TakipKaydi, d: KampanyaDetay, bolum: Bolum | null, platform: string, an: string) => {
+  /** Takipteki kayda okunan detayı işler: boş olmayan alanlar yazılır, sonra bitiş kuralları. Kayıt bittiyse true döner. */
+  const detayiIsle = (k: TakipKaydi, d: KampanyaDetay, bolum: Bolum | null, platform: string, an: string): boolean => {
     const gecis = k.durum === 'yakinda' && bolum === 'aktif';
     k.hedef = d.hedef ?? k.hedef;
     k.arzOrani = d.arzOrani ?? k.arzOrani;
@@ -293,6 +293,7 @@ export function kesfiUygula(a: {
         metin: olayMetni(d.bitti ? 'Kampanya bitti.' : 'Kampanya bitti (bitiş tarihi geçti).', k),
       });
     }
+    return k.durum === 'bitti';
   };
 
   for (const s of a.sonuclar) {
@@ -468,8 +469,7 @@ ${liste.url}`,
       if (an !== null && s.detaylar[an] === null) bozuk(s.platform, 'kampanya sayfası açılamadı');
       const d = an !== null ? s.detaylar[an] : undefined;
       if (d) {
-        detayiIsle(k, d, null, s.platform, an!);
-        if (k.durum === 'bitti') continue;
+        if (detayiIsle(k, d, null, s.platform, an!)) continue;
       }
       k.kayipTur += 1;
       if (k.kayipTur === 2) {

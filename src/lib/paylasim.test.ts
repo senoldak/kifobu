@@ -59,7 +59,7 @@ test('görsel yayında sayılması için sitedeki baytlar yerel dosyayla aynı o
   const sunan = (veri: Uint8Array | 'hata' | 404) => (async () => {
     if (veri === 'hata') throw new Error('ağ');
     if (veri === 404) return new Response('yok', { status: 404 });
-    return new Response(veri, { status: 200 });
+    return new Response(new Uint8Array(veri), { status: 200 });
   }) as unknown as typeof fetch;
   const ozet = dosyaOzeti(yeni);
   assert.equal(ozet.length, 12);

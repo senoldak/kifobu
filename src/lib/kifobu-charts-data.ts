@@ -64,8 +64,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 4.8,
     "degisimEtiket": "geçen aya göre",
     "tarih": "30 Ekim 2026",
-    "boncukMiktar": 7,
-    "boncukBirim": "₺200.000",
     "kaynak": "MKK Kitle Fonlaması Veri Tabanı",
     "seri": [
       {
@@ -134,8 +132,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": -2.1,
     "degisimEtiket": "geçen aya göre",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 5,
-    "boncukBirim": "₺10.000",
     "kaynak": "Girişimci Faaliyet Raporları",
     "dilimler": [
       {
@@ -181,8 +177,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 8.4,
     "degisimEtiket": "geçen çeyreğe göre",
     "tarih": "3. Çeyrek 2026",
-    "boncukMiktar": 6,
-    "boncukBirim": "₺40.000",
     "kaynak": "MKK Saklama Verileri",
     "seri": [
       {
@@ -219,8 +213,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 1.2,
     "degisimEtiket": "günlük kapanış",
     "tarih": "30 Ekim 2026",
-    "boncukMiktar": 8,
-    "boncukBirim": "1.500 puan",
     "kaynak": "Platform Konsorsiyum Raporu",
     "seriler": [
       {
@@ -266,8 +258,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 3.5,
     "degisimEtiket": "günlük ortalama",
     "tarih": "30 Ekim 2026",
-    "boncukMiktar": 6,
-    "boncukBirim": "₺10 aralık",
     "kaynak": "SPK Onaylı Bilgi Formları",
     "araliklar": [
       {
@@ -318,8 +308,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 5.2,
     "degisimEtiket": "aylık artış",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 7,
-    "boncukBirim": "₺1.500 Mr",
     "kaynak": "MKK Veri Analiz Platformu",
     "seri": [
       {
@@ -360,8 +348,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 14.2,
     "degisimEtiket": "yıllık değişim",
     "tarih": "3. Çeyrek 2026",
-    "boncukMiktar": 6,
-    "boncukBirim": "₺300 Mr",
     "kaynak": "Kifobu Ekosistem Raporları",
     "seri": [
       {
@@ -402,8 +388,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 3.1,
     "degisimEtiket": "yıllık artış",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 3,
-    "boncukBirim": "%10 pay",
     "kaynak": "MKK Sicil Kayıtları",
     "noktalar": [
       {
@@ -460,8 +444,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": -0.8,
     "degisimEtiket": "net fark",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 8,
-    "boncukBirim": "₺4.000 Mr",
     "kaynak": "SPK Borç Fonlaması İstatistikleri",
     "gruplar": [
       {
@@ -502,8 +484,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 12,
     "degisimEtiket": "geçen aya göre",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 7,
-    "boncukBirim": "₺10.000",
     "kaynak": "Takasbank Kitle Fonlama Havuzu",
     "seri": [
       {
@@ -544,8 +524,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 2.8,
     "degisimEtiket": "haftalık",
     "tarih": "30 Ekim 2026",
-    "boncukMiktar": 6,
-    "boncukBirim": "₺30 Mr",
     "kaynak": "Takasbank Saklama",
     "seri": [
       {
@@ -586,8 +564,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 18.5,
     "degisimEtiket": "yıllık net artış",
     "tarih": "2026",
-    "boncukMiktar": 9,
-    "boncukBirim": "₺100.000",
     "kaynak": "Kifobu Girişim Takip Defteri",
     "seri": [
       {
@@ -628,8 +604,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": -1.4,
     "degisimEtiket": "yıllık sapma",
     "tarih": "2026",
-    "boncukMiktar": 5,
-    "boncukBirim": "%15 dilim",
     "kaynak": "Platform Bilgi Formları",
     "araliklar": [
       {
@@ -680,8 +654,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 0.4,
     "degisimEtiket": "iyileşme yönünde",
     "tarih": "3. Çeyrek 2026",
-    "boncukMiktar": 3,
-    "boncukBirim": "%1 GSYH",
     "kaynak": "TÜBİTAK BİGG & MKK",
     "seri": [
       {
@@ -722,8 +694,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 9.3,
     "degisimEtiket": "çeyreklik artış",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 8,
-    "boncukBirim": "₺2.000 Mr",
     "kaynak": "MKK Sicil ve Saklama",
     "seri": [
       {
@@ -764,8 +734,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": -3.2,
     "degisimEtiket": "sapma",
     "tarih": "Ocak-Ekim 2026",
-    "boncukMiktar": 9,
-    "boncukBirim": "%10 hedef",
     "kaynak": "Kifobu Sektör İncelemesi",
     "seri": [
       {
@@ -802,8 +770,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 5.8,
     "degisimEtiket": "aylık ilave",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 8,
-    "boncukBirim": "%10 getiri",
     "kaynak": "Girişimci Denetim Raporları",
     "seriler": [
       {
@@ -844,8 +810,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 2.4,
     "degisimEtiket": "aylık toparlanma",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 7,
-    "boncukBirim": "15 puan",
     "kaynak": "SPK Sürdürülebilirlik İstatistikleri",
     "seri": [
       {
@@ -890,8 +854,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": -4.1,
     "degisimEtiket": "volatilite azalışı",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 5,
-    "boncukBirim": "3 endeks",
     "kaynak": "MKK Yatırımcı Analizi",
     "seriler": [
       {
@@ -932,8 +894,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 6.1,
     "degisimEtiket": "günlük net giriş",
     "tarih": "30 Ekim 2026",
-    "boncukMiktar": 6,
-    "boncukBirim": "₺1 Mr",
     "kaynak": "Platform Canlı API Akışı",
     "seri": [
       {
@@ -974,8 +934,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": -1.8,
     "degisimEtiket": "haftalık",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 6,
-    "boncukBirim": "₺3 Mr",
     "kaynak": "Platform Standart Sözleşmeleri",
     "araliklar": [
       {
@@ -1020,8 +978,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 4.5,
     "degisimEtiket": "gerçekleşme",
     "tarih": "2026",
-    "boncukMiktar": 7,
-    "boncukBirim": "₺700 Mr",
     "kaynak": "Sanayi ve Teknoloji Bakanlığı",
     "seri": [
       {
@@ -1062,8 +1018,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 7.2,
     "degisimEtiket": "yıllık artış",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 9,
-    "boncukBirim": "%10 gerçekleşme",
     "kaynak": "Kifobu Yıllık Hedef Modeli",
     "oran": 92.8,
     "hedef": 100,
@@ -1084,8 +1038,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 11.4,
     "degisimEtiket": "yıllık getiri",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 5,
-    "boncukBirim": "₺100.000",
     "kaynak": "SPK Bültenleri",
     "dilimler": [
       {
@@ -1126,8 +1078,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 15,
     "degisimEtiket": "tasarruf oranı",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 4,
-    "boncukBirim": "₺5.000",
     "kaynak": "Takasbank Mutabakatı",
     "adimlari": [
       {
@@ -1173,8 +1123,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": -3.4,
     "degisimEtiket": "geçen aya göre",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 7,
-    "boncukBirim": "20 işlem",
     "kaynak": "Kifobu Çeyrek Karnesi",
     "seri": [
       {
@@ -1215,8 +1163,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 4,
     "degisimEtiket": "puan artışı",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 8,
-    "boncukBirim": "10 puan",
     "kaynak": "Startups.watch & Kifobu",
     "oran": 84,
     "hedef": 100,
@@ -1237,8 +1183,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 8.9,
     "degisimEtiket": "yıllık kredi büyümesi",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 7,
-    "boncukBirim": "₺1.500 Mr",
     "kaynak": "Platform İcmalleri",
     "dilimler": [
       {
@@ -1284,8 +1228,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 14.5,
     "degisimEtiket": "haftalık net değişim",
     "tarih": "30 Ekim 2026",
-    "boncukMiktar": 6,
-    "boncukBirim": "$1 Mr",
     "kaynak": "SPK Saklama Raporu",
     "adimlari": [
       {
@@ -1331,8 +1273,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": -12.4,
     "degisimEtiket": "aylık çıkış",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 8,
-    "boncukBirim": "₺100 Mr",
     "kaynak": "MKK Merkezi Saklama",
     "seri": [
       {
@@ -1373,8 +1313,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 6.2,
     "degisimEtiket": "aylık ilerleme",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 8,
-    "boncukBirim": "%10 birikim",
     "kaynak": "SPK İzahname İcmali",
     "oran": 78.5,
     "hedef": 100,
@@ -1395,8 +1333,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 18.2,
     "degisimEtiket": "açıkta daralma",
     "tarih": "Eylül 2026",
-    "boncukMiktar": 4,
-    "boncukBirim": "$1 Mr denge",
     "kaynak": "Kifobu Zaman Analitiği",
     "mebiusTitle": "Finance Overview Diverging Bar Chart",
     "exportName": "FinanceOverviewDivergingBarChart",
@@ -1437,8 +1373,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 5.1,
     "degisimEtiket": "yıllık artış",
     "tarih": "2026",
-    "boncukMiktar": 6,
-    "boncukBirim": "₺200 Mr",
     "kaynak": "MKK Veri Analizi",
     "mebiusTitle": "Budget Allocation Chart",
     "exportName": "BudgetAllocationChart",
@@ -1484,8 +1418,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 3.4,
     "degisimEtiket": "çeyreklik artış",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 8,
-    "boncukBirim": "%10 verim",
     "kaynak": "Girişim Denetim Raporu",
     "mebiusTitle": "Asset Overview Radial Chart",
     "exportName": "AssetOverviewRadialChart",
@@ -1506,8 +1438,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 9.1,
     "degisimEtiket": "simülasyon getirisi",
     "tarih": "Vade: Aralık 2026",
-    "boncukMiktar": 7,
-    "boncukBirim": "₺6.000",
     "kaynak": "İkincil Değerleme Raporları",
     "mebiusTitle": "Options Portfolio Chart",
     "exportName": "OptionsPortfolioChart",
@@ -1548,8 +1478,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 4.2,
     "degisimEtiket": "çeyreklik hızlanma",
     "tarih": "3. Çeyrek 2026",
-    "boncukMiktar": 5,
-    "boncukBirim": "%5 reel",
     "kaynak": "Kifobu Oyun Raporu",
     "mebiusTitle": "Revenue Growth Chart",
     "exportName": "RevenueGrowthChart",
@@ -1590,8 +1518,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 8.5,
     "degisimEtiket": "yıllık artış",
     "tarih": "2026",
-    "boncukMiktar": 7,
-    "boncukBirim": "%10 oran",
     "kaynak": "MKK İl Dağılım İstatistikleri",
     "mebiusTitle": "Investment App Adoption by Country Chart",
     "exportName": "InvestmentAppAdoptionByCountryChart",
@@ -1632,8 +1558,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": -2,
     "degisimEtiket": "önceki ankete göre",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 5,
-    "boncukBirim": "%5 beklenti",
     "kaynak": "Kifobu Ekonometrik Model",
     "mebiusTitle": "Global Finance Market Forecast Chart",
     "exportName": "GlobalFinanceMarketForecastChart",
@@ -1678,8 +1602,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 3.6,
     "degisimEtiket": "çeyreklik artış",
     "tarih": "3. Çeyrek 2026",
-    "boncukMiktar": 8,
-    "boncukBirim": "15 puan",
     "kaynak": "SPK İstatistik Bülteni",
     "mebiusTitle": "Average Sales Chart",
     "exportName": "AverageSalesChart",
@@ -1720,8 +1642,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 12.4,
     "degisimEtiket": "yılbaşından bu yana",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 8,
-    "boncukBirim": "%5 rölatif",
     "kaynak": "Kifobu Veri Laboratuvarı",
     "mebiusTitle": "Performance Chart",
     "exportName": "PerformanceChart",
@@ -1762,8 +1682,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 24,
     "degisimEtiket": "bileşik yıllık getiri",
     "tarih": "2026",
-    "boncukMiktar": 6,
-    "boncukBirim": "₺90.000",
     "kaynak": "Tarım ve Orman Bakanlığı & SPK",
     "mebiusTitle": "Investment Growth Chart",
     "exportName": "InvestmentGrowthChart",
@@ -1804,8 +1722,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 15.6,
     "degisimEtiket": "çeyreklik artış",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 6,
-    "boncukBirim": "$30 Mr",
     "kaynak": "Kifobu Platform Karşılaştırma",
     "ogeler": [
       {
@@ -1846,8 +1762,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 5,
     "degisimEtiket": "yıllık artış",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 7,
-    "boncukBirim": "1 milyon",
     "kaynak": "MKK Demografi Bülteni",
     "seri": [
       {
@@ -1888,8 +1802,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": -1.5,
     "degisimEtiket": "açık dengesi",
     "tarih": "3. Çeyrek 2026",
-    "boncukMiktar": 6,
-    "boncukBirim": "₺300 Mr",
     "kaynak": "MKK Yurt Dışı Saklama",
     "gruplar": [
       {
@@ -1930,8 +1842,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 0,
     "degisimEtiket": "sabit tutuldu",
     "tarih": "Ekim 2026 Kararı",
-    "boncukMiktar": 9,
-    "boncukBirim": "%5 faiz",
     "kaynak": "Kifobu Yeşil Fonlama Raporu",
     "seri": [
       {
@@ -1972,8 +1882,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 11.3,
     "degisimEtiket": "yıllık büyüme",
     "tarih": "3. Çeyrek 2026",
-    "boncukMiktar": 6,
-    "boncukBirim": "₺150 Mr",
     "kaynak": "SPK Hukuk Bülteni",
     "ogeler": [
       {
@@ -2010,8 +1918,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 1.8,
     "degisimEtiket": "eşik üzeri büyüme",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 5,
-    "boncukBirim": "10 PMI (50 eşik)",
     "kaynak": "TCMB & SPK Fintek Raporu",
     "seri": [
       {
@@ -2056,8 +1962,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 7.4,
     "degisimEtiket": "çeyreklik artış",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 8,
-    "boncukBirim": "₺150 Mr",
     "kaynak": "Ticaret Sicil Gazetesi",
     "dilimler": [
       {
@@ -2098,8 +2002,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 2.3,
     "degisimEtiket": "marj genişlemesi",
     "tarih": "3. Çeyrek 2026",
-    "boncukMiktar": 5,
-    "boncukBirim": "%0,5 marj",
     "kaynak": "Girişimci Mali Tabloları",
     "seri": [
       {
@@ -2140,8 +2042,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 6,
     "degisimEtiket": "aylık artış",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 6,
-    "boncukBirim": "₺9.000",
     "kaynak": "Takasbank Ödeme Kayıtları",
     "seri": [
       {
@@ -2178,8 +2078,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 8.2,
     "degisimEtiket": "çeyreklik artış",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 7,
-    "boncukBirim": "₺2.000 Mr",
     "kaynak": "Kifobu Coğrafi İnceleme",
     "seri": [
       {
@@ -2216,8 +2114,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 4.5,
     "degisimEtiket": "geçen yılın aynı ayına göre",
     "tarih": "Eylül 2026",
-    "boncukMiktar": 7,
-    "boncukBirim": "$3 Mr",
     "kaynak": "Platform Anlık İzleme",
     "seri": [
       {
@@ -2258,8 +2154,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": -3.1,
     "degisimEtiket": "tasarruf eğilimi",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 5,
-    "boncukBirim": "₺8.000",
     "kaynak": "SGK & Girişimci İcmali",
     "seri": [
       {
@@ -2296,8 +2190,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 16.8,
     "degisimEtiket": "yıllık nominal artış",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 8,
-    "boncukBirim": "₺800 Mr",
     "kaynak": "Sanayi Envanteri & MKK",
     "seri": [
       {
@@ -2334,8 +2226,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 6.4,
     "degisimEtiket": "tahsis artışı",
     "tarih": "2026",
-    "boncukMiktar": 5,
-    "boncukBirim": "₺100 Mr",
     "kaynak": "Kifobu Yatırımcı Davranış Anketi",
     "dilimler": [
       {
@@ -2376,8 +2266,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 12.1,
     "degisimEtiket": "yıllık artış",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 7,
-    "boncukBirim": "₺800 Mr",
     "kaynak": "TÜBİTAK & SPK Eşleşme Verisi",
     "seri": [
       {
@@ -2418,8 +2306,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 0.04,
     "degisimEtiket": "esneklik katsayısı",
     "tarih": "2026",
-    "boncukMiktar": 8,
-    "boncukBirim": "0,1 korelasyon",
     "kaynak": "Kifobu Analitik Veri Tabanı",
     "noktalar": [
       {
@@ -2476,8 +2362,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 10.2,
     "degisimEtiket": "ihale talebi",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 6,
-    "boncukBirim": "₺10 Mr",
     "kaynak": "Startups.watch & Kifobu",
     "seriler": [
       {
@@ -2518,8 +2402,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 0.6,
     "degisimEtiket": "yasal sınırın üstünde",
     "tarih": "3. Çeyrek 2026",
-    "boncukMiktar": 7,
-    "boncukBirim": "%2,5 rasyo",
     "kaynak": "Hazine ve Maliye Bakanlığı Melek İstatistikleri",
     "seri": [
       {
@@ -2560,8 +2442,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 2.8,
     "degisimEtiket": "haftalık kazanç",
     "tarih": "30 Ekim 2026",
-    "boncukMiktar": 8,
-    "boncukBirim": "₺400",
     "kaynak": "Kifobu Web3 Endeksi",
     "seri": [
       {
@@ -2602,8 +2482,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 21,
     "degisimEtiket": "yıllık nominal büyüme",
     "tarih": "3. Çeyrek 2026",
-    "boncukMiktar": 7,
-    "boncukBirim": "₺500 Mr",
     "kaynak": "MKK Sicil Raporu",
     "seri": [
       {
@@ -2644,8 +2522,6 @@ export const KİFOBU_GRAFİKLER: KifobuGrafikTanimi[] = [
     "degisim": 9.5,
     "degisimEtiket": "çeyreklik büyüme",
     "tarih": "Ekim 2026",
-    "boncukMiktar": 6,
-    "boncukBirim": "₺25.000",
     "kaynak": "Kifobu Finansal Okuryazarlık Anketi",
     "dilimler": [
       {

@@ -9,7 +9,7 @@ import { VARSAYILAN_YAZI_TURU, YAZI_TURLERI } from './lib/yazi-turu';
 const DUZELTME_ACILIS = Date.parse('2026-12-01T00:00:00+03:00');
 const duzeltmeKapisi = (v: string | undefined) => (Date.now() < DUZELTME_ACILIS ? undefined : v);
 const slugs = CATEGORIES.map((c) => c.slug) as [string, ...string[]];
-const durumlar = Object.keys(DURUMLAR) as [string, ...string[]];
+const durumlar = Object.keys(DURUMLAR) as [keyof typeof DURUMLAR, ...(keyof typeof DURUMLAR)[]];
 const paraBirimleri = Object.keys(PARA_BIRIMLERI) as [string, ...string[]];
 
 const haberler = defineCollection({

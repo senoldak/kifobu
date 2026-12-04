@@ -9,7 +9,11 @@ export const YAYINLAR = {
 
 const AD = /(kifobu|finfolis|JEN DUME|jenDume|tidsrøst)/;
 
-/** Paragrafı parçalara böler: [{ metin, adres? }]; yayın adı olan parçanın adresi dolu. */
+/**
+ * Paragrafı parçalara böler: [{ metin, adres? }]; yayın adı olan parçanın adresi dolu.
+ * @param {string} paragraf
+ * @returns {{ metin: string, adres?: string }[]}
+ */
 export function kunyeParcalari(paragraf) {
   return paragraf
     .split(AD)

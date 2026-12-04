@@ -15,6 +15,7 @@ const sozluk = JSON.parse(readFileSync('./src/data/sozluk.json', 'utf8'));
 import { grafEtkilesimDenetle } from './src/lib/graf/etkilesim-denetim.mjs';
 
 // Grafiği olan her sayfa etkileşim betiğini yüklemeli; eksikse grafik sessizce statik kalır, o yüzden derleme durur.
+/** @returns {import('astro').AstroIntegration} */
 const grafEtkilesim = () => ({
   name: 'graf-etkilesim',
   hooks: {
@@ -35,7 +36,7 @@ const SITE_URL = 'https://kifobu.com';
 // Site haritası için haber tarihleri: içerik koleksiyonu yapılandırmada kullanılamadığı için
 // ön bilgi (frontmatter) doğrudan okunur. id, Astro'nun glob yükleyicisiyle aynı (klasör/dosya adı).
 const HABER_DIZIN = './src/content/haberler';
-/** @type {Map<string, { date: Date, modified: Date, draft: boolean, cover: boolean, category: string, indeks: boolean }>} */
+/** @type {Map<string, { date: Date, modified: Date, draft: boolean, cover: boolean, category: string, indeks: boolean, ozel: boolean }>} */
 const haberBilgi = new Map();
 for (const dosya of readdirSync(HABER_DIZIN, { recursive: true, encoding: 'utf8' })) {
   if (!dosya.endsWith('.md')) continue;
@@ -67,9 +68,11 @@ for (const dosya of readdirSync(HABER_DIZIN, { recursive: true, encoding: 'utf8'
 const haberKimligi = (/** @type {string} */ url) => new URL(url).pathname.match(/^\/haber\/([^/]+)\/?$/)?.[1] ?? '';
 
 // İndekslenebilir haberi olmayan bölüm sayfaları (ör. henüz boş Kampanyalar) haritaya girmez.
+/** @type {Set<string>} */
 const indeksliBolumler = new Set(
   CATEGORIES.filter((c) => bolumIndekslenir(c.slug, [...haberBilgi.values()].filter((h) => h.indeks && h.category === c.slug).length)).map((c) => c.slug),
 );
+/** @type {Set<string>} */
 const bolumSluglari = new Set(CATEGORIES.map((c) => c.slug));
 
 // Son güvenlik ağı: derlenen sayfası "noindex" taşıyan hiçbir adres haritaya girmez. Konu, platform, bülten günü ve

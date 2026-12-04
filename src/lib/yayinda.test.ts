@@ -69,7 +69,7 @@ test('onyuzMaddesiYayinda: date yoksa false', () => {
 });
 
 test('onyuzMaddesiTarihi: ön bilgideki tarih ms olarak okunur; ofsetsiz UTC, ofsetli ofsetiyle', () => {
-  const md = (on) => `---\ntitle: "A"\n${on}\n---\n\nGövde\n`;
+  const md = (on: string) => `---\ntitle: "A"\n${on}\n---\n\nGövde\n`;
   assert.equal(onyuzMaddesiTarihi(md('date: 2026-11-14T08:00:00+03:00')), Date.parse('2026-11-14T05:00:00Z'));
   assert.equal(onyuzMaddesiTarihi(md('date: "2026-11-14T08:00:00"')), Date.parse('2026-11-14T08:00:00Z'));
   assert.equal(onyuzMaddesiTarihi(md("date: '2026-11-14'")), Date.parse('2026-11-14T00:00:00Z'));
