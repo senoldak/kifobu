@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-04T07:02:21.367Z
+ * Son güncelleme: 2026-12-04T13:01:23.328Z
  */
 export interface Girisim {
   ad: string;
@@ -45,11 +45,11 @@ export const BULTEN = {
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 2000,
-        "alinan": 1299250,
-        "kalan": 3700750,
+        "bugun": 3500,
+        "alinan": 1300750,
+        "kalan": 3699250,
         "degerleme": 50000000,
-        "yuzde": 25.98,
+        "yuzde": 26.01,
         "durum": "son 41 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
@@ -88,12 +88,12 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 2000,
-    toplam: 7705750,
+    bugun: 3500,
+    toplam: 7707250,
     liste: [
     {
         "ad": "fonangels",
-        "toplam": 6435150,
+        "toplam": 6436650,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
