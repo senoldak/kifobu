@@ -1,0 +1,47 @@
+---
+// Statik SVG sütun grafiği (JS yok): artı yeşil, eksi gri, eksen çizgisi. Değer etiketi "₺69,04 mn".
+import { KIMLIK } from '../lib/kimlik';
+import { milyonKisa } from '../lib/finansal-bicim';
+
+interface Props {
+  baslik: string;
+  degerler: { etiket: string; deger: number | null }[];
+}
+const { baslik, degerler } = Astro.props;
+
+const UST = 22;
+const ALT = 126;
+const gecerli = degerler.map((d) => (typeof d.deger === 'number' && Number.isFinite(d.deger) ? d.deger : null));
+const pozMax = Math.max(0, ...gecerli.map((v) => (v !== null && v > 0 ? v : 0)));
+const negMax = Math.max(0, ...gecerli.map((v) => (v !== null && v < 0 ? -v : 0)));
+const aralik = pozMax + negMax;
+const taban = aralik > 0 ? UST + ((ALT - UST) * pozMax) / aralik : ALT;
+const olcek = aralik > 0 ? (ALT - UST) / aralik : 0;
+const kolon = 300 / Math.max(1, degerler.length);
+const cubuklar = degerler.map((d, i) => {
+  const v = gecerli[i];
+  const x = kolon * i + (kolon - 64) / 2;
+  const orta = x + 32;
+  if (v === null) return { etiket: d.etiket, orta, x, bos: true, eksi: false, y: 0, h: 0, yazi: '—', yaziY: taban - 6 };
+  const h = v === 0 ? 0 : Math.max(2, Math.abs(v) * olcek);
+  const eksi = v < 0;
+  return { etiket: d.etiket, orta, x, bos: false, eksi, y: eksi ? taban : taban - h, h, yazi: milyonKisa(v), yaziY: eksi ? taban - 6 : taban - h - 6 };
+});
+const ozet = degerler.map((d, i) => `${d.etiket}: ${milyonKisa(gecerli[i])}`).join(', ');
+---
+
+<figure class="fin-grafik">
+  <figcaption>{baslik}</figcaption>
+  <svg viewBox="0 0 300 150" width="100%" role="img" aria-label={`${baslik}. ${ozet}`}>
+    <line x1="0" x2="300" y1={taban} y2={taban} stroke={KIMLIK.cizgi}></line>
+    {
+      cubuklar.map((c) => (
+        <>
+          {!c.bos && c.h > 0 && <rect x={c.x} y={c.y} width="64" height={c.h} fill={c.eksi ? KIMLIK.gri : KIMLIK.yesil} />}
+          <text x={c.orta} y={c.yaziY} text-anchor="middle" class="fin-sv">{c.yazi}</text>
+          <text x={c.orta} y="144" text-anchor="middle" class="fin-se">{c.etiket}</text>
+        </>
+      ))
+    }
+  </svg>
+</figure>

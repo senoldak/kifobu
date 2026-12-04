@@ -1,0 +1,73 @@
+---
+// Bir raporun gelir tablosu + bilanço: önceki yıl, cari yıl, değişim. Boş kalem "—"; NaN asla.
+import type { Rapor } from '../lib/faaliyet-tipler';
+import { KALEMLER, degisim, kalemDegeri } from '../lib/faaliyet';
+import { paraTam } from '../lib/arsiv/bicim';
+
+interface Props {
+  rapor: Rapor;
+}
+const { rapor } = Astro.props;
+const satirlar = KALEMLER.map((k) => {
+  const onceki = kalemDegeri(rapor.onceki, k.anahtar);
+  const cari = kalemDegeri(rapor.cari, k.anahtar);
+  return { ...k, onceki, cari, d: degisim(onceki, cari, k.anahtar) };
+});
+const gelir = satirlar.filter((s) => s.bolum === 'gelir');
+const bilanco = satirlar.filter((s) => s.bolum === 'bilanco');
+const sinif = (y: 'art' | 'az' | 'yok') => (y === 'art' ? 'sayi sayi--artis' : y === 'az' ? 'sayi fin-az' : 'sayi');
+const kontrolVar = (rapor.kontrol?.length ?? 0) > 0;
+---
+
+<div class="tablo-kap">
+  <table class="veri-tablo fin-tablo">
+    <caption class="sr-only">{rapor.yil} faaliyet raporu finansalları</caption>
+    <thead>
+      <tr>
+        <th scope="col">Gelir tablosu</th>
+        <th scope="col" class="sayi">{rapor.yil - 1}/12</th>
+        <th scope="col" class="sayi">{rapor.yil}/12</th>
+        <th scope="col" class="sayi">Değişim</th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        gelir.map((s) => (
+          <tr>
+            <th scope="row">{s.ad}</th>
+            <td class="sayi">{paraTam(s.onceki)}</td>
+            <td class="sayi">{paraTam(s.cari)}</td>
+            <td class={sinif(s.d.yon)}>{s.d.metin}</td>
+          </tr>
+        ))
+      }
+      <tr class="fin-ara"><th scope="colgroup" colspan="4">Bilanço</th></tr>
+      {
+        bilanco.map((s) => (
+          <tr>
+            <th scope="row">
+              {s.ad}
+              {s.anahtar === 'netBorc' && <small> (eksi = net nakit)</small>}
+            </th>
+            <td class="sayi">{paraTam(s.onceki)}</td>
+            <td class="sayi">{paraTam(s.cari)}</td>
+            <td class={sinif(s.d.yon)}>{s.d.metin}</td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</div>
+{
+  kontrolVar && (
+    <p class="dizin-not fin-kontrol">
+      Bu raporun rakamlarında tutarsızlık işaretlendi; kaynak belgeye bakın.
+      {rapor.url && (
+        <>
+          {' '}
+          <a href={rapor.url} rel="noopener noreferrer">Raporu aç</a>
+        </>
+      )}
+    </p>
+  )
+}

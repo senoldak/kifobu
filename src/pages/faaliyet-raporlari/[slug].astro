@@ -1,0 +1,228 @@
+---
+// Bir girişimin faaliyet raporu finansalları: künye (tur başına), rakamlı raporlar, grafikler, rapor bağlantıları.
+// Rakamlar yalnız raporlardan okunan değerlerdir; rakamsız girişimde "rapor bulunamadı"/"henüz okunmadı" yazılır.
+import { jsonLdMetni } from '../../lib/json-ld.mjs';
+import Base from '../../layouts/Base.astro';
+import Yol from '../../components/Yol.astro';
+import FinansalTablo from '../../components/FinansalTablo.astro';
+import FinansalGrafik from '../../components/FinansalGrafik.astro';
+import liste from '../../data/faaliyet/girisimler.json';
+import type { Girisim } from '../../lib/faaliyet-tipler';
+import { girisimSlug, kalemDegeri, payFiyatiKontrol, sonRapor } from '../../lib/faaliyet';
+import { dizinVerisi, platformUrl } from '../../lib/dizin';
+import { girisimEslesir } from '../../lib/kampanya';
+import { slugTr } from '../../lib/konular';
+import { paraOndalik, tarihKisa } from '../../lib/finansal-bicim';
+import { paraTam } from '../../lib/arsiv/bicim';
+import { yuzdeKesik } from '../../lib/kimlik';
+import { sayfaLd } from '../../lib/ld';
+import { RISK_NOTU } from '../../lib/site';
+
+export function getStaticPaths() {
+  const goruldu = new Set<string>();
+  const yollar = [];
+  for (const g of liste as Girisim[]) {
+    const slug = girisimSlug(g);
+    if (!slug || goruldu.has(slug)) continue;
+    goruldu.add(slug);
+    yollar.push({ params: { slug }, props: { g } });
+  }
+  return yollar;
+}
+
+interface Props {
+  g: Girisim;
+}
+const { g } = Astro.props;
+const slug = girisimSlug(g);
+const yol = `/faaliyet-raporlari/${slug}/`;
+const { kampanyalar, platformlar } = await dizinVerisi();
+const kampanya =
+  kampanyalar.find((k) => girisimEslesir(k, g.ad) && slugTr(k.platform) === slugTr(g.platform)) ??
+  kampanyalar.find((k) => girisimEslesir(k, g.ad));
+const platformSayfasiVar = platformlar.some((p) => p.platform.slug === slugTr(g.platform));
+
+const raporlar = [...g.raporlar].sort((a, b) => b.yil - a.yil);
+const rakamli = raporlar.filter((r) => r.cari);
+const son = sonRapor(g);
+const bulunanVar = raporlar.some((r) => r.durum === 'bulundu');
+const turlar = g.turlar.map((t) => {
+  const toplanan = typeof t.ytb === 'number' && typeof t.kfp === 'number' ? t.ytb * t.kfp : null;
+  return { t, toplanan, pay: payFiyatiKontrol(t) };
+});
+const grafikDegerleri = (anahtar: 'satis' | 'net' | 'ozkaynak') =>
+  son
+    ? [
+        { etiket: String(son.yil - 1), deger: kalemDegeri(son.onceki, anahtar) },
+        { etiket: String(son.yil), deger: kalemDegeri(son.cari, anahtar) },
+      ]
+    : [];
+const kampanyaLinkleri = [...new Set([...g.turlar.map((t) => t.url), ...(g.kampanyaLinkleri ?? [])].filter((u): u is string => !!u))];
+const grafikVar = ['satis', 'net', 'ozkaynak'].some((a) => grafikDegerleri(a as 'satis').some((d) => d.deger !== null));
+const aciklama = son
+  ? `${g.ad} (${g.platform}) girişiminin ${son.yil} faaliyet raporundaki satış, kâr, özkaynak ve net borç rakamları; rapor bağlantıları.`
+  : `${g.ad} (${g.platform}) girişiminin faaliyet raporu durumu ve rapor bağlantıları.`;
+const adimlar = [
+  { ad: 'Anasayfa', url: '/' },
+  { ad: 'Faaliyet raporları', url: '/faaliyet-raporlari/' },
+  { ad: g.ad, url: yol },
+];
+const jsonLd = sayfaLd({
+  site: Astro.site!,
+  yol,
+  ad: `${g.ad} faaliyet raporları`,
+  aciklama,
+  tur: 'WebPage',
+  adimlar,
+  ek: { about: { '@type': 'Organization', name: g.ad } },
+});
+---
+
+<Base title={`${g.ad} faaliyet raporları ve finansalları`} description={aciklama} noindex={rakamli.length === 0 && !bulunanVar}>
+  <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
+  <div slot="tahta" class="kategori-bas">
+    <h1 class="kategori-isim">{g.ad}</h1>
+    <p class="kategori-sayi">Faaliyet raporu finansalları · {g.platform}</p>
+  </div>
+
+  <article class="makale">
+    <Yol adimlar={adimlar} />
+
+    <div class="fin-etiketler">
+      {
+        raporlar.map((r) =>
+          r.durum === 'bulundu' ? (
+            <span class="etiket etiket--yesil">{r.yil} RAPORU</span>
+          ) : (
+            <span class="etiket etiket--gri">{r.yil} RAPORU BULUNAMADI</span>
+          ),
+        )
+      }
+    </div>
+
+    <section class="bolum bolum-ilk" aria-labelledby="fin-kunye">
+      <div class="bolum-bas">
+        <h2 class="bolum-baslik" id="fin-kunye">Fonlama künyesi</h2>
+        {kampanya && <a href={`/kampanya/${kampanya.slug}/`}>Kampanya sayfası</a>}
+      </div>
+      {
+        kampanyaLinkleri.length > 0 && (
+          <p class="dizin-not fin-kampanya-linkleri">
+            {kampanyaLinkleri.map((u, i) => (
+              <>
+                {i > 0 && ' · '}
+                <a href={u} rel="noopener noreferrer">Kampanya sayfası ↗</a>
+              </>
+            ))}
+          </p>
+        )
+      }
+      {turlar.length === 0 && <p class="dizin-not">Bu girişim için tur bilgisi yok.</p>}
+      {
+        turlar.map(({ t, toplanan, pay }) => (
+          <section class="kampanya-kunyesi tahta-zemin kampanya-kunyesi-ust" aria-label={`${t.ad} künyesi`}>
+            {turlar.length > 1 && <h3 class="fin-tur-ad">{t.ad}</h3>}
+            <dl>
+              <div>
+                <dt>Platform</dt>
+                <dd class="kk-platform">{platformSayfasiVar ? <a href={platformUrl(g.platform)}>{g.platform}</a> : g.platform}</dd>
+              </div>
+              <div>
+                <dt>Fon aktarımı</dt>
+                <dd>{tarihKisa(t.fat)}</dd>
+              </div>
+              <div>
+                <dt>Yatırım turu büyüklüğü</dt>
+                <dd>{typeof t.ytb === 'number' ? paraTam(t.ytb) : '—'}</dd>
+              </div>
+              <div>
+                <dt>Kitle fonlama payı</dt>
+                <dd>{typeof t.kfp === 'number' ? yuzdeKesik(t.kfp * 100) : '—'}</dd>
+              </div>
+              <div>
+                <dt>Toplanan fon</dt>
+                <dd>{toplanan !== null ? paraTam(toplanan) : '—'}</dd>
+              </div>
+              <div>
+                <dt>Fonlama sonrası sermaye</dt>
+                <dd>{typeof t.sermaye === 'number' ? paraTam(t.sermaye) : '—'}</dd>
+              </div>
+              <div>
+                <dt>Pay başına fiyat (MKK)</dt>
+                <dd>
+                  {paraOndalik(pay.gosterilen)}
+                  {pay.tutmuyor && <span class="fin-kontrol-notu">YTB ÷ sermaye ile tutmuyor; kontrol edilmeli</span>}
+                </dd>
+              </div>
+            </dl>
+          </section>
+        ))
+      }
+    </section>
+
+    <section class="bolum" aria-labelledby="fin-finansal">
+      <div class="bolum-bas">
+        <h2 class="bolum-baslik" id="fin-finansal">Finansallar</h2>
+      </div>
+      {
+        rakamli.length === 0 && (
+          <p class="dizin-not">
+            {bulunanVar
+              ? 'Rapor bulundu; rakamlar henüz okunmadı. Rakamlar için aşağıdaki rapor bağlantısına bakın.'
+              : 'Bu girişimin faaliyet raporu platformda bulunamadı; gösterilecek finansal rakam yok.'}
+          </p>
+        )
+      }
+      {
+        rakamli.map((r) => (
+          <>
+            <h3 class="fin-rapor-yil">{r.yil} faaliyet raporu</h3>
+            <FinansalTablo rapor={r} />
+          </>
+        ))
+      }
+      {
+        son && grafikVar && (
+          <div class="fin-grafikler">
+            <FinansalGrafik baslik="SATIŞLAR" degerler={grafikDegerleri('satis')} />
+            <FinansalGrafik baslik="NET KÂR" degerler={grafikDegerleri('net')} />
+            <FinansalGrafik baslik="ÖZKAYNAKLAR" degerler={grafikDegerleri('ozkaynak')} />
+          </div>
+        )
+      }
+      <p class="dizin-not">
+        FAVÖK = faaliyet kârı + amortisman; raporda amortisman ayrı verilmemişse gösterilmez. Yüzdeler aşağı kesilir. {RISK_NOTU}
+      </p>
+    </section>
+
+    <section class="bolum" aria-labelledby="fin-raporlar">
+      <div class="bolum-bas">
+        <h2 class="bolum-baslik" id="fin-raporlar">Raporlar</h2>
+      </div>
+      <ul class="fin-raporlar">
+        {
+          raporlar.map((r) => (
+            <li class={r.durum === 'bulundu' ? 'fin-kutu' : 'fin-kutu fin-kutu--eksik'}>
+              <b>{r.yil} yılı faaliyet raporu</b>
+              <span>{g.platform}</span>
+              {r.durum === 'bulundu' && r.url ? (
+                <a href={r.url} rel="noopener noreferrer">Raporu aç</a>
+              ) : r.durum === 'bulundu' ? (
+                <span>bağlantı yok</span>
+              ) : (
+                <span>platformda bulunamadı</span>
+              )}
+            </li>
+          ))
+        }
+        {
+          raporlar.length === 0 && (
+            <li class="fin-kutu fin-kutu--eksik">
+              <span>Rapor kaydı yok.</span>
+            </li>
+          )
+        }
+      </ul>
+    </section>
+  </article>
+</Base>

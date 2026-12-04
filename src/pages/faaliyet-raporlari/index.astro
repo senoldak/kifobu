@@ -1,0 +1,207 @@
+---
+// Faaliyet raporları: son rapor rakamları (toplu tablo), platform karnesi ve raporu bulunamayanlar.
+import { jsonLdMetni } from '../../lib/json-ld.mjs';
+import Base from '../../layouts/Base.astro';
+import Yol from '../../components/Yol.astro';
+import liste from '../../data/faaliyet/girisimler.json';
+import type { Girisim } from '../../lib/faaliyet-tipler';
+import { bulunamayanlar, girisimSlug, platformKarnesi, topluTablo } from '../../lib/faaliyet';
+import { dizinVerisi, platformUrl } from '../../lib/dizin';
+import { slugTr } from '../../lib/konular';
+import { milyonKisa, tarihKisa } from '../../lib/finansal-bicim';
+import { sayfaLd } from '../../lib/ld';
+import { RISK_NOTU } from '../../lib/site';
+
+const girisimler = liste as Girisim[];
+const { platformlar: platSayfalari } = await dizinVerisi();
+const platformLink = (ad: string) => (platSayfalari.some((p) => p.platform.slug === slugTr(ad)) ? platformUrl(ad) : null);
+
+const satirlar = topluTablo(girisimler);
+const YILLAR = [2023, 2024];
+const karneler = YILLAR.map((y) => platformKarnesi(girisimler, y));
+const beklenenToplam = (p: string) => karneler.reduce((s, kr) => s + (kr.find((k) => k.platform === p)?.beklenen ?? 0), 0);
+const platformAdlari = [...new Set(karneler.flat().map((k) => k.platform))].sort(
+  (a, b) => beklenenToplam(b) - beklenenToplam(a) || a.localeCompare(b, 'tr'),
+);
+const karne = (yil: number, platform: string) => karneler[YILLAR.indexOf(yil)].find((k) => k.platform === platform);
+const cubukYuzde = (k: { bulundu: number; beklenen: number }) => (k.beklenen > 0 ? Math.min(100, (k.bulundu / k.beklenen) * 100) : 0);
+const bulunan2024 = karneler[1].reduce((s, k) => s + k.bulundu, 0);
+const yok2024 = bulunamayanlar(girisimler, 2024).sort((a, b) => (a.fat ?? '9999').localeCompare(b.fat ?? '9999'));
+
+const aciklama =
+  'Kitle fonlamayla fonlanan girişimlerin faaliyet raporlarındaki satış, kâr, özkaynak ve net borç rakamları; platformların rapor paylaşım karnesi.';
+const adimlar = [
+  { ad: 'Anasayfa', url: '/' },
+  { ad: 'Faaliyet raporları', url: '/faaliyet-raporlari/' },
+];
+const jsonLd = sayfaLd({ site: Astro.site!, yol: '/faaliyet-raporlari/', ad: 'Faaliyet raporları', aciklama, adimlar });
+const sinif = (y: 'art' | 'az' | 'yok') => (y === 'art' ? 'sayi sayi--artis' : y === 'az' ? 'sayi fin-az' : 'sayi');
+---
+
+<Base title="Faaliyet raporları: girişim finansalları" description={aciklama}>
+  <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
+  <div slot="tahta" class="kategori-bas">
+    <h1 class="kategori-isim">Faaliyet raporları</h1>
+    <p class="kategori-sayi">{satirlar.length} girişimin son raporu · {girisimler.length} girişim izleniyor</p>
+  </div>
+
+  <article class="makale">
+    <Yol adimlar={adimlar} />
+
+    <section class="bolum bolum-ilk" aria-labelledby="fr-toplu">
+      <div class="bolum-bas">
+        <h2 class="bolum-baslik" id="fr-toplu">Toplu tablo</h2>
+      </div>
+      {
+        satirlar.length === 0 ? (
+          <p class="dizin-not fin-bos">Rapor rakamları okunuyor; tablo dolunca burada görünür.</p>
+        ) : (
+          <>
+            <p class="dizin-not">Girişimlerin son raporu, satışa göre sıralı.</p>
+            <div class="tablo-kap">
+              <table class="veri-tablo fin-tablo">
+                <caption class="sr-only">Girişimlerin son faaliyet raporu özeti</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Girişim</th>
+                    <th scope="col">Platform</th>
+                    <th scope="col" class="sayi">Yıl</th>
+                    <th scope="col" class="sayi">Satış</th>
+                    <th scope="col" class="sayi">Satış değişimi</th>
+                    <th scope="col" class="sayi">Net kâr</th>
+                    <th scope="col" class="sayi">Net kâr marjı</th>
+                    <th scope="col" class="sayi">Özkaynak</th>
+                    <th scope="col" class="sayi">Net borç</th>
+                    <th scope="col" class="sayi">Fonlama değerlemesi</th>
+                    <th scope="col" class="sayi">Değerleme ÷ satış</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {satirlar.map((s) => (
+                    <tr>
+                      <th scope="row">
+                        <a href={`/faaliyet-raporlari/${girisimSlug(s.g)}/`}>{s.g.ad}</a>
+                        {(s.r.kontrol?.length ?? 0) > 0 && <small class="fin-kontrol-isaret" title="Rakamlarda tutarsızlık işaretlendi"> kontrol</small>}
+                      </th>
+                      <td>{s.g.platform}</td>
+                      <td class="sayi">{s.r.yil}</td>
+                      <td class="sayi">{milyonKisa(s.satis)}</td>
+                      <td class={sinif(s.satisDegisim.yon)}>{s.satisDegisim.metin}</td>
+                      <td class={s.net !== null && s.net < 0 ? 'sayi fin-az' : 'sayi'}>{milyonKisa(s.net)}</td>
+                      <td class="sayi">{s.netMarj}</td>
+                      <td class="sayi">{milyonKisa(s.ozkaynak)}</td>
+                      <td class="sayi">
+                        {s.netBorc !== null && s.netBorc < 0 ? `net nakit ${milyonKisa(-s.netBorc)}` : milyonKisa(s.netBorc)}
+                      </td>
+                      <td class="sayi">{milyonKisa(s.ytb)}</td>
+                      <td class="sayi">{s.carpan}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </>
+        )
+      }
+      <p class="dizin-not">
+        Fonlama değerlemesi kampanyadaki değerdir; değerleme ÷ satış son raporun satışıyla. Yüzdeler aşağı kesilir. {RISK_NOTU}
+      </p>
+    </section>
+
+    <section class="bolum" aria-labelledby="fr-karne">
+      <div class="bolum-bas">
+        <h2 class="bolum-baslik" id="fr-karne">Platform karnesi</h2>
+      </div>
+      <p class="dizin-not">Fonlanan girişimlerin faaliyet raporunun platform sayfasında bulunma oranı.</p>
+      <div class="tablo-kap">
+        <table class="veri-tablo fin-tablo">
+          <caption class="sr-only">Platformlara göre faaliyet raporu bulunma oranı</caption>
+          <thead>
+            <tr>
+              <th scope="col">Platform</th>
+              {YILLAR.map((y) => (
+                <>
+                  <th scope="col" class="sayi">{y}: bulunan / beklenen</th>
+                  <th scope="col">{y} oranı</th>
+                </>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {platformAdlari.map((p) => (
+              <tr>
+                <th scope="row">{platformLink(p) ? <a href={platformLink(p)!}>{p}</a> : p}</th>
+                {YILLAR.map((y) => {
+                  const k = karne(y, p);
+                  return (
+                    <>
+                      <td class="sayi">{k ? `${k.bulundu} / ${k.beklenen}` : '— / —'}</td>
+                      <td class="fin-oran">
+                        {k && k.beklenen > 0 ? (
+                          <>
+                            <span class="fin-cubuk" aria-hidden="true">
+                              <i style={`width:${cubukYuzde(k)}%`} />
+                            </span>
+                            <b>{k.oran}</b>
+                          </>
+                        ) : (
+                          <span class="fin-bos">—</span>
+                        )}
+                      </td>
+                    </>
+                  );
+                })}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="dizin-not">
+        Beklenen: fon aktarımı o yıldan önce yapılmış girişimler. “Bulunamadı”, raporun yalnız platform sayfasında bulunamadığını
+        gösterir; girişim raporu başka bir yerde paylaşmış olabilir.
+      </p>
+    </section>
+
+    <section class="bolum" aria-labelledby="fr-yok">
+      <div class="bolum-bas">
+        <h2 class="bolum-baslik" id="fr-yok">2024 raporu platformda bulunamayanlar</h2>
+        <span class="dizin-not fin-say">{yok2024.length} girişim</span>
+      </div>
+      {
+        yok2024.length === 0 ? (
+          <p class="dizin-not">Listelenecek girişim yok.</p>
+        ) : (
+          <div class="tablo-kap">
+            <table class="veri-tablo fin-tablo">
+              <caption class="sr-only">2024 faaliyet raporu bulunamayan girişimler</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Girişim</th>
+                  <th scope="col">Platform</th>
+                  <th scope="col" class="sayi">Fon aktarımı</th>
+                  <th scope="col" class="sayi">Bu yana</th>
+                </tr>
+              </thead>
+              <tbody>
+                {yok2024.map((y) => (
+                  <tr>
+                    <th scope="row">
+                      <a href={`/faaliyet-raporlari/${girisimSlug(y.g)}/`}>{y.g.ad}</a>
+                    </th>
+                    <td>{y.g.platform}</td>
+                    <td class="sayi">{tarihKisa(y.fat)}</td>
+                    <td class="sayi">{y.ay !== null ? `${y.ay} ay` : '—'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )
+      }
+      <p class="dizin-not">
+        2024 toplam: {bulunan2024} rapor bulundu, {yok2024.length} girişimde bulunamadı. Fon aktarımı 2024 sonrası olan
+        girişimlerden 2024 raporu beklenmez.
+      </p>
+    </section>
+  </article>
+</Base>
