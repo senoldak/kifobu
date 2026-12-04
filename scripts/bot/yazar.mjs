@@ -28,18 +28,19 @@ export const TASLAK_SEMASI = {
 };
 
 // kifobu'nun haber kapsamı: yazar da ön eleme de aynı tanımı kullanır.
-// Kapsam (2026-10-15 daraltıldı, 2026-10-17 site sahibinin kararıyla dünya girişim ekosistemine açıldı): kifobu genel
-// teknoloji sitesi değil, Türkiye ağırlıklı girişim, girişim yatırımı ve kitle fonlama bültenidir. Dünyadan dikkat çeken
-// girişim haberleri (YC, büyük fonlar, büyük turlar) de yazılır. Büyük teknoloji şirketlerinin ürün, model, işten
-// çıkarma ve donanım haberleri yazılmaz.
+// Kapsam (2026-10-15 daraltıldı, 2026-10-17 dünya girişim ekosistemine, 2026-12-05 yatırım dışı girişim haberlerine açıldı):
+// kifobu genel teknoloji sitesi değil, Türkiye ağırlıklı girişim, girişim yatırımı ve kitle fonlama bültenidir.
+// Yatırım ve kitle fonlama akışının yanında girişimlerin büyüme, ürün, pazar açılımı, kapanış/pivot ve destek/hızlandırıcı
+// haberleri de yazılır. Büyük teknoloji şirketlerinin ürün, model, işten çıkarma ve donanım haberleri yazılmaz.
 export const KAPSAM = `kifobu girişim, girişim yatırımı ve kitle fonlama haberleri yayımlar; Türkiye önceliklidir. Uygun haberler:
 1. Türkiye'de paya dayalı ya da ödül bazlı kitle fonlama kampanyaları: açılan, süren, hedefe ulaşan ya da ulaşamayan kampanyalar; toplanan tutar, hedef, yatırımcı sayısı, platform.
 2. Türkiye'deki kitle fonlama platformları: yeni lisanslar, platform verileri, platform duyuruları, birleşme ve kapanışlar.
 3. SPK'nın ve diğer kamu kurumlarının kitle fonlamasını, girişim sermayesini ve melek yatırımı ilgilendiren kararları, tebliğleri, bültenleri; vergi teşvikleri.
 4. Türk girişimlerinin (Türkiye'de kurulmuş ya da Türk kurucuların) yatırım turları, satın alınmaları, halka arzları; Türkiye'deki girişim sermayesi fonları, melek ağları, hızlandırıcılar ve bunların yatırımları; Türkiye girişim ekosistemi raporları.
-5. Dünya kitle fonlaması: büyük kitle fonlama platformlarının (ör. Republic, Wefunder, Crowdcube, Seedrs, Kickstarter) önemli gelişmeleri, kitle fonlama mevzuatı (ör. AB ECSP).
-6. Dünya girişim ekosistemi: Y Combinator, Techstars gibi hızlandırıcıların dönemleri, demo günleri ve öne çıkan girişimleri; a16z, Sequoia gibi büyük girişim sermayesi fonlarının yeni fonları ve stratejileri; dikkat çeken yatırım turları (yaklaşık 50 milyon dolar ve üstü ya da çok konuşulan bir girişimin turu), yeni unicorn'lar, girişim satın almaları ve halka arzları; girişim yatırımı eğilimleri ve raporları.
-Uygun olmayanlar: büyük teknoloji şirketlerinin (Apple, Google, Microsoft, Amazon, Meta, OpenAI, Anthropic, Nvidia, SpaceX, Netflix vb.) ürün, model, özellik, güncelleme, fiyat, üretim, işten çıkarma, yönetici ve güvenlik haberleri; donanım, telefon, otomobil ve geri çağırma haberleri; yatırım içermeyen genel yapay zekâ ve teknoloji haberleri; girişimlerin ürün tanıtımları; özel sermaye (private equity) satın almaları, borç finansmanı ve yerleşik şirketlerin birleşmeleri; borsa, kripto para ve banka haberleri; ürün incelemesi, indirim, "nasıl yapılır" rehberi, etkinlik tanıtımı, haftalık toplu özet, oyun/film/magazin, sponsorlu tanıtım, köşe yazısı ve dedikodu.`;
+5. Yatırım dışı girişim haberleri (Türkiye ve dünya): girişimlerin yeni pazarlara açılması, kayda değer iş birlikleri, gelir/kullanıcı/müşteri eşikleri; girişimlerin somut yeni ürün lansmanları (büyük teknoloji devleri hariç); kapanan girişimler, pivotlar ve önemli kurucu/ekosistem gelişmeleri; hızlandırıcı, kuluçka, teknopark ve kamu/hibe destek programları (çağrılar, kabuller, sonuçlar).
+6. Dünya kitle fonlaması: büyük kitle fonlama platformlarının (ör. Republic, Wefunder, Crowdcube, Seedrs, Kickstarter) önemli gelişmeleri, kitle fonlama mevzuatı (ör. AB ECSP).
+7. Dünya girişim ekosistemi: Y Combinator, Techstars gibi hızlandırıcıların dönemleri, demo günleri ve öne çıkan girişimleri; a16z, Sequoia gibi büyük girişim sermayesi fonlarının yeni fonları ve stratejileri; dikkat çeken yatırım turları (yaklaşık 50 milyon dolar ve üstü ya da çok konuşulan bir girişimin turu), yeni unicorn'lar, girişim satın almaları ve halka arzları; girişim yatırımı eğilimleri ve raporları.
+Uygun olmayanlar: büyük teknoloji şirketlerinin (Apple, Google, Microsoft, Amazon, Meta, OpenAI, Anthropic, Nvidia, SpaceX, Netflix vb.) ürün, model, özellik, güncelleme, fiyat, üretim, işten çıkarma, yönetici ve güvenlik haberleri; donanım, telefon, otomobil ve geri çağırma haberleri; girişimlerle ilgisiz genel yapay zekâ ve teknoloji haberleri; içeriksiz reklam/PR duyuruları; özel sermaye (private equity) satın almaları, borç finansmanı ve yerleşik şirketlerin birleşmeleri; borsa, kripto para ve banka haberleri; ürün incelemesi, indirim, "nasıl yapılır" rehberi, etkinlik tanıtımı, haftalık toplu özet, oyun/film/magazin, sponsorlu tanıtım, köşe yazısı ve dedikodu.`;
 
 export const YAZIM_KURALLARI = `Yazım kuralları:
 - Kendi cümlelerinle yaz. Kaynakların cümlelerini, paragraf yapısını ve sıralamasını kopyalama; olguları al, metni yeniden kur. Hiçbir kaynaktan art arda 7 kelimeden uzun bir parça geçmesin (özel adlar hariç).
@@ -52,7 +53,7 @@ export const YAZIM_KURALLARI = `Yazım kuralları:
 - Başlık olguyu söylesin, merak tuzağı kurmasın. Yatırım haberinde: kim, hangi turda, ne kadar aldı. Sonunda nokta yok.
 - Başlık okurun arayacağı kelimeyle başlasın: girişimin, platformun ya da kurumun adı ya da konunun kendisi (ör. "Örnek Girişim, Seri A turunda 5 milyon dolar yatırım aldı"; "SPK, kitle fonlama platformlarına yeni yükümlülük getirdi"). "SPK: ...", "Kurum: ...", "Son dakika: ..." gibi iki noktalı önekle başlama. "Bu girişim", "Bir şirket", "Neden ...", "İşte ..." gibi belirsiz başlangıç ve soru başlık kullanma.
 - Uzunluk: gövde 250-400 kelime, 4-6 paragraf. Bu uzunluğu yalnızca kaynaklardaki olgularla doldur; kaynakta olmayan arka plan, yorum ya da tahmin ekleme.
-- Sıra: önce rakamlar. İlk paragraf haberin özü: kim, ne kadar (tutar), hedef, hangi platform ya da hangi tur, hangi tarih. Sonraki paragraflarda kaynaklardaki bağlam: girişimin ne yaptığı, yatırımcılar, paranın nereye harcanacağı, önceki turlar, kampanyanın ya da kararın ayrıntıları. Başlık (#) ekleme.
+- Sıra: önce rakamlar ve somut olgu. Yatırım/fonlama haberinde ilk paragraf: kim, ne kadar (tutar), hedef, hangi platform ya da hangi tur, hangi tarih. Yatırım dışı girişim haberinde ilk paragraf: hangi girişim ya da kurum, ne yaptı (yeni ürün, pazar açılımı, iş birliği, kapanış/pivot, hızlandırıcı/destek programı), hangi tarih ve varsa somut metrik (kullanıcı, gelir, destek tutarı, kontenjan). Sonraki paragraflarda kaynaklardaki bağlam: girişimin ne yaptığı, yatırımcılar veya ortaklar, paranın ya da hamlenin amacı, önceki adımlar, kararın ayrıntıları. Başlık (#) ekleme.
 - Dil: doğal, akıcı Türkçe; çeviri kokan ifadeler yok.`;
 
 export async function taslakYaz(kaynaklar) {
@@ -69,7 +70,7 @@ Kategori seçimi (yalnız bunlar):
 - kitle fonlama platformlarının haberleri → "platformlar"
 - SPK kararları, tebliğler, kitle fonlama ve girişim sermayesi mevzuatı → "mevzuat"
 - girişim yatırım turları, girişim sermayesi fonları, melek yatırımlar → "yatirimlar"
-- girişim satın almaları, halka arzlar, hızlandırıcı ve destek programları → "girisimler"
+- girişim satın almaları, halka arzlar, yeni ürün lansmanları, büyüme/pazar açılımları, iş birlikleri, kapanış/pivotlar, hızlandırıcı ve kamu destek/hibe programları → "girisimler"
 - sektör raporları ve rakamsal derlemeler → "analiz"
 
 Künye (sadece yatırım ya da fonlama haberinde): girisim, toplanan (tam sayı), paraBirimi (TRY, USD, EUR, GBP; "TL" ve "lira" → TRY), tur ve yatirimcilar kaynaklardan aynen alınır. Yatırım haberi değilse girisim boş, toplanan 0.
@@ -206,10 +207,10 @@ ${KAPSAM}
 Puanlar:
 0 = kifobu'nun kapsamı dışında (yukarıdaki "uygun olmayanlar"; girişimler, girişim yatırımı ve kitle fonlamasıyla ilgisi olmayan her şey).
 90–100 = Türkiye'de kitle fonlama kampanyası, platformu ya da SPK kararı; Türk girişiminin büyük turu, satın alınması ya da halka arzı; dünyada kitle fonlamasını ya da girişim yatırımını doğrudan etkileyen çok önemli gelişme (ör. yaklaşık 500 milyon dolar üstü tur, büyük kitle fonlama platformunun satın alınması, kitle fonlama mevzuatı, Y Combinator'ın büyük bir değişikliği).
-70–89 = Türk girişiminin her yatırım turu; Türkiye'deki girişim sermayesi fonları, melek ağları ve ekosistem raporları; dünyada dikkat çeken girişim haberi (yaklaşık 50 milyon dolar ve üstü tur, yeni unicorn, tanınmış girişimin satın alınması ya da halka arzı, Y Combinator demo günü ya da dönemi, büyük girişim sermayesi fonunun yeni fonu).
-50–69 = kapsamda ama sıradan haber (Türkiye'de program başvuruları, yönetici değişiklikleri; dünyada 50 milyon doların altındaki sıradan turlar).
-30–49 = kapsamda ama zayıf: rutin duyuru, içeriği belirsiz ortaklık, tanıtım kokan haber.
-1–29 = kapsamda ama okura neredeyse hiçbir şey söylemiyor.
+70–89 = Türk girişiminin her yatırım turu; Türkiye'deki girişim sermayesi fonları, melek ağları ve ekosistem raporları; dünyada dikkat çeken girişim haberi (yaklaşık 50 milyon dolar ve üstü tur, yeni unicorn, tanınmış girişimin satın alınması ya da halka arzı, Y Combinator demo günü ya da dönemi, büyük girişim sermayesi fonunun yeni fonu); Türkiye'den ya da dünyadan girişimlerin dikkat çeken yeni pazar açılımları, büyük kapanış/pivotları, önemli ürün/büyüme eşikleri ya da büyük kamu destek/hibe sonuçları.
+55–69 = kapsamda ve yayımlanmaya değer diğer haberler (Türkiye ve dünya): girişimlerin somut yeni ürün lansmanları, kayda değer iş birlikleri ve büyüme eşikleri; hızlandırıcı, kuluçka, TÜBİTAK/KOSGEB ve uluslararası destek/hibe çağrı ve kabulleri; kapanış/pivot ve önemli kurucu gelişmeleri; dünyada 50 milyon doların altındaki kayda değer turlar.
+35–54 = kapsamda ama zayıf: içeriksiz ortaklık duyurusu, PR/tanıtım kokan haber, sıradan yönetici değişikliği, küçük ve bağlamsız yabancı turlar.
+1–34 = kapsamda ama okura neredeyse hiçbir şey söylemiyor.
 Aralığın içinde ince ayar yap; ${MIN_DEGER} ve üstü yayımlanır, emin değilsen ${MIN_DEGER} verme. Kararsızsan düşük puan ver: kifobu az ama konusunda haber yayımlar. Aynı önemdeki haberlerde Türkiye ile ilgili olana daha yüksek puan ver.
 
 Başlıklar:
