@@ -1,7 +1,8 @@
 ---
-title: "Ortak Online'da sermayenin yarısı zarar yüzünden karşılıksız kaldı, genel kurul 28 Aralık'ta"
-description: "Fonbulucu'da iki kampanyayla 13,32 milyon TL toplayan Ortak Online, 2025 yılı olağan genel kurulunu 28 Aralık 2026'da yapacak. Gündemde TTK 376/1 uyarınca iyileştirici önlemler var."
+title: "Ortak'ta sermayenin yarısı zarar yüzünden karşılıksız kaldı, genel kurul 28 Aralık'ta"
+description: "Fonbulucu'da iki kampanyayla 13,32 milyon TL toplayan kiralama pazaryeri Ortak, 2025 yılı olağan genel kurulunu 28 Aralık 2026'da yapacak. Gündemde TTK 376/1 uyarınca iyileştirici önlemler var."
 date: 2026-12-04T16:05:00+03:00
+duzeltme: "4 Aralık 2026 16:15: Girişimin adı başlıkta ve metinde Ortak olarak düzeltildi."
 category: girisimler
 girisim: "Ortak"
 platform: "Fonbulucu"
@@ -14,7 +15,7 @@ key_points:
   - "Şirket Fonbulucu'da 2023'te 5.763.350 TL, 2024'te 7.560.665 TL topladı."
 ---
 
-Fonbulucu'da iki kampanyayla 13,32 milyon TL toplayan Ortak Online Elektronik Ticaret A.Ş., 2025 yılı olağan genel kurulunu 28 Aralık 2026'da yapacak. Toplantı gündemine göre şirketin sermayesi ile kanuni yedek akçelerinin toplamının yarısı zarar yüzünden karşılıksız kaldı.
+Fonbulucu'da iki kampanyayla 13,32 milyon TL toplayan kiralama pazaryeri Ortak'ın şirketi Ortak Online Elektronik Ticaret A.Ş., 2025 yılı olağan genel kurulunu 28 Aralık 2026'da yapacak. Toplantı gündemine göre şirketin sermayesi ile kanuni yedek akçelerinin toplamının yarısı zarar yüzünden karşılıksız kaldı.
 
 Toplantı saat 09:00'da şirketin Kağıthane'deki adresinde, Emniyet Evleri Mahallesi Eski Büyükdere Caddesi Sapphire No: 1/1 İç Kapı No: 1B04'te yapılacak. Çağrı, yönetim kurulunun 1 Aralık 2026 tarihli kararına dayanıyor ve Türk Ticaret Kanunu'nun (TTK) 414. maddesi ile Kitle Fonlaması Tebliği'nin 25. maddesi gereğince ilan edildi.
 
@@ -37,7 +38,7 @@ Ortaklar toplantıya kendileri katılabilir ya da noter onaylı vekâletnameyle 
 
 ## İki kampanya, 2.550 katılım
 
-Ortak Online ilk kampanyasıyla 29 Aralık 2022'de Fonbulucu'da yatırımcı karşısına çıktı. 27 Şubat 2023'e kadar açık kalan kampanya 3,9 milyon TL hedefliyordu. 1.494 yatırımcı 5.763.350 TL yatırdı, gerçekleşme %147,77 oldu. Yatırımcıların 229'u nitelikliydi. B grubu paylar 6,87 TL'den satıldı.
+Ortak ilk kampanyasıyla 29 Aralık 2022'de Fonbulucu'da yatırımcı karşısına çıktı. 27 Şubat 2023'e kadar açık kalan kampanya 3,9 milyon TL hedefliyordu. 1.494 yatırımcı 5.763.350 TL yatırdı, gerçekleşme %147,77 oldu. Yatırımcıların 229'u nitelikliydi. B grubu paylar 6,87 TL'den satıldı.
 
 İkinci kampanya 18 Nisan ile 15 Haziran 2024 arasında yine Fonbulucu'da açık kaldı. 7,5 milyon TL hedefe karşı 1.056 yatırımcıdan 7.560.665 TL toplandı, gerçekleşme %100,80 oldu. Bu kampanyada nitelikli yatırımcı sayısı 362'ydi.
 
