@@ -1,5 +1,5 @@
 import type { KampanyaDetay, ListeKaydi, Okuyucu } from '../../../src/lib/kampanya-takip.ts';
-import { metne, oran, para, tamSayi, tarih } from '../ayristir.ts';
+import { AKTIF_ETIKET, kartTurleri, metne, oran, para, tamSayi, tarih } from '../ayristir.ts';
 
 // Bitmiş kampanya durum sözcükleri (rozet / data-status).
 const BITTI_DURUMLARI = [
@@ -97,9 +97,27 @@ function liste(html: string, listeUrl: string): ListeKaydi[] {
   return sonuc;
 }
 
+/** Tanınmayan kart durumları (rozet, yoksa data-status) ve bağlantısı eşleşmeyen bitmemiş kartlar (keşif uyarısı için). */
+function bilinmeyenKartlar(html: string): string[] {
+  const bitmis = (e: string) => BITTI_DURUMLARI.some((d) => e.toLocaleLowerCase('tr-TR').includes(d));
+  const etiketler: string[] = [];
+  const baglantisizlar: string[] = [];
+  for (const parca of html.split(/<article\b(?=[^>]*class="pl-card")/i).slice(1)) {
+    const kart = parca.split(/<\/article>/i)[0];
+    const durum = kart.match(/^[^>]*data-status="([^"]*)"/i)?.[1] ?? '';
+    const etiket = metne(kart.match(/<span class="pl-badge">([\s\S]*?)<\/span>/i)?.[1] ?? '') || durum;
+    const onTalep = durum === 'pre_demand';
+    if (!onTalep) etiketler.push(etiket);
+    const bagli = /href="\/kampanya\/(?!on-yatirim-yap)[^"?#]+"/i.test(kart);
+    if ((onTalep || !bitmis(etiket)) && !bagli) baglantisizlar.push(etiket);
+  }
+  return kartTurleri(etiketler, (e) => bitmis(e) || /ön talep|yakında/.test(e) || AKTIF_ETIKET.test(e), baglantisizlar);
+}
+
 export const fonventure: Okuyucu = {
   platform: 'fonventure',
   listeUrller: ['https://fonventure.com/'],
   liste,
   detay,
+  bilinmeyenKartlar,
 };

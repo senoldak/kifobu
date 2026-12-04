@@ -1,6 +1,6 @@
 import type { KampanyaDetay, ListeKaydi, Okuyucu } from '../../../src/lib/kampanya-takip.ts';
 import { slugTr } from '../../../src/lib/konular.ts';
-import { metne, oran, para, tamSayi, tarih } from '../ayristir.ts';
+import { kartTurleri, metne, oran, para, tamSayi, tarih } from '../ayristir.ts';
 
 /**
  * fonbulucu pay platformu (invest.fonbulucu.com), sunucuda üretilen HTML. Borç platformu başka bir adrestedir ve okunmaz.
@@ -146,9 +146,26 @@ function liste(html: string, listeUrl: string): ListeKaydi[] {
   return sonuc;
 }
 
+/** Ana sayfada kampanya taşımayan, bilinen bölümler (4 Aralık'ta görüldü). */
+const KAMPANYASIZ_BOLUMLER = ['iştiraklerimiz', 'paydaşlarımız'];
+
+/** Tanınmayan ana sayfa bölüm başlıkları (keşif uyarısı için): yeni bir kampanya bölümü sessizce atlanmasın. */
+function bilinmeyenKartlar(html: string): string[] {
+  const basliklar = html
+    .split(/<footer\b/i)[0]
+    .split(/<div class="title">/)
+    .slice(1)
+    .map((b) => metne(b.slice(0, Math.max(0, b.indexOf('</div>')))));
+  return kartTurleri(
+    basliklar,
+    (e) => e.includes('yakında') || /tale[pb]/.test(e) || e.includes('yatırım fırsat') || icerir(e, BITEN_BASLIKLAR) || KAMPANYASIZ_BOLUMLER.includes(e),
+  );
+}
+
 export const fonbulucu: Okuyucu = {
   platform: 'fonbulucu',
   listeUrller: [KOK],
   liste,
   detay,
+  bilinmeyenKartlar,
 };

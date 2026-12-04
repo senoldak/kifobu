@@ -1,5 +1,5 @@
 import type { Bolum, KampanyaDetay, ListeKaydi, Okuyucu } from '../../../src/lib/kampanya-takip.ts';
-import { metne, oran, para, tamSayi } from '../ayristir.ts';
+import { AKTIF_ETIKET, kartTurleri, metne, oran, para, tamSayi } from '../ayristir.ts';
 
 /** Tutarı okur; ondalıklı ("1.234,56") ise para() yanlış sayı üreteceğinden null döner. */
 function tutar(s: string | null): number | null {
@@ -127,9 +127,23 @@ function liste(html: string, listeUrl: string): ListeKaydi[] {
   return sonuc;
 }
 
+/** Tanınmayan rozetler ve bağlantısı eşleşmeyen bitmemiş kartlar (keşif uyarısı için). */
+function bilinmeyenKartlar(html: string): string[] {
+  const kartlar = html.split(/<article\b/).slice(1).map((kart) => ({
+    rozet: metne(kart.match(/<span\b[^>]*inline-block[^>]*>([\s\S]*?)<\/span>/i)?.[1] ?? ''),
+    bagli: /href="\/kampanyalar\/[^"/?#]+"/i.test(kart),
+  }));
+  return kartTurleri(
+    kartlar.map((k) => k.rozet),
+    (e) => BITMIS.test(e) || YAKINDA.test(e) || AKTIF_ETIKET.test(e),
+    kartlar.filter((k) => !k.bagli && !BITMIS.test(k.rozet)).map((k) => k.rozet),
+  );
+}
+
 export const ecofolio: Okuyucu = {
   platform: 'ecofolio',
   listeUrller: ['https://ecofolio.com.tr/kampanyalar'],
   liste,
   detay,
+  bilinmeyenKartlar,
 };

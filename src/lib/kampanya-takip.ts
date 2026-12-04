@@ -300,7 +300,7 @@ export function kesfiUygula(a: {
       olayEkle({
         tur: 'bilinmeyen-kart',
         anahtar: `${s.platform}:bilinmeyen-kart:${tur}`,
-        metin: `${s.platform} listesinde tanınmayan kart türü: "${tur}". Bu kartlar okunmuyor; okuyucuya eklenmeli.`,
+        metin: `${s.platform} listesinde tanınmayan kart türü: "${tur}". Okuyucu bu türü tanımıyor; kart atlanmış ya da yanlış bölüme konmuş olabilir, kontrol edilmeli.`,
       });
     }
     if (s.hata) {

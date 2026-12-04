@@ -1,5 +1,5 @@
 import type { KampanyaDetay, ListeKaydi, Okuyucu } from '../../../src/lib/kampanya-takip.ts';
-import { metne, oran, para, tamSayi, tarih } from '../ayristir.ts';
+import { AKTIF_ETIKET, kartTurleri, metne, oran, para, tamSayi, tarih } from '../ayristir.ts';
 
 // Biten kampanya bölümü başlıkları (küçük harfle, tr-TR).
 const BITTI_BASLIKLARI = [
@@ -107,9 +107,28 @@ function liste(html: string, listeUrl: string): ListeKaydi[] {
   return sonuc;
 }
 
+/** Kart taşıyan bölümlerin tanınmayan başlıkları ve bağlantısı eşleşmeyen bitmemiş kartlar (keşif uyarısı için). */
+function bilinmeyenKartlar(html: string): string[] {
+  const bitmis = (e: string) => BITTI_BASLIKLARI.some((d) => e.toLocaleLowerCase('tr-TR').includes(d));
+  const etiketler: string[] = [];
+  const baglantisizlar: string[] = [];
+  for (const bolum of html.split(/<section\b/i).slice(1)) {
+    const icerik = bolum.split(/<\/section>/i)[0];
+    const kartlar = icerik.split(/<div class="card-main"/i).slice(1);
+    if (kartlar.length === 0) continue;
+    const baslik = metne(icerik.match(/<div class="text-default[^"]*"[^>]*>([\s\S]*?)<\/div>/i)?.[1] ?? '');
+    etiketler.push(baslik);
+    for (const kart of kartlar) {
+      if (!bitmis(baslik) && !/href="\/?kampanyalar\/[^"?#]+"/i.test(kart)) baglantisizlar.push(baslik);
+    }
+  }
+  return kartTurleri(etiketler, (e) => bitmis(e) || /yakında|başlayacak/.test(e) || AKTIF_ETIKET.test(e), baglantisizlar);
+}
+
 export const startupburada: Okuyucu = {
   platform: 'startupburada',
   listeUrller: ['https://www.startupburada.com/'],
   liste,
   detay,
+  bilinmeyenKartlar,
 };

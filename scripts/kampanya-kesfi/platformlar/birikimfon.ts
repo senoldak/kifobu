@@ -1,5 +1,5 @@
 import type { KampanyaDetay, ListeKaydi, Okuyucu } from '../../../src/lib/kampanya-takip.ts';
-import { metne, oran, para, tarih } from '../ayristir.ts';
+import { kartTurleri, metne, oran, para, tarih } from '../ayristir.ts';
 
 // Platformun durum başlıkları ("FONLANDI" vb.); küçük harfe tr-TR ile çevrilmiş metinde aranır.
 // Açık kampanyanın başlığı örnekte görülmedi: tanınmayan başlık BİLEREK 'aktif' sayılır (fail-open),
@@ -136,9 +136,29 @@ function liste(html: string, listeUrl: string): ListeKaydi[] {
   return sonuc;
 }
 
+/**
+ * Bağlantısı eşleşmeyen bitmemiş kartlar (keşif uyarısı için). Kart durumu serbest başlık metni olduğundan
+ * etiket denetimi yapılmaz; tanınmayan durum zaten 'aktif' sayılır.
+ */
+function bilinmeyenKartlar(html: string): string[] {
+  const baglantisizlar: string[] = [];
+  for (const ham of html.split(/<section\b[^>]*class="[^"]*\bproject-area\b/i).slice(1)) {
+    const parcalar = ham.split(/<\/section>/i)[0].split(/class="[^"]*project-item(?![\w-])/i);
+    const baslik = kucuk(metne(parcalar[0]));
+    if (ODUL_BOLUMU.test(baslik) || icerir(baslik, BITTI_DURUMLARI)) continue;
+    for (const kart of parcalar.slice(1)) {
+      const durum = durumMetni(kart);
+      const bagli = /href="(?:https?:\/\/(?:www\.)?birikimfon\.com)?\/?proje\/[^"/?#]+"/i.test(kart);
+      if (!icerir(durum, BITTI_DURUMLARI) && !bagli) baglantisizlar.push(durum);
+    }
+  }
+  return kartTurleri([], () => true, baglantisizlar);
+}
+
 export const birikimfon: Okuyucu = {
   platform: 'birikimfon',
   listeUrller: ['https://birikimfon.com/pay-projeler'],
   liste,
   detay,
+  bilinmeyenKartlar,
 };

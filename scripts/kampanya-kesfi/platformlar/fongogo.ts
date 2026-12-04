@@ -1,5 +1,5 @@
 import type { KampanyaDetay, ListeKaydi, Okuyucu } from '../../../src/lib/kampanya-takip.ts';
-import { metne, oran, tarih } from '../ayristir.ts';
+import { AKTIF_ETIKET, kartTurleri, metne, oran, tarih } from '../ayristir.ts';
 
 // fongogo'nun paya dayalı sitesi yatirim.fongogo.com'dur. fongogo.com ve www.fongogo.com ÖDÜL sitesine (odul.fongogo.com)
 // yönlenir; o site kapsam dışıdır ve hiçbir yerde kullanılmaz.
@@ -141,10 +141,39 @@ function ekSayfalar(url: string): string[] {
   }
 }
 
+const FONGOGO_BAGLANTI = /href="(?:https?:\/\/yatirim\.fongogo\.com)?\/(?:campaign\/[^"?#/]+|ProjectDetail\/PreliminaryInformation\?URLKey=[^"&#]+)"/i;
+
+/**
+ * Tanınmayan bölüm başlıkları ve kart durumları, durum etiketi olup bağlantısı eşleşmeyen bitmemiş kartlar
+ * (keşif uyarısı için). Yalnız kampanya bağlantısı ya da durum etiketi taşıyan kartlara bakılır; afişler sayılmaz.
+ */
+function bilinmeyenKartlar(html: string): string[] {
+  const etiketler: string[] = [];
+  const baglantisizlar: string[] = [];
+  const parcalar = html.split(/<h2 class="h2B"[^>]*>/i);
+  for (let i = 0; i < parcalar.length; i++) {
+    const [baslikHam, ...gerisi] = i === 0 ? ['', parcalar[i]] : parcalar[i].split(/<\/h2>/i);
+    const baslik = metne(baslikHam);
+    const kartlar = gerisi.join('</h2>').split(/<div class="swiper-slide\b/i).slice(1);
+    let kampanyaVar = false;
+    for (const kart of kartlar) {
+      const etiket = metne([...kart.matchAll(/investment-result-tag[^>]*>([\s\S]*?)<\/div>/gi)].map((m) => m[1]).join(' '));
+      const bagli = FONGOGO_BAGLANTI.test(kart);
+      if (!bagli && !etiket) continue;
+      kampanyaVar = true;
+      etiketler.push(etiket);
+      if (!bagli && !icerir(kucuk(etiket), BITTI_DURUMLARI)) baglantisizlar.push(etiket);
+    }
+    if (kampanyaVar) etiketler.push(baslik);
+  }
+  return kartTurleri(etiketler, (e) => icerir(e, BITTI_DURUMLARI) || YAKINDA.test(e) || AKTIF_ETIKET.test(e), baglantisizlar);
+}
+
 export const fongogo: Okuyucu = {
   platform: 'fongogo',
   listeUrller: [`${SITE}/`],
   liste,
   detay,
   ekSayfalar,
+  bilinmeyenKartlar,
 };

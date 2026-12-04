@@ -82,3 +82,19 @@ export function tarih(s: string | null | undefined): string | null {
   }
   return null;
 }
+
+/** Çoğu platformda yatırıma açık kampanyayı gösteren etiketler (tr-TR küçük harfli metinde aranır). */
+export const AKTIF_ETIKET = /aktif|açık|devam eden|fonlamada|yatırım fırsat/;
+
+/**
+ * Okuyucunun bilinmeyenKartlar() sonucu: tanınmayan etiketler ve kaydı çıkmayan (bağlantısı eşleşmeyen) kartlar.
+ * `bilinen` etiketin tr-TR küçük harfli hâliyle çağrılır; boş etiket atlanır, sonuç tekrarsızdır.
+ */
+export function kartTurleri(etiketler: string[], bilinen: (etiket: string) => boolean, baglantisizlar: string[] = []): string[] {
+  const sonuc = new Set<string>();
+  for (const e of etiketler.map((x) => x.trim())) {
+    if (e && !bilinen(e.toLocaleLowerCase('tr-TR'))) sonuc.add(e);
+  }
+  for (const e of baglantisizlar) sonuc.add(`bağlantısız kart: ${e.trim() || 'etiketsiz'}`);
+  return [...sonuc];
+}

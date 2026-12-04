@@ -1,5 +1,5 @@
 import type { Bolum, KampanyaDetay, ListeKaydi, Okuyucu } from '../../../src/lib/kampanya-takip.ts';
-import { metne, oran, para, tamSayi, tarih } from '../ayristir.ts';
+import { AKTIF_ETIKET, kartTurleri, metne, oran, para, tamSayi, tarih } from '../ayristir.ts';
 
 /** Tutarı okur; ondalıklı ("1.234,56") ise para() yanlış sayı üreteceğinden null döner. */
 function tutar(s: string | null): number | null {
@@ -90,7 +90,7 @@ function kartAdi(href: string): string {
   }
 }
 
-const BITMIS = /tamamlanan|tamamlandı|ulaşamay|ulaşan|[iİ]ptal|başarılı|başarısız|sona er|biten|fonlanan|sonuçlanan|kapanan|kapandı|geçmiş|arşiv|reddedilen/i;
+const BITMIS = /tamamlanan|tamamlandı|ulaşamay|ulaşamad|ulaşan|[iİ]ptal|başarılı|başarısız|sona er|biten|fonlanan|sonuçlanan|kapanan|kapandı|geçmiş|arşiv|reddedilen/i;
 const YAKINDA = /yakında|ön talep|başlayacak/i;
 
 /** Liste sayfası bölümlere (`grid-heading-N`) ayrılır; bölüm başlığı kampanyanın durumunu söyler.
@@ -125,10 +125,28 @@ function ekSayfalar(url: string): string[] {
   return m ? [`${m[1]}/fonlama/`] : [];
 }
 
+/** Tanınmayan bölüm başlıkları ve rozetler, bağlantısı eşleşmeyen bitmemiş kartlar (keşif uyarısı için). */
+function bilinmeyenKartlar(html: string): string[] {
+  const etiketler: string[] = [];
+  const baglantisizlar: string[] = [];
+  for (const bolumHtml of html.split(/<section\s+aria-labelledby="grid-heading-/).slice(1)) {
+    const baslik = metne(bolumHtml.match(/<h2\b[^>]*>([\s\S]*?)<\/h2>/i)?.[1] ?? '');
+    etiketler.push(baslik);
+    for (const kart of bolumHtml.split(/<article\b/).slice(1)) {
+      const rozet = metne(kart.match(/rounded-full[^>]*>([\s\S]*?)<\/span>/i)?.[1] ?? '');
+      etiketler.push(rozet);
+      const bagli = /href="\/projeler\/[^"/]+\/kampanya\/?"/i.test(kart);
+      if (!BITMIS.test(baslik) && !BITMIS.test(rozet) && !bagli) baglantisizlar.push(rozet || baslik);
+    }
+  }
+  return kartTurleri(etiketler, (e) => BITMIS.test(e) || YAKINDA.test(e) || AKTIF_ETIKET.test(e), baglantisizlar);
+}
+
 export const trinkfon: Okuyucu = {
   platform: 'trinkfon',
   listeUrller: ['https://kfs.trinkfon.com/projeler/'],
   liste,
   detay,
+  bilinmeyenKartlar,
   ekSayfalar,
 };
