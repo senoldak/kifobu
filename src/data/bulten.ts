@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-03T15:02:06.798Z
+ * Son güncelleme: 2026-12-04T07:02:21.367Z
  */
 export interface Girisim {
   ad: string;
@@ -39,18 +39,18 @@ export interface Yakinda {
 }
 
 export const BULTEN = {
-  tarih: '3 Aralık 2026',
-  sayi: 1577,
+  tarih: '4 Aralık 2026',
+  sayi: 1578,
   girisimler: [
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 16000,
-        "alinan": 1297250,
-        "kalan": 3702750,
+        "bugun": 2000,
+        "alinan": 1299250,
+        "kalan": 3700750,
         "degerleme": 50000000,
-        "yuzde": 25.94,
-        "durum": "son 42 gün",
+        "yuzde": 25.98,
+        "durum": "son 41 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
@@ -61,7 +61,7 @@ export const BULTEN = {
         "kalan": 2495000,
         "degerleme": 71389000,
         "yuzde": 0.2,
-        "durum": "son 53 gün",
+        "durum": "son 52 gün",
         "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/"
     },
     {
@@ -88,12 +88,12 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 16000,
-    toplam: 7703750,
+    bugun: 2000,
+    toplam: 7705750,
     liste: [
     {
         "ad": "fonangels",
-        "toplam": 6433150,
+        "toplam": 6435150,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
@@ -143,7 +143,7 @@ export const BULTEN = {
         "ad": "AİRCAR",
         "platform": "fonbulucu",
         "url": "https://invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42",
-        "onTalep": 15382497,
+        "onTalep": 17175097,
         "renk": "#e5243e"
     },
     {
@@ -160,7 +160,7 @@ export const BULTEN = {
   mkk: {
     "platform": 18,
     "sirket": 180,
-    "yatirimci": 47235,
+    "yatirimci": 47236,
     "fon": "₺1,61 Milyar"
 },
 };
