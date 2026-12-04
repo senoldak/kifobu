@@ -80,6 +80,17 @@ function yakindaKartAdi(parca: string): string | null {
   return kartMetni(parca.match(/<div class="[^"]*fw-bold[^"]*"[^>]*>([\s\S]*?)<\/div>/i)?.[1]) || null;
 }
 
+/** Liste kartlarının bilinen `invest-box <durum>` sınıfları; ilk üçü okunur, kalanı biten kampanyalardır. */
+const BILINEN_SINIFLAR = new Set(['acik', 'yakinda', 'ontalep', 'basarili', 'basarisiz', 'iptal']);
+
+const kartSiniflari = (html: string): string[] =>
+  [...html.matchAll(/<div class="invest-box\s+([a-z-]+)/gi)].map((m) => m[1].toLowerCase());
+
+/** Bilinen sınıfların dışındaki kart türleri (tekrarsız): platform yeni bir durum eklerse keşif uyarır. */
+function bilinmeyenKartlar(html: string): string[] {
+  return [...new Set(kartSiniflari(html).filter((s) => !BILINEN_SINIFLAR.has(s)))];
+}
+
 /** Liste kartları `invest-box <durum>` sınıfıyla ayrılır: acik, yakinda, ontalep, basarili, basarisiz, iptal. */
 function liste(html: string, listeUrl: string): ListeKaydi[] {
   const sonuc: ListeKaydi[] = [];
@@ -117,4 +128,5 @@ export const fonangels: Okuyucu = {
   listeUrller: [LISTE_URL],
   liste,
   detay,
+  bilinmeyenKartlar,
 };

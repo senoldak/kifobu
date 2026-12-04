@@ -118,6 +118,16 @@ test('kesfiUygula 5: hatalı platform sonucu kayıtları olduğu gibi bırakır'
   assert.ok(r.olaylar.some((x) => x.tur === 'okuyucu-bozuk'));
 });
 
+test('kesfiUygula: tanınmayan kart türü uyarı olayı üretir, hatalı turda da; günde bir kez geçer', () => {
+  const r = uygula(takip(), [sonuc({ bilinmeyenKartlar: ['on-talep'] }), sonuc({ platform: 'fony', hata: 'ağ hatası', bilinmeyenKartlar: ['yeni'] })]);
+  const o = r.olaylar.filter((x) => x.tur === 'bilinmeyen-kart');
+  assert.deepEqual(o.map((x) => x.anahtar), [`${P}:bilinmeyen-kart:on-talep`, 'fony:bilinmeyen-kart:yeni']);
+  assert.match(o[0].metin, /fonx listesinde tanınmayan kart türü: "on-talep"/);
+  const ilk = alarmSuz(o, {}, GUN);
+  assert.equal(ilk.gonderilecek.length, 2);
+  assert.equal(alarmSuz(o, ilk.alarmlar, GUN).gonderilecek.length, 0);
+});
+
 test('kesfiUygula 6: boş liste ve takipte kayıt varsa okuyucu-bozuk, kayıtlar aynı', () => {
   const t = [kayit(), kayit({ url: U2, durum: 'yakinda', ad: 'BETA' })];
   const r = uygula(takip(t), [sonuc()]);

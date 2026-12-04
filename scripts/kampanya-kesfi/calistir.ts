@@ -77,7 +77,11 @@ async function main() {
     try {
       for (const listeUrl of okuyucu.listeUrller) {
         await bekle();
-        liste.push(...okuyucu.liste(await fetchHtml(listeUrl), listeUrl));
+        const html = await fetchHtml(listeUrl);
+        liste.push(...okuyucu.liste(html, listeUrl));
+        for (const tur of okuyucu.bilinmeyenKartlar?.(html) ?? []) {
+          if (!sonuc.bilinmeyenKartlar?.includes(tur)) (sonuc.bilinmeyenKartlar ??= []).push(tur);
+        }
       }
     } catch (e) {
       sonuc.hata = hataMetni(e);
@@ -113,6 +117,7 @@ async function main() {
       sonuc.detaylar[an] = detay;
     }
     console.log(`${okuyucu.platform}: listede ${liste.length} kampanya, ${hedefler.size} sayfa okundu.`);
+    if (sonuc.bilinmeyenKartlar?.length) console.log(`  ! ${okuyucu.platform}: tanınmayan kart türleri: ${sonuc.bilinmeyenKartlar.join(', ')}`);
   }
 
   const kesif = kesfiUygula({ takip, sonuclar, gun, el: EL_LISTESI, arsivAdlari });

@@ -135,3 +135,10 @@ test('detay: ön talepteki proje sayfası (Neurox, 4 Aralık örneği)', () => {
   assert.equal(d.toplanan, null);
   assert.equal(d.bitti, false);
 });
+
+test('bilinmeyenKartlar: bilinen sınıflar sessiz, yeni sınıf bir kez bildirilir', () => {
+  assert.deepEqual(fonangels.bilinmeyenKartlar!(liste), []);
+  assert.deepEqual(fonangels.bilinmeyenKartlar!(onTalepKarti('1982')), []);
+  const yeni = '<div class="invest-box on-talep-yakinda">a</div><div class="invest-box on-talep-yakinda">b</div><div class="invest-box acik">c</div>';
+  assert.deepEqual(fonangels.bilinmeyenKartlar!(yeni), ['on-talep-yakinda']);
+});

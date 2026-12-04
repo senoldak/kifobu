@@ -53,6 +53,11 @@ export interface Okuyucu {
    * (yoksa null). Adres ".pdf" ile bitiyorsa çağıran PDF'i metne çevirip başına PDF_AYRACI koyarak ekler. En çok 3 adım.
    */
   sonrakiSayfa?(html: string, url: string): string | null;
+  /**
+   * Liste sayfasında okuyucunun tanımadığı kart türleri (ör. platformun yeni eklediği bir CSS sınıfı).
+   * Tanınmayan kart sessizce atlanacağından keşif bunları uyarı olarak bildirir.
+   */
+  bilinmeyenKartlar?(html: string): string[];
 }
 
 /** detay()'a giden birleşik metinde PDF'ten çevrilmiş parçanın başına konan ayraç. */
@@ -122,7 +127,8 @@ export type OlayTuru =
   | 'olasi-cift'
   | 'arsivlenemedi'
   | 'eski-kart'
-  | 'adres-degisti';
+  | 'adres-degisti'
+  | 'bilinmeyen-kart';
 
 export interface Olay {
   tur: OlayTuru;
@@ -136,6 +142,8 @@ export interface PlatformTurSonucu {
   liste: ListeKaydi[];
   /** Anahtar: urlAnahtari(url). null = sayfa açılamadı. */
   detaylar: Record<string, KampanyaDetay | null>;
+  /** Liste sayfasında okuyucunun tanımadığı kart türleri (okuyucu destekliyorsa). */
+  bilinmeyenKartlar?: string[];
 }
 
 export interface ElKaydi {
@@ -288,6 +296,13 @@ export function kesfiUygula(a: {
   };
 
   for (const s of a.sonuclar) {
+    for (const tur of s.bilinmeyenKartlar ?? []) {
+      olayEkle({
+        tur: 'bilinmeyen-kart',
+        anahtar: `${s.platform}:bilinmeyen-kart:${tur}`,
+        metin: `${s.platform} listesinde tanınmayan kart türü: "${tur}". Bu kartlar okunmuyor; okuyucuya eklenmeli.`,
+      });
+    }
     if (s.hata) {
       bozuk(s.platform, s.hata);
       continue;
@@ -657,7 +672,7 @@ export function bultenListesi(
   };
 }
 
-const GURULTULU_TURLER: ReadonlySet<OlayTuru> = new Set<OlayTuru>(['okuyucu-bozuk', 'kayboldu', 'arsivlenemedi', 'olasi-cift', 'eski-kart']);
+const GURULTULU_TURLER: ReadonlySet<OlayTuru> = new Set<OlayTuru>(['okuyucu-bozuk', 'kayboldu', 'arsivlenemedi', 'olasi-cift', 'eski-kart', 'bilinmeyen-kart']);
 
 /** Gürültülü alarm türleri aynı anahtar için günde bir kez geçer; bilgi türleri hep geçer. Girdiyi değiştirmez. */
 export function alarmSuz(
