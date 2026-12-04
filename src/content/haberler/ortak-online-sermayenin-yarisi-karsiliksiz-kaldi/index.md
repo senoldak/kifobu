@@ -21,7 +21,11 @@ Toplantı saat 09:00'da şirketin Kağıthane'deki adresinde, Emniyet Evleri Mah
 
 ## Gündemde TTK 376/1 var
 
-TTK'nın 376. maddesinin birinci fıkrası, son yıllık bilançoya göre zararlar sermaye ile kanuni yedek akçelerin toplamının yarısını karşılıksız bıraktığında yönetim kurulunun genel kurulu toplantıya çağırmasını ve uygun gördüğü iyileştirici önlemleri sunmasını öngörüyor.
+Gündemdeki ifade, şirketin birikmiş zararlarının sermaye ile kanuni yedek akçelerin toplamının yarısından fazlasını erittiği anlamına geliyor. Başka bir deyişle şirketin özvarlığı, ortakların koyduğu sermaye ile ayrılan yedeklerin toplamının yarısının altına inmiş durumda.
+
+TTK'nın 376. maddesi bu durum için bir yol çiziyor. Son yıllık bilanço böyle bir kaybı gösterdiğinde yönetim kurulu genel kurulu toplantıya çağırıyor. Bu toplantıda uygun gördüğü iyileştirici önlemleri de ortaklara sunuyor.
+
+Kanun daha büyük kayıplar için daha ağır bir kural koyuyor. Zarar, sermaye ile kanuni yedek akçelerin toplamının üçte ikisine ulaşırsa genel kurul hemen toplanıyor. Genel kurul sermayenin üçte biriyle yetinmeye ya da sermayeyi tamamlamaya karar vermezse şirket kendiliğinden sona eriyor. Çağrıda Ortak'ın kaybının bu eşiğe ulaştığına dair bir bilgi yok.
 
 Gündemin 5. maddesinde yönetim kurulu bu durum hakkında genel kurula bilgi verecek. Ardından ortak alacağından feragat dahil iyileştirici önlemler görüşülecek. Ortak alacağından feragat, ortakların şirketten olan alacaklarından vazgeçmesi anlamına geliyor. Çağrıda zararın tutarı ve önerilen önlemlerin ayrıntısı yer almıyor.
 
