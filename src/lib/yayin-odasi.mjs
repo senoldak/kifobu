@@ -29,11 +29,11 @@ export const ADIM = {
   hukuk: { ad: 'Hukukçu', figur: 'jurist' },
 };
 
-const SAYILAR = ['tur', 'bulunan', 'degerlendirilen', 'yazilan', 'taslak', 'yayimlanan', 'derleme', 'bekleyen'];
+const SAYILAR = /** @type {const} */ (['tur', 'bulunan', 'degerlendirilen', 'yazilan', 'taslak', 'yayimlanan', 'derleme', 'bekleyen']);
 
+/** @returns {Record<(typeof SAYILAR)[number], number> & { elenen: Record<string, number> }} */
 function topla(gunler) {
-  const s = Object.fromEntries(SAYILAR.map((k) => [k, 0]));
-  s.elenen = {};
+  const s = /** @type {Record<(typeof SAYILAR)[number], number> & { elenen: Record<string, number> }} */ ({ ...Object.fromEntries(SAYILAR.map((k) => [k, 0])), elenen: {} });
   for (const g of gunler) {
     for (const k of SAYILAR) s[k] += Number(g?.[k] ?? 0);
     for (const [k, n] of Object.entries(g?.elenen ?? {})) {

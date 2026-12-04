@@ -299,7 +299,7 @@ const grafikPaketi = {
       }
     }
 
-    function ciz() {
+    const ciz = () => {
       seriyiHazirla();
       if (seriler.length === 0) return;
 
@@ -358,7 +358,7 @@ const grafikPaketi = {
       vurguNokta.setAttribute('stroke', seriler[0].renk);
     }
 
-    function fareHareketi(e: MouseEvent | TouchEvent) {
+    const fareHareketi = (e: MouseEvent | TouchEvent) => {
       const rect = svg.getBoundingClientRect();
       const clientX = 'clientX' in e ? e.clientX : e.touches?.[0]?.clientX ?? 0;
       const relX = ((clientX - rect.left) / rect.width) * W;

@@ -129,7 +129,7 @@ const tarihYaz = (t: string) => new Date(`${t}T12:00:00`).toLocaleDateString('tr
     bant.setData(V.seri.map((p) => { const i = donemNo(p.tarih); return i < 0 ? { time: p.tarih } : { time: p.tarih, value: 1, color: i % 2 ? 'rgba(232,180,12,0)' : 'rgba(232,180,12,0.16)' }; }) as never);
     const seriler: Record<string, ReturnType<typeof g.addSeries>> = {};
     for (const s of aktif) {
-      seriler[s.a] = g.addSeries(LineSeries, { color: s.r, lineWidth: s.k as 1, lineStyle: s.ort ? 2 : 0, priceLineVisible: false, lastValueVisible: !s.ort, title: (s as { et?: string }).et ?? '', crosshairMarkerRadius: 4, lineType: LineType.WithSteps, lineVisible: s.ort || V.seri.filter((p) => p[s.a] != null).length > 1, pointMarkersVisible: !s.ort && V.seri.filter((p) => p[s.a] != null).length === 1, pointMarkersRadius: 3, visible: !s.ort });
+      seriler[s.a] = g.addSeries(LineSeries, { color: s.r, lineWidth: s.k as 1, lineStyle: s.ort ? 2 : 0, priceLineVisible: false, lastValueVisible: !s.ort, title: (s as { et?: string }).et ?? '', crosshairMarkerRadius: 4, lineType: LineType.WithSteps, lineVisible: !!s.ort || V.seri.filter((p) => p[s.a] != null).length > 1, pointMarkersVisible: !s.ort && V.seri.filter((p) => p[s.a] != null).length === 1, pointMarkersRadius: 3, visible: !s.ort });
     }
     const ana = seriler.enDusukSatis ?? Object.values(seriler)[0];
     let cizgiler: any[] = [];

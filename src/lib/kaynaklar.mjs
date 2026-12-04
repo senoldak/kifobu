@@ -58,7 +58,9 @@ export function kaynakSec(iz, liste, haber) {
     if (coklu && !konuTutar(x.url, haber)) continue;
     const ad = k.gorunen ?? k.ad;
     if (ut.some((y) => y.ad === ad)) continue;
-    ut.push({ ad, url: guvenliAdres(x.url) });
+    const url = guvenliAdres(x.url);
+    if (!url) continue;
+    ut.push({ ad, url });
   }
   return ut;
 }

@@ -143,9 +143,7 @@ export function kapanisKarsilastirma(n = 4) {
  * Dönem karşılaştırmasının tam tablosu: verisi olan bütün ilan dönemleri; dönemlerden önceki sürekli açık aylar
  * (Temmuz 2024 öncesi) ay olarak eklenir (`ay: true`). Her pay grubu için dönem ortalaması (TL, en düşük satış ilanı).
  */
-let _butun = null;
-export function butunDonemler() {
-  if (_butun) return _butun;
+function butunDonemleriHesapla() {
   const anahtarlar = tumAnahtarlar();
   const seriler = anahtarlar.map((k) => seri(k));
   const bugun = sonGun?.tarih ?? '9999';
@@ -172,8 +170,12 @@ export function butunDonemler() {
       seyir: donemler.map((d) => donemIciDegisim(seriler[i], d)),
     }))
     .filter((r) => r.ortalamalar.some((x) => x != null) || r.medyanlar.some((x) => x != null));
-  _butun = { donemler, satirlar };
-  return _butun;
+  return { donemler, satirlar };
+}
+/** @type {ReturnType<typeof butunDonemleriHesapla> | null} */
+let _butun = null;
+export function butunDonemler() {
+  return (_butun ??= butunDonemleriHesapla());
 }
 
 /** Excel DEFTER'in ana sayfa özeti: her pay grubunun ilan özeti (tek tek ilan yok). */

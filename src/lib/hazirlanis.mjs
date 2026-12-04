@@ -76,7 +76,10 @@ export function adimlar(h) {
   ];
 }
 
-/** Kapalı kartın olgu satırı; verisi olmayan parça yazılmaz. */
+/**
+ * Kapalı kartın olgu satırı; verisi olmayan parça yazılmaz.
+ * @returns {{ on?: string, kalin?: string, son?: string }[]}
+ */
 export function olguSatiri(h) {
   if (sahipYazisi(h)) return [{ on: 'Yazan ', kalin: SAHIP }, { on: 'Dil düzeltmesi yapay zekâyla' }];
   const ut = [];
