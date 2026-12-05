@@ -142,3 +142,16 @@ test('bilinmeyenKartlar: bilinen sınıflar sessiz, yeni sınıf bir kez bildiri
   const yeni = '<div class="invest-box on-talep-yakinda">a</div><div class="invest-box on-talep-yakinda">b</div><div class="invest-box acik">c</div>';
   assert.deepEqual(fonangels.bilinmeyenKartlar!(yeni), ['on-talep-yakinda']);
 });
+
+// 5 Aralık: Neurox kartı "acilacak" sınıfına geçti ("Yatırıma Açılıyor" geri sayımı); kart kendi proje sayfasına bağlı.
+const acilacakKarti =
+  '<div class="invest-box acilacak"><div class="genislige-x-satir x-5">Neurox, yapay zeka odakl&#x131; yang&#x131;n Ar-Ge.</div>' +
+  '<div class="text-center">Yat&#x131;r&#x131;ma A&#xE7;&#x131;l&#x131;yor</div>' +
+  '<a href="/kampanyalar/projehakkinda/neurox?pid=1982" class="btn">&#x130;ncele</a></div>';
+
+test('liste: yatırıma açılacak kartı yakında bölümüne, proje adresiyle gelir; bilinmeyen sayılmaz', () => {
+  assert.deepEqual(fonangels.liste(acilacakKarti, 'https://fonangels.com/kampanyalar'), [
+    { ad: 'neurox', url: 'https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982', bolum: 'yakinda' },
+  ]);
+  assert.deepEqual(fonangels.bilinmeyenKartlar!(acilacakKarti), []);
+});

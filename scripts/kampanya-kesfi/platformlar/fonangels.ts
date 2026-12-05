@@ -80,8 +80,8 @@ function yakindaKartAdi(parca: string): string | null {
   return kartMetni(parca.match(/<div class="[^"]*fw-bold[^"]*"[^>]*>([\s\S]*?)<\/div>/i)?.[1]) || null;
 }
 
-/** Liste kartlarının bilinen `invest-box <durum>` sınıfları; ilk üçü okunur, kalanı biten kampanyalardır. */
-const BILINEN_SINIFLAR = new Set(['acik', 'yakinda', 'ontalep', 'basarili', 'basarisiz', 'iptal']);
+/** Liste kartlarının bilinen `invest-box <durum>` sınıfları; ilk dördü okunur, kalanı biten kampanyalardır. */
+const BILINEN_SINIFLAR = new Set(['acik', 'yakinda', 'ontalep', 'acilacak', 'basarili', 'basarisiz', 'iptal']);
 
 const kartSiniflari = (html: string): string[] =>
   [...html.matchAll(/<div class="invest-box\s+([a-z-]+)/gi)].map((m) => m[1].toLowerCase());
@@ -91,13 +91,14 @@ function bilinmeyenKartlar(html: string): string[] {
   return [...new Set(kartSiniflari(html).filter((s) => !BILINEN_SINIFLAR.has(s)))];
 }
 
-/** Liste kartları `invest-box <durum>` sınıfıyla ayrılır: acik, yakinda, ontalep, basarili, basarisiz, iptal. */
+/** Liste kartları `invest-box <durum>` sınıfıyla ayrılır: acik, yakinda, ontalep, acilacak, basarili, basarisiz, iptal. */
 function liste(html: string, listeUrl: string): ListeKaydi[] {
   const sonuc: ListeKaydi[] = [];
   const parcalar = html.split(/<div class="invest-box\s+/).slice(1);
   for (const parca of parcalar) {
     const sinif = parca.match(/^([a-z]+)/)?.[1];
-    const bolum = sinif === 'acik' ? 'aktif' : sinif === 'yakinda' || sinif === 'ontalep' ? 'yakinda' : null;
+    // "acilacak" (5 Aralık'ta görüldü): "Yatırıma Açılıyor" geri sayımlı kart, kendi proje sayfasına bağlı.
+    const bolum = sinif === 'acik' ? 'aktif' : sinif === 'yakinda' || sinif === 'ontalep' || sinif === 'acilacak' ? 'yakinda' : null;
     if (!bolum) continue;
     // Ön talep kartı (4 Aralık'ta görüldü) /Kampanyalar/ontalep?pid=N adresine gider; o adres girişe yönlenir.
     // Herkese açık proje sayfası aynı pid ile açılır, slug önemsizdir; ön talep tutarı ve kişi sayısı orada yazar.
