@@ -852,3 +852,45 @@ test('kesfiUygula: eski adres de listede görünüyorsa aynı adlı ikinci kampa
   assert.equal(r.takip.kampanyalar.length, 2);
   assert.equal(r.olaylar.some((x) => x.tur === 'adres-degisti'), false);
 });
+
+// ---- bultenListesi: biten kampanya bitişten sonra 7 gün tabloda kalır ----
+
+const bulA = (k: TakipKaydi[], arsiv: GecmisKampanya[], gun: string, el: ElListesi = bosEl) =>
+  bultenListesi(takip(k), el, { arsiv, gun });
+
+test('bultenListesi: arşivdeki kampanya bitişten sonraki 7. güne kadar SONA ERDİ olarak girer', () => {
+  const a = arsivK({ ad: 'OYLİO', bitis: '2026-11-05', hedef: 5000000, alinan: 5135900, payArz: 0.1 });
+  for (const gun of ['2026-11-06', '2026-11-12']) {
+    const r = bulA([], [a], gun);
+    assert.deepEqual(r.aktif, [{
+      ad: 'OYLİO', platform: P, url: a.url!, hedefFon: 5000000, degerleme: 50000000, sonToplanan: 5135900,
+      sabitDurum: 'SONA ERDİ', tamamlandi: true,
+    }], gun);
+  }
+  assert.equal(bulA([], [a], '2026-11-13').aktif.length, 0);
+});
+
+test('bultenListesi: fonlanamayan arşiv kaydında tamamlandi false; payArz yoksa değerleme 0', () => {
+  const r = bulA([], [arsivK({ durum: 'fonlanamadi', bitis: '2026-11-15', alinan: 10, payArz: null })], '2026-11-17');
+  assert.equal(r.aktif[0].tamamlandi, false);
+  assert.equal(r.aktif[0].degerleme, 0);
+});
+
+test('bultenListesi: bitişi yok ya da adresi olmayan arşiv kaydı girmez', () => {
+  const r = bulA([], [arsivK({ bitis: null }), arsivK({ ad: 'B', url: null, bitis: '2026-11-15' })], '2026-11-17');
+  assert.equal(r.aktif.length, 0);
+});
+
+test('bultenListesi: takipte, el.ekle ya da el.cikar listesinde aynı adres varsa arşiv kaydı eklenmez', () => {
+  const a = arsivK({ ad: 'ALFA', url: U1, bitis: '2026-11-15' });
+  assert.deepEqual(bulA([kayit()], [a], GUN).aktif.map((x) => x.ad), ['ALFA']);
+  assert.equal(bulA([kayit()], [a], GUN).aktif[0].sabitDurum, undefined);
+  const el: ElListesi = { ekle: [], cikar: [U1], duzelt: {} };
+  assert.equal(bulA([], [a], GUN, el).aktif.length, 0);
+  const elE: ElListesi = { ekle: [{ ad: 'ALFA EL', platform: P, url: U1, bolum: 'aktif', hedef: 1, degerleme: 1 }], cikar: [], duzelt: {} };
+  assert.deepEqual(bulA([], [a], GUN, elE).aktif.map((x) => x.ad), ['ALFA EL']);
+});
+
+test('bultenListesi: arşiv verilmezse eski davranış sürer', () => {
+  assert.equal(bultenListesi(takip([]), bosEl).aktif.length, 0);
+});

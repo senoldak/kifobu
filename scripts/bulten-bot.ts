@@ -33,6 +33,7 @@ import { fetchHtml, rastgeleBekle, detayGetir } from './kampanya-kesfi/getir.ts'
 import { OKUYUCULAR } from './kampanya-kesfi/platformlar/index.ts';
 import { bultenListesi, yedekToplanan } from '../src/lib/kampanya-takip.ts';
 import type { TakipDosyasi } from '../src/lib/kampanya-takip.ts';
+import type { GecmisKampanya } from '../src/lib/kampanya-gecmis.ts';
 
 /** VAP (MKK) istatistikleri. */
 interface Mkk {
@@ -132,7 +133,9 @@ async function main() {
   const { PLATFORM_AYARLARI, EL_LISTESI } = await import('../src/data/bulten-kaynaklari.ts');
   const takipYolu = path.join(rootDir, 'src', 'data', 'kampanya-takip.json');
   const takip: TakipDosyasi = JSON.parse(fs.readFileSync(takipYolu, 'utf8'));
-  const { aktif: AKTIF_KAMPANYALAR, yakinda: YAKINDA_LISTESI } = bultenListesi(takip, EL_LISTESI);
+  // Arşive taşınmış biten kampanyalar bitişten sonra bir hafta daha "SONA ERDİ" olarak bültende kalır.
+  const gecmis: { kampanyalar: GecmisKampanya[] } = JSON.parse(fs.readFileSync(path.join(rootDir, 'src', 'data', 'kampanya-gecmis.json'), 'utf8'));
+  const { aktif: AKTIF_KAMPANYALAR, yakinda: YAKINDA_LISTESI } = bultenListesi(takip, EL_LISTESI, { arsiv: gecmis.kampanyalar, gun: trBugunIso() });
 
   const girisimlerSonuc: any[] = [];
   const bugunkuToplamlar: Record<string, number> = {};

@@ -45,11 +45,8 @@ export const PLATFORM_AYARLARI: Record<string, PlatformAyar> = {
 
 /** Otomatik keşfe elle müdahale: ekle (listede görünmeyenler), çıkar (URL), düzelt (URL -> alan değişiklikleri). */
 export const EL_LISTESI: ElListesi = {
-  ekle: [
-    // Biten kampanyalar bültende "SONA ERDİ" olarak bir süre kalsın (sahibinin isteği, 18 Kasım). Arşiv kaydı ayrı, etkilenmez.
-    { ad: 'OYLİO', platform: 'fonangels', url: 'https://fonangels.com/kampanyalar/projehakkinda/oylio?pid=1778', bolum: 'aktif', hedef: 5_000_000, degerleme: 50_000_000 },
-    { ad: 'LOOPYON', platform: 'ecofolio', url: 'https://ecofolio.com.tr/kampanyalar/loopyon', bolum: 'aktif', hedef: 35_000_000, degerleme: 385_000_000 },
-  ],
+  // Biten kampanyalar buraya yazılmaz: arşivden bitişten sonra 7 gün kendiliğinden gelir (SONA_EREN_GUN).
+  ekle: [],
   // Platformda yıllar önce kalmış ön talep kartları: bültene alınmaz.
   cikar: [
     'https://yatirim.fongogo.com/ProjectDetail/PreliminaryInformation?URLKey=esebze-2',
@@ -64,7 +61,5 @@ export const EL_LISTESI: ElListesi = {
     'https://invest.fonbulucu.com/#yakinda-akilli-yuzeyler': { ad: 'DEXCOOK' },
     'https://invest.fonbulucu.com/#yakinda-giyilebilir-saglik': { ad: 'MEDICALTEX' },
     'https://invest.fonbulucu.com/#yakinda-yeni-nesil-tarim': { ad: 'AGROBRAIN' }, // 2 Aralık, sahibinin bildirimi
-    // LOOPYON'un sayfası bitti demiyor ama bitişi 15 Kasım'da geçti.
-    'https://ecofolio.com.tr/kampanyalar/loopyon': { durum: 'bitti' },
   },
 };

@@ -599,10 +599,22 @@ export interface YakindaKaynagi {
   onTalepKisi?: number;
 }
 
-/** Bültene girecek kampanyalar. el.ekle ve el.duzelt yalnız burada, okuma anında uygulanır; takip dosyasına yazılmaz. */
+/** Biten kampanya, bitiş tarihinden sonra bu kadar gün bültende "SONA ERDİ" olarak kalır (sahibinin kararı, 5 Aralık). */
+export const SONA_EREN_GUN = 7;
+
+/** "YYYY-MM-DD" tarihine gün ekler. */
+function gunEkle(tarih: string, gun: number): string {
+  return new Date(Date.parse(`${tarih}T00:00:00Z`) + gun * 86_400_000).toISOString().slice(0, 10);
+}
+
+/**
+ * Bültene girecek kampanyalar. el.ekle ve el.duzelt yalnız burada, okuma anında uygulanır; takip dosyasına yazılmaz.
+ * sonaErenler verilirse, arşivde bitişinin üzerinden SONA_EREN_GUN gün geçmemiş kampanyalar "SONA ERDİ" olarak eklenir.
+ */
 export function bultenListesi(
   takip: TakipDosyasi,
   el: ElListesi,
+  sonaErenler?: { arsiv: GecmisKampanya[]; gun: string },
 ): { aktif: KampanyaKaynagi[]; yakinda: YakindaKaynagi[] } {
   const cikar = new Set(el.cikar.map(guvenliAnahtar).filter((x): x is string => x !== null));
   const duzelt = new Map<string, Partial<TakipKaydi>>();
@@ -628,6 +640,18 @@ export function bultenListesi(
     const elAnahtari = `${an}|${slugTr(e.ad)}`;
     if (adaylar.has(elAnahtari)) continue;
     adaylar.set(elAnahtari, { ad: e.ad, platform: e.platform, url: e.url, durum: e.bolum, hedef: e.hedef ?? null, degerleme: e.degerleme ?? null, toplanan: null, fonlandi: null, onTalep: null, onTalepKisi: null, ilk: '￿', an });
+  }
+  // Arşive taşınmış biten kampanyalar: takipte ya da el listesinde aynı adres yoksa bir hafta daha görünür.
+  if (sonaErenler) {
+    const gorulen = new Set([...adaylar.values()].map((x) => x.an));
+    for (const g of sonaErenler.arsiv) {
+      const an = g.url === null ? null : guvenliAnahtar(g.url);
+      if (an === null || g.bitis === null || cikar.has(an) || gorulen.has(an)) continue;
+      if (sonaErenler.gun > gunEkle(g.bitis, SONA_EREN_GUN)) continue;
+      gorulen.add(an);
+      const degerleme = g.payArz && g.payArz > 0 ? Math.round(g.hedef / g.payArz) : null;
+      adaylar.set(`${an}|arsiv`, { ad: g.ad, platform: g.platform, url: g.url!, durum: 'bitti', hedef: g.hedef, degerleme, toplanan: g.alinan, fonlandi: g.durum === 'fonlandi', onTalep: null, onTalepKisi: null, ilk: g.bitis, an });
+    }
   }
 
   const aktif: (KampanyaKaynagi & { ilk: string })[] = [];
