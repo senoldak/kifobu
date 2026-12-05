@@ -76,6 +76,8 @@ jobs:
           MOTOR_DIZIN: ${{ github.workspace }}/.mecmua/motor
           # Ortak yayın kapısının ikinci okuması (motor/ortak/kapi.mjs): vars.KAPI_MOD = kapali | golge | acik (boşsa kapalı).
           KAPI_MOD: ${{ vars.KAPI_MOD }}
+          # Önem puanı ve olay eşleştirmesi Gemini Decisions API'den; vars.GEMINI_KARAR=0 ise eski Flash-Lite yoluna döner (boşsa açık).
+          GEMINI_KARAR: ${{ vars.GEMINI_KARAR }}
         run: |
           if [ -z "$KAYNAK_ANAHTARI" ]; then echo "::error::KAYNAK_ANAHTARI secret'ı yok; haber kaynakları okunamaz."; exit 1; fi
           node scripts/bot/calistir.mjs

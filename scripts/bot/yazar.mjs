@@ -2,6 +2,7 @@
 // ve varsa künyeyi (girişim, tutar, tur, yatırımcılar) çıkarır. onEle: yazmadan önce başlıklardan
 // kifobu'ya uymayanları ve haber değeri düşük olanları tek çağrıda ayıklar (her habere ayrı yazma çağrısı harcanmasın).
 import { gemini, KATEGORILER, PARA_BIRIMLERI } from './lib.mjs';
+import { puanla, kararAcik, soruMetni } from './karar.mjs';
 
 export const TASLAK_SEMASI = {
   type: 'object',
@@ -222,21 +223,65 @@ ${basliklar.map((b, i) => `${i}. ${b}`).join('\n')}`,
   return puan;
 }
 
+// Decisions API ile puanlama (Gemini 'score' sorusu): model sayı üretmez, bantlara olasılık verir; puan = round(Σ p × temsil).
+// Etiketler aşağıdaki bugünkü istemin bant tanımlarının kısa hâli; temsil değerleri bant ortasına yakın seçildi.
+// Eşik (MIN_DEGER) değişmez; bantlar yalnız sayıyı üretme biçimini değiştirir.
+export const BANTLAR = [
+  { etiket: 'Kapsam dışı', temsil: 0 },
+  { etiket: 'Okura neredeyse hiçbir şey söylemiyor', temsil: 17 },
+  { etiket: 'Kapsamda ama zayıf', temsil: 45 },
+  { etiket: 'Yayımlanmaya değer', temsil: 62 },
+  { etiket: 'Önemli', temsil: 80 },
+  { etiket: 'Çok önemli', temsil: 95 },
+];
+
+// Bugünkü onEle isteminden yalnız sayı biçimi cümleleri atıldı (0–100 puan, ince ayar, "Başlıklar:" listesi); kural ve bant tanımları aynı.
+export const PUAN_YONERGESI = `Sen kifobu'nun haber editörüsün. kifobu, Türkiye ağırlıklı olarak girişim, girişim yatırımı ve kitle fonlama ekosistemini izleyen bir bülten. Sana tek bir haber başlığı sorulacak. Başlığın önündeki [TR] Türkiye kaynaklı, [Dünya] yabancı kaynaklı haber demektir.
+
+${KAPSAM}
+
+Düzeyler:
+Kapsam dışı = kifobu'nun kapsamı dışında (yukarıdaki "uygun olmayanlar"; girişimler, girişim yatırımı ve kitle fonlamasıyla ilgisi olmayan her şey).
+Çok önemli = Türkiye'de kitle fonlama kampanyası, platformu ya da SPK kararı; Türk girişiminin büyük turu, satın alınması ya da halka arzı; dünyada kitle fonlamasını ya da girişim yatırımını doğrudan etkileyen çok önemli gelişme (ör. yaklaşık 500 milyon dolar üstü tur, büyük kitle fonlama platformunun satın alınması, kitle fonlama mevzuatı, Y Combinator'ın büyük bir değişikliği).
+Önemli = Türk girişiminin her yatırım turu; Türkiye'deki girişim sermayesi fonları, melek ağları ve ekosistem raporları; dünyada dikkat çeken girişim haberi (yaklaşık 50 milyon dolar ve üstü tur, yeni unicorn, tanınmış girişimin satın alınması ya da halka arzı, Y Combinator demo günü ya da dönemi, büyük girişim sermayesi fonunun yeni fonu); Türkiye'den ya da dünyadan girişimlerin dikkat çeken yeni pazar açılımları, büyük kapanış/pivotları, önemli ürün/büyüme eşikleri ya da büyük kamu destek/hibe sonuçları.
+Yayımlanmaya değer = kapsamda ve yayımlanmaya değer diğer haberler (Türkiye ve dünya): girişimlerin somut yeni ürün lansmanları, kayda değer iş birlikleri ve büyüme eşikleri; hızlandırıcı, kuluçka, TÜBİTAK/KOSGEB ve uluslararası destek/hibe çağrı ve kabulleri; kapanış/pivot ve önemli kurucu gelişmeleri; dünyada 50 milyon doların altındaki kayda değer turlar.
+Kapsamda ama zayıf = içeriksiz ortaklık duyurusu, PR/tanıtım kokan haber, sıradan yönetici değişikliği, küçük ve bağlamsız yabancı turlar.
+Okura neredeyse hiçbir şey söylemiyor = kapsamda ama okura neredeyse hiçbir şey söylemeyen haber.
+Kararsızsan düşük düzeyi seç: kifobu az ama konusunda haber yayımlar. Aynı önemdeki haberlerde Türkiye ile ilgili olana daha yüksek düzeyi ver.`;
+
+export const PUAN_SURUMU = 2;
+export const PUAN_SORUSU = (baslik) => `Haber başlığı: ${soruMetni(baslik)}\nBu haberin kifobu okuru için haber değeri hangi düzeyde?`;
+
 /**
- * Önbellekli puanlama: önceki turlarda puanlanmış olay (kayit[anahtar] = { puan, olcek: 100, zaman }) yeniden sorulmaz.
- * Eski 0–5 ölçekli kayıtlar (olcek yok) yok sayılır, yeniden puanlanır.
- * Döner: basliklar ile hizalı puan dizisi; yeni puanlar kayda yazılır. Bir parça cevapsız kalırsa null.
+ * Önbellekli puanlama: önceki turlarda puanlanmış olay (kayit[anahtar] = { puan, olcek: 100, surum: 2, kaynak, zaman }) yeniden sorulmaz.
+ * Eski 0–5 ölçekli (olcek yok) ve eski sürümlü (surum yok ya da farklı) kayıtlar yok sayılır, yeniden puanlanır.
+ * Önce Decisions API (karar; GEMINI_API_KEY varsa ve GEMINI_KARAR=0 değilse), cevap alınamayan başlıklar Flash-Lite'a (kall) gider;
+ * karar'ın "cevapsız" (null) dediği başlık puansız kalır, Flash'a sorulmaz.
+ * Döner: basliklar ile hizalı puan dizisi; yeni puanlar kayda yazılır. Flash yolunda bir parça cevapsız kalırsa null.
  */
-export async function onbellekliPuanla(basliklar, anahtarlar, kayit, { kall = gemini, parca = 60, zaman = new Date().toISOString() } = {}) {
-  const puan = anahtarlar.map((k) => (kayit[k]?.olcek === OLCEK ? kayit[k].puan : undefined));
+export async function onbellekliPuanla(basliklar, anahtarlar, kayit, { kall = gemini, parca = 60, zaman = new Date().toISOString(), karar = puanla, env = process.env } = {}) {
+  const gecerli = (k) => kayit[k]?.olcek === OLCEK && kayit[k]?.surum === PUAN_SURUMU;
+  const puan = anahtarlar.map((k) => (gecerli(k) ? kayit[k].puan : undefined));
   const sor = puan.map((p, i) => (p === undefined ? i : -1)).filter((i) => i >= 0);
-  for (let i = 0; i < sor.length; i += parca) {
-    const dilim = sor.slice(i, i + parca);
+  const yaz = (n, p, kaynak) => {
+    puan[n] = p;
+    kayit[anahtarlar[n]] = { puan: p, olcek: OLCEK, surum: PUAN_SURUMU, kaynak, zaman };
+  };
+  let flasha = sor;
+  if (sor.length && kararAcik(env)) {
+    const sonuc = await karar({ yonerge: PUAN_YONERGESI, metinler: sor.map((n) => basliklar[n]), bantlar: BANTLAR, soru: PUAN_SORUSU, amac: 'yazar/puan', env });
+    flasha = [];
+    sor.forEach((n, j) => {
+      if (sonuc[j] === undefined) flasha.push(n); // parça başarısız: yedek yol
+      else if (sonuc[j] !== null) yaz(n, sonuc[j], 'karar'); // null: cevapsız, puansız kalır
+    });
+  }
+  for (let i = 0; i < flasha.length; i += parca) {
+    const dilim = flasha.slice(i, i + parca);
     const sonuc = await onEle(dilim.map((n) => basliklar[n]), { kall });
     if (sonuc === null) return null;
     sonuc.forEach((p, j) => {
-      puan[dilim[j]] = p;
-      if (p !== undefined) kayit[anahtarlar[dilim[j]]] = { puan: p, olcek: OLCEK, zaman };
+      if (p !== undefined) yaz(dilim[j], p, 'flash');
     });
   }
   return puan;

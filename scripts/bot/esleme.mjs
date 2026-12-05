@@ -7,6 +7,7 @@
 //   - uye:    kelime benzerliğiyle aynı gruba konmuş haber ↔ grubun ilk haberi (hayır → gruptan çıkar)
 //   - grup:   iki ayrı grup (evet → birleşir; genelde biri Türkçe biri İngilizce kaynak)
 import { gemini } from './lib.mjs';
+import { esle, kararAcik, soruMetni } from './karar.mjs';
 
 export const EN_FAZLA_CIFT = 150;
 
@@ -49,11 +50,30 @@ const SEMA = {
   required: ['ayni'],
 };
 
+// Decisions API ('noul' sorusu) için kural, bugünkü Flash isteminin kural kısmıyla aynı.
+export const ESLE_YONERGESI = `Sen bir haber editörüsün. Sana iki haber başlığı verilecek; biri Türkçe, öteki İngilizce olabilir.
+İki başlığın AYNI OLAYI anlatıp anlatmadığına karar ver: aynı şirketin aynı yatırım turu, aynı satın alma, aynı açıklama gibi.
+Aynı şirketin farklı haberleri (ör. bir ay önceki tur ile yeni ürün) aynı olay DEĞİLDİR. Emin değilsen aynı olay deme.`;
+export const ESLE_KRITERI = {
+  true_description: 'İki başlık aynı şirketin aynı olayını (aynı yatırım turu, aynı satın alma, aynı açıklama) anlatıyor.',
+  false_description: 'Başlıklar farklı olayları anlatıyor (aynı şirketin farklı haberleri dahil) ya da emin olunamıyor.',
+};
+export const ESLE_SORUSU = (a, b) => `A: ${soruMetni(a)}\nB: ${soruMetni(b)}\nBu iki başlık aynı olayı mı anlatıyor?`;
+
 /**
  * ciftler: [{ a: metin, b: metin }]. Döner: aynı olay olan çiftlerin indeks kümesi; Gemini cevap vermezse null.
+ * Önce Decisions API (karar; GEMINI_API_KEY varsa ve GEMINI_KARAR=0 değilse); cevap alınamayan çiftler Flash-Lite'a (kall) gider.
  */
-export async function ayniOlayMi(ciftler, { kall = gemini } = {}) {
+export async function ayniOlayMi(ciftler, { kall = gemini, karar = esle, env = process.env } = {}) {
   if (!ciftler.length) return new Set();
+  let ayni = new Set();
+  let flasha = ciftler.map((_, i) => i);
+  if (kararAcik(env)) {
+    const s = await karar({ yonerge: ESLE_YONERGESI, ciftler, soru: ESLE_SORUSU, kriter: ESLE_KRITERI, amac: 'esleme/ayniOlay', env });
+    ayni = new Set(s.ayni);
+    flasha = [...s.basarisiz].sort((x, y) => x - y);
+    if (!flasha.length) return ayni;
+  }
   const r = await kall({
     denetim: true,
     schema: SEMA,
@@ -63,9 +83,11 @@ export async function ayniOlayMi(ciftler, { kall = gemini } = {}) {
 Hangi çiftlerin AYNI OLAYI anlattığını seç: aynı şirketin aynı yatırım turu, aynı satın alma, aynı açıklama gibi.
 Aynı şirketin farklı haberleri (ör. bir ay önceki tur ile yeni ürün) aynı olay DEĞİLDİR. Emin değilsen seçme.
 
-${ciftler.map((c, i) => `${i}. A: ${c.a}\n   B: ${c.b}`).join('\n')}`,
+${flasha.map((n, i) => `${i}. A: ${ciftler[n].a}\n   B: ${ciftler[n].b}`).join('\n')}`,
   });
-  return r ? new Set(r.ayni.filter((i) => Number.isInteger(i) && i >= 0 && i < ciftler.length)) : null;
+  if (!r) return null;
+  for (const i of r.ayni) if (Number.isInteger(i) && i >= 0 && i < flasha.length) ayni.add(flasha[i]);
+  return ayni;
 }
 
 /**

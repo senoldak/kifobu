@@ -75,13 +75,13 @@ test('ön eleme: modelin atladığı başlık puansız kalır ve önbelleğe yaz
   const p = await onEle(['a', 'b'], { kall: async () => ({ puanlar: [{ nr: 0, puan: 80 }] }) });
   assert.deepEqual(p, [80, undefined]);
   const kayit = {};
-  const q = await onbellekliPuanla(['a', 'b'], ['ka', 'kb'], kayit, { kall: async () => ({ puanlar: [{ nr: 0, puan: 80 }] }), zaman: 't' });
+  const q = await onbellekliPuanla(['a', 'b'], ['ka', 'kb'], kayit, { kall: async () => ({ puanlar: [{ nr: 0, puan: 80 }] }), zaman: 't', env: {} });
   assert.deepEqual(q, [80, undefined]);
   assert.deepEqual(Object.keys(kayit), ['ka']);
 });
 
 test('ön eleme: Gemini yanıtı yoksa null (çağıran bu tur hiçbir olayı yazmaz)', async () => {
-  assert.equal(await onbellekliPuanla(['a'], ['ka'], {}, { kall: async () => null }), null);
+  assert.equal(await onbellekliPuanla(['a'], ['ka'], {}, { kall: async () => null, env: {} }), null);
 });
 
 test('kırmızı haber yazılmaz: kapı yayimla=false döner ve motora elendi + gerekçe gider', async () => {

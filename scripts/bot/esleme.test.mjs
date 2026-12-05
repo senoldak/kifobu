@@ -1,7 +1,7 @@
 // node --test scripts/bot/
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { ayniOlayMi, ciftleriKur, onbellekliEsle, ozelAdlar, uygula } from './esleme.mjs';
+import { ayniOlayMi, ciftleriKur, onbellekliEsle, ozelAdlar, uygula, ESLE_SORUSU } from './esleme.mjs';
 import { onbellekliPuanla, onEle } from './yazar.mjs';
 
 const haber = (id, baslik) => ({ id, baslik, adlar: ozelAdlar(baslik) });
@@ -52,8 +52,8 @@ test('daha önce ayrık denen çift tekrar sorulmaz', () => {
 
 test('ayniOlayMi: geçersiz numaralar atılır, cevap yoksa null', async () => {
   const c = [{ a: 'x', b: 'y' }];
-  assert.deepEqual([...(await ayniOlayMi(c, { kall: async () => ({ ayni: [0, 5, -1] }) }))], [0]);
-  assert.equal(await ayniOlayMi(c, { kall: async () => null }), null);
+  assert.deepEqual([...(await ayniOlayMi(c, { env: {}, kall: async () => ({ ayni: [0, 5, -1] }) }))], [0]);
+  assert.equal(await ayniOlayMi(c, { env: {}, kall: async () => null }), null);
 });
 
 test('onEle: puanlar 0–100 sınırlanır, atlanan başlık puansız kalır (yazılmaz, yeniden sorulur)', async () => {
@@ -75,27 +75,62 @@ test('onbellekliEsle: bilinen "aynı" çift tekrar sorulmaz, yeni evet kaydedili
 });
 
 test('onbellekliPuanla: kayıtlı puan yeniden sorulmaz', async () => {
-  const kayit = { x: { puan: 95, olcek: 100, zaman: 't0' } };
+  const kayit = { x: { puan: 95, olcek: 100, surum: 2, kaynak: 'flash', zaman: 't0' } };
   let sorulan;
   const p = await onbellekliPuanla(['Eski olay QQ1', 'Yeni olay QQ2'], ['x', 'y'], kayit, {
     zaman: 't1',
+    env: {},
     kall: async ({ prompt }) => ((sorulan = prompt), { puanlar: [{ nr: 0, puan: 20 }] }),
   });
   assert.deepEqual(p, [95, 20]);
   assert.ok(sorulan.includes('0. Yeni olay QQ2') && !sorulan.includes('QQ1'));
-  assert.deepEqual(kayit.y, { puan: 20, olcek: 100, zaman: 't1' });
+  assert.deepEqual(kayit.y, { puan: 20, olcek: 100, surum: 2, kaynak: 'flash', zaman: 't1' });
 });
 
 test('onbellekliPuanla: eski 0–5 ölçekli kayıt yok sayılır, yeniden puanlanır', async () => {
   const kayit = { x: { puan: 4, zaman: 't0' } };
-  const p = await onbellekliPuanla(['Eski ölçekli olay'], ['x'], kayit, { zaman: 't1', kall: async () => ({ puanlar: [{ nr: 0, puan: 75 }] }) });
+  const p = await onbellekliPuanla(['Eski ölçekli olay'], ['x'], kayit, { zaman: 't1', env: {}, kall: async () => ({ puanlar: [{ nr: 0, puan: 75 }] }) });
   assert.deepEqual(p, [75]);
-  assert.deepEqual(kayit.x, { puan: 75, olcek: 100, zaman: 't1' });
+  assert.deepEqual(kayit.x, { puan: 75, olcek: 100, surum: 2, kaynak: 'flash', zaman: 't1' });
 });
 
 // Katman 4: aynı olay eşlemesi evet/hayır denetimidir; ana model düşerse yedek Gemma olur.
 test('ayniOlayMi denetim çağrısı olarak gider', async () => {
   let p;
-  await ayniOlayMi([{ a: 'Başlık A', b: 'Headline B' }], { kall: async (x) => { p = x; return { ayni: [] }; } });
+  await ayniOlayMi([{ a: 'Başlık A', b: 'Headline B' }], { env: {}, kall: async (x) => { p = x; return { ayni: [] }; } });
   assert.equal(p.denetim, true);
+});
+
+test("ayniOlayMi: karar açık → yalnız başarısız çift Flash'a, sonuç birleşir", async () => {
+  const c = [{ a: 'A0', b: 'B0' }, { a: 'A1', b: 'B1' }, { a: 'A2', b: 'B2' }];
+  const env = { GEMINI_API_KEY: 'K' };
+  let girdi;
+  let flashPrompt;
+  const karar = async (x) => ((girdi = x), { ayni: new Set([0]), basarisiz: new Set([2]) });
+  const kall = async ({ prompt }) => ((flashPrompt = prompt), { ayni: [0] });
+  const r = await ayniOlayMi(c, { karar, kall, env });
+  assert.deepEqual([...r].sort(), [0, 2]);
+  assert.equal(girdi.amac, 'esleme/ayniOlay');
+  assert.equal(girdi.soru('A0', 'B0'), ESLE_SORUSU('A0', 'B0'));
+  assert.ok(flashPrompt.includes('A: A2') && !flashPrompt.includes('A1'));
+  // Flash cevap vermezse null
+  assert.equal(await ayniOlayMi(c, { karar, kall: async () => null, env }), null);
+});
+
+test('ayniOlayMi: karar açık ve hepsi cevaplı → Flash çağrılmaz', async () => {
+  const r = await ayniOlayMi([{ a: 'A', b: 'B' }], {
+    karar: async () => ({ ayni: new Set(), basarisiz: new Set() }),
+    kall: async () => assert.fail('Flash çağrılmamalı'),
+    env: { GEMINI_API_KEY: 'K' },
+  });
+  assert.equal(r.size, 0);
+});
+
+test('ayniOlayMi: anahtar yok → bugünkü yol', async () => {
+  const r = await ayniOlayMi([{ a: 'A', b: 'B' }], {
+    karar: async () => assert.fail('karar çağrılmamalı'),
+    kall: async () => ({ ayni: [0] }),
+    env: {},
+  });
+  assert.deepEqual([...r], [0]);
 });
