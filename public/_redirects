@@ -221,3 +221,7 @@
 /2026/* /gunluk-bulten/ 301
 # Eski e-postalardaki onay/ayrılma bağlantıları (Worker kaldırıldı)
 /api/bulten/* /gunluk-bulten/ 301
+
+# Girişim adı düzeltmesi: TEKTAŞ TEKNOLOJİ -> TEKBAŞ TEKNOLOJİ (platform ve kampanya adresi "Tekbaş Teknoloji", 2026-12-05)
+/girisim/tektas-teknoloji/ /girisim/tekbas-teknoloji/ 301
+/girisim/tektas-teknoloji /girisim/tekbas-teknoloji/ 301
