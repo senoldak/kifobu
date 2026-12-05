@@ -2,7 +2,7 @@
 /**
  * Bugün Tahtası - Anasayfa İçin Zarif Girişimler Tahtası
  * - Bulten.ts verisinden beslenir (BULTEN.girisimler).
- * - Sadece girişimleri gösterir (Platformlar, Ön Talep ve MKK verileri "Günlük Bülten" sayfasına taşındı).
+ * - Girişimleri ve ön talepteki kampanyaları gösterir (Platformlar ve MKK verileri "Günlük Bülten" sayfasında).
  * - Kimlik v2 (BRAND.md): kâğıt zemin, çerçeveli durum etiketleri, platform veri rengi, hedef çubuğu.
  */
 import { BULTEN } from '../data/bulten';
@@ -20,6 +20,8 @@ const { breaking = [] } = Astro.props;
 const b = BULTEN;
 
 const tl = (n: number) => '₺' + n.toLocaleString('tr-TR');
+/** Ön talepteki kampanyalar: bültenin "yakında" listesinden yalnız ön talep tutarı bilinenler. */
+const onTalepler = b.yakinda.filter((y) => y.onTalep);
 /** Sona eren, iptal edilen ya da geri çekilen kampanya geçmişte kalır: gri çerçeve. */
 const gecmis = kapandiMi;
 
@@ -97,6 +99,48 @@ const slug = (str: string) =>
       </tbody>
     </table>
   </div>
+
+  {
+    onTalepler.length > 0 && (
+      <div class="bt-tablo-sarma bt-on-talep">
+        <table class="bt-tablo">
+          <caption class="bt-alt-baslik">Ön talep</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="kol-durum">Durum</th>
+              <th scope="col" class="kol-girisim">Girişim</th>
+              <th scope="col" class="kol-platform">Platform</th>
+              <th scope="col" class="kol-rakam">Ön talep</th>
+              <th scope="col" class="kol-rakam kol-bugun">Talep sayısı</th>
+              <th scope="col" class="kol-rakam kol-degerleme">Değerleme</th>
+              <th scope="col" class="kol-rakam kol-kalan">Hedef</th>
+            </tr>
+          </thead>
+          <tbody>
+            {onTalepler.map((y) => (
+              <tr>
+                <td class="kol-durum">
+                  <span class="etiket">ÖN TALEP</span>
+                </td>
+                <th scope="row" class="kol-girisim">
+                  {y.url ? <a href={y.url}>{y.ad}</a> : <span>{y.ad}</span>}
+                </th>
+                <td class="kol-platform">
+                  <PlatformAdi ad={y.platform} renk={y.renk} />
+                </td>
+                <td class="kol-rakam">
+                  <strong class="rakam-vurgu">{tl(y.onTalep!)}</strong>
+                </td>
+                <td class="kol-rakam kol-bugun">{y.onTalepKisi ? formatNumber(y.onTalepKisi) : '—'}</td>
+                <td class="kol-rakam kol-degerleme">{y.degerleme ? tl(y.degerleme) : '—'}</td>
+                <td class="kol-rakam kol-kalan">{y.hedef ? tl(y.hedef) : '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )
+  }
 
   <p class="bt-arsiv">
     <a href="/arsiv/" class="bt-link-bulten">Arşiv <span aria-hidden="true">&rarr;</span></a>
@@ -181,6 +225,20 @@ const slug = (str: string) =>
     border-collapse: collapse;
     font-size: 0.98rem;
     font-variant-numeric: tabular-nums;
+  }
+
+  .bt-on-talep {
+    margin-top: 1.5rem;
+  }
+
+  .bt-alt-baslik {
+    padding: 0 12px 4px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-align: left;
+    color: var(--murekkep);
   }
 
   .bt-tablo thead th {

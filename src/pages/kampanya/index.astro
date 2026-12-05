@@ -11,12 +11,18 @@ import Yol from '../../components/Yol.astro';
 import { dizinVerisi } from '../../lib/dizin';
 import { sayfaLd } from '../../lib/ld';
 import { RISK_NOTU, formatDate } from '../../lib/site';
+import { BULTEN } from '../../data/bulten';
+import { paraTam } from '../../lib/arsiv/bicim.ts';
+import PlatformAdi from '../../components/PlatformAdi.astro';
 
 const { kampanyalar, kayitlar } = await dizinVerisi();
 const gecmisler = gecmis.kampanyalar as GecmisKampanya[];
 const ilk = kayitlar[0]?.tarih;
 const son = kayitlar[kayitlar.length - 1]?.tarih;
 const gun = (t: string) => formatDate(new Date(`${t}T12:00:00+03:00`));
+// Üst tabloda yalnız son 18:00 bülteninde yer alan kampanyalar; bültenden çıkanların sayfası ve geçmiş kaydı durur.
+const bultendekiler = kampanyalar.filter((k) => k.sonTarih === son);
+const onTalepler = BULTEN.yakinda.filter((y) => y.onTalep);
 const aciklama =
   "Türkiye'deki paya dayalı kitle fonlama kampanyalarının kifobu veritabanı: girişim, platform, toplanan tutar, hedef, gerçekleşme ve günlük seyir.";
 const adimlar = [{ ad: 'Anasayfa', url: '/' }, { ad: 'Kampanyalar', url: '/kampanya/' }];
@@ -45,10 +51,46 @@ const jsonLd = sayfaLd({ site: Astro.site!, yol: '/kampanya/', ad: 'Kitle fonlam
   </div>
 
   {
-    kampanyalar.length > 0 ? (
-      <KampanyaTablosu kampanyalar={kampanyalar} baslik="Kitle fonlama kampanyaları" />
+    bultendekiler.length > 0 ? (
+      <KampanyaTablosu kampanyalar={bultendekiler} baslik="Son bültendeki kitle fonlama kampanyaları" />
     ) : (
       <p class="bos">Kampanya kaydı henüz yok.</p>
+    )
+  }
+  {
+    onTalepler.length > 0 && (
+      <section class="bolum" aria-labelledby="on-talep-baslik">
+        <div class="bolum-bas">
+          <h2 class="bolum-baslik" id="on-talep-baslik">Ön talep</h2>
+        </div>
+        <div class="tablo-kap">
+        <table class="veri-tablo">
+          <caption class="sr-only">Ön talepteki kampanyalar</caption>
+          <thead>
+            <tr>
+              <th scope="col">Girişim</th>
+              <th scope="col">Platform</th>
+              <th scope="col" class="sayi">Ön talep</th>
+              <th scope="col" class="sayi">Talep sayısı</th>
+              <th scope="col" class="sayi">Hedef</th>
+              <th scope="col" class="sayi">Değerleme</th>
+            </tr>
+          </thead>
+          <tbody>
+            {onTalepler.map((y) => (
+              <tr>
+                <th scope="row">{y.url ? <a href={y.url}>{y.ad}</a> : y.ad}</th>
+                <td><PlatformAdi ad={y.platform} renk={y.renk} /></td>
+                <td class="sayi">{paraTam(y.onTalep!)}</td>
+                <td class="sayi">{y.onTalepKisi ? y.onTalepKisi.toLocaleString('tr-TR') : '—'}</td>
+                <td class="sayi">{y.hedef ? paraTam(y.hedef) : '—'}</td>
+                <td class="sayi">{y.degerleme ? paraTam(y.degerleme) : '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        </div>
+      </section>
     )
   }
   <GecmisKampanyaTablosu kampanyalar={gecmisler} />
