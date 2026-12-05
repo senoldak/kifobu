@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-05T15:01:58.089Z
+ * Son güncelleme: 2026-12-05T20:46:25.261Z
  */
 export interface Girisim {
   ad: string;
@@ -45,7 +45,7 @@ export const BULTEN = {
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 5000,
+        "bugun": 0,
         "alinan": 1305750,
         "kalan": 3694250,
         "degerleme": 50000000,
@@ -63,47 +63,18 @@ export const BULTEN = {
         "yuzde": 0.2,
         "durum": "son 51 gün",
         "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/"
-    },
-    {
-        "ad": "LOOPYON",
-        "platform": "ecofolio",
-        "bugun": 0,
-        "alinan": 1265600,
-        "kalan": 33734400,
-        "degerleme": 385000000,
-        "yuzde": 3.61,
-        "durum": "SONA ERDİ",
-        "url": "https://ecofolio.com.tr/kampanyalar/loopyon"
-    },
-    {
-        "ad": "OYLİO",
-        "platform": "fonangels",
-        "bugun": 0,
-        "alinan": 5135900,
-        "kalan": null,
-        "degerleme": 50000000,
-        "yuzde": 102.71,
-        "durum": "SONA ERDİ",
-        "url": "https://fonangels.com/kampanyalar/projehakkinda/oylio?pid=1778"
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 5000,
-    toplam: 7712250,
+    bugun: 0,
+    toplam: 1310750,
     liste: [
     {
         "ad": "fonangels",
-        "toplam": 6441650,
-        "girisim": 2,
+        "toplam": 1305750,
+        "girisim": 1,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
-    },
-    {
-        "ad": "ecofolio",
-        "toplam": 1265600,
-        "girisim": 1,
-        "renk": "#009bae",
-        "url": "https://ecofolio.com.tr"
     },
     {
         "ad": "trinkfon",
