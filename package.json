@@ -22,9 +22,9 @@
     "test": "node --experimental-strip-types --test \"src/lib/**/*.test.ts\" \"src/lib/*.test.mjs\" \"src/lib/graf/**/*.test.mjs\" \"worker/*.test.mjs\" \"src/kapak/*.test.ts\" \"scripts/bot/*.test.mjs\" \"scripts/*.test.mjs\" \"scripts/*.test.ts\" \"scripts/kampanya-kesfi/**/*.test.ts\""
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.6",
-    "astro": "^7.4.13",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.14",
     "fontkitten": "^1.0.3",
     "lightweight-charts": "^5.3.0",
     "sharp": "^0.35.5"
