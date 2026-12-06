@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-05T20:46:25.261Z
+ * Son güncelleme: 2026-12-06T07:02:24.510Z
  */
 export interface Girisim {
   ad: string;
@@ -39,8 +39,8 @@ export interface Yakinda {
 }
 
 export const BULTEN = {
-  tarih: '5 Aralık 2026',
-  sayi: 1579,
+  tarih: '6 Aralık 2026',
+  sayi: 1580,
   girisimler: [
     {
         "ad": "VISITEXTRA",
@@ -50,7 +50,7 @@ export const BULTEN = {
         "kalan": 3694250,
         "degerleme": 50000000,
         "yuzde": 26.11,
-        "durum": "son 40 gün",
+        "durum": "son 39 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
@@ -61,7 +61,7 @@ export const BULTEN = {
         "kalan": 2495000,
         "degerleme": 71389000,
         "yuzde": 0.2,
-        "durum": "son 51 gün",
+        "durum": "son 50 gün",
         "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/"
     }
 ] as Girisim[],
@@ -86,6 +86,16 @@ export const BULTEN = {
 ] as Platform[],
   },
   yakinda: [
+    {
+        "ad": "NEUROX",
+        "platform": "fonangels",
+        "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982",
+        "hedef": 12000000,
+        "degerleme": 100000000,
+        "onTalep": 9554660,
+        "onTalepKisi": 254,
+        "renk": "#f47b3d"
+    },
     {
         "ad": "TWINUP",
         "platform": "fonbulucu",
@@ -114,7 +124,7 @@ export const BULTEN = {
         "ad": "AİRCAR",
         "platform": "fonbulucu",
         "url": "https://invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42",
-        "onTalep": 21632680,
+        "onTalep": 21947580,
         "renk": "#e5243e"
     },
     {
@@ -123,8 +133,8 @@ export const BULTEN = {
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5",
         "hedef": 25000000,
         "degerleme": 192307692,
-        "onTalep": 4411500,
-        "onTalepKisi": 134,
+        "onTalep": 4426500,
+        "onTalepKisi": 136,
         "renk": "#4f46e5"
     }
 ] as Yakinda[],
