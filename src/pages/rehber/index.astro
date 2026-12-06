@@ -24,9 +24,9 @@ const jsonLd = sayfaLd({ site: Astro.site!, yol: '/rehber/', ad: 'Rehber', acikl
     {
       REHBERLER.map((r) => (
         <article class="satir">
-          <h3>
+          <h2>
             <a href={`/rehber/${r.slug}/`}>{r.baslik}</a>
-          </h3>
+          </h2>
           <p>{r.aciklama}</p>
         </article>
       ))

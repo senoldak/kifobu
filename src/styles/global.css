@@ -682,7 +682,7 @@ h3 {
 }
 
 .manset h2 a:hover,
-.satir h3 a:hover {
+.satir :is(h2, h3) a:hover {
   text-decoration: underline;
   text-decoration-color: var(--bag-alt);
   text-decoration-thickness: 3px;
@@ -718,7 +718,7 @@ h3 {
   margin-top: 44px;
 }
 
-.manset-alti .satir h3 {
+.manset-alti .satir :is(h2, h3) {
   font-size: 1.5rem;
 }
 
@@ -791,7 +791,7 @@ h3 {
   padding: 16px 0 0;
 }
 
-.akis .satir h3 {
+.akis .satir :is(h2, h3) {
   font-size: 1.22rem;
 }
 
@@ -840,7 +840,7 @@ h3 {
   flex-direction: column;
 }
 
-.satir h3 {
+.satir :is(h2, h3) {
   margin: 0 0 8px;
   font-family: var(--yazi-baslik);
   font-weight: 800;

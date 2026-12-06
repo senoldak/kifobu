@@ -9,10 +9,13 @@ interface Props {
   showSummary?: boolean;
   showImage?: boolean;
   withTime?: boolean;
+  // Başlık seviyesi: liste doğrudan sayfanın H1'inin altındaysa 2, bir H2 bölümünün içindeyse 3 (varsayılan).
+  baslikSeviyesi?: 2 | 3;
 }
 
 // Listelerde kapak varsayılan olarak gösterilmez (yalnızca manşet ve haber sayfası).
-const { haber, showCategory = true, showSummary = true, showImage = false, withTime = false } = Astro.props;
+const { haber, showCategory = true, showSummary = true, showImage = false, withTime = false, baslikSeviyesi = 3 } = Astro.props;
+const Baslik = baslikSeviyesi === 2 ? 'h2' : 'h3';
 const { title, description, coverAlt, cover } = haber.data;
 ---
 
@@ -24,7 +27,7 @@ const { title, description, coverAlt, cover } = haber.data;
       </a>
     )
   }
-  <h3><a href={newsUrl(haber)}>{title}</a></h3>
+  <Baslik><a href={newsUrl(haber)}>{title}</a></Baslik>
   {showSummary && <p>{description}</p>}
   <Kunye haber={haber} showCategory={showCategory} withTime={withTime} />
 </article>

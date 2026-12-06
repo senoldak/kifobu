@@ -83,6 +83,6 @@ const jsonLd = {
   <FiltreDugmeleri turler={turler} paralar={paralar} etkin={{ tip, slug: d.slug }} />
 
   <div class="satir-izgara">
-    {haberler.map((h) => <HaberSatiri haber={h} showCategory={false} />)}
+    {haberler.map((h) => <HaberSatiri haber={h} showCategory={false} baslikSeviyesi={2} />)}
   </div>
 </Base>

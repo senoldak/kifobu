@@ -78,6 +78,8 @@ const bloklar = aylar.map((ay) => {
   });
   return { ay, yil, no, ilkGun, hucreler, ad: `${AY_UZUN[no - 1]} ${yil}` };
 });
+// Başlık betik çalışmadan da dolu olsun (boş başlık erişilebilirlik hatası); betik ay değişince günceller.
+const ilkAyAdi = (bloklar.find((b) => b.ay === varsayilan.gun) ?? bloklar.at(-1))?.ad ?? '';
 
 function neden(kayit: ArsivKaydi, g: ArsivKaydi['girisimler'][number]): string {
   if (g.veriAlinamadi) return 'Veri alınamadı';
@@ -90,7 +92,7 @@ const varBirikmis = (k: ArsivKaydi) => k.girisimler.some((g) => g.birikmis);
 <div class="takvim" data-takvim data-varsayilan={JSON.stringify(varsayilan)} data-aylar={JSON.stringify(aylar)}>
   <div class="ay-bas">
     <button type="button" data-takvim-onceki aria-label="Önceki ay">‹</button>
-    <h2 class="ay-ad" aria-live="polite" data-takvim-baslik></h2>
+    <h2 class="ay-ad" aria-live="polite" data-takvim-baslik>{ilkAyAdi}</h2>
     <button type="button" data-takvim-sonraki aria-label="Sonraki ay">›</button>
   </div>
 

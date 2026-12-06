@@ -26,9 +26,9 @@ const jsonLd = sayfaLd({ site: Astro.site!, yol: '/konu/', ad: 'Konular', acikla
     {
       konular.map(({ konu, haberler }) => (
         <article class="satir">
-          <h3>
+          <h2>
             <a href={`/konu/${konu.slug}/`}>{konu.ad}</a>
-          </h3>
+          </h2>
           <p>{konu.aciklama}</p>
           <div class="kunye">
             <span>{formatNumber(haberler.length)} haber</span>

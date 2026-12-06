@@ -34,9 +34,9 @@ const jsonLd = sayfaLd({ site: Astro.site!, yol: '/platform/', ad: 'Kitle fonlam
     {
       platformlar.map((p) => (
         <article class="satir">
-          <h3>
+          <h2>
             <a href={`/platform/${p.platform.slug}/`}>{p.platform.ad}</a>
-          </h3>
+          </h2>
           <div class="kunye">
             {p.kampanyalar.length > 0 && <span>{p.kampanyalar.length} kampanya</span>}
             {p.haberler.length > 0 && <span>{p.haberler.length} haber</span>}
