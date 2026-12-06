@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-06T07:02:24.510Z
+ * Son güncelleme: 2026-12-06T15:01:58.874Z
  */
 export interface Girisim {
   ad: string;
@@ -124,7 +124,7 @@ export const BULTEN = {
         "ad": "AİRCAR",
         "platform": "fonbulucu",
         "url": "https://invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42",
-        "onTalep": 21947580,
+        "onTalep": 22570080,
         "renk": "#e5243e"
     },
     {
@@ -133,8 +133,8 @@ export const BULTEN = {
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5",
         "hedef": 25000000,
         "degerleme": 192307692,
-        "onTalep": 4426500,
-        "onTalepKisi": 136,
+        "onTalep": 4431500,
+        "onTalepKisi": 137,
         "renk": "#4f46e5"
     }
 ] as Yakinda[],
