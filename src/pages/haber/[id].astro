@@ -7,7 +7,7 @@ import HaberSatiri from '../../components/HaberSatiri.astro';
 import Kunye from '../../components/Kunye.astro';
 import Isaret from '../../components/Isaret.astro';
 import Yol from '../../components/Yol.astro';
-import { SITE, YAZAR, yazarLd, yazarUrl, kisiYazariMi, DURUMLAR, kunyeNotu, categoryName, formatDate, formatMoney, formatNumber, percentOf, type Durum } from '../../lib/site';
+import { SITE, YAZAR, yazarLd, yazarUrl, yazarTuru, DURUMLAR, kunyeNotu, categoryName, formatDate, formatMoney, formatNumber, percentOf, type Durum } from '../../lib/site';
 import { getNews, isFunding, type Haber } from '../../lib/news';
 import { indekslenir } from '../../lib/indeks';
 import { ilgiliHaberler } from '../../lib/ilgili';
@@ -16,7 +16,9 @@ import { gunUrl, istanbulGunu } from '../../lib/gunler';
 import { matchEntities } from '../../lib/entities';
 import { duzeltmeNotu } from '../../lib/duzeltme';
 import { analizMi, bolumAdlari } from '../../lib/yazi-turu';
-import { yapayZekaNotu } from '../../lib/yapay-zeka-notu';
+import { imzaSatiri, yapayZekaNotu } from '../../lib/yapay-zeka-notu';
+import { diziYazilari } from '../../lib/dizi.mjs';
+import { yayinda } from '../../lib/yayinda.mjs';
 import NasilHazirlandi from '../../components/NasilHazirlandi.astro';
 import { kaynakSatiri } from '../../lib/kaynak-satiri';
 import { ICERIK_LISANSI } from '../../lib/icerik-lisansi';
@@ -27,6 +29,7 @@ import AracSatiri from '../../components/haber/AracSatiri.astro';
 import Kisaca from '../../components/haber/Kisaca.astro';
 import Nasil from '../../components/haber/Nasil.astro';
 import DahaOnce from '../../components/haber/DahaOnce.astro';
+import DiziKutusu from '../../components/haber/DiziKutusu.astro';
 import Degisiklikler from '../../components/haber/Degisiklikler.astro';
 import Fayda from '../../components/haber/Fayda.astro';
 import YerHaritasi from '../../components/haber/YerHaritasi.astro';
@@ -40,20 +43,26 @@ export async function getStaticPaths() {
   const news = await getNews();
   const veri = await dizinVerisi();
   const gunler = new Set(veri.gunler.map((g) => g.tarih));
+  // Dizinin yazıları kendi kutusunda çıkar (yalnız yayımlanmış bölümler); "ilgili" ve "daha önce" listelerine girmez.
+  const yayimlanmis = news.filter((h) => yayinda(h.data));
   return news.map((haber) => {
     const gun = istanbulGunu(haber.data.date);
+    const dizidekiler = diziYazilari(haber, yayimlanmis);
+    const diziIds = new Set(dizidekiler.map((h) => h.id));
+    const disi = news.filter((h) => !diziIds.has(h.id));
     return {
       params: { id: haber.id },
       // İlgili haberler: ortak girişim/platform/yatırımcı, yoksa aynı bölüm; bülten ve noindex haberler hariç (src/lib/ilgili.ts).
       // Konular: sayfası üretilmiş kampanya, platform ve konu bağlantıları (src/lib/dizin.ts); günün bülten sayfası.
       // Daha önce bu konuda: aynı girişim, platform ya da ortak özel ad ve anlam benzerliği (src/lib/daha-once.ts).
-      props: { haber, related: ilgiliHaberler(haber, news, 3), konular: haberBaglantilari(haber, veri), kunyeLink: kunyeBaglantilari(haber, veri), bultenGunu: gunler.has(gun) ? gun : undefined, onceki: dahaOnce(haber, news) },
+      props: { haber, dizidekiler, related: ilgiliHaberler(haber, disi, 3), konular: haberBaglantilari(haber, veri), kunyeLink: kunyeBaglantilari(haber, veri), bultenGunu: gunler.has(gun) ? gun : undefined, onceki: dahaOnce(haber, disi) },
     };
   });
 }
 
 interface Props {
   haber: Haber;
+  dizidekiler: Haber[];
   related: Haber[];
   konular: { ad: string; url: string }[];
   kunyeLink: { girisim?: string; platform?: string };
@@ -61,8 +70,10 @@ interface Props {
   onceki: Haber[];
 }
 
-const { haber, related, konular, kunyeLink, bultenGunu, onceki } = Astro.props;
+const { haber, dizidekiler, related, konular, kunyeLink, bultenGunu, onceki } = Astro.props;
 const d = haber.data;
+const yazar = yazarTuru(d);
+const imza = imzaSatiri(d);
 const duzeltme = duzeltmeNotu(d, 'tr');
 const yzNotu = yapayZekaNotu(d, d.title, new URL(Astro.url.pathname, Astro.site).href);
 const { title, description, date, category, cover, coverAlt } = d;
@@ -115,7 +126,9 @@ const articleSchema: Record<string, any> = {
   datePublished: isoDate,
   dateModified: isoModified,
   // Analiz ve köşe yazılarında kişi imzası; diğer tüm haberlerde yayıncı kuruluş gösterilir.
-  author: kisiYazariMi(haber.data) ? yazarLd(Astro.site!) : orgRef,
+  // Zincirin dizi bölümünde yazar kuruluştur; Şenol Dak yalnız editör (yazar diye gösterilmez).
+  author: yazar === 'kisi' ? yazarLd(Astro.site!) : orgRef,
+  ...(yazar === 'dizi' ? { editor: yazarLd(Astro.site!) } : {}),
   // Yayıncının tek tanımı Base.astro'daki Organization düğümünde; aynı @id ile çelişen ikinci logo yazılmaz.
   publisher: orgRef,
 
@@ -163,8 +176,8 @@ const jsonLd = {
 <Base title={title} description={description} image={ogImage} imageWidth={ogW} imageHeight={ogH} imageAlt={ogAlt} type="article" noindex={noindex}>
   <Fragment slot="head">
     {haber.data.category === 'gunluk-bulten' && <meta name="linkedin-gorsel" content={new URL(`/kapak/dikey/${haber.id}.png`, Astro.site).href} />}
-    <meta name="author" content={kisiYazariMi(haber.data) ? YAZAR.ad : SITE.name} />
-    {kisiYazariMi(haber.data) && <meta property="article:author" content={yazarUrl(Astro.site!)} />}
+    <meta name="author" content={yazar === 'kisi' ? YAZAR.ad : SITE.name} />
+    {yazar === 'kisi' && <meta property="article:author" content={yazarUrl(Astro.site!)} />}
     <meta property="article:published_time" content={isoDate} />
     <meta property="article:modified_time" content={isoModified} />
     <meta property="article:section" content={categoryName(category)} />
@@ -185,7 +198,7 @@ const jsonLd = {
       <p class="makale-spot yh-spot">{description}</p>
       <p class="yh-imza">
         <span>
-          Yazan {kisiYazariMi(haber.data) ? <a href={YAZAR.yol} rel="author"><b>{YAZAR.ad}</b></a> : d.uretim === 'yapay-zeka' ? <><b>{SITE.name} yapay zekâ masası</b> <span class="yz">YZ</span></> : <b>{SITE.name}</b>}
+          {imza ? <a href={YAZAR.yol}><b>{imza}</b></a> : <>Yazan {yazar === 'kisi' ? <a href={YAZAR.yol} rel="author"><b>{YAZAR.ad}</b></a> : d.uretim === 'yapay-zeka' ? <><b>{SITE.name} yapay zekâ masası</b> <span class="yz">YZ</span></> : <b>{SITE.name}</b>}</>}
         </span>
         <span><time datetime={isoDate}>{formatDate(date, true)}</time></span>
         {d.updated && d.updated > date && <span>Güncellendi <time datetime={isoModified}>{formatDate(d.updated, true)}</time></span>}
@@ -325,6 +338,8 @@ const jsonLd = {
     {il && <YerHaritasi il={il} />}
 
     <Degisiklikler duzeltme={duzeltme?.metin} degisti={d.updated && d.updated > date ? d.updated : undefined} />
+
+    <DiziKutusu post={haber} yazilar={dizidekiler} />
 
     <DahaOnce haberler={onceki} baslik={title} tarih={date} />
 

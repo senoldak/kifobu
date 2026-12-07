@@ -3,6 +3,10 @@
 // odası sahnesindeki (src/scripts/yayin-odasi.mjs) figürlerle aynıdır. Adımlar botun kodundaki gerçek sıradır
 // (scripts/bot/uyarlayici.mjs): bulma; mükerrer ve haber değeri; yazım; kesin denetim ve kaynakla karşılaştırma;
 // dil ve yayın kuralları; kapak; yayın.
+// Rapor dizisi bölümü (zincir yazdı): zincir ajanları yayın odası sahnesindeki yazı masasıyla aynıdır
+// (src/scripts/yayin-odasi.mjs SKRIV); kartın açıklaması DIZI_NOTU'dur.
+import { diziZinciriMi } from './yazi-turu.ts';
+export { DIZI_NOTU } from './yapay-zeka-notu.ts';
 
 export const SAHIP = 'Şenol Dak';
 // Botun haber değeri eşiği (scripts/bot/yazar.mjs MIN_DEGER ile aynı; değişirse ikisi birlikte değişir).
@@ -17,6 +21,16 @@ export const AJANLAR = {
   kaan: { ad: 'Kaan', rol: 'Çizer', yz: true, u: { sac: 'kisa', sacRenk: '#e2c26a', ten: '#f5d4ba', ust: '#e8b40c', ustGolge: '#c99b08', alt: '#141a17' } },
   ada: { ad: 'Ada', rol: 'Yayıncı', yz: true, u: { sac: 'uzun', sacRenk: '#b5482a', ten: '#f0cdb2', ust: '#141a17', ceket: '#3b413d' } },
   elif: { ad: 'Elif', rol: 'Redaktör', yz: true, u: { sac: 'uzun', sacRenk: '#e2c26a', ten: '#f5d4ba', ust: '#5d645f', gozluk: true } },
+  // Yazı işleri zinciri (rapor dizisi): görünüşler yayın odası sahnesindeki yazı masasıyla aynı.
+  selin: { ad: 'Selin', rol: 'Editör', yz: true, u: { sac: 'kisa', sacRenk: '#8a8a82', ten: '#f0cdb2', ust: '#141a17', ceket: '#141a17' } },
+  mert: { ad: 'Mert', rol: 'Araştırmacı', yz: true, u: { sac: 'kivircik', sacRenk: '#3b2a1f', ten: '#f2cfb0', ust: '#5d645f', sakal: true } },
+  zeynep: { ad: 'Zeynep', rol: 'Yazar', yz: true, u: { sac: 'uzun', sacRenk: '#1f1611', ten: '#c98e66', ust: '#e8b40c', ustGolge: '#c99b08' } },
+  emre: { ad: 'Emre', rol: 'Doğrulayıcı', yz: true, u: { sac: 'kisa', sacRenk: '#16191c', ten: '#f5d4ba', ust: '#3b413d', gozluk: true } },
+  ipek: { ad: 'İpek', rol: 'Grafik', yz: true, u: { sac: 'topuz', sacRenk: '#16191c', ten: '#a8714e', ust: '#e8b40c', ustGolge: '#c99b08' } },
+  can: { ad: 'Can', rol: 'Masa', yz: true, u: { sac: 'kel', sacRenk: '#3b2a1f', ten: '#e3b48f', ust: '#5d645f', ceket: '#2d3135' } },
+  gul: { ad: 'Gül', rol: 'Dil', yz: true, u: { sac: 'atkuyrugu', sacRenk: '#6b4226', ten: '#f2cfb0', ust: '#e8b40c', ustGolge: '#c99b08' } },
+  burak: { ad: 'Burak', rol: 'Hukukçu', yz: true, u: { sac: 'kisa', sacRenk: '#16191c', ten: '#d2a079', ust: '#fdfdfb', ceket: '#16191c', gozluk: true } },
+  ceren: { ad: 'Ceren', rol: 'Yayın yönetmeni', yz: true, u: { sac: 'uzun', sacRenk: '#6b4226', ten: '#f0cdb2', ust: '#141a17', ceket: '#e8b40c' } },
   senol: { ad: SAHIP, rol: 'Gazeteci', yz: false, u: { sac: 'kisa', sacRenk: '#2b211b', ten: '#e6bc96', ust: '#fdfdfb', ceket: '#16191c' } },
 };
 
@@ -32,6 +46,8 @@ const bulma = (h, ne) => (kaynakSayisi(h) ? `${ne} ${KUCUK[kaynakSayisi(h)] ?? k
 
 /** Sahibin yazısı: Şenol Dak imzalı ya da yazı türü haber dışı (analiz, açıklayıcı, referans); src/lib/yapay-zeka-notu.ts ile aynı kural. */
 export function sahipYazisi(h) {
+  // Rapor dizisi bölümünü Şenol Dak yazmadı, editördür; sahip kartı yerine dizi kartı çıkar.
+  if (diziZinciriMi(h)) return false;
   return h?.author === SAHIP || (h?.yaziTuru !== undefined && h.yaziTuru !== 'haber');
 }
 
@@ -43,8 +59,21 @@ export function derlemeMi(h) {
 /** Kartı alan bot haberi: günlük bültenler (sabah, öğle, gece özetleri) eski tek satırlık notu korur. */
 const botHaberi = (h) => h?.uretim === 'yapay-zeka' && h?.category !== 'gunluk-bulten';
 
-/** Adımlar; kart çıkmayacak yazıda null (zincirin sahibe ait olmayan yazıları, günlük bültenler, elle girilenler). */
+/** Adımlar; kart çıkmayacak yazıda null (zincirin dizi dışı, sahibe ait olmayan yazıları, günlük bültenler, elle girilenler). */
 export function adimlar(h) {
+  if (diziZinciriMi(h)) {
+    return [
+      adim('selin', 'Konuyu ve bakış açısını seçti.'),
+      adim('mert', 'Rakamları ve belgeleri resmî kaynaklardan topladı, her rakamın kanıtını sakladı.'),
+      adim('zeynep', 'Araştırmaya dayanarak taslağı yazdı.'),
+      adim('emre', 'Her rakamı ve alıntıyı kaynakla karşılaştırdı; rapordaki sayfalarına karşı denetledi.'),
+      adim('ipek', 'Grafikleri resmî veriden çizdi.'),
+      adim('can', 'Metni, başlıkları ve ara başlıkları toparladı.'),
+      adim('gul', 'Yapay zekâ kokan cümleleri bulup geri gönderdi.'),
+      adim('burak', 'Hukuki riske baktı.'),
+      adim('ceren', 'Yazıyı son onay için Şenol Dak’a gönderdi.'),
+    ];
+  }
   if (sahipYazisi(h)) {
     return [
       adim('senol', 'Yazıyı yazdı; konuyu, veriyi ve bakış açısını seçti, hesapları yaptı.'),
@@ -81,6 +110,7 @@ export function adimlar(h) {
  * @returns {{ on?: string, kalin?: string, son?: string }[]}
  */
 export function olguSatiri(h) {
+  if (diziZinciriMi(h)) return [{ on: 'Editör ', kalin: SAHIP }, { on: 'Yazıyı yapay zekâ ajanları hazırladı' }];
   if (sahipYazisi(h)) return [{ on: 'Yazan ', kalin: SAHIP }, { on: 'Dil düzeltmesi yapay zekâyla' }];
   const ut = [];
   if (kaynakSayisi(h)) ut.push({ kalin: String(kaynakSayisi(h)), son: ' kaynak' });

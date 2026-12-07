@@ -3,6 +3,7 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { CATEGORIES, DURUMLAR, PARA_BIRIMLERI } from './lib/site';
 import { VARSAYILAN_YAZI_TURU, YAZI_TURLERI } from './lib/yazi-turu';
+import { diziSemasi } from './lib/dizi.mjs';
 
 // Düzeltme notları 1 Aralık 2026'dan önce gösterilmez (yapım aşaması, sitelerin resmî açılışı 1 Aralık; sahibinin kararı, 22 Ekim ve 1 Kasım 2026).
 // Zincir de bu tarihten önce not yazmaz (mecmua yazi-isleri/guncelleme/icerik.mjs DUZELTME_ACILIS).
@@ -55,6 +56,9 @@ const haberler = defineCollection({
       kaynaklar: z.array(z.object({ ad: z.string().min(1), url: z.string().url().startsWith('https://') })).default([]),
       // 'yazi-isleri': yazı işleri zincirinin yazısı (yerleştirme yazar); sayfa sonunda zincir notunu alır (src/lib/yapay-zeka-notu.ts).
       uretim: z.enum(['editor', 'yapay-zeka', 'yazi-isleri']).default('editor'),
+      // Rapor dizisi: aynı dizi.kimlik'li yazılar sayfada "Dizi" kutusuyla bağlanır (src/lib/dizi.mjs, haber/DiziKutusu.astro).
+      // uretim yazi-isleri ile birlikte gelirse dizi şeffaflık kartı çıkar (src/lib/yapay-zeka-notu.ts).
+      dizi: diziSemasi.optional(),
       // Botun verdiği haber değeri (0–100, eşik 55); "Bu haber nasıl hazırlandı" kartında gösterilir. Eski haberlerde yok.
       haberDegeri: z.number().int().min(0).max(100).optional(),
       // Botun dilim derlemesi (tek başına kısa kalan haberler bir yazıda); kart derleme adımlarını gösterir.

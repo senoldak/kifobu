@@ -36,6 +36,7 @@ const sayimHaberleri = haberler.map((h) => ({
   draft: h.data.draft,
   author: h.data.author,
   yaziTuru: h.data.yaziTuru,
+  dizi: h.data.dizi,
 }));
 
 const dosyalar = import.meta.glob<DefterCeyregi>('../data/standartlar-raporu/*.json', { eager: true, import: 'default' });

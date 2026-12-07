@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { AJANLAR, adimlar, derlemeMi, insanOkumadi, olguSatiri, sahipYazisi } from './hazirlanis.mjs';
+import { AJANLAR, DIZI_NOTU, adimlar, derlemeMi, insanOkumadi, olguSatiri, sahipYazisi } from './hazirlanis.mjs';
+import { portre } from './portre.mjs';
 
 const bot = { uretim: 'yapay-zeka', category: 'yatirimlar', title: 'Egaranti, Seri A öncesi turda 1,1 milyon dolar yatırım aldı' };
 
@@ -38,4 +39,24 @@ test('kart çıkmayan yazılar: günlük bülten, zincirin sahibe ait olmayan ya
 test('olguSatiri: haber değeri yoksa boş, varsa tek parça', () => {
   assert.deepEqual(olguSatiri(bot), []);
   assert.deepEqual(olguSatiri({ ...bot, haberDegeri: 61 }), [{ on: 'Haber değeri ', kalin: '61', son: '/100' }]);
+});
+
+test('dizi zinciri: sahip kartı değil, zincir adımları döner; hepsi kayıtlı yapay zekâ ajanı ve portresi çizilir; Şenol yazar sayılmaz', () => {
+  const dizi = { kimlik: 'a', ad: 'Abc', sira: 1 };
+  for (const h of [{ uretim: 'yazi-isleri', dizi }, { yaziTuru: 'analiz', uretim: 'yazi-isleri', dizi }, { author: 'Şenol Dak', uretim: 'yazi-isleri', dizi }]) {
+    const a = adimlar(h);
+    assert.ok(a.length > 0);
+    assert.ok(a.every((x) => AJANLAR[x.id]?.yz && portre(AJANLAR[x.id].u, true).length > 0));
+    assert.equal(sahipYazisi(h), false);
+    assert.equal(insanOkumadi(h), false);
+    assert.deepEqual(olguSatiri(h)[0], { on: 'Editör ', kalin: 'Şenol Dak' });
+  }
+  assert.match(DIZI_NOTU, /^Yazıyı yazı işleri zincirinin yapay zekâ ajanları hazırladı;/);
+});
+
+test('dizi alanı olan ama zincir üretimi olmayan yazı bugünkü kartını korur', () => {
+  const dizi = { kimlik: 'a', ad: 'Abc', sira: 1 };
+  assert.deepEqual(adimlar({ yaziTuru: 'analiz', dizi }).map((x) => x.id), ['senol', 'elif']);
+  assert.deepEqual(adimlar({ uretim: 'yapay-zeka', category: 'yatirimlar', dizi }).map((x) => x.id), ['nil', 'baran', 'ece', 'derya', 'tuna', 'kaan', 'ada']);
+  assert.equal(adimlar({ uretim: 'editor', dizi }), null);
 });

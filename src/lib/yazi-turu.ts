@@ -15,6 +15,12 @@ export function analizMi(veri: { yaziTuru?: YaziTuru } | null | undefined): bool
   return veri?.yaziTuru === 'analiz';
 }
 
+// Yazı işleri zincirinin yazdığı rapor dizisi bölümü: `dizi` alanı var ve uretim yazi-isleri. Elle yazılmış dizi yazısı
+// (uretim editor) ve bot haberi (uretim yapay-zeka) bunun dışındadır, bugünkü kartını korur. Sahip kartından önce bakılır.
+export function diziZinciriMi(veri: { dizi?: unknown; uretim?: string } | null | undefined): boolean {
+  return !!veri?.dizi && veri?.uretim === 'yazi-isleri';
+}
+
 // JSON-LD articleSection: analizde kategori adı ve "Analiz" birlikte; diğer yazılarda yalnız kategori adı.
 export function bolumAdlari(kategoriAdi: string, veri: { yaziTuru?: YaziTuru } | null | undefined): string | string[] {
   return analizMi(veri) ? [kategoriAdi, 'Analiz'] : kategoriAdi;

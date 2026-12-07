@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { z } from 'astro/zod';
-import { YAZI_TURLERI, VARSAYILAN_YAZI_TURU, aciklayiciMi, analizMi, bolumAdlari } from './yazi-turu.ts';
+import { YAZI_TURLERI, VARSAYILAN_YAZI_TURU, aciklayiciMi, analizMi, bolumAdlari, diziZinciriMi } from './yazi-turu.ts';
 
 // src/content.config.ts'deki alanın aynısı.
 const alan = z.enum(YAZI_TURLERI).default(VARSAYILAN_YAZI_TURU);
@@ -43,4 +43,14 @@ test('bolumAdlari: analizde [kategori, Analiz], diğerlerinde yalnız kategori a
   assert.deepEqual(bolumAdlari('Yatırımlar', { yaziTuru: 'analiz' }), ['Yatırımlar', 'Analiz']);
   assert.equal(bolumAdlari('Yatırımlar', { yaziTuru: 'haber' }), 'Yatırımlar');
   assert.equal(bolumAdlari('Yatırımlar', {}), 'Yatırımlar');
+});
+
+test('diziZinciriMi: dizi var ve uretim yazi-isleri; elle yazılmış ve bot dizi yazısı değil', () => {
+  const dizi = { kimlik: 'x', ad: 'Üçü', sira: 1 };
+  assert.equal(diziZinciriMi({ dizi, uretim: 'yazi-isleri' }), true);
+  assert.equal(diziZinciriMi({ dizi, uretim: 'editor' }), false);
+  assert.equal(diziZinciriMi({ dizi, uretim: 'yapay-zeka' }), false);
+  assert.equal(diziZinciriMi({ dizi }), false);
+  assert.equal(diziZinciriMi({ uretim: 'yazi-isleri' }), false);
+  assert.equal(diziZinciriMi(undefined), false);
 });

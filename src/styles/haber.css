@@ -88,6 +88,15 @@ html[data-olcek='3'] .yh-metin { font-size: 1.5rem; }
 .yh-degisiklik a { color: var(--murekkep); font-size: 0.85rem; }
 
 /* Daha önce bu konuda: sarı dikey çizgi üzerinde noktalar (zaman çizgisi) */
+.yh-dizi { margin: 28px 0; }
+.yh-dizi h2 { font: 700 1.1rem var(--yazi); margin: 0 0 6px; }
+.yh-dizi .yh-dizi-durum { margin: 0 0 10px; font: 400 0.9rem var(--yazi); color: var(--gri); }
+.yh-dizi ol { list-style: none; margin: 0; padding: 0 0 0 18px; border-left: 3px solid var(--marka-sari); }
+.yh-dizi li { display: grid; gap: 2px; padding: 6px 0 10px; font: 400 0.98rem/1.4 var(--yazi); }
+.yh-dizi .yh-dizi-sira { font: 600 0.8rem var(--yazi); color: var(--gri); letter-spacing: 0.05em; text-transform: uppercase; }
+.yh-dizi a { color: var(--murekkep); font-weight: 600; }
+.yh-dizi [aria-current="page"] { font-weight: 600; }
+.yh-dizi em { font-style: normal; font-size: 0.8rem; font-weight: 700; color: var(--gri); }
 .yh-once { margin: 28px 0; }
 .yh-once h2 { font: 700 1.1rem var(--yazi); margin: 0 0 10px; }
 .yh-once ol { list-style: none; margin: 0; padding: 0 0 0 18px; border-left: 3px solid var(--marka-sari); }

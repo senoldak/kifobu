@@ -3,7 +3,8 @@
 // (src/lib/hazirlanis.mjs), her otomatik adım bir satır, en sonda sorumlu kişinin satırı. Ajan adları otomatik adımların
 // adıdır, insan değildir. Adımı olmayan yazıda (günlük bülten, zincirin sahibe ait olmayan yazısı) kart çıkmaz.
 // tidsrøst src/components/artikkel/SlikBleSakenLaget.astro uyarlaması.
-import { AJANLAR, adimlar, insanOkumadi, olguSatiri, sahipYazisi, sayiAdi, SAHIP } from '../../lib/hazirlanis.mjs';
+import { AJANLAR, DIZI_NOTU, adimlar, insanOkumadi, olguSatiri, sahipYazisi, sayiAdi, SAHIP } from '../../lib/hazirlanis.mjs';
+import { diziZinciriMi } from '../../lib/yazi-turu';
 import { portre } from '../../lib/portre.mjs';
 import { tohumIsaretiSvg } from '../../lib/kimlik';
 import { formatDate } from '../../lib/site';
@@ -13,7 +14,7 @@ import { hataBildirMailto } from '../../lib/yapay-zeka-notu';
 const YAYIN_ODASI = true;
 
 interface Props {
-  haber: { kaynakSayisi?: number; uretim?: string; author?: string; yaziTuru?: string; category?: string; title?: string; derleme?: boolean; haberDegeri?: number };
+  haber: { kaynakSayisi?: number; uretim?: string; author?: string; yaziTuru?: string; category?: string; title?: string; derleme?: boolean; haberDegeri?: number; dizi?: unknown };
   baslik: string;
   url: string;
   yayin: Date;
@@ -25,15 +26,24 @@ const { haber, baslik, url, yayin, degisti, duzeltildi, kaynakSayisi = 0 } = Ast
 
 const liste = adimlar(haber) ?? [];
 const sahip = sahipYazisi(haber);
+const dizi = diziZinciriMi(haber);
 const olgu = olguSatiri(haber);
 const yzSayisi = liste.filter((a) => AJANLAR[a.id as keyof typeof AJANLAR]?.yz).length;
-const kisa = sahip ? `${SAHIP} yazdı. Yapay zekâ yalnız dili düzeltti.` : `${sayiAdi(yzSayisi)} otomatik adımla yazıldı.`;
+const kisa = sahip
+  ? `${SAHIP} yazdı. Yapay zekâ yalnız dili düzeltti.`
+  : dizi
+    ? `${sayiAdi(yzSayisi)} yapay zekâ adımıyla yazıldı, ${SAHIP} onayladı.`
+    : `${sayiAdi(yzSayisi)} otomatik adımla yazıldı.`;
 const aciklama = sahip
   ? `Yazı ${SAHIP}’ın. Yapay zekâ yalnız imlayı ve dili düzeltti; konuyu, bakış açısını ve rakamları ${SAHIP} belirledi.`
-  : `Haberi yapay zekâ, ${kaynakSayisi ? 'kaynaklarda adı geçen yayınların' : 'izlediğimiz yayınların'} haberlerinden yazdı. Yayından önce bir gazeteci okumadı.`;
+  : dizi
+    ? DIZI_NOTU
+    : `Haberi yapay zekâ, ${kaynakSayisi ? 'kaynaklarda adı geçen yayınların' : 'izlediğimiz yayınların'} haberlerinden yazdı. Yayından önce bir gazeteci okumadı.`;
 const sorumluluk = sahip
   ? ', gazeteci, yayıncı ve editör, yazıyı yazdı ve yayımladı.'
-  : ', gazeteci, yayıncı ve editör, neyin otomatik yayımlanabileceğinin kurallarını koyar.';
+  : dizi
+    ? ', gazeteci, yayıncı ve editör, yazıyı yayından önce okudu ve onayladı.'
+    : ', gazeteci, yayıncı ve editör, neyin otomatik yayımlanabileceğinin kurallarını koyar.';
 const tarih = (d: Date) => formatDate(d, true);
 const ajan = (id: string) => AJANLAR[id as keyof typeof AJANLAR];
 ---
@@ -44,7 +54,7 @@ const ajan = (id: string) => AJANLAR[id as keyof typeof AJANLAR];
       <summary>
         <span class="isaret" aria-hidden="true" set:html={tohumIsaretiSvg({ boyut: 120, kucuk: true })} />
         <span class="sum">
-          <span class="bas">{sahip ? 'Bu yazı nasıl hazırlandı' : 'Bu haber nasıl hazırlandı'}</span>
+          <span class="bas">{sahip || dizi ? 'Bu yazı nasıl hazırlandı' : 'Bu haber nasıl hazırlandı'}</span>
           <span class="kisa">{kisa}</span>
           {olgu.length > 0 && (
             <span class="olgu">

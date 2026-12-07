@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { kisiYazariMi, gorunenYazarAdi, SITE, YAZAR } from './site.ts';
+import { kisiYazariMi, gorunenYazarAdi, yazarTuru, SITE, YAZAR } from './site.ts';
 
 test('bot haberi ve bülten: site adı', () => {
   assert.equal(kisiYazariMi({ uretim: 'yapay-zeka', category: 'yatirimlar', yaziTuru: 'haber', author: 'kifobu' }), false);
@@ -35,4 +35,21 @@ test('köşe yazısı (author: Şenol Dak) Şenol Dak', () => {
 test('boş veri: site adı', () => {
   assert.equal(kisiYazariMi(undefined), false);
   assert.equal(kisiYazariMi({}), false);
+});
+
+test('dizi zinciri: yazar kuruluş, Şenol Dak yalnız editör; analiz, açıklayıcı ya da yazar Şenol Dak olsa da', () => {
+  const dizi = { kimlik: 'a', ad: 'Abc', sira: 1 };
+  for (const v of [{ uretim: 'yazi-isleri', dizi }, { uretim: 'yazi-isleri', dizi, yaziTuru: 'analiz' as const }, { uretim: 'yazi-isleri', dizi, category: 'analiz' }, { uretim: 'yazi-isleri', dizi, author: 'Şenol Dak' }]) {
+    assert.equal(kisiYazariMi(v), false);
+    assert.equal(gorunenYazarAdi(v), SITE.name);
+    assert.equal(yazarTuru(v), 'dizi');
+  }
+});
+
+test('dizi alanı olan ama zincir üretimi olmayan yazı bugünkü yazarını korur', () => {
+  const dizi = { kimlik: 'a', ad: 'Abc', sira: 1 };
+  assert.equal(kisiYazariMi({ uretim: 'editor', dizi, yaziTuru: 'analiz' }), true);
+  assert.equal(yazarTuru({ uretim: 'editor', dizi, yaziTuru: 'analiz' }), 'kisi');
+  assert.equal(yazarTuru({ uretim: 'yapay-zeka', dizi }), 'kurulus');
+  assert.equal(yazarTuru({ uretim: 'yazi-isleri', yaziTuru: 'analiz' }), 'kisi');
 });

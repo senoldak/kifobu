@@ -46,11 +46,12 @@ function topla(gunler) {
 
 export const istanbulGunu = (t) => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Istanbul' }).format(t);
 const url = (slug) => `/haber/${slug}/`;
+import { diziZinciriMi } from './yazi-turu.ts';
 const SAHIP = 'Şenol Dak';
 
 /**
  * @param {{ haberler: Array<{ slug: string, title: string, date: Date, draft?: boolean, uretim?: string, yaziTuru?: string,
- *   author?: string, category?: string, haberDegeri?: number, kjede?: { runder: Record<string, number>, kontrollert: number, hentet: number } }>,
+ *   author?: string, dizi?: unknown, category?: string, haberDegeri?: number, kjede?: { runder: Record<string, number>, kontrollert: number, hentet: number } }>,
  *   gunluk?: { gunler?: Record<string, object> }, simdi?: Date }} p
  */
 export function yayinOdasiVerisi({ haberler, gunluk, simdi = new Date() }) {
@@ -63,7 +64,8 @@ export function yayinOdasiVerisi({ haberler, gunluk, simdi = new Date() }) {
     .map(([kod, sayi]) => ({ kod, metin: RET_METNI[kod], sayi }))
     .sort((a, b) => b.sayi - a.sayi || a.kod.localeCompare(b.kod));
   const zincirYazisi = gorunen.find((h) => h.uretim === 'yazi-isleri' && h.kjede);
-  const sahipYazisi = gorunen.find((h) => h.author === SAHIP || (h.yaziTuru && h.yaziTuru !== 'haber'));
+  // Rapor dizisi bölümünü Şenol Dak yazmadı (yazar kuruluş, o editör); "son yazı" bağlantısına girmez.
+  const sahipYazisi = gorunen.find((h) => !diziZinciriMi(h) && (h.author === SAHIP || (h.yaziTuru && h.yaziTuru !== 'haber')));
   return {
     gun: sonGun ? { tarih: sonGun, bugun: sonGun === istanbulGunu(simdi), ...topla([gunluk.gunler[sonGun]]) } : null,
     hafta: hafta.length ? { bas: hafta[0], son: hafta.at(-1), gun: hafta.length, ...haftaSayi } : null,

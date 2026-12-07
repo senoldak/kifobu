@@ -1,5 +1,5 @@
 import { yuzdeKesik } from './kimlik.ts';
-import { aciklayiciMi, analizMi, type YaziTuru } from './yazi-turu.ts';
+import { aciklayiciMi, analizMi, diziZinciriMi, type YaziTuru } from './yazi-turu.ts';
 export const SITE = {
   name: 'kifobu',
   tagline: 'Ulaşılabilir ve anlaşılır veri',
@@ -41,9 +41,11 @@ export const YAZAR = {
  * yazıları ve köşe yazıları (author: Şenol Dak) kişi imzasıyla çıkar; bot haberleri, bültenler ve derlemeler site adıyla.
  * İstisna: yaziTuru "analiz" olan yazı, üretimi ne olursa olsun kişi imzalıdır. Yazı türü analiz olmayıp yalnızca botun
  * "analiz" kategorisine yazdığı derlemeler (uretim: yapay-zeka) özel yazı değildir; site adıyla kalır.
+ * İstisna 2: zincirin rapor dizisi bölümünde (diziZinciriMi) Şenol Dak yazar değil, yalnız editördür; yazar kuruluştur.
  */
-export function kisiYazariMi(veri: { yaziTuru?: YaziTuru; category?: string; author?: string; uretim?: string } | null | undefined): boolean {
+export function kisiYazariMi(veri: { yaziTuru?: YaziTuru; category?: string; author?: string; uretim?: string; dizi?: unknown } | null | undefined): boolean {
   if (!veri) return false;
+  if (diziZinciriMi(veri)) return false;
   if (aciklayiciMi(veri)) return true;
   if (analizMi(veri)) return true;
   if (veri.author === YAZAR.ad) return true;
@@ -52,6 +54,12 @@ export function kisiYazariMi(veri: { yaziTuru?: YaziTuru; category?: string; aut
 
 /** Yazar adı: kişi imzalı yazıda Şenol Dak, diğerlerinde site adı. */
 export const gorunenYazarAdi = (veri: Parameters<typeof kisiYazariMi>[0]) => (kisiYazariMi(veri) ? YAZAR.ad : SITE.name);
+
+/** Yazarlık: 'kisi' (Şenol Dak yazar), 'dizi' (zincirin dizi bölümü: yazar kuruluş, Şenol Dak yalnız editör), 'kurulus'. */
+export function yazarTuru(veri: Parameters<typeof kisiYazariMi>[0]): 'kisi' | 'dizi' | 'kurulus' {
+  if (diziZinciriMi(veri)) return 'dizi';
+  return kisiYazariMi(veri) ? 'kisi' : 'kurulus';
+}
 
 /** Yazar sayfasının mutlak adresi ve JSON-LD kimliği. */
 export const yazarUrl = (site: URL | string) => new URL(YAZAR.yol, site).href;
