@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-07T07:02:33.588Z
+ * Son güncelleme: 2026-12-07T09:01:08.248Z
  */
 export interface Girisim {
   ad: string;
@@ -54,6 +54,17 @@ export const BULTEN = {
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
+        "ad": "NEUROX",
+        "platform": "fonangels",
+        "bugun": 0,
+        "alinan": 760200,
+        "kalan": 11239800,
+        "degerleme": 100000000,
+        "yuzde": 6.33,
+        "durum": "son 59 gün",
+        "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
+    },
+    {
         "ad": "GOVITO",
         "platform": "trinkfon",
         "bugun": 0,
@@ -63,26 +74,15 @@ export const BULTEN = {
         "yuzde": 0.2,
         "durum": "son 49 gün",
         "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/"
-    },
-    {
-        "ad": "NEUROX",
-        "platform": "fonangels",
-        "bugun": 0,
-        "alinan": 1500,
-        "kalan": 11998500,
-        "degerleme": 100000000,
-        "yuzde": 0.01,
-        "durum": "son 59 gün",
-        "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     }
 ] as Girisim[],
   platformlar: {
     bugun: 0,
-    toplam: 1312250,
+    toplam: 2070950,
     liste: [
     {
         "ad": "fonangels",
-        "toplam": 1307250,
+        "toplam": 2065950,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
