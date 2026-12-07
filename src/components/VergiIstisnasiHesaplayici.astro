@@ -97,7 +97,7 @@ const tl = (n: number) => `${n.toLocaleString('tr-TR')} TL`;
       </div>
 
       <div class="detay-kutusu">
-        <h4>Hesap dökümü</h4>
+        <h3>Hesap dökümü</h3>
         <div class="detay-satirlar">
           <div class="detay-satir"><span>Uygulanan oran</span><strong id="detay-oran">%75</strong></div>
           <div class="detay-satir"><span>Oranla bulunan tutar</span><span id="detay-ham">0 TL</span></div>
@@ -494,8 +494,9 @@ const tl = (n: number) => `${n.toLocaleString('tr-TR')} TL`;
     padding: 1.25rem;
   }
 
-  .detay-kutusu h4 {
+  .detay-kutusu h3 {
     font-size: 0.9375rem;
+    line-height: inherit;
     font-weight: 700;
     margin: 0 0 1rem;
     color: var(--murekkep, #141a17);
