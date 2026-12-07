@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-07T13:01:07.683Z
+ * Son güncelleme: 2026-12-07T15:02:02.077Z
  */
 export interface Girisim {
   ad: string;
@@ -57,10 +57,10 @@ export const BULTEN = {
         "ad": "NEUROX",
         "platform": "fonangels",
         "bugun": 0,
-        "alinan": 827050,
-        "kalan": 11172950,
+        "alinan": 844250,
+        "kalan": 11155750,
         "degerleme": 100000000,
-        "yuzde": 6.89,
+        "yuzde": 7.03,
         "durum": "son 59 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
@@ -78,11 +78,11 @@ export const BULTEN = {
 ] as Girisim[],
   platformlar: {
     bugun: 1000,
-    toplam: 2138800,
+    toplam: 2156000,
     liste: [
     {
         "ad": "fonangels",
-        "toplam": 2133800,
+        "toplam": 2151000,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
@@ -125,17 +125,17 @@ export const BULTEN = {
         "ad": "AİRCAR",
         "platform": "fonbulucu",
         "url": "https://invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42",
-        "onTalep": 22727381,
+        "onTalep": 22573727,
         "renk": "#e5243e"
     },
     {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5",
-        "hedef": 25000000,
-        "degerleme": 192307692,
-        "onTalep": 4431500,
-        "onTalepKisi": 137,
+        "hedef": 8000000,
+        "degerleme": 166666667,
+        "onTalep": 4436500,
+        "onTalepKisi": 138,
         "renk": "#4f46e5"
     }
 ] as Yakinda[],

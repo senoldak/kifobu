@@ -1,0 +1,65 @@
+{
+  "tarih": "2026-12-07",
+  "sayi": 1581,
+  "baslangic": false,
+  "girisimler": [
+    {
+      "ad": "VISITEXTRA",
+      "platform": "fonangels",
+      "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803",
+      "bugun": 1000,
+      "alinan": 1306750,
+      "kalan": 3693250,
+      "hedef": 5000000,
+      "degerleme": 50000000,
+      "yuzde": 26.14,
+      "durum": "son 38 gün",
+      "veriAlinamadi": false,
+      "birikmis": false
+    },
+    {
+      "ad": "NEUROX",
+      "platform": "fonangels",
+      "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982",
+      "bugun": null,
+      "alinan": 844250,
+      "kalan": 11155750,
+      "hedef": 12000000,
+      "degerleme": 100000000,
+      "yuzde": 7.04,
+      "durum": "son 59 gün",
+      "veriAlinamadi": false,
+      "birikmis": false
+    },
+    {
+      "ad": "GOVITO",
+      "platform": "trinkfon",
+      "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/",
+      "bugun": 0,
+      "alinan": 5000,
+      "kalan": 2495000,
+      "hedef": 2500000,
+      "degerleme": 71389000,
+      "yuzde": 0.2,
+      "durum": "son 49 gün",
+      "veriAlinamadi": false,
+      "birikmis": false
+    }
+  ],
+  "platformlar": [
+    {
+      "anahtar": "fonangels",
+      "ad": "fonangels",
+      "renk": "#f47b3d",
+      "bugun": 1000,
+      "toplam": 2151000
+    },
+    {
+      "anahtar": "trinkfon",
+      "ad": "trinkfon",
+      "renk": "#7c3aed",
+      "bugun": 0,
+      "toplam": 5000
+    }
+  ]
+}
