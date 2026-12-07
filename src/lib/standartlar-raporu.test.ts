@@ -102,3 +102,21 @@ test('başlık, defter notu ve sıralama', () => {
   assert.equal(defterNotuGerekli({ defterBaslangici: '2026-10-01', bas: BAS }), false);
   assert.deepEqual(raporlariSirala([{ bas: '2026-10-01' }, { bas: '2027-01-01' }]).map((r) => r.bas), ['2027-01-01', '2026-10-01']);
 });
+
+test('dizi bölümü zincir sayılır, yayıncı yazısı sayılmaz (analiz ya da Şenol Dak yazarı olsa da)', () => {
+  const dizi = { kimlik: 'a', ad: 'Abc', sira: 1 };
+  const s = ceyrekSayilari(
+    [
+      haber('2026-11-01', { uretim: 'yazi-isleri', dizi }),
+      haber('2026-11-02', { uretim: 'yazi-isleri', dizi, yaziTuru: 'analiz' }),
+      haber('2026-11-03', { uretim: 'yazi-isleri', dizi, author: 'Şenol Dak' }),
+      haber('2026-11-04', { uretim: 'editor', dizi, yaziTuru: 'analiz' }),
+    ],
+    [],
+    [],
+    BAS,
+    SON,
+  );
+  assert.equal(s.zincirYazisi, 3);
+  assert.equal(s.yayinciYazisi, 1);
+});

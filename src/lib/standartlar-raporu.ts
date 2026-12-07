@@ -127,13 +127,14 @@ export function kuralDokumu(kurallar: Record<string, number> | undefined): strin
 export interface SayimHaber extends SeffafHaber {
   author?: string;
   yaziTuru?: string;
+  dizi?: unknown;
 }
 
 /**
  * Çeyrek aralığında (İstanbul günü) sitenin kendi içeriğinden sayılanlar.
  * - botHaberi: seffaflik.ts `botHaberi` (uretim yapay-zeka; bülten ve taslak hariç).
  * - yayinciYazisi: yapayZekaNotu() 'sahip' türünü verenler (yazar Şenol Dak ya da yazı türü dolu; zincirden gelse de).
- * - zincirYazisi: 'zincir' türü (sahibin olmayan yazi-isleri yazısı).
+ * - zincirYazisi: 'zincir' türü (sahibin olmayan yazi-isleri yazısı; rapor dizisi bölümü de buraya girer, sahip sayılmaz).
  * - duzeltme / kaldirilan: Düzeltmeler sayfasının kayıtları (tarih ve tur).
  * - sikayet: `karar` tarihine göre.
  */
@@ -149,8 +150,8 @@ export function ceyrekSayilari(
   const sk = sikayetler.filter((s) => ceyrekteMi(s.karar, bas, son));
   return {
     botHaberi: aralikta.filter(botHaberi).length,
-    yayinciYazisi: aralikta.filter((h) => yapayZekaNotu({ uretim: h.uretim, author: h.author, yaziTuru: h.yaziTuru }, '', '')?.tur === 'sahip').length,
-    zincirYazisi: aralikta.filter((h) => yapayZekaNotu({ uretim: h.uretim, author: h.author, yaziTuru: h.yaziTuru }, '', '')?.tur === 'zincir').length,
+    yayinciYazisi: aralikta.filter((h) => yapayZekaNotu({ uretim: h.uretim, author: h.author, yaziTuru: h.yaziTuru, dizi: h.dizi }, '', '')?.tur === 'sahip').length,
+    zincirYazisi: aralikta.filter((h) => yapayZekaNotu({ uretim: h.uretim, author: h.author, yaziTuru: h.yaziTuru, dizi: h.dizi }, '', '')?.tur === 'zincir').length,
     duzeltme: dz.filter((k) => k.tur === 'Düzeltme').length,
     kaldirilan: dz.filter((k) => k.tur === 'Yayından kaldırıldı').length,
     sikayet: {

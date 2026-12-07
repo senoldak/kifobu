@@ -43,3 +43,13 @@ test('yayinOdasiVerisi: son haberler yalnız bot haberleri; zincir kaydı ve sah
   assert.equal(r.sonZincir.geri, 2);
   assert.equal(r.sonSahip.url, '/haber/zincir/');
 });
+
+test('yayinOdasiVerisi: dizi bölümü sahibin son yazısı sayılmaz, zincir kaydı yine görünür', () => {
+  const dizi = { kimlik: 'a', ad: 'Abc', sira: 1 };
+  const r = yayinOdasiVerisi({
+    haberler: [haber('dizi', 2, { uretim: 'yazi-isleri', yaziTuru: 'analiz', dizi, kjede: { runder: {}, kontrollert: 3, hentet: 1 } }), haber('eski', 1, { author: 'Şenol Dak', uretim: 'editor' })],
+    simdi,
+  });
+  assert.equal(r.sonSahip.url, '/haber/eski/');
+  assert.equal(r.sonZincir.url, '/haber/dizi/');
+});
