@@ -12,7 +12,7 @@ why_matters: "Avrupa'nın pil teknolojilerinde dışa bağımlılığını azalt
 key_points:
   - "LionVolt, Seri A turunda 31 milyon euro yatırım aldı."
   - "Geliştirilen 3D anot mimarisi geleneksel pillere göre %100'e varan enerji yoğunluğu sağlıyor."
-  - "Şirket ticari tedariğe 2027 yılının başında dronelar ile başlamayı hedefliyor."
+  - "Şirket ticari tedarike 2027 yılının başında dronelar ile başlamayı hedefliyor."
 kaynakIzi: "v1.B0EePxzcaOMm9JYV.d+OQpFQyad/Q5Mynq8Ad2O1eMPTpSs5/9+VwYE/x+P6dQ+Z/9egdLfSBW3EU8r1AjkweTTU6FYybiX1GIosmJzgunIphjooYEp1r9ClqlP7gH3ZwfpOwbXAz5e2GXkRRfk/wIK/KXTm9o2iwNCVAuerVkDhMEC57bCT+RBddkl/BAN/Sw6JKiGQWlyE9JE+ZiUs666SXhpYFVDzDVmxicD87woy9"
 haberDegeri: 72
 uretim: yapay-zeka
@@ -22,6 +22,6 @@ Hollandalı derin teknoloji girişimi LionVolt, lityum-metal pil teknolojisini t
 
 Girişimin geliştirdiği özel üç boyutlu anot mimarisi, grafit kullanmadan geleneksel lityum-iyon hücrelerine kıyasla %100 oranına varan daha yüksek enerji yoğunluğu sunuyor. Bu teknoloji sayesinde hava araçlarının daha uzun menzile ulaşması ve robotların daha uzun süre çalışması hedefleniyor. LionVolt, Avrupa'nın pil hammaddelerinde dışa bağımlılığını azaltmayı ve kıtadaki üretim altyapısını güçlendirmeyi amaçlıyor.
 
-İlk olarak hava araçlarını hedefleyen şirket, 2027 yılının başlarında ticari tedariğe başlamayı planlıyor. Bu alandan sonra robotik sistemler, elektrikli havacılık ve elektrikli araç pazarlarına açılmayı hedefleyen girişim, Hollanda ve Birleşik Krallık'ta üç tesiste faaliyet gösteriyor ve 60'tan fazla kişiye istihdam sağlıyor. Şirket, Hollanda'daki merkezlerinde araştırma geliştirme ve anot üretimi yürütürken Birleşik Krallık'ta da hücre imalatı gerçekleştiriyor.
+İlk olarak hava araçlarını hedefleyen şirket, 2027 yılının başlarında ticari tedarike başlamayı planlıyor. Bu alandan sonra robotik sistemler, elektrikli havacılık ve elektrikli araç pazarlarına açılmayı hedefleyen girişim, Hollanda ve Birleşik Krallık'ta üç tesiste faaliyet gösteriyor ve 60'tan fazla kişiye istihdam sağlıyor. Şirket, Hollanda'daki merkezlerinde araştırma geliştirme ve anot üretimi yürütürken Birleşik Krallık'ta da hücre imalatı gerçekleştiriyor.
 
 Yatırım turuna katılan Innovation Industries genel ortağı Nard Sintenie, şirketin farklılaştırılmış üç boyutlu anot mimarisini ticari üretimle birleştirdiğini belirtti. TNO Ventures direktörü Hans Boumans ise derin teknoloji inovasyonunu ekonomik değere dönüştürdüklerini ifade etti. Brabant Development Agency kıdemli yatırım yöneticisi Ilse Massart ise desteğin bölgedeki pil ekosisteminin gelecekteki gücüne katkı sağladığını kaydetti. Şirket CEO'su Kevin Brundish, Avrupa'nın kendi tedarik zincirini kontrol etmesi gerektiğini vurguladı.

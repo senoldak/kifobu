@@ -25,4 +25,4 @@ Talus Bio, yapay zekâ destekli ilaç keşif çalışmaları için Two Bear Capi
 
 Ekim ayında Ptarmigan-1 adlı ilk modelini tanıtan girişim, amino asit dizilerini analiz ederek bilgisayar içinde protein katlama ihtiyacını ortadan kaldırıyor. Bu yaklaşım, erken aşama keşif süreçlerindeki hesaplama kısıtlamalarını ortadan kaldırarak geleneksel modellere kıyasla binlerce kat daha hızlı çalışmayı sağlıyor.
 
-Girişimin kurucu ortağı ve baş teknoloji sorumlusu Lindsay Pino, yeni modelin binlerce yeni hedefa erişim sağladığını ifade etti. Test sonuçlarına göre Ptarmigan-1, karşılaştırıldığı diğer modellere kıyasla hastalıklı proteinlerin hedef alınmasında daha yüksek başarı oranı gösterdi.
+Girişimin kurucu ortağı ve baş teknoloji sorumlusu Lindsay Pino, yeni modelin binlerce yeni hedefe erişim sağladığını ifade etti. Test sonuçlarına göre Ptarmigan-1, karşılaştırıldığı diğer modellere kıyasla hastalıklı proteinlerin hedef alınmasında daha yüksek başarı oranı gösterdi.
