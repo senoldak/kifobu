@@ -28,7 +28,10 @@ for (const mod of ['post', 'story'] as const) {
   test(`yakında bölümü ${mod}: üçten fazla kampanyanın hepsi çizilir, MKK boşluğu korunur`, () => {
     // Günlük bülten verisine bağlı kalmasın: kart sayısı sabit (iki kampanya). Kart çoğalınca kutuların "+N" ile
     // özetlenmesi tasarım gereğidir, onu "taşma" testleri sınar.
-    const s = bultenSvgCiz(mod, { ...BULTEN, girisimler: BULTEN.girisimler.slice(0, 2), yakinda: yediYakinda });
+    // Kart adları sabit ve yakında listesinde yok: çizici kartı olan adı yakında bölümünden çıkarır (bot verisinde
+    // NEUROX kart olunca bu test düşüyordu).
+    const iki = [0, 1].map((i) => ({ ...BULTEN.girisimler[0], ad: `TEST KART ${i + 1}` }));
+    const s = bultenSvgCiz(mod, { ...BULTEN, girisimler: iki, yakinda: yediYakinda });
     for (const y of yediYakinda) assert.match(s, new RegExp(`data-yakinda="${y.ad}"`));
     assert.ok(oznitelik(s, 'mkk-alt') + 24 <= oznitelik(s, 'alt-ust'));
   });
