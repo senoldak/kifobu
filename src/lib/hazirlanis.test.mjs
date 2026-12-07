@@ -45,7 +45,10 @@ test('dizi zinciri: sahip kartı değil, zincir adımları döner; hepsi kayıtl
   const dizi = { kimlik: 'a', ad: 'Abc', sira: 1 };
   for (const h of [{ uretim: 'yazi-isleri', dizi }, { yaziTuru: 'analiz', uretim: 'yazi-isleri', dizi }, { author: 'Şenol Dak', uretim: 'yazi-isleri', dizi }]) {
     const a = adimlar(h);
-    assert.ok(a.length > 0);
+    // Dizi hattının gerçek sırası: araştırma, yazım, doğrulama, grafik, redaksiyon, dil, son okuma, kör değerlendirme, son doğrulama, hukuk, müdür (konu ajanı yok: bölüm sorusu onaylı plandan gelir).
+    assert.deepEqual(a.map((x) => x.id), ['mert', 'zeynep', 'emre', 'ipek', 'can', 'gul', 'selin', 'tuna', 'emre', 'burak', 'ceren']);
+    assert.match(a.at(-1).metin, /Şenol Dak yazıyı okuyup yayına onayladı.$/);
+    assert.doesNotMatch(a.map((x) => x.metin).join(' '), /resmî kaynak|resmî veri|konuyu|bakış açısını seçti/);
     assert.ok(a.every((x) => AJANLAR[x.id]?.yz && portre(AJANLAR[x.id].u, true).length > 0));
     assert.equal(sahipYazisi(h), false);
     assert.equal(insanOkumadi(h), false);

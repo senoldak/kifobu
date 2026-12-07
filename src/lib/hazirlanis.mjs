@@ -63,15 +63,17 @@ const botHaberi = (h) => h?.uretim === 'yapay-zeka' && h?.category !== 'gunluk-b
 export function adimlar(h) {
   if (diziZinciriMi(h)) {
     return [
-      adim('selin', 'Konuyu ve bakış açısını seçti.'),
-      adim('mert', 'Rakamları ve belgeleri resmî kaynaklardan topladı, her rakamın kanıtını sakladı.'),
-      adim('zeynep', 'Araştırmaya dayanarak taslağı yazdı.'),
-      adim('emre', 'Her rakamı ve alıntıyı kaynakla karşılaştırdı; rapordaki sayfalarına karşı denetledi.'),
-      adim('ipek', 'Grafikleri resmî veriden çizdi.'),
-      adim('can', 'Metni, başlıkları ve ara başlıkları toparladı.'),
-      adim('gul', 'Yapay zekâ kokan cümleleri bulup geri gönderdi.'),
-      adim('burak', 'Hukuki riske baktı.'),
-      adim('ceren', 'Yazıyı son onay için Şenol Dak’a gönderdi.'),
+      adim('mert', 'Raporun sayfalarından rakamları topladı; her rakam için sayfayı ve cümleyi gösterdi.'),
+      adim('zeynep', 'Dizi planındaki bölüm sorusunu, topladığı kanıta dayanarak taslağa yazdı. Plana Şenol Dak onay vermişti.'),
+      adim('emre', 'Taslaktaki her rakamı ve alıntıyı raporun sayfalarına karşı denetledi.'),
+      adim('ipek', 'Grafik tanımlarını kanıttaki rakamlardan hazırladı.'),
+      adim('can', 'Metni, başlığı ve özeti yayına hazır hâle getirdi; olgulara dokunmadı.'),
+      adim('gul', 'Metni dil yönünden okudu; bulguları düzeltilmek üzere bildirdi.'),
+      adim('selin', 'Metni baştan sona akıcı hâle getirdi; rakamlara, adlara ve alıntılara dokunmadı.'),
+      adim('tuna', 'Metni ilk kez okuyan bir okur gibi, yazarı ve kaynağı bilmeden puanladı.'),
+      adim('emre', 'Son hâlindeki rakamları ve alıntıları raporun sayfalarına karşı bir kez daha denetledi.'),
+      adim('burak', 'Metni ve grafikleri hukuki ve itibari risk için okudu.'),
+      adim('ceren', 'Bütün paketi gördü ve yazının Şenol Dak’a gidip gitmeyeceğine karar verdi. Şenol Dak yazıyı okuyup yayına onayladı.'),
     ];
   }
   if (sahipYazisi(h)) {
