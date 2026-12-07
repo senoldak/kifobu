@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-06T15:01:58.874Z
+ * Son güncelleme: 2026-12-07T07:02:33.588Z
  */
 export interface Girisim {
   ad: string;
@@ -39,8 +39,8 @@ export interface Yakinda {
 }
 
 export const BULTEN = {
-  tarih: '6 Aralık 2026',
-  sayi: 1580,
+  tarih: '7 Aralık 2026',
+  sayi: 1581,
   girisimler: [
     {
         "ad": "VISITEXTRA",
@@ -50,7 +50,7 @@ export const BULTEN = {
         "kalan": 3694250,
         "degerleme": 50000000,
         "yuzde": 26.11,
-        "durum": "son 39 gün",
+        "durum": "son 38 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
@@ -61,18 +61,29 @@ export const BULTEN = {
         "kalan": 2495000,
         "degerleme": 71389000,
         "yuzde": 0.2,
-        "durum": "son 50 gün",
+        "durum": "son 49 gün",
         "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/"
+    },
+    {
+        "ad": "NEUROX",
+        "platform": "fonangels",
+        "bugun": 0,
+        "alinan": 1500,
+        "kalan": 11998500,
+        "degerleme": 100000000,
+        "yuzde": 0.01,
+        "durum": "son 59 gün",
+        "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     }
 ] as Girisim[],
   platformlar: {
     bugun: 0,
-    toplam: 1310750,
+    toplam: 1312250,
     liste: [
     {
         "ad": "fonangels",
-        "toplam": 1305750,
-        "girisim": 1,
+        "toplam": 1307250,
+        "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
     },
@@ -86,16 +97,6 @@ export const BULTEN = {
 ] as Platform[],
   },
   yakinda: [
-    {
-        "ad": "NEUROX",
-        "platform": "fonangels",
-        "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982",
-        "hedef": 12000000,
-        "degerleme": 100000000,
-        "onTalep": 9554660,
-        "onTalepKisi": 254,
-        "renk": "#f47b3d"
-    },
     {
         "ad": "TWINUP",
         "platform": "fonbulucu",
@@ -124,7 +125,7 @@ export const BULTEN = {
         "ad": "AİRCAR",
         "platform": "fonbulucu",
         "url": "https://invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42",
-        "onTalep": 22570080,
+        "onTalep": 22727381,
         "renk": "#e5243e"
     },
     {

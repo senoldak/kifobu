@@ -1,5 +1,5 @@
 {
- "sonKesif": "2026-12-06",
+ "sonKesif": "2026-12-07",
  "kampanyalar": [
   {
    "ad": "VISITEXTRA",
@@ -18,7 +18,7 @@
    "onTalep": 4087000,
    "onTalepKisi": 255,
    "ilkGorulme": "2026-11-17",
-   "sonGorulme": "2026-12-06",
+   "sonGorulme": "2026-12-07",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
@@ -40,7 +40,7 @@
    "onTalep": 4431500,
    "onTalepKisi": 137,
    "ilkGorulme": "2026-11-18",
-   "sonGorulme": "2026-12-06",
+   "sonGorulme": "2026-12-07",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
@@ -62,7 +62,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-18",
-   "sonGorulme": "2026-12-06",
+   "sonGorulme": "2026-12-07",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0,
@@ -85,7 +85,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-18",
-   "sonGorulme": "2026-12-06",
+   "sonGorulme": "2026-12-07",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0,
@@ -108,7 +108,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-18",
-   "sonGorulme": "2026-12-06",
+   "sonGorulme": "2026-12-07",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0,
@@ -131,7 +131,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-23",
-   "sonGorulme": "2026-12-06",
+   "sonGorulme": "2026-12-07",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
@@ -153,7 +153,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-30",
-   "sonGorulme": "2026-12-06",
+   "sonGorulme": "2026-12-07",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0,
@@ -196,10 +196,10 @@
    "yatirimci": null,
    "nitelikli": null,
    "fonlandi": null,
-   "onTalep": 22570080,
+   "onTalep": 22727381,
    "onTalepKisi": null,
    "ilkGorulme": "2026-12-02",
-   "sonGorulme": "2026-12-06",
+   "sonGorulme": "2026-12-07",
    "bittiGorulme": null,
    "eksik": [
     "hedef",
@@ -211,7 +211,7 @@
    "ad": "NEUROX",
    "platform": "fonangels",
    "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982",
-   "durum": "yakinda",
+   "durum": "aktif",
    "hedef": 12000000,
    "arzOrani": 0.12,
    "degerleme": 100000000,
@@ -224,14 +224,14 @@
    "onTalep": 9554660,
    "onTalepKisi": 254,
    "ilkGorulme": "2026-12-06",
-   "sonGorulme": "2026-12-06",
+   "sonGorulme": "2026-12-07",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
   }
  ],
  "alarmlar": {
-  "startupburada:okuyucu-bozuk": "2026-12-06",
+  "startupburada:okuyucu-bozuk": "2026-12-07",
   "fonangels:bilinmeyen-kart:acilacak": "2026-12-05"
  }
 }
