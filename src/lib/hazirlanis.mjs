@@ -63,8 +63,8 @@ const botHaberi = (h) => h?.uretim === 'yapay-zeka' && h?.category !== 'gunluk-b
 export function adimlar(h) {
   if (diziZinciriMi(h)) {
     return [
-      adim('mert', 'Raporun sayfalarından rakamları topladı; her rakam için sayfayı ve cümleyi gösterdi.'),
-      adim('zeynep', 'Dizi planındaki bölüm sorusunu, topladığı kanıta dayanarak taslağa yazdı. Plana Şenol Dak onay vermişti.'),
+      adim('mert', 'Raporun sayfalarından rakamları topladı; her rakam için sayfayı ve ilgili cümleyi ya da tablo satırını gösterdi.'),
+      adim('zeynep', 'Dizi planındaki bölüm sorusunu, topladığı kanıta dayanarak taslakta yanıtladı. Plana Şenol Dak onay vermişti.'),
       adim('emre', 'Taslaktaki her rakamı ve alıntıyı raporun sayfalarına karşı denetledi.'),
       adim('ipek', 'Grafik tanımlarını kanıttaki rakamlardan hazırladı.'),
       adim('can', 'Metni, başlığı ve özeti yayına hazır hâle getirdi; olgulara dokunmadı.'),
