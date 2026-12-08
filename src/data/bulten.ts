@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-08T07:02:07.204Z
+ * Son güncelleme: 2026-12-08T11:01:10.229Z
  */
 export interface Girisim {
   ad: string;
@@ -56,11 +56,11 @@ export const BULTEN = {
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 36000,
-        "alinan": 880250,
-        "kalan": 11119750,
+        "bugun": 48000,
+        "alinan": 892250,
+        "kalan": 11107750,
         "degerleme": 100000000,
-        "yuzde": 7.33,
+        "yuzde": 7.43,
         "durum": "son 58 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
@@ -77,12 +77,12 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 36000,
-    toplam: 2192000,
+    bugun: 48000,
+    toplam: 2204000,
     liste: [
     {
         "ad": "fonangels",
-        "toplam": 2187000,
+        "toplam": 2199000,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
