@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-08T15:02:06.389Z
+ * Son güncelleme: 2026-12-08T15:22:05.501Z
  */
 export interface Girisim {
   ad: string;
@@ -45,7 +45,7 @@ export const BULTEN = {
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 500,
+        "bugun": 0,
         "alinan": 1307250,
         "kalan": 3692750,
         "degerleme": 50000000,
@@ -56,7 +56,7 @@ export const BULTEN = {
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 1059000,
+        "bugun": 0,
         "alinan": 1903250,
         "kalan": 10096750,
         "degerleme": 100000000,
@@ -77,7 +77,7 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 1059500,
+    bugun: 0,
     toplam: 3215500,
     liste: [
     {
