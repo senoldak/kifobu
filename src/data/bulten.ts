@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-07T15:02:02.077Z
+ * Son güncelleme: 2026-12-08T07:02:07.204Z
  */
 export interface Girisim {
   ad: string;
@@ -39,29 +39,29 @@ export interface Yakinda {
 }
 
 export const BULTEN = {
-  tarih: '7 Aralık 2026',
-  sayi: 1581,
+  tarih: '8 Aralık 2026',
+  sayi: 1582,
   girisimler: [
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 1000,
+        "bugun": 0,
         "alinan": 1306750,
         "kalan": 3693250,
         "degerleme": 50000000,
         "yuzde": 26.13,
-        "durum": "son 38 gün",
+        "durum": "son 37 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 0,
-        "alinan": 844250,
-        "kalan": 11155750,
+        "bugun": 36000,
+        "alinan": 880250,
+        "kalan": 11119750,
         "degerleme": 100000000,
-        "yuzde": 7.03,
-        "durum": "son 59 gün",
+        "yuzde": 7.33,
+        "durum": "son 58 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
     {
@@ -72,17 +72,17 @@ export const BULTEN = {
         "kalan": 2495000,
         "degerleme": 71389000,
         "yuzde": 0.2,
-        "durum": "son 49 gün",
+        "durum": "son 48 gün",
         "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/"
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 1000,
-    toplam: 2156000,
+    bugun: 36000,
+    toplam: 2192000,
     liste: [
     {
         "ad": "fonangels",
-        "toplam": 2151000,
+        "toplam": 2187000,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
@@ -133,16 +133,16 @@ export const BULTEN = {
         "platform": "fonventure",
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5",
         "hedef": 8000000,
-        "degerleme": 166666667,
-        "onTalep": 4436500,
-        "onTalepKisi": 138,
+        "degerleme": 200000000,
+        "onTalep": 4446500,
+        "onTalepKisi": 140,
         "renk": "#4f46e5"
     }
 ] as Yakinda[],
   mkk: {
     "platform": 18,
     "sirket": 180,
-    "yatirimci": 47236,
-    "fon": "₺1,61 Milyar"
+    "yatirimci": 47237,
+    "fon": "₺1,62 Milyar"
 },
 };
