@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-08T13:01:16.371Z
+ * Son güncelleme: 2026-12-08T15:02:06.389Z
  */
 export interface Girisim {
   ad: string;
@@ -56,11 +56,11 @@ export const BULTEN = {
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 49000,
-        "alinan": 893250,
-        "kalan": 11106750,
+        "bugun": 1059000,
+        "alinan": 1903250,
+        "kalan": 10096750,
         "degerleme": 100000000,
-        "yuzde": 7.44,
+        "yuzde": 15.86,
         "durum": "son 58 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
@@ -77,12 +77,12 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 49500,
-    toplam: 2205500,
+    bugun: 1059500,
+    toplam: 3215500,
     liste: [
     {
         "ad": "fonangels",
-        "toplam": 2200500,
+        "toplam": 3210500,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
@@ -125,7 +125,7 @@ export const BULTEN = {
         "ad": "AİRCAR",
         "platform": "fonbulucu",
         "url": "https://invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42",
-        "onTalep": 22573727,
+        "onTalep": 23278327,
         "renk": "#e5243e"
     },
     {
@@ -134,9 +134,16 @@ export const BULTEN = {
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5",
         "hedef": 8000000,
         "degerleme": 200000000,
-        "onTalep": 4446500,
-        "onTalepKisi": 140,
+        "onTalep": 4746500,
+        "onTalepKisi": 151,
         "renk": "#4f46e5"
+    },
+    {
+        "ad": "ECOHUB",
+        "platform": "trinkfon",
+        "url": "https://kfs.trinkfon.com/projeler/ecohub/kampanya/",
+        "hedef": 24000000,
+        "renk": "#7c3aed"
     }
 ] as Yakinda[],
   mkk: {
