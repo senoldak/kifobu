@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-09T07:02:13.391Z
+ * Son güncelleme: 2026-12-09T09:01:17.945Z
  */
 export interface Girisim {
   ad: string;
@@ -56,11 +56,11 @@ export const BULTEN = {
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 5000,
-        "alinan": 1908250,
-        "kalan": 10091750,
+        "bugun": 56000,
+        "alinan": 1959250,
+        "kalan": 10040750,
         "degerleme": 100000000,
-        "yuzde": 15.9,
+        "yuzde": 16.32,
         "durum": "son 57 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
@@ -79,28 +79,28 @@ export const BULTEN = {
         "ad": "ECOHUB",
         "platform": "trinkfon",
         "bugun": 0,
-        "alinan": 0,
-        "kalan": 24000000,
+        "alinan": 24600,
+        "kalan": 23975400,
         "degerleme": 0,
-        "yuzde": 0,
+        "yuzde": 0.1,
         "durum": "son 58 gün",
         "url": "https://kfs.trinkfon.com/projeler/ecohub/kampanya/"
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 5000,
-    toplam: 3220500,
+    bugun: 56000,
+    toplam: 3296100,
     liste: [
     {
         "ad": "fonangels",
-        "toplam": 3215500,
+        "toplam": 3266500,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
     },
     {
         "ad": "trinkfon",
-        "toplam": 5000,
+        "toplam": 29600,
         "girisim": 2,
         "renk": "#7c3aed",
         "url": "https://kfs.trinkfon.com"
