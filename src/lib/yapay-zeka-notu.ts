@@ -86,6 +86,6 @@ export function yapayZekaNotu(veri: Veri, baslik: string, adres: string): YapayZ
 }
 
 // Dizi bölümünün yazar satırı ("Editör: Şenol Dak"); dizi zinciri değilse null (sayfa bugünkü satırını kullanır).
-export function imzaSatiri(veri: { dizi?: unknown; uretim?: string } | null | undefined): string | null {
+export function imzaSatiri(veri: Veri | null | undefined): string | null {
   return diziZinciriMi(veri) ? DIZI_IMZASI : null;
 }
