@@ -3,6 +3,8 @@ import Base from '../layouts/Base.astro';
 import Yol from '../components/Yol.astro';
 import mkkVerisi from '../data/resmi-mkk.json';
 import { formatNumber } from '../lib/site';
+import { jsonLdMetni } from '../lib/json-ld.mjs';
+import { sayfaLd } from '../lib/ld';
 
 const baslik = 'MKK Kitle Fonlaması ve Girişim Piyasası Verileri';
 const aciklama = 'Merkezi Kayıt Kuruluşu (MKK) resmi aylık piyasa bülteni verileriyle Türkiye kitle fonlaması ekosistemi (KFS) ve girişim sermayesi fonları (GSYF) 13 aylık interaktif zaman serisi.';
@@ -17,6 +19,27 @@ const gsyf = mkkVerisi.gsyf;
 const sonKfs = kfs.zaman_serisi[kfs.zaman_serisi.length - 1];
 const sonGsyf = gsyf.zaman_serisi[gsyf.zaman_serisi.length - 1];
 
+// gg.aa.yyyy -> yyyy-aa-gg (temporalCoverage).
+const isoGun = (t: string) => t.split('.').reverse().join('-');
+const kapsam = `${isoGun(kfs.zaman_serisi[0].tarih)}/${isoGun(sonKfs.tarih)}`;
+const sayfaUrl = new URL('/mkk-verileri/', Astro.site).href;
+// Sayfa + içerik yolu (Yol.astro ile aynı adımlar) ve MKK bülteninden derlenen seriler Dataset olarak.
+const jsonLd = sayfaLd({ site: Astro.site!, yol: '/mkk-verileri/', ad: baslik, aciklama, tur: 'WebPage', adimlar, ek: { about: { '@id': `${sayfaUrl}#veri` } } });
+(jsonLd['@graph'] as object[]).push({
+  '@type': 'Dataset',
+  '@id': `${sayfaUrl}#veri`,
+  name: `${baslik} (kifobu)`,
+  description: aciklama,
+  url: sayfaUrl,
+  inLanguage: 'tr-TR',
+  temporalCoverage: kapsam,
+  keywords: ['kitle fonlaması', 'KFS', 'girişim sermayesi yatırım fonu', 'GSYF', 'MKK'],
+  creator: { '@type': 'Organization', name: 'Merkezi Kayıt Kuruluşu', url: 'https://www.mkk.com.tr/' },
+  publisher: { '@id': `${new URL('/', Astro.site).href}#organization` },
+  isBasedOn: { '@type': 'CreativeWork', name: mkkVerisi.kaynak.bulten, url: mkkVerisi.kaynak.url },
+  isAccessibleForFree: true,
+});
+
 const grafikPaketi = {
   kfs: kfs.zaman_serisi,
   gsyf: gsyf.zaman_serisi
@@ -24,6 +47,7 @@ const grafikPaketi = {
 ---
 
 <Base title={baslik} description={aciklama}>
+  <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div slot="tahta" class="kategori-bas">
     <h1 class="kategori-isim">MKK Resmi Piyasa Göstergeleri</h1>
     <p class="kategori-sayi">Kitle Fonlaması (KFS) &amp; Girişim Sermayesi (GSYF) İnteraktif Terminali</p>

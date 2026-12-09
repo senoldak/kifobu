@@ -38,6 +38,7 @@ import { haberKaynaklari } from '../../lib/kaynaklar.mjs';
 import { dahaOnce } from '../../lib/daha-once';
 import { adimlar } from '../../lib/hazirlanis.mjs';
 import { haberinIli } from '../../lib/yer.mjs';
+import { govdeKaynaklari } from '../../lib/govde-kaynaklari.mjs';
 
 export async function getStaticPaths() {
   const news = await getNews();
@@ -154,6 +155,11 @@ if (entities.length > 0) {
 }
 // Yararlanılan haberler (yalın atıf; adlar derlemede çözülür).
 if (kaynaklar.length) articleSchema.isBasedOn = kaynaklar.map((k) => ({ '@type': 'NewsArticle', url: k.url, publisher: { '@type': 'Organization', name: k.ad } }));
+// Analiz ve rehber kaynaklarını gövdedeki "## Kaynaklar" listesinde taşır.
+else {
+  const govde = govdeKaynaklari(haber.body);
+  if (govde.length) articleSchema.isBasedOn = govde.map((k) => ({ '@type': 'CreativeWork', name: k.metin, url: k.url, publisher: { '@type': 'Organization', name: k.ad } }));
+}
 // Haberin geçtiği yer (yer haritası çıkan haberlerde).
 if (il) articleSchema.contentLocation = { '@type': 'Place', name: il, address: { '@type': 'PostalAddress', addressLocality: il, addressCountry: 'TR' } };
 
