@@ -1,0 +1,79 @@
+{
+ "tittel": "Yatırım tutarının çoğu son iki yılda sonuçlandı",
+ "under": "Yıllara göre sonuçlanan BKY yatırımlarının tutarı, TL; son yıl mayıs ortasına kadar",
+ "enhet": "Yıllara göre sonuçlanan BKY yatırımlarının tutarı, TL; son yıl mayıs ortasına kadar",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "Hazine ve Maliye Bakanlığı"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Yatırım tutarı",
+   "punkter": [
+    {
+     "x": "2013",
+     "y": 1540000
+    },
+    {
+     "x": "2014",
+     "y": 1110882
+    },
+    {
+     "x": "2015",
+     "y": 1811850
+    },
+    {
+     "x": "2016",
+     "y": 1599964
+    },
+    {
+     "x": "2017",
+     "y": 3919310
+    },
+    {
+     "x": "2018",
+     "y": 1712200
+    },
+    {
+     "x": "2019",
+     "y": 1450000
+    },
+    {
+     "x": "2020",
+     "y": 1288835
+    },
+    {
+     "x": "2021",
+     "y": 7037760
+    },
+    {
+     "x": "2022",
+     "y": 6108664
+    },
+    {
+     "x": "2023",
+     "y": 5195445
+    },
+    {
+     "x": "2024",
+     "y": 12578818
+    },
+    {
+     "x": "2025",
+     "y": 37369844
+    },
+    {
+     "x": "2026",
+     "y": 57158301
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "2026"
+  ]
+ }
+}

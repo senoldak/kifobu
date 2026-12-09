@@ -1,0 +1,134 @@
+{
+ "tittel": "Lisans sayısı tepeden inerken sonuçlanan yatırım sayısı yükseldi",
+ "under": "Yıllık verilen BKY lisansı ve sonuçlanan yatırım, adet; son yıl mayıs ortasına kadar",
+ "enhet": "Yıllık verilen BKY lisansı ve sonuçlanan yatırım, adet; son yıl mayıs ortasına kadar",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Hazine ve Maliye Bakanlığı"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Verilen lisans",
+   "punkter": [
+    {
+     "x": "2013",
+     "y": 155
+    },
+    {
+     "x": "2014",
+     "y": 119
+    },
+    {
+     "x": "2015",
+     "y": 69
+    },
+    {
+     "x": "2016",
+     "y": 68
+    },
+    {
+     "x": "2017",
+     "y": 33
+    },
+    {
+     "x": "2018",
+     "y": 24
+    },
+    {
+     "x": "2019",
+     "y": 39
+    },
+    {
+     "x": "2020",
+     "y": 82
+    },
+    {
+     "x": "2021",
+     "y": 131
+    },
+    {
+     "x": "2022",
+     "y": 147
+    },
+    {
+     "x": "2023",
+     "y": 158
+    },
+    {
+     "x": "2024",
+     "y": 98
+    },
+    {
+     "x": "2025",
+     "y": 83
+    },
+    {
+     "x": "2026",
+     "y": 17
+    }
+   ]
+  },
+  {
+   "navn": "Sonuçlanan yatırım",
+   "punkter": [
+    {
+     "x": "2013",
+     "y": 4
+    },
+    {
+     "x": "2014",
+     "y": 5
+    },
+    {
+     "x": "2015",
+     "y": 6
+    },
+    {
+     "x": "2016",
+     "y": 7
+    },
+    {
+     "x": "2017",
+     "y": 9
+    },
+    {
+     "x": "2018",
+     "y": 3
+    },
+    {
+     "x": "2019",
+     "y": 2
+    },
+    {
+     "x": "2020",
+     "y": 4
+    },
+    {
+     "x": "2021",
+     "y": 11
+    },
+    {
+     "x": "2022",
+     "y": 7
+    },
+    {
+     "x": "2023",
+     "y": 4
+    },
+    {
+     "x": "2024",
+     "y": 19
+    },
+    {
+     "x": "2025",
+     "y": 24
+    },
+    {
+     "x": "2026",
+     "y": 10
+    }
+   ]
+  }
+ ]
+}
