@@ -5,7 +5,7 @@ import path from 'node:path';
 import { geminiCagir } from './istemci.mjs';
 import { hintBirimleriniCevir } from './hint-birimleri.mjs';
 import { kalkanNotlari, ozetAlaniTemizle, paragraflaraBol } from './dil-tr.mjs';
-import { araBasliklariDuzenle } from './baslik-duzeni.mjs';
+import { araBasliklariDuzenle, cumleDuzeni } from './baslik-duzeni.mjs';
 
 export const USER_AGENT = 'kifobu-bot/1.0 (+https://kifobu.com; contact@kifobu.com)';
 
@@ -251,7 +251,8 @@ export async function haberYaz(rot, h) {
   const hb = (v) => (typeof v === 'string' ? hintBirimleriniCevir(v).metin : v);
   h = {
     ...h,
-    title: tipografi(guvenli(hb(h.title)), { baslik: true }),
+    // "Her Kelimesi Büyük" başlık cümle düzenine iner; özel adlar açıklama ve gövdeden okunur (finfolis/jendume ile aynı kural).
+    title: cumleDuzeni(tipografi(guvenli(hb(h.title)), { baslik: true }), `${h.description ?? ''}\n${h.body ?? ''}`),
     description: tipografi(guvenli(hb(h.description))).replace(/\s+/g, ' '),
     body: tipografi(guvenli(hb(h.body))),
     ...(Array.isArray(h.key_points) ? { key_points: h.key_points.map(hb) } : {}),

@@ -82,3 +82,11 @@ test('haberYaz bozuk why_matters alanını yazmaz', async () => {
   assert.doesNotMatch(md, /why_matters:/);
   assert.doesNotMatch(md, /Key Points/);
 });
+
+test('haberYaz "Her Kelimesi Büyük" başlığı cümle düzenine indirir, özel adları korur', async () => {
+  const rot = await mkdtemp(path.join(os.tmpdir(), 'kifobu-baslik-'));
+  const body = 'Berlin merkezli Lumen Robotics, Seri A turunda yatırım aldı. Şirket fonları üretim kapasitesini artırmak için kullanacak.';
+  const slug = await haberYaz(rot, { title: 'Lumen Robotics Seri A Turunda Yeni Yatırım Aldı', description: 'Lumen Robotics yatırım aldı.', body, category: 'yatirimlar', date: '2026-12-09T10:00:00+03:00' });
+  const md = await readFile(path.join(rot, 'src/content/haberler', slug, 'index.md'), 'utf8');
+  assert.match(md, /^title: "Lumen Robotics Seri A turunda yeni yatırım aldı"$/m);
+});
