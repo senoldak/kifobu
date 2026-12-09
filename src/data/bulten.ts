@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-08T15:42:06.402Z
+ * Son güncelleme: 2026-12-09T07:02:13.391Z
  */
 export interface Girisim {
   ad: string;
@@ -39,8 +39,8 @@ export interface Yakinda {
 }
 
 export const BULTEN = {
-  tarih: '8 Aralık 2026',
-  sayi: 1582,
+  tarih: '9 Aralık 2026',
+  sayi: 1583,
   girisimler: [
     {
         "ad": "VISITEXTRA",
@@ -50,18 +50,18 @@ export const BULTEN = {
         "kalan": 3692750,
         "degerleme": 50000000,
         "yuzde": 26.14,
-        "durum": "son 37 gün",
+        "durum": "son 36 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 0,
-        "alinan": 1903250,
-        "kalan": 10096750,
+        "bugun": 5000,
+        "alinan": 1908250,
+        "kalan": 10091750,
         "degerleme": 100000000,
-        "yuzde": 15.86,
-        "durum": "son 58 gün",
+        "yuzde": 15.9,
+        "durum": "son 57 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
     {
@@ -72,17 +72,28 @@ export const BULTEN = {
         "kalan": 2495000,
         "degerleme": 71389000,
         "yuzde": 0.2,
-        "durum": "son 48 gün",
+        "durum": "son 47 gün",
         "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/"
+    },
+    {
+        "ad": "ECOHUB",
+        "platform": "trinkfon",
+        "bugun": 0,
+        "alinan": 0,
+        "kalan": 24000000,
+        "degerleme": 0,
+        "yuzde": 0,
+        "durum": "son 58 gün",
+        "url": "https://kfs.trinkfon.com/projeler/ecohub/kampanya/"
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 0,
-    toplam: 3215500,
+    bugun: 5000,
+    toplam: 3220500,
     liste: [
     {
         "ad": "fonangels",
-        "toplam": 3210500,
+        "toplam": 3215500,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
@@ -90,7 +101,7 @@ export const BULTEN = {
     {
         "ad": "trinkfon",
         "toplam": 5000,
-        "girisim": 1,
+        "girisim": 2,
         "renk": "#7c3aed",
         "url": "https://kfs.trinkfon.com"
     }
@@ -125,7 +136,7 @@ export const BULTEN = {
         "ad": "AİRCAR",
         "platform": "fonbulucu",
         "url": "https://invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42",
-        "onTalep": 23308927,
+        "onTalep": 23054982,
         "renk": "#e5243e"
     },
     {
@@ -137,19 +148,12 @@ export const BULTEN = {
         "onTalep": 4746500,
         "onTalepKisi": 151,
         "renk": "#4f46e5"
-    },
-    {
-        "ad": "ECOHUB",
-        "platform": "trinkfon",
-        "url": "https://kfs.trinkfon.com/projeler/ecohub/kampanya/",
-        "hedef": 24000000,
-        "renk": "#7c3aed"
     }
 ] as Yakinda[],
   mkk: {
     "platform": 18,
     "sirket": 180,
-    "yatirimci": 47237,
+    "yatirimci": 47236,
     "fon": "₺1,62 Milyar"
 },
 };
