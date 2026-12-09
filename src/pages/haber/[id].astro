@@ -21,6 +21,7 @@ import { diziYazilari } from '../../lib/dizi.mjs';
 import { yayinda } from '../../lib/yayinda.mjs';
 import NasilHazirlandi from '../../components/NasilHazirlandi.astro';
 import { kaynakSatiri } from '../../lib/kaynak-satiri';
+import { lisansNotu } from '../../lib/lisans-notu.mjs';
 import { ICERIK_LISANSI } from '../../lib/icerik-lisansi';
 import { kapakAlt, kapakUrl, KAPAK_G, KAPAK_Y, LOGO_G, LOGO_Y } from '../../kapak/ciz';
 import '../../styles/graf.css';
@@ -81,6 +82,8 @@ const { title, description, date, category, cover, coverAlt } = d;
 const { Content } = await render(haber);
 // Kaynaklar adıyla (src/lib/kaynaklar.mjs; adlar derlemede şifreli izden çözülür). Çözülemezse eski adsız satır.
 const kaynaklar = haberKaynaklari(d);
+// Açık lisanslı veri (CC BY): kaynak, lisans ve "işlendi" satırı (src/lib/lisans-notu.mjs).
+const lisans = lisansNotu({ govde: haber.body, adresler: [...kaynaklar, ...(d.kaynaklar ?? [])].map((k) => k?.url).filter(Boolean), dil: 'tr', site: SITE.name });
 const kaynak = kaynaklar.length ? undefined : kaynakSatiri(d);
 const funding = isFunding(haber);
 // Kapsam dışı ya da 120 kelimeden kısa haber: sayfa kalır, arama motorlarına kapalıdır (noindex, follow).
@@ -350,6 +353,8 @@ const jsonLd = {
     <DahaOnce haberler={onceki} baslik={title} tarih={date} />
 
     <Kaynaklar kaynaklar={kaynaklar} resmi={d.kaynaklar} />
+
+    {lisans.map((s) => <p class="yz-notu">{s.onEk}<a href={s.lisans.url} rel="license noopener">{s.lisans.ad}</a>{s.sonEk}</p>)}
 
     {/* Standartlar: gövdeden sonra yapay zekâ notu. Bot haberi ve sahibin yazısı "Bu haber nasıl hazırlandı" kartını
         alır (src/lib/hazirlanis.mjs); öteki yazılar (günlük bülten, zincir) tek satırlık notu korur. */}
