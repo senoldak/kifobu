@@ -6,11 +6,11 @@ category: yatirimlar
 girisim: "Monzo"
 tur: "Finansman"
 yatirimcilar: "Accel, Iconiq, CapitalG, GIC"
-why_matters: "Monzo'nun satin alma gorusmelerinin ardindan dogrudan finansman turune yonelmesi, Birlesik Krallik'taki dijital bankacilik sektoru icin guncel piyasa degerlemeleri adina onemli bir gosterge sunuyor."
+why_matters: "Monzo'nun satın alma görüşmelerinin ardından doğrudan finansman turuna yönelmesi, Birleşik Krallık'taki dijital bankacılık sektörü için güncel piyasa değerlemeleri adına önemli bir gösterge sunuyor."
 key_points:
-  - "Monzo, 7,5 milyar sterlin degerlemeyle finansman ariyor"
-  - "Sirketin Mart 2026'da sona eren yillik geliri 1,7 milyar sterlin oldu"
-  - "Yasal vergi oncesi kar 87,3 milyon sterline ulasti"
+  - "Monzo, 7,5 milyar sterlin değerlemeyle finansman arıyor"
+  - "Şirketin Mart 2026'da sona eren yıllık geliri 1,7 milyar sterlin oldu"
+  - "Yasal vergi öncesi kâr 87,3 milyon sterline ulaştı"
 kaynakIzi: "v1.vw9Sh5N0kyEHGtc6.z8cRC3z5pOGP6bgF03eA+ipFjdA02pT89wUuA8lgWf4w6i+T+0GIBRAzztydyL2+C6bfXosW8RWwvLJYbLpRJuuhshV5pbB1gXfPfo0fFyZFEBi00sWhWm1hAt1wJm2zr7owDC+FAt4oXQhtDDdqwX+wm1pPuQkTocpO1K7VPFrI"
 haberDegeri: 70
 uretim: yapay-zeka

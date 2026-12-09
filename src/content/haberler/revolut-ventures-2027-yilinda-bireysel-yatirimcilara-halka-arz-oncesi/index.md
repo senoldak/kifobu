@@ -4,11 +4,11 @@ description: "Dijital bankacılık platformu Revolut, bireysel yatırımcıları
 date: 2026-10-27T18:21:02+03:00
 category: platformlar
 platform: "Revolut Ventures"
-why_matters: "Bireysel yatirimcilarin bugüne kadar sadece büyük kurumlar ve varlikli kisilerin erisebildigi halka arz öncesi girisim yatirimlarina ulasabilmesi, dijital bankacilik ve servet yönetimi ekosisteminde yeni bir dönem baslatabilir."
+why_matters: "Bireysel yatırımcıların bugüne kadar sadece büyük kurumlar ve varlıklı kişilerin erişebildiği halka arz öncesi girişim yatırımlarına ulaşabilmesi, dijital bankacılık ve servet yönetimi ekosisteminde yeni bir dönem başlatabilir."
 key_points:
-  - "Revolut Ventures 2027 yilinda faaliyete gececek"
-  - "Sirketler icin halka arz medyan yasi 11 yola yukseldi"
-  - "Carne Group bir trilyon dolardan fazla varligi denetliyor"
+  - "Revolut Ventures 2027 yılında faaliyete geçecek"
+  - "Şirketler için halka arz medyan yaşı 11 yıla yükseldi"
+  - "Carne Group bir trilyon dolardan fazla varlığı denetliyor"
 kaynakIzi: "v1.CtvWE+Y4ttsNC92X.lyi1+lQvtEZx1fPEv8QnyR8YG3aJUmhdv83pK3JTscnGT15TzAAwuNBF33uE8w9O/xFxWrrINwEj15yQ8Z10PE3gpFWaw82Y3oFaGBHxPXFZsPpD31EZsL763k0Xpc4RaIuU6o+HZnFLaFji/YtQk53YojsuQxeWwQrR"
 uretim: yapay-zeka
 ---

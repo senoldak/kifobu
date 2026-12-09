@@ -7,11 +7,11 @@ girisim: "Optics11"
 toplanan: 50000000
 paraBirimi: EUR
 yatirimcilar: "SET Ventures, FORWARD.one, Value Creation Capital, JOIN Capital"
-why_matters: "Avrupa savunma ve enerji teknolojileri alaninda buyuyen fiber optik algilama pazarinda krtik altyapi güvenligine yonelik yatirimlarin surdugunu gosteriyor."
+why_matters: "Avrupa savunma ve enerji teknolojileri alanında büyüyen fiber optik algılama pazarında kritik altyapı güvenliğine yönelik yatırımların sürdüğünü gösteriyor."
 key_points:
-  - "Optics11, 50 milyon euro öz kaynak yatirimi aldi"
-  - "Sirketin son 15 ayda aldigi toplam yatirim 100 milyon euroyu asti"
-  - "Fonlar üretim ve uluslararasi genisleme icin kullanilacak"
+  - "Optics11, 50 milyon euro öz kaynak yatırımı aldı"
+  - "Şirketin son 15 ayda aldığı toplam yatırım 100 milyon euroyu aştı"
+  - "Fonlar üretim ve uluslararası genişleme için kullanılacak"
 kaynakIzi: "v1.HRMt9SZLaVXdX8X7.uhatVz6cZNR2rni0/Ss/8hgggqCktLvYEgwEqxwaqfyXlRNNLp+ceaqfLj+HvsoojhwJSJzRNYzlgo83C+htAQ9ChBf/dN0jUibXZoIvCJxv40TF43vrBxtgC8iBonfsSipQd4WbMriFmEjQ/1nt0iW8X2ZtmYvulvkM9Idsolz0+zYuSw=="
 haberDegeri: 75
 uretim: yapay-zeka

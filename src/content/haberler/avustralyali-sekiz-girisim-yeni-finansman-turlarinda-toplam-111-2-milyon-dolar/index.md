@@ -8,11 +8,11 @@ toplanan: 111200000
 paraBirimi: USD
 tur: "Karma"
 yatirimcilar: "National Reconstruction Fund Corporation, Main Sequence Ventures, King River, Reinventure, Crane Venture Partners, Purpose Ventures"
-why_matters: "Avustralya girisim ekosistemindeki farkli olceklere sahip bircok girisimin kisa surede yuksek tutarda finansman saglamasi, farkli sektorlerdeki yatirim istahinin devam ettigini gosteriyor."
+why_matters: "Avustralya girişim ekosistemindeki farklı ölçeklere sahip birçok girişimin kısa sürede yüksek tutarda finansman sağlaması, farklı sektörlerdeki yatırım iştahının devam ettiğini gösteriyor."
 key_points:
-  - "8 Avustralyali girisim toplam 111,2 milyon dolar yatirim aldi."
-  - "Myriota, Seri C turunun ilk kapanisinda 60 milyon dolar topladi."
-  - "Safewill, 160 milyon dolar degerleme ile 15 milyon dolar aldi."
+  - "8 Avustralyalı girişim toplam 111,2 milyon dolar yatırım aldı."
+  - "Myriota, Seri C turunun ilk kapanışında 60 milyon dolar topladı."
+  - "Safewill, 160 milyon dolar değerleme ile 15 milyon dolar aldı."
 kaynakIzi: "v1.s8+qg0359M9we296.t4jR8IWCGvH9eEUVx7JJdMVcHCHNumDx0GEadlyQd7dpETfmAgYjn79nj6oU/TbqyTc5ZGnCT3G+EvlR2aRO9gWdzGcb9rc5ITfYLAhaWyP0uygyunzzjykgu4m8Iu0QWRAq4I/gDU657Oi5FbmBtevalR4XKCl49RjsBl81nOmSck3M3MoKB898A7S/MQ=="
 haberDegeri: 60
 uretim: yapay-zeka
