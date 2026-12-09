@@ -1,0 +1,47 @@
+{
+ "tittel": "Başvuru sayısında öndeki ülke nüfusa oranda geride kalabiliyor",
+ "under": "Yerleşik patent başvurusu sayısı ve milyon kişi başına oran, 2024",
+ "enhet": "Yerleşik patent başvurusu sayısı ve milyon kişi başına oran, 2024",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "World Bank (WIPO), World Bank"
+ },
+ "form": "spredning",
+ "serier": [
+  {
+   "navn": "Başvuru sayısında öndeki ülke nüfusa oranda geride kalabiliyor",
+   "punkter": [
+    {
+     "x": 10004,
+     "y": 117,
+     "navn": "Türkiye"
+    },
+    {
+     "x": 4304,
+     "y": 104.3,
+     "navn": "Kanada"
+    },
+    {
+     "x": 3363,
+     "y": 92,
+     "navn": "Polonya"
+    },
+    {
+     "x": 40085,
+     "y": 480,
+     "navn": "Almanya"
+    },
+    {
+     "x": 38,
+     "y": 98.3,
+     "navn": "İzlanda"
+    },
+    {
+     "x": 119,
+     "y": 175.8,
+     "navn": "Lüksemburg"
+    }
+   ]
+  }
+ ]
+}

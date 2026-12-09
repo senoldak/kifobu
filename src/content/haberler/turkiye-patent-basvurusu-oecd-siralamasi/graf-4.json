@@ -1,0 +1,175 @@
+{
+ "tittel": "Türkiye OECD listesinin ortasında, Kore ve Japonya’nın çok gerisinde",
+ "under": "Yerleşik patent başvurusu, milyon kişi başına, 2024",
+ "enhet": "Yerleşik patent başvurusu, milyon kişi başına, 2024",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "World Bank (WIPO), World Bank"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "2024",
+   "punkter": [
+    {
+     "x": "Kore",
+     "y": 3783.2
+    },
+    {
+     "x": "Japonya",
+     "y": 1913
+    },
+    {
+     "x": "ABD",
+     "y": 795
+    },
+    {
+     "x": "Almanya",
+     "y": 480
+    },
+    {
+     "x": "Finlandiya",
+     "y": 315
+    },
+    {
+     "x": "Fransa",
+     "y": 186
+    },
+    {
+     "x": "Avusturya",
+     "y": 182.6
+    },
+    {
+     "x": "Lüksemburg",
+     "y": 175.8
+    },
+    {
+     "x": "İsveç",
+     "y": 175.1
+    },
+    {
+     "x": "Danimarka",
+     "y": 165.1
+    },
+    {
+     "x": "Birleşik Krallık",
+     "y": 160.3
+    },
+    {
+     "x": "İtalya",
+     "y": 154.7
+    },
+    {
+     "x": "İsrail",
+     "y": 144.8
+    },
+    {
+     "x": "İsviçre",
+     "y": 132.3
+    },
+    {
+     "x": "Norveç",
+     "y": 131.4
+    },
+    {
+     "x": "Türkiye",
+     "y": 117
+    },
+    {
+     "x": "Kanada",
+     "y": 104.3
+    },
+    {
+     "x": "Hollanda",
+     "y": 99
+    },
+    {
+     "x": "İzlanda",
+     "y": 98.3
+    },
+    {
+     "x": "Avustralya",
+     "y": 93.5
+    },
+    {
+     "x": "Polonya",
+     "y": 92
+    },
+    {
+     "x": "Slovenya",
+     "y": 72.4
+    },
+    {
+     "x": "Portekiz",
+     "y": 69.5
+    },
+    {
+     "x": "Belçika",
+     "y": 54.6
+    },
+    {
+     "x": "Yeni Zelanda",
+     "y": 52.6
+    },
+    {
+     "x": "Macaristan",
+     "y": 50.2
+    },
+    {
+     "x": "Letonya",
+     "y": 45
+    },
+    {
+     "x": "Çekya",
+     "y": 42.5
+    },
+    {
+     "x": "Yunanistan",
+     "y": 35.2
+    },
+    {
+     "x": "Slovakya",
+     "y": 30.8
+    },
+    {
+     "x": "İspanya",
+     "y": 23.7
+    },
+    {
+     "x": "Litvanya",
+     "y": 20.1
+    },
+    {
+     "x": "Şili",
+     "y": 19.7
+    },
+    {
+     "x": "Estonya",
+     "y": 19.7
+    },
+    {
+     "x": "İrlanda",
+     "y": 12.6
+    },
+    {
+     "x": "Meksika",
+     "y": 9
+    },
+    {
+     "x": "Kolombiya",
+     "y": 5.1
+    },
+    {
+     "x": "Kosta Rika",
+     "y": 2.9
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Türkiye"
+  ]
+ }
+}

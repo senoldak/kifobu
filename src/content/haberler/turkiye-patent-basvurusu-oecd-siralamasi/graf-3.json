@@ -1,0 +1,64 @@
+{
+ "tittel": "Türkiye 2004’te gerisinde kaldığı yedi ülkenin önüne geçti",
+ "under": "Yerleşik patent başvurusu, milyon kişi başına",
+ "enhet": "Yerleşik patent başvurusu, milyon kişi başına",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "World Bank (WIPO), World Bank"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "2004",
+   "2024"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Türkiye 2004’te gerisinde kaldığı yedi ülkenin önüne geçti",
+   "punkter": [
+    {
+     "x": "Kanada",
+     "y": 163.8,
+     "y2": 104.3
+    },
+    {
+     "x": "Hollanda",
+     "y": 134.3,
+     "y2": 99
+    },
+    {
+     "x": "İzlanda",
+     "y": 226,
+     "y2": 98.3
+    },
+    {
+     "x": "Avustralya",
+     "y": 128.4,
+     "y2": 93.5
+    },
+    {
+     "x": "Polonya",
+     "y": 62.4,
+     "y2": 92
+    },
+    {
+     "x": "Portekiz",
+     "y": 11.7,
+     "y2": 69.5
+    },
+    {
+     "x": "Yeni Zelanda",
+     "y": 399,
+     "y2": 52.6
+    },
+    {
+     "x": "Türkiye",
+     "y": 9.9,
+     "y2": 117
+    }
+   ]
+  }
+ ]
+}
