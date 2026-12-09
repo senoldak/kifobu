@@ -1,15 +1,16 @@
 {
-  "tarih": "8 Aralık 2026",
-  "sayi": 1582,
+  "tarih": "9 Aralık 2026",
+  "sayi": 1583,
   "girisimler": {
     "VISITEXTRA": 1307250,
-    "NEUROX": 1903250,
-    "GOVITO": 5000
+    "NEUROX": 2030550,
+    "GOVITO": 5000,
+    "ECOHUB": 313800
   },
   "mkk": {
     "platform": 18,
     "sirket": 180,
-    "yatirimci": 47237,
+    "yatirimci": 47236,
     "fon": "₺1,62 Milyar"
   }
 }

@@ -31,19 +31,19 @@
    "hedef": 8000000,
    "arzOrani": 0.04,
    "degerleme": 200000000,
-   "baslangic": null,
-   "bitis": null,
-   "toplanan": null,
-   "yatirimci": null,
-   "nitelikli": null,
+   "baslangic": "2026-12-09",
+   "bitis": "2027-02-06",
+   "toplanan": 60000,
+   "yatirimci": 4,
+   "nitelikli": 0,
    "fonlandi": null,
    "onTalep": 4746500,
-   "onTalepKisi": 151,
+   "onTalepKisi": 154,
    "ilkGorulme": "2026-11-18",
    "sonGorulme": "2026-12-08",
    "bittiGorulme": null,
    "eksik": [],
-   "kayipTur": 0
+   "kayipTur": 1
   },
   {
    "ad": "DİJİTAL İKİZ PLATFORMU",
@@ -196,7 +196,7 @@
    "yatirimci": null,
    "nitelikli": null,
    "fonlandi": null,
-   "onTalep": 23054982,
+   "onTalep": 23656707,
    "onTalepKisi": null,
    "ilkGorulme": "2026-12-02",
    "sonGorulme": "2026-12-09",
@@ -217,8 +217,8 @@
    "degerleme": 100000000,
    "baslangic": "2026-12-07",
    "bitis": "2027-02-04",
-   "toplanan": 1908250,
-   "yatirimci": 59,
+   "toplanan": 2030550,
+   "yatirimci": 67,
    "nitelikli": 0,
    "fonlandi": null,
    "onTalep": 9554660,
@@ -239,8 +239,8 @@
    "degerleme": null,
    "baslangic": "2026-12-09",
    "bitis": "2027-02-05",
-   "toplanan": 0,
-   "yatirimci": 0,
+   "toplanan": 313800,
+   "yatirimci": 5,
    "nitelikli": 0,
    "fonlandi": null,
    "onTalep": null,
@@ -252,12 +252,38 @@
     "degerleme"
    ],
    "kayipTur": 0
+  },
+  {
+   "ad": "GİRİŞ YAP",
+   "platform": "fonventure",
+   "url": "https://fonventure.com/kampanya/yatirim-yap/9eade97b-9d7a-4962-bf2a-c49f9a312ee5",
+   "durum": "aktif",
+   "hedef": null,
+   "arzOrani": null,
+   "degerleme": null,
+   "baslangic": null,
+   "bitis": null,
+   "toplanan": null,
+   "yatirimci": null,
+   "nitelikli": null,
+   "fonlandi": null,
+   "onTalep": null,
+   "onTalepKisi": null,
+   "ilkGorulme": "2026-12-09",
+   "sonGorulme": "2026-12-09",
+   "bittiGorulme": null,
+   "eksik": [
+    "hedef",
+    "degerleme"
+   ],
+   "kayipTur": 0
   }
  ],
  "alarmlar": {
   "startupburada:okuyucu-bozuk": "2026-12-07",
   "fonangels:bilinmeyen-kart:acilacak": "2026-12-05",
   "fonbulucu:okuyucu-bozuk": "2026-12-08",
-  "fonventure:okuyucu-bozuk": "2026-12-09"
+  "fonventure:okuyucu-bozuk": "2026-12-09",
+  "fonventure:bilinmeyen-kart:Kampanyada": "2026-12-09"
  }
 }
