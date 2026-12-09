@@ -10,8 +10,6 @@ import { girisimEslesir, type Kampanya } from '../../lib/kampanya';
 import { gunUrl } from '../../lib/gunler';
 import { paraTam, yuzdeBicim } from '../../lib/arsiv/bicim.ts';
 import { sayfaLd } from '../../lib/ld';
-import liste from '../../data/faaliyet/girisimler.json';
-import { slugTr } from '../../lib/konular';
 import { RISK_NOTU, formatDate, formatNumber } from '../../lib/site';
 import type { Haber } from '../../lib/news';
 
@@ -34,8 +32,6 @@ const gun = (t: string) => formatDate(new Date(`${t}T12:00:00+03:00`));
 const aciklama = `${k.ad} kitle fonlama kampanyası (${k.platform}): ${gun(k.sonTarih)} kaydına göre ${paraTam(k.son.alinan)} toplandı, hedef ${paraTam(k.hedef)}, gerçekleşme ${yuzdeBicim(k.son.yuzde)}. Günlük seyir.`;
 const adimlar = [{ ad: 'Anasayfa', url: '/' }, { ad: 'Kampanyalar', url: '/kampanya/' }, { ad: k.ad, url: yol }];
 const gunler = [...k.gunler].reverse();
-const raporluGirisim = (liste as { ad: string; platform: string }[]).find((g) => slugTr(g.ad) === slugTr(k.ad) && slugTr(g.platform) === slugTr(k.platform))
-  ?? (liste as { ad: string }[]).find((g) => slugTr(g.ad) === slugTr(k.ad));
 const jsonLd = sayfaLd({
   site: Astro.site!,
   yol,
@@ -101,14 +97,6 @@ const jsonLd = sayfaLd({
         değişir. {RISK_NOTU}
       </p>
     </section>
-
-    {
-      raporluGirisim && (
-        <p class="dizin-not">
-          <a href={`/faaliyet-raporlari/${slugTr(raporluGirisim.ad)}/`}>Faaliyet raporları ve finansallar</a>
-        </p>
-      )
-    }
 
     <div class="metin dizin-giris">
       <p>
