@@ -1,0 +1,69 @@
+// Şirket kimliği: kitle fonlaması alan şirketlerin GLEIF (LEI) kaydından kuruluş tarihi, merkez, MERSİS ve LEI.
+// Veri scripts/sirket-kimlik.ts ile haftada bir src/data/sirket-kimlik.json'a yazılır (GLEIF verisi CC0 1.0).
+// Yalnız tekil ve tam ad eşleşmesi kabul edilir: yanlış şirketi bir girişime bağlamak, hiç bağlamamaktan kötüdür.
+
+export interface GleifKaydi {
+  attributes: {
+    lei: string;
+    entity: {
+      legalName: { name: string };
+      registeredAs?: string | null;
+      creationDate?: string | null;
+      status: string;
+      legalAddress?: { city?: string | null };
+    };
+    registration: { status: string; lastUpdateDate?: string | null };
+  };
+}
+
+export interface SirketKimligi {
+  lei: string;
+  unvan: string;
+  mersis: string | null;
+  kurulus: string | null;
+  il: string | null;
+  varlik: string;
+  kayit: string;
+  guncelleme: string | null;
+}
+
+const KATLA: Record<string, string> = { İ: 'I', Ş: 'S', Ğ: 'G', Ü: 'U', Ö: 'O', Ç: 'C' };
+const katla = (s: string) => s.toLocaleUpperCase('tr').replace(/[İŞĞÜÖÇ]/g, (h) => KATLA[h]);
+
+/** Karşılaştırma anahtarı: Türkçe büyük harf, ASCII'ye katlanmış; şirket türü kalıpları tek "AS". */
+export function unvanAnahtari(ad: string): string {
+  return katla(ad)
+    .replace(/ANONIM\s+SIRT?KETI/g, ' AS ')
+    .replace(/\bA\s*\.\s*S\b\.?/g, ' AS ')
+    .replace(/[^A-Z0-9]+/g, ' ')
+    .trim();
+}
+
+// GLEIF kuruluş tarihini Türkiye gece yarısının UTC karşılığı olarak verir (2025-05-27T22:00:00Z = 28 Mayıs).
+const turkiyeGunu = (t: string) => new Date(Date.parse(t) + 3 * 3600_000).toISOString().slice(0, 10);
+
+const baslikBicimi = (s: string) => s.toLocaleLowerCase('tr').replace(/(^|[\s-])(\p{L})/gu, (_, a, h) => a + h.toLocaleUpperCase('tr'));
+
+/** @param iller il adları (src/data/kfs/iller.json anahtarları); ASCII yazılmış il adını (ESKISEHIR) doğru yazıma çevirir. */
+export function kayitOku(r: GleifKaydi, iller: string[] = []): SirketKimligi {
+  const e = r.attributes.entity;
+  const sehir = e.legalAddress?.city?.trim() || null;
+  const il = sehir ? (iller.find((i) => katla(i) === katla(sehir)) ?? sehir) : null;
+  return {
+    lei: r.attributes.lei,
+    unvan: e.legalName.name,
+    mersis: e.registeredAs?.trim() || null,
+    kurulus: e.creationDate ? turkiyeGunu(e.creationDate) : null,
+    il: il ? baslikBicimi(il) : null,
+    varlik: e.status,
+    kayit: r.attributes.registration.status,
+    guncelleme: r.attributes.registration.lastUpdateDate ?? null,
+  };
+}
+
+/** Tek tam anahtar eşleşmesi; birden çok aday ya da hiç aday yoksa null (ilk aday asla seçilmez). */
+export function eslestir(unvan: string, adaylar: GleifKaydi[]): GleifKaydi | null {
+  const a = unvanAnahtari(unvan);
+  const uyan = adaylar.filter((r) => unvanAnahtari(r.attributes.entity.legalName.name) === a);
+  return uyan.length === 1 ? uyan[0] : null;
+}
