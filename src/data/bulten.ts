@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-10T13:01:16.361Z
+ * Son güncelleme: 2026-12-10T15:02:13.615Z
  */
 export interface Girisim {
   ad: string;
@@ -45,11 +45,11 @@ export const BULTEN = {
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 0,
-        "alinan": 1307250,
-        "kalan": 3692750,
+        "bugun": 5000,
+        "alinan": 1312250,
+        "kalan": 3687750,
         "degerleme": 50000000,
-        "yuzde": 26.14,
+        "yuzde": 26.24,
         "durum": "son 35 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
@@ -63,6 +63,17 @@ export const BULTEN = {
         "yuzde": 17.1,
         "durum": "son 56 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
+    },
+    {
+        "ad": "QUAD ROBOTICS",
+        "platform": "fonventure",
+        "bugun": 0,
+        "alinan": 170000,
+        "kalan": 7830000,
+        "degerleme": 200000000,
+        "yuzde": 2.12,
+        "durum": "Aktif",
+        "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5"
     },
     {
         "ad": "ECOHUB",
@@ -88,12 +99,12 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 24000,
-    toplam: 3680600,
+    bugun: 29000,
+    toplam: 3855600,
     liste: [
     {
         "ad": "fonangels",
-        "toplam": 3360300,
+        "toplam": 3365300,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
@@ -104,6 +115,13 @@ export const BULTEN = {
         "girisim": 2,
         "renk": "#7c3aed",
         "url": "https://kfs.trinkfon.com"
+    },
+    {
+        "ad": "fonventure",
+        "toplam": 170000,
+        "girisim": 1,
+        "renk": "#4f46e5",
+        "url": "https://fonventure.com"
     }
 ] as Platform[],
   },
@@ -136,18 +154,8 @@ export const BULTEN = {
         "ad": "AİRCAR",
         "platform": "fonbulucu",
         "url": "https://invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42",
-        "onTalep": 24044429,
+        "onTalep": 24159229,
         "renk": "#e5243e"
-    },
-    {
-        "ad": "QUAD ROBOTICS",
-        "platform": "fonventure",
-        "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5",
-        "hedef": 8000000,
-        "degerleme": 200000000,
-        "onTalep": 4746500,
-        "onTalepKisi": 154,
-        "renk": "#4f46e5"
     }
 ] as Yakinda[],
   mkk: {
