@@ -18,7 +18,7 @@ test('düzen seçimi: rakam yoksa uydurma yok', () => {
   assert.equal(kapakDuzeni({ baslik: 'X', kategori: 'mevzuat' }), 'haber');
   assert.equal(kapakDuzeni({ baslik: 'X', kategori: 'kampanyalar', girisim: 'A', toplanan: 1, hedef: 2, durum: 'suruyor' }), 'kunye');
   assert.equal(kapakDuzeni({ baslik: 'X', kategori: 'kampanyalar', girisim: 'A' }), 'haber');
-  assert.equal(kapakDuzeni({ baslik: 'X', kategori: 'yatirimlar', tur: 'Tohum', toplanan: 10_690_000, paraBirimi: 'EUR' }), 'yatirim');
+  assert.equal(kapakDuzeni({ baslik: 'X', kategori: 'yatirimlar', tur: 'Tohum', toplanan: 10_690_000, paraBirimi: 'EUR' }), 'haber');
   assert.equal(kapakDuzeni({ baslik: 'X', kategori: 'yatirimlar', tur: 'Tohum' }), 'haber');
 });
 
@@ -67,11 +67,10 @@ test('fonlanan kampanyada yüzde yeşil ve aşım açık yeşil', () => {
   assert.match(s, /fill="#a7e9cf"/);
 });
 
-test('yatırım kapağında başlık da çizilir', () => {
-  const s = kartSvg(ORNEKLER.yatirim);
-  const yollar = (s.match(/<path /g) ?? []).length;
-  const basliksiz = kartSvg({ ...ORNEKLER.yatirim, baslik: 'X' });
-  assert.ok(yollar > (basliksiz.match(/<path /g) ?? []).length + 20);
+test('yatırım haberi düz haber kapağıyla çizilir: tur etiketi yok', () => {
+  for (const b of ['kapak', 'post', 'story'] as const) {
+    assert.equal(kartSvg(ORNEKLER.yatirim, b), kartSvg({ baslik: ORNEKLER.yatirim.baslik, kategori: 'yatirimlar' }, b), b);
+  }
 });
 
 test('büyük tutar ve yüzde kenardan taşmaz, birbirine binmez', () => {

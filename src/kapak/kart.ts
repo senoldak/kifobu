@@ -1,6 +1,7 @@
 // Haber kartları, Kimlik v2 (BRAND.md §11): kâğıt zemin, üstte sarı bant, Schibsted Grotesk.
-// Üç düzen: haber (başlık + altta logo ve kategori), künye (kampanya: durum etiketi, tutar, yüzde, hedef çubuğu),
-// yatırım (tur etiketi, başlık; tutar başlıkta olduğu için ayrıca çizilmez). Verisi olmayan bilgi çizilmez; rakam yoksa düz haber kapağı.
+// İki düzen: haber (başlık + altta logo ve kategori, arkada soluk tohum işareti), künye (kampanya: durum etiketi, tutar,
+// yüzde, hedef çubuğu). Yatırım haberi de haber düzenindedir: tur ve tutar başlıkta yazar, ayrı etiket çizilmez (sahibi,
+// 10 Aralık 2026). Verisi olmayan bilgi çizilmez.
 // Üç biçim: site kapağı 1200×675 (yayında), post 1080×1350 ve story 1080×1920.
 // 18:00 kapanış bülteninin görselleri (scripts/bulten-gorsel-*) bu dosyayı kullanmaz.
 import { BUYUK_HARF, genislik, kisalt, logo, metin, satirlar, type MetinAyar } from './ciz.ts';
@@ -23,7 +24,7 @@ export interface KapakVeri {
 }
 
 export type Bicim = 'kapak' | 'post' | 'story';
-export type Duzen = 'haber' | 'kunye' | 'yatirim';
+export type Duzen = 'haber' | 'kunye';
 
 interface Olcu {
   g: number;
@@ -66,14 +67,7 @@ const sayi = (n?: number) => typeof n === 'number' && Number.isFinite(n);
 
 export function kapakDuzeni(v: KapakVeri): Duzen {
   if (v.girisim && sayi(v.toplanan) && sayi(v.hedef) && v.hedef! > 0) return 'kunye';
-  if (v.tur && sayi(v.toplanan) && v.toplanan! > 0) return 'yatirim';
   return 'haber';
-}
-
-/** Yatırım turunun etiketi: "Tohum" → "TOHUM TURU"; "Seri A", "Satın alma" olduğu gibi. */
-export function turEtiketi(tur: string) {
-  const b = tur.trim().toLocaleUpperCase('tr-TR');
-  return /TUR|SERİ|SATIN|HALKA|ARZ|BİRLEŞ/.test(b) ? b : `${b} TURU`;
 }
 
 const ac = (o: Olcu, d: Record<string, string | number>) =>
@@ -134,7 +128,8 @@ function haberSvg(v: KapakVeri, o: Olcu) {
   const alt = altSatir(o, etiketYazi);
   const enAlt = alt.ust - 30 * o.k;
   const b = baslikYerlestir(ana, o.pad - 2, o.ust + 26 * o.k, enAlt, o.g - 2 * o.pad, o.baslik, 'kalin');
-  return `${ac(o, { 'baslik-alt': b.alt.toFixed(1), 'alt-ust': alt.ust.toFixed(1), 'baslik-sag': b.sag.toFixed(1), 'icerik-sag': o.g - o.pad, 'logo-sag': alt.logoSag.toFixed(1), 'kategori-sol': alt.kategoriSol.toFixed(1), kategori: etiketYazi })}${zemin(o)}${b.svg}${alt.svg}</svg>`;
+  // Soluk tohum işareti başlığın arkasında sağa taşar (bülten kapağındaki gibi); kısa başlıkta boş kalan alanı doldurur.
+  return `${ac(o, { 'baslik-alt': b.alt.toFixed(1), 'alt-ust': alt.ust.toFixed(1), 'baslik-sag': b.sag.toFixed(1), 'icerik-sag': o.g - o.pad, 'logo-sag': alt.logoSag.toFixed(1), 'kategori-sol': alt.kategoriSol.toFixed(1), kategori: etiketYazi })}${zemin(o)}${arkaIsaret(o)}${b.svg}${alt.svg}</svg>`;
 }
 
 function kunyeSvg(v: KapakVeri, o: Olcu) {
@@ -214,18 +209,6 @@ function kunyeSvg(v: KapakVeri, o: Olcu) {
     });
   }
   return `${ac(o, { 'baslik-alt': etiketTaban.toFixed(1), 'alt-ust': altUst.toFixed(1), 'tutar-sag': tutarSag.toFixed(1), 'icerik-sag': o.g - o.pad, 'ad-sag': adSag.toFixed(1), 'platform-sag': platformSag.toFixed(1), kategori: kunyeEtiketi(v.kategori, null) })}${zemin(o)}${svg}</svg>`;
-}
-
-function yatirimSvg(v: KapakVeri, o: Olcu) {
-  const k = o.k;
-  const etiketYazi = kunyeEtiketi(v.kategori, null);
-  const alt = altSatir(o, etiketYazi);
-  const ust = Math.max(o.bant + 52 * k, o.ust);
-  let svg = etiket(o.pad, ust, turEtiketi(v.tur!), 'cerceve', k).svg;
-  // Tutar başlıkta zaten yazıyor; kapakta ayrıca büyük puntoyla tekrarlanmaz.
-  const b = baslikYerlestir(v.baslik, o.pad - 2, ust + 40 * k + 30 * k, alt.ust - 30 * k, o.g - 2 * o.pad, [60 * k, 54 * k, 48 * k], 'kalin');
-  svg += b.svg;
-  return `${ac(o, { 'baslik-alt': b.alt.toFixed(1), 'alt-ust': alt.ust.toFixed(1), 'icerik-sag': o.g - o.pad, 'baslik-sag': b.sag.toFixed(1), 'logo-sag': alt.logoSag.toFixed(1), 'kategori-sol': alt.kategoriSol.toFixed(1), kategori: etiketYazi })}${zemin(o)}${svg}${alt.svg}</svg>`;
 }
 
 const BULTEN_MADDE = 3;
@@ -334,6 +317,5 @@ export function kartSvg(v: KapakVeri, bicim: Bicim = 'kapak') {
   const duzen = kapakDuzeni(v);
   if (v.kategori === 'gunluk-bulten' && v.maddeler?.length) return bultenSvg(v, o);
   if (duzen === 'kunye') return kunyeSvg(v, o);
-  if (duzen === 'yatirim') return yatirimSvg(v, o);
   return haberSvg(v, o);
 }
