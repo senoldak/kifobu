@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T09:49:52.286Z",
+ "guncelleme": "2026-12-10T10:07:08.166Z",
  "kaynak": "GLEIF (Global Legal Entity Identifier Foundation)",
  "lisans": "CC0 1.0",
  "girisimler": {
@@ -11,7 +11,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "ACTV BİYOTEKNOLOJİ LABORATUVAR SANAYİ VE TİCARET A.Ş."
   },
   "aihear": {
    "lei": "789000COL27FPAJ6NA46",
@@ -21,7 +22,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "AIHEAR TEKNOLOJİ A.Ş."
   },
   "aircar": {
    "lei": "78900098K3AP1KQC0J51",
@@ -31,7 +33,8 @@
    "il": "Kocaeli",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2025-12-10T22:00:00Z"
+   "guncelleme": "2025-12-10T22:00:00Z",
+   "kaynakUnvan": "Aircar Teknoloji ve Havacılık A.Ş."
   },
   "alisverislio": {
    "lei": "7890003G26AF13CJLM68",
@@ -41,7 +44,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "ALIŞVERİŞLİO FİNANSAL TEKNOLOJİ VE YAZILIM GELİŞTİRME A.Ş."
   },
   "alpgen": {
    "lei": "789000V8KOVDNP3RSM70",
@@ -51,7 +55,8 @@
    "il": "Ankara",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-11-19T22:00:00Z"
+   "guncelleme": "2026-11-19T22:00:00Z",
+   "kaynakUnvan": "ALPGEN ROBOTİCS TEKNOLOJİ A.Ş."
   },
   "amazoi": {
    "lei": "789000B0KSHN1NFFZE19",
@@ -61,7 +66,8 @@
    "il": "Ankara",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "AMAZOİ TEKNİK SİMÜLASYON YAZILIM A.Ş."
   },
   "ancyra-studio": {
    "lei": "789000TQZVGF3WV4OT12",
@@ -71,7 +77,8 @@
    "il": "Ankara",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-06-01T22:00:00Z"
+   "guncelleme": "2026-06-01T22:00:00Z",
+   "kaynakUnvan": "ANCYRA STÜDYO YAZILIM A.Ş."
   },
   "arkerobox": {
    "lei": "789000KM9FIC6E46Y803",
@@ -81,7 +88,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "ARKEROBOX EĞİTİCİ OYUN TEKNOLOJİLERİ A.Ş."
   },
   "atronmac": {
    "lei": "7890004P1361IVNN4W03",
@@ -91,7 +99,8 @@
    "il": "Bursa",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2025-07-07T22:00:00Z"
+   "guncelleme": "2025-07-07T22:00:00Z",
+   "kaynakUnvan": "ATRONMAC MAKİNE SANAYİ VE TİCARET A.Ş."
   },
   "authtake": {
    "lei": "789000R2GJ7K90CX9X24",
@@ -101,7 +110,8 @@
    "il": "Ankara",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2025-04-02T22:00:00Z"
+   "guncelleme": "2025-04-02T22:00:00Z",
+   "kaynakUnvan": "AUTHTAKE TEKNOLOJİ A.Ş."
   },
   "bataryasan": {
    "lei": "789000QZCV3H7W1A3G75",
@@ -111,7 +121,8 @@
    "il": "Kayseri",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "BATARYASAN ENERJİ SANAYİ VE TİCARET A.Ş."
   },
   "bebehum": {
    "lei": "7890004ZR3EBNZB6IY85",
@@ -121,7 +132,8 @@
    "il": "Düzce",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-11-24T22:00:00Z"
+   "guncelleme": "2026-11-24T22:00:00Z",
+   "kaynakUnvan": "GÜRLER GLOBAL A.Ş."
   },
   "bilisim-school": {
    "lei": "789000P92GJRX5UZEE56",
@@ -131,7 +143,8 @@
    "il": "Ankara",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "BİLİŞİM SCHOOL EĞİTİM TEKNOLOJİLERİ A.Ş."
   },
   "bloocell": {
    "lei": "789000BNJ84292361W08",
@@ -141,7 +154,8 @@
    "il": "Sakarya",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-08-25T22:00:00Z"
+   "guncelleme": "2026-08-25T22:00:00Z",
+   "kaynakUnvan": "BLOOCELL SAĞLIK TEKNOLOJİLERİ SANAYİ VE TİCARET A.Ş."
   },
   "buky-talk": {
    "lei": "789000Q38ZHTG3YPVB52",
@@ -151,7 +165,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "BUKYTALK BİLGİ TEKNOLOJİLERİ EĞİTİM VE DANIŞMANLIK A.Ş."
   },
   "byqee": {
    "lei": "789000Z4B6OIVNAPU108",
@@ -161,7 +176,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-12-13T22:00:00Z"
+   "guncelleme": "2024-12-13T22:00:00Z",
+   "kaynakUnvan": "BYQEE TEKNOLOJİ A.Ş."
   },
   "clicksy": {
    "lei": "789000H4UDNF8SIHCL82",
@@ -171,7 +187,8 @@
    "il": "İstanbul",
    "varlik": "INACTIVE",
    "kayit": "RETIRED",
-   "guncelleme": "2026-12-01T22:00:00Z"
+   "guncelleme": "2026-12-01T22:00:00Z",
+   "kaynakUnvan": "CLİCKSY YAZILIM SANAYİ VE TİCARET A.Ş."
   },
   "compactive": {
    "lei": "7890007WKG2GBY536238",
@@ -181,7 +198,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "COMPACTİVE OYUN YAZILIM VE PAZARLAMA A.Ş."
   },
   "contentrain": {
    "lei": "78900013HVFDCKIXCK92",
@@ -191,7 +209,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "CONTENTRAIN YAZILIM TEKNOLOJİLERİ A.Ş."
   },
   "coprint": {
    "lei": "789000HHNK7LLI738441",
@@ -201,7 +220,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2025-01-03T22:00:00Z"
+   "guncelleme": "2025-01-03T22:00:00Z",
+   "kaynakUnvan": "CO PRİNT MÜHENDİSLİK MAKİNA YAZILIM SANAYİ VE TİCARET A.Ş."
   },
   "corpus": {
    "lei": "789000YOKPW6JFZWD051",
@@ -211,7 +231,8 @@
    "il": "Antalya",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "CORPUS ENERJİ SOLAR ÜRETİM VE TİCARET A.Ş."
   },
   "craniocatch": {
    "lei": "789000F2U9H7854R5N94",
@@ -221,7 +242,8 @@
    "il": "Eskişehir",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "CRANIOCATCH BİLİŞİM TEKNOLOJİLERİ MEDİKAL DENTAL SANAYİ VE TİCARET A.Ş."
   },
   "curve-animation": {
    "lei": "789000C7EGSRRZ8OCX63",
@@ -231,7 +253,8 @@
    "il": "Ankara",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-10-08T22:00:00Z"
+   "guncelleme": "2026-10-08T22:00:00Z",
+   "kaynakUnvan": "CURVE ANİMASYON PRODÜKSİYON VE YAZILIM A.Ş."
   },
   "d-poir-beaute": {
    "lei": "789000LVAKBUNJ9YUQ37",
@@ -241,7 +264,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "ESPOİR SUİSSE SAĞLIK ÜRÜNLERİ PAZARLAMA A.Ş."
   },
   "delivery-one": {
    "lei": "7890001DZDC2CM9RQU80",
@@ -251,7 +275,8 @@
    "il": "Ankara",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "DELIVERY ONE TEKNOLOJİ A.Ş."
   },
   "delsa": {
    "lei": "789000O93LCKZETZXQ47",
@@ -261,7 +286,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-02-01T22:00:00Z"
+   "guncelleme": "2026-02-01T22:00:00Z",
+   "kaynakUnvan": "DELSA BİLGİ VE SAVUNMA TEKNOLOJİLERİ SANAYİ VE TİCARET ANONİM ŞİRTKETİ"
   },
   "dugunbuketi-com": {
    "lei": "789000BXHK1CID2QOR62",
@@ -271,7 +297,8 @@
    "il": "İzmir",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "KABİ PARTNERS BİLİŞİM TEKNOLOJİLERİ A.Ş."
   },
   "egirisim": {
    "lei": "789000PZW4OFLWBP2V04",
@@ -281,7 +308,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "EGİRİŞİM MEDYA HİZMETLERİ A.Ş."
   },
   "epts": {
    "lei": "789000OZ9QTBGUR99J28",
@@ -291,7 +319,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "EPTS ELEKTRONİK VE BİLİŞİM A.Ş."
   },
   "esular": {
    "lei": "789000EFCEFFTNUPIK15",
@@ -301,7 +330,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-04-02T22:00:00Z"
+   "guncelleme": "2026-04-02T22:00:00Z",
+   "kaynakUnvan": "ESG YAZILIM ELEKTRONİK ARGE HİZMETLERİ VE OTOMASYON SANAYİ TİCARET A.Ş."
   },
   "evbee": {
    "lei": "789000D8CFYU1UURSG18",
@@ -311,7 +341,8 @@
    "il": "Eskişehir",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-09-27T22:00:00Z"
+   "guncelleme": "2026-09-27T22:00:00Z",
+   "kaynakUnvan": "EVBEE ELEKTRİKLİ ARAÇ VE ŞARJ SİSTEMLERİ ENERJİ MÜHENDİSLİK ARGE SANAYİ TİCARET A.Ş."
   },
   "eyes-of-solar": {
    "lei": "789000E6IZ9F7AHSN649",
@@ -321,7 +352,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "EHBA TEKNOLOJİ A.Ş."
   },
   "fernvaille": {
    "lei": "789000BHAUTH6W596C44",
@@ -331,7 +363,8 @@
    "il": "Eskişehir",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2025-09-14T22:00:00Z"
+   "guncelleme": "2025-09-14T22:00:00Z",
+   "kaynakUnvan": "NEGENTRA YAZILIM VE OYUN TEKNOLOJİLERİ A.Ş."
   },
   "finq": {
    "lei": "7890006IFDLX97D56330",
@@ -341,7 +374,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "FİNQ TEKNOLOJİ VE İNOVASYON SANAYİ TİCARET A.Ş."
   },
   "foneria": {
    "lei": "789000O69QNYUPRVPM92",
@@ -351,7 +385,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-03-08T22:00:00Z"
+   "guncelleme": "2026-03-08T22:00:00Z",
+   "kaynakUnvan": "GRİ FİNANSAL TEKNOLOJİLER A.Ş."
   },
   "full-egal": {
    "lei": "789000DHP7FQA9D1R224",
@@ -361,7 +396,8 @@
    "il": "Karabük",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2025-12-07T22:00:00Z"
+   "guncelleme": "2025-12-07T22:00:00Z",
+   "kaynakUnvan": "Limbikbox AI Yazılım Anonim Şirketi"
   },
   "genoride": {
    "lei": "7890003GVOFCGSAICV76",
@@ -371,7 +407,8 @@
    "il": "Eskişehir",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "GENORİDE ELEKTRİKLİ ARAÇLAR A.Ş."
   },
   "gezibilen": {
    "lei": "789000CUAIXRWGTKGH10",
@@ -381,7 +418,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "BİLEN BİLİŞİM TEKNOLOJİLERİ TİCARET A.Ş."
   },
   "hamurla": {
    "lei": "789000TFW323ROPEHV59",
@@ -391,7 +429,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "HAMURLA İNŞAAT GIDA A.Ş."
   },
   "help-steps": {
    "lei": "7890001PMCSX2JVZNJ11",
@@ -401,7 +440,8 @@
    "il": "Ankara",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-04-02T22:00:00Z"
+   "guncelleme": "2026-04-02T22:00:00Z",
+   "kaynakUnvan": "PYUA DİJİTAL YAZILIM SANAYİ VE TİCARET A.Ş."
   },
   "heypungi": {
    "lei": "789000VIO33XD4RKNG15",
@@ -411,7 +451,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2025-04-07T22:00:00Z"
+   "guncelleme": "2025-04-07T22:00:00Z",
+   "kaynakUnvan": "DOKSANALTI DİJİTAL YAYINCILIK A.Ş."
   },
   "innfinitive": {
    "lei": "789000NHZK8TGB6ZI142",
@@ -421,7 +462,8 @@
    "il": "Kocaeli",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2025-07-31T22:00:00Z"
+   "guncelleme": "2025-07-31T22:00:00Z",
+   "kaynakUnvan": "INNFINITIVE YAZILIM BİLİŞİM VE DANIŞMANLIK TİCARET A.Ş."
   },
   "ionbee": {
    "lei": "789000D2QBVPZ6Y8CQ23",
@@ -431,7 +473,8 @@
    "il": "Adana",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2025-11-10T22:00:00Z"
+   "guncelleme": "2025-11-10T22:00:00Z",
+   "kaynakUnvan": "ESOK ENERJİ VE TEKNOLOJİ A.Ş."
   },
   "jetconnect": {
    "lei": "78900052XJ6WIWDRNJ42",
@@ -441,7 +484,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "JETCONNECT PERAKENDE LOJİSTİK A.Ş."
   },
   "kivierp": {
    "lei": "7890005R7Q0VJW0HJC23",
@@ -451,7 +495,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-01-12T22:00:00Z"
+   "guncelleme": "2026-01-12T22:00:00Z",
+   "kaynakUnvan": "KİVİ BİLGİ SİSTEMLERİ VE TEKNOLOJİLERİ YAZILIM DANIŞMANLIK HİZMETLERİ TİCARET A.Ş."
   },
   "kratos-3d": {
    "lei": "789000UUYP29LYUM7J26",
@@ -461,7 +506,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "KRATOS 3D TEKNOLOJİLERİ SANAYİ TİCARET A.Ş."
   },
   "macellan-superapp": {
    "lei": "7890001HOR4TNM97XV89",
@@ -471,7 +517,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-11-24T22:00:00Z"
+   "guncelleme": "2026-11-24T22:00:00Z",
+   "kaynakUnvan": "MACELLAN İLERİ TEKNOLOJİ A.Ş."
   },
   "mavikanatlar": {
    "lei": "789000AEYUW1SYO6K240",
@@ -481,7 +528,8 @@
    "il": "Ankara",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-03-08T22:00:00Z"
+   "guncelleme": "2026-03-08T22:00:00Z",
+   "kaynakUnvan": "MAVİKANATLAR TEKNOLOJİ MÜHENDİSLİK VE YAZILIM A.Ş."
   },
   "mediboothvr": {
    "lei": "789000JA0IYH70ZTHI46",
@@ -491,7 +539,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-03-05T23:21:27Z"
+   "guncelleme": "2026-03-05T23:21:27Z",
+   "kaynakUnvan": "MEDIBOOTH SAĞLIK YAZILIM VE TEKNOLOJİLERİ A.Ş."
   },
   "melo-app": {
    "lei": "789000ZA57REMJED6A96",
@@ -501,7 +550,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "MELOKNOWS BİLGİ TEKNOLOJİLERİ VE REKLAM HİZMETLERİ A.Ş."
   },
   "milk-app": {
    "lei": "789000LD7ZVZIUZVRE04",
@@ -511,7 +561,8 @@
    "il": "Ankara",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "PURE SOLUTIONS TEKNOLOJİ VE GIDA A.Ş."
   },
   "miniyol": {
    "lei": "789000EQRJQ7AQ7D2W42",
@@ -521,7 +572,8 @@
    "il": "Kayseri",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2025-12-09T22:00:00Z"
+   "guncelleme": "2025-12-09T22:00:00Z",
+   "kaynakUnvan": "MİNİYOL BİLİŞİM A.Ş."
   },
   "naturiga": {
    "lei": "789000LZUO0CP2R9B191",
@@ -531,7 +583,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-05-31T22:00:00Z"
+   "guncelleme": "2026-05-31T22:00:00Z",
+   "kaynakUnvan": "NATURİGA GIDA A.Ş."
   },
   "networkdry": {
    "lei": "7890006VJG079OZ33Y21",
@@ -541,7 +594,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "KURU TAKSİ TEMİZLİK HİZMETLERİ A.Ş."
   },
   "nevasoft": {
    "lei": "7890003AGM4C91LZDM18",
@@ -551,7 +605,8 @@
    "il": "Ankara",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "NEV YAZILIM SANAYİ VE TİCARET A.Ş."
   },
   "noexit": {
    "lei": "789000WYTZ71FPG46L13",
@@ -561,7 +616,8 @@
    "il": "Ankara",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-07-22T22:00:00Z"
+   "guncelleme": "2026-07-22T22:00:00Z",
+   "kaynakUnvan": "NOEXIT GAMES OYUN BİLİŞİM A.Ş."
   },
   "oleago": {
    "lei": "789000BUW5BO2A5Q3H75",
@@ -571,7 +627,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-11-09T22:00:00Z"
+   "guncelleme": "2026-11-09T22:00:00Z",
+   "kaynakUnvan": "OLEAGO BİO DERİ VE SÜRDÜRÜLEBİLİRLİK ÜRÜNLERİ SANAYİ TİCARET A.Ş."
   },
   "onima": {
    "lei": "7890000P35G57F274090",
@@ -581,7 +638,8 @@
    "il": "Ankara",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "ONİMA BİYOTEKNOLOJİ A.Ş."
   },
   "ortak": {
    "lei": "789000OW0KZHXYFDMA17",
@@ -591,7 +649,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-01-07T22:00:00Z"
+   "guncelleme": "2026-01-07T22:00:00Z",
+   "kaynakUnvan": "ORTAK ONLİNE ELEKTRONİK TİCARET A.Ş."
   },
   "packard": {
    "lei": "789000VH2JZZWXK8X050",
@@ -601,7 +660,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-04-08T22:00:00Z"
+   "guncelleme": "2026-04-08T22:00:00Z",
+   "kaynakUnvan": "PACKARD KLİMA TEKNOLOJİLERİ SANAYİ VE TİCARET A.Ş."
   },
   "pangeavr": {
    "lei": "789000GVIM5W59KP5564",
@@ -611,7 +671,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "ESB OYUN HİZMETLERİ A.Ş."
   },
   "pastacidan": {
    "lei": "789000B7V7T78MJQO475",
@@ -621,7 +682,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2025-07-06T22:00:00Z"
+   "guncelleme": "2025-07-06T22:00:00Z",
+   "kaynakUnvan": "PASTACIDAN GIDA SANAYİ VE TİCARET A.Ş."
   },
   "pharus": {
    "lei": "7890008K4WTPODGD6G72",
@@ -631,7 +693,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "PHARUS TECH MÜHENDİSLİK VE TEKNOLOJİ A.Ş."
   },
   "plantero": {
    "lei": "789000XTVD6B3913IO17",
@@ -641,7 +704,8 @@
    "il": "İzmir",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "BİGETAŞ BİYOTEKNOLOJİ A.Ş."
   },
   "pocket-wifi-turkey": {
    "lei": "7890005ANM5KLMPQ3N94",
@@ -651,7 +715,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2025-11-02T22:00:00Z"
+   "guncelleme": "2025-11-02T22:00:00Z",
+   "kaynakUnvan": "PWT TEKNOLOJİ A.Ş."
   },
   "promoseed": {
    "lei": "78900076Y93760SRRI83",
@@ -661,7 +726,8 @@
    "il": "Kayseri",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-22T22:00:00Z"
+   "guncelleme": "2024-09-22T22:00:00Z",
+   "kaynakUnvan": "PROMOSEED BİYOTEKNOLOJİ A.Ş."
   },
   "qcharge": {
    "lei": "789000GGKMPRKOL4R898",
@@ -671,7 +737,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "META MOBİLİTE ENERJİ A.Ş."
   },
   "rawsome": {
    "lei": "7890004Z2RCS7WHG1D91",
@@ -681,7 +748,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-07-01T22:00:00Z"
+   "guncelleme": "2026-07-01T22:00:00Z",
+   "kaynakUnvan": "PACHAMAMA GIDA TARIM TEKSTİL DANIŞMANLIK SANAYİ VE TİCARET A.Ş."
   },
   "retinow": {
    "lei": "7890004RZUF6QOO51M34",
@@ -691,7 +759,8 @@
    "il": "Ankara",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "RETİNOW SAĞLIK TEKNOLOJİLERİ VE ARGE SANAYİ A.Ş."
   },
   "robotic-mobi": {
    "lei": "789000KVQ3H7TP977R24",
@@ -701,7 +770,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "TESTSUİTE BİLİŞİM VE DANIŞMANLIK A.Ş."
   },
   "saastech-io": {
    "lei": "789000TRE2BLTOCT1A07",
@@ -711,7 +781,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2025-12-01T22:00:00Z"
+   "guncelleme": "2025-12-01T22:00:00Z",
+   "kaynakUnvan": "TEMİZLİKYOLDA İNTERNET HİZMETLERİ A.Ş."
   },
   "saffon-a": {
    "lei": "78900027JEM5RMNECM95",
@@ -721,7 +792,8 @@
    "il": "Eskişehir",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-06-03T22:00:00Z"
+   "guncelleme": "2026-06-03T22:00:00Z",
+   "kaynakUnvan": "SAFFON A TARIM A.Ş."
   },
   "saksi-kampus": {
    "lei": "78900005SKO1ZSJ1B672",
@@ -731,7 +803,8 @@
    "il": "Ankara",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2025-08-10T22:00:00Z"
+   "guncelleme": "2025-08-10T22:00:00Z",
+   "kaynakUnvan": "ZENOTECH YAZILIM VE EĞİTİM TEKNOLOJİLERİ TİCARET A.Ş."
   },
   "scoper": {
    "lei": "789000TQWMJHXR5AKC11",
@@ -741,7 +814,8 @@
    "il": "Ankara",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-07-13T22:00:00Z"
+   "guncelleme": "2026-07-13T22:00:00Z",
+   "kaynakUnvan": "TECHNOMEDİCARE MEDİKAL TİCARET A.Ş."
   },
   "scoutium": {
    "lei": "789000HIY5HLL6D88H72",
@@ -751,7 +825,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "SCOUTİUM FUTBOL TEKNOLOJİLERİ A.Ş."
   },
   "scoutli": {
    "lei": "789000A9EU2QKV6JVG28",
@@ -761,7 +836,8 @@
    "il": "İzmir",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "SCOUTLİ TEKNOLOJİ VE YAZILIM A.Ş."
   },
   "securifyid": {
    "lei": "789000OF47JJ8IXZGN71",
@@ -771,7 +847,8 @@
    "il": "Ankara",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-02-03T22:00:00Z"
+   "guncelleme": "2026-02-03T22:00:00Z",
+   "kaynakUnvan": "SECURİFY BİLİŞİM TEKNOLOJİLERİ VE GÜVENLİĞİ EĞİTİM DANIŞMANLIK SANAYİ VE TİCARET A.Ş."
   },
   "sensiball": {
    "lei": "789000NHMBAEVF2EI828",
@@ -781,7 +858,8 @@
    "il": "Eskişehir",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "SENSİBALL VR ARGE A.Ş."
   },
   "seracell": {
    "lei": "789000QKE5MLXBF7JI85",
@@ -791,7 +869,8 @@
    "il": "Ankara",
    "varlik": "INACTIVE",
    "kayit": "RETIRED",
-   "guncelleme": "2026-12-01T22:00:00Z"
+   "guncelleme": "2026-12-01T22:00:00Z",
+   "kaynakUnvan": "SERACELL BİLİŞİM VE TARIM TEKNOLOJİLERİ A.Ş."
   },
   "shiftplanner": {
    "lei": "789000MAKUI70I2FFW83",
@@ -801,7 +880,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-06-14T22:00:00Z"
+   "guncelleme": "2026-06-14T22:00:00Z",
+   "kaynakUnvan": "SHİFTPLANNER TEKNOLOJİ A.Ş."
   },
   "shopalm": {
    "lei": "789000CR4K04RTPO9N26",
@@ -811,7 +891,8 @@
    "il": "Ankara",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "SHOPALM ÖDEME ÇÖZÜMLERİ VE TEKNOLOJİLERİ A.Ş."
   },
   "shopiverse": {
    "lei": "789000UNC8UZ0X9CJH09",
@@ -821,7 +902,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "SHOPİVERSE TEKNOLOJİ VE YAZILIM A.Ş."
   },
   "sitrettmx": {
    "lei": "789000BDCSLHIRHNEG75",
@@ -831,7 +913,8 @@
    "il": "Konya",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "NOGAYT ENDÜSTRİ KİMYA ARGE İÇ VE DIŞ TİCARET A.Ş."
   },
   "size-me": {
    "lei": "789000R40Z0IIIVFDD06",
@@ -841,7 +924,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "SİZEANDME YAZILIM A.Ş."
   },
   "sparga1": {
    "lei": "789000H7RC62XIHJBO95",
@@ -851,7 +935,8 @@
    "il": "Antalya",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2025-12-09T22:00:00Z"
+   "guncelleme": "2025-12-09T22:00:00Z",
+   "kaynakUnvan": "SPARGA1 TARIM A.Ş."
   },
   "sparga2": {
    "lei": "789000S5HBO573SWX052",
@@ -861,7 +946,8 @@
    "il": "Antalya",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2025-12-09T22:00:00Z"
+   "guncelleme": "2025-12-09T22:00:00Z",
+   "kaynakUnvan": "SPARGA2 TARIM A.Ş."
   },
   "spechtlab": {
    "lei": "789000OL3VG2HO31D851",
@@ -871,7 +957,8 @@
    "il": "Ankara",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "SPECHTLAB YAZILIM İMALAT İTHALAT İHRACAT SANAYİ VE TİCARET A.Ş."
   },
   "steto": {
    "lei": "7890004EWE055D8M1611",
@@ -881,7 +968,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "STETO SAĞLIK BİLİŞİM TURİZM SANAYİ VE TİCARET A.Ş."
   },
   "sugar": {
    "lei": "789000W6LPIUBMBP9Y60",
@@ -891,7 +979,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "SUGAR TECHNOLOGY YAZILIM A.Ş."
   },
   "tamamliyo": {
    "lei": "7890000P7BP3BXX7DR54",
@@ -901,7 +990,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "TAMAMLIYO TEKNOLOJİ A.Ş."
   },
   "taze-yore": {
    "lei": "789000YBOISSKBWGGU02",
@@ -911,7 +1001,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "YÖRESİ ELEKTRONİK TİCARET PERAKENDE GIDA LOJİSTİK A.Ş."
   },
   "tech2bio": {
    "lei": "789000EICE5MUI425W17",
@@ -921,7 +1012,8 @@
    "il": "Kocaeli",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "TECH2BIOLOGY ENDÜSTRİYEL OTOMASYON TEKNOLOJİLERİ A.Ş."
   },
   "toger": {
    "lei": "7890008CARA0PM1CST19",
@@ -931,7 +1023,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-30T22:00:00Z"
+   "guncelleme": "2024-09-30T22:00:00Z",
+   "kaynakUnvan": "MİONTİ ENERJİ VE TEKNOLOJİ AŞ"
   },
   "tourist": {
    "lei": "789000US6551FP8BXW35",
@@ -941,7 +1034,8 @@
    "il": "Bursa",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-07-19T22:00:00Z"
+   "guncelleme": "2026-07-19T22:00:00Z",
+   "kaynakUnvan": "TOURİST MOBİL YAZILIM A.Ş."
   },
   "trexo": {
    "lei": "789000I098M8ODD4IQ33",
@@ -951,7 +1045,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2025-11-20T22:00:00Z"
+   "guncelleme": "2025-11-20T22:00:00Z",
+   "kaynakUnvan": "TREXO İNOVASYON A.Ş."
   },
   "triber": {
    "lei": "789000OV8XB3KM1S5J98",
@@ -961,7 +1056,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "TRİBER TEKNOLOJİ A.Ş."
   },
   "triwi": {
    "lei": "789000RFKQFJHQJPOO06",
@@ -971,7 +1067,8 @@
    "il": "İzmir",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "TRİWİ TEKNOLOJİ YAZILIM VE TİCARET A.Ş."
   },
   "tungasoft": {
    "lei": "789000OMM3BSWM1W6009",
@@ -981,7 +1078,8 @@
    "il": "Bilecik",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "TUNGASOFT YAZILIM EĞİTİM VE DANIŞMANLIK A.Ş."
   },
   "uniq2go": {
    "lei": "789000IUHVNWGQUHZ349",
@@ -991,7 +1089,8 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-03-30T22:00:00Z"
+   "guncelleme": "2026-03-30T22:00:00Z",
+   "kaynakUnvan": "PROTEİN STÜDYO GIDA SANAYİ VE TİCARET A.Ş."
   },
   "woxis": {
    "lei": "789000S1JD01WX5JR752",
@@ -1001,7 +1100,8 @@
    "il": "İzmir",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-07-07T22:00:00Z"
+   "guncelleme": "2026-07-07T22:00:00Z",
+   "kaynakUnvan": "ION TEKNOLOJİ SANAYİ VE TİCARET A.Ş."
   },
   "yapisoft": {
    "lei": "789000PEDJQF7B0AFH54",
@@ -1011,7 +1111,8 @@
    "il": "Bursa",
    "varlik": "ACTIVE",
    "kayit": "LAPSED",
-   "guncelleme": "2024-09-01T22:00:00Z"
+   "guncelleme": "2024-09-01T22:00:00Z",
+   "kaynakUnvan": "YAPISOFT YAZILIM A.Ş."
   }
  },
  "eslesmeyen": [

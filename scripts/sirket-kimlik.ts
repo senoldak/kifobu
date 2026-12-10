@@ -26,6 +26,8 @@ const YENIDEN_MS = 15_000;
 const DENEME = 4;
 const SAYFA = 200;
 const ADAY = 50; // ilk kelime genel olabilir (GRİ, NEV): tam ad eşleşmesi için geniş aday listesi
+const mkkYazimi = (ad: string) =>
+  ad.trim().replace(/\s+/g, ' ').toLocaleUpperCase('tr').replace(/\s+A\.?\s?Ş\.?$/, ' ANONİM ŞİRKETİ');
 const BASLIK = { Accept: 'application/vnd.api+json', 'User-Agent': 'kifobu-veri/1.0 (+https://kifobu.com)' };
 
 export async function guncelle({
@@ -65,7 +67,9 @@ export async function guncelle({
   const adayli = girisimler.filter((g): g is { slug: string; sirket: string } => Boolean(g.sirket));
   const bilinenLei = new Map<string, string>(); // slug → LEI
   for (const g of adayli) {
-    const lei = elle[g.slug] ?? onceki?.girisimler[g.slug]?.lei;
+    // Eski eşleşme yalnız kaynak unvan aynıysa korunur: GLEIF'teki ad değişikliği bağı koparmaz, editörün unvan düzeltmesi koparır.
+    const eski = onceki?.girisimler[g.slug];
+    const lei = elle[g.slug] ?? (eski && eski.kaynakUnvan === g.sirket ? eski.lei : undefined);
     if (lei) bilinenLei.set(g.slug, lei);
   }
 
@@ -77,13 +81,24 @@ export async function guncelle({
     u.searchParams.set('page[size]', String(SAYFA));
     for (const r of await al(u.toString())) leiKaydi.set(r.attributes.lei, r);
   }
+  // GLEIF'ten LEI silinmez (emekli ve iptal kayıtlar da sorgulanır): eksik kayıt, bozuk ya da yarım yanıt demektir.
+  // Devam edilirse eşleşmeler sessizce düşer ve sayfalardan kimlik silinir; dosya yazılmadan durulur.
+  const eksik = leiler.filter((l) => !leiKaydi.has(l));
+  if (eksik.length) throw new Error(`GLEIF: ${eksik.length} LEI kaydı dönmedi (${eksik.slice(0, 5).join(', ')})`);
 
   const yeni: Record<string, SirketKimligi> = {};
   const eslesmeyen: KimlikDosyasi['eslesmeyen'] = [];
   for (const g of adayli) {
     let r = leiKaydi.get(bilinenLei.get(g.slug) ?? '') ?? null;
-    // GLEIF'in metin araması İ ile I'yı ayırır ve birden çok kelimede sıkılaşır: ilk kelime, önce Türkçe büyük harfle
-    // (NATURİGA), bulunamazsa düz büyük harfle (AIRCAR) aranır; seçimi her zaman eslestir'in tam ad eşleşmesi yapar.
+    // 1) Tam unvan, GLEIF'teki MKK yazımıyla (Türkçe büyük harf, "ANONİM ŞİRKETİ"): yaygın ilk kelimede (BİLİŞİM, 142
+    //    kayıt) hedef aday listesinin dışına düşebilir. 2) İlk kelime: metin araması İ ile I'yı ayırır, önce Türkçe büyük
+    //    harf (NATURİGA), sonra düz büyük harf (AIRCAR). Seçimi her zaman eslestir'in tam ad eşleşmesi yapar.
+    if (!r) {
+      const u = new URL(API);
+      u.searchParams.set('filter[entity.legalName]', mkkYazimi(g.sirket));
+      u.searchParams.set('filter[entity.legalAddress.country]', 'TR');
+      r = eslestir(g.sirket, await al(u.toString()));
+    }
     if (!r) {
       const ilk = g.sirket.trim().split(/\s+/)[0];
       for (const sorgu of new Set([ilk.toLocaleUpperCase('tr'), ilk.toUpperCase()])) {
@@ -95,7 +110,7 @@ export async function guncelle({
         if (r) break;
       }
     }
-    if (r) yeni[g.slug] = kayitOku(r, iller);
+    if (r) yeni[g.slug] = { ...kayitOku(r, iller), kaynakUnvan: g.sirket };
     else eslesmeyen.push({ slug: g.slug, sirket: g.sirket });
   }
 

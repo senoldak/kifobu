@@ -21,7 +21,9 @@ function sahte(kayitlar: GleifKaydi[], { bozuk = 0 } = {}) {
     const q = new URL(u).searchParams;
     const lei = q.get('filter[lei]');
     const metin = q.get('filter[fulltext]');
-    const data = lei ? kayitlar.filter((r) => lei.split(',').includes(r.attributes.lei))
+    const tam = q.get('filter[entity.legalName]');
+    const data = tam !== null ? kayitlar.filter((r) => r.attributes.entity.legalName.name === tam)
+      : lei ? kayitlar.filter((r) => lei.split(',').includes(r.attributes.lei))
       : kayitlar.filter((r) => r.attributes.entity.legalName.name.toLocaleUpperCase('tr').includes(String(metin).toLocaleUpperCase('tr')));
     return { ok: true, status: 200, json: async () => ({ data }) };
   };
@@ -38,20 +40,20 @@ const kimlik = (lei: string, unvan: string, varlik = 'ACTIVE') => ({ lei, unvan,
 
 test('eşleşmiş girişim LEI ile tek istekte tazelenir; unvan değişse de bağlı kalır', async () => {
   const { hent, istekler } = sahte([kayit('L1', 'YENİ AD TEKNOLOJİ ANONİM ŞİRKETİ')]);
-  const { dosya } = await guncelle({ girisimler: [{ slug: 'a', sirket: 'ESKİ AD A.Ş.' }], onceki: onceki({ a: kimlik('L1', 'ESKİ AD ANONİM ŞİRKETİ') }), hent, ...bekleyen() });
+  const { dosya } = await guncelle({ girisimler: [{ slug: 'a', sirket: 'ESKİ AD A.Ş.' }], onceki: onceki({ a: { ...kimlik('L1', 'ESKİ AD ANONİM ŞİRKETİ'), kaynakUnvan: 'ESKİ AD A.Ş.' } }), hent, ...bekleyen() });
   assert.equal(istekler.length, 1);
   assert.match(istekler[0], /filter%5Blei%5D=L1|filter\[lei\]=L1/);
   assert.equal(dosya.girisimler.a.unvan, 'YENİ AD TEKNOLOJİ ANONİM ŞİRKETİ');
   assert.equal(dosya.girisimler.a.kurulus, '2021-07-05');
 });
 
-test('yeni girişim adın ilk kelimesiyle, önce Türkçe büyük harfle aranır', async () => {
+test('yeni girişim önce MKK yazımındaki tam unvanla aranır', async () => {
   const { hent, istekler } = sahte([kayit('L2', 'NATURİGA GIDA ANONİM ŞİRKETİ'), kayit('L3', 'NATURİGA GIDA PAZARLAMA ANONİM ŞİRKETİ')]);
   const { dosya } = await guncelle({ girisimler: [{ slug: 'n', sirket: 'Naturiga Gıda A.Ş.' }], hent, ...bekleyen() });
-  const q = new URL(istekler[0]).searchParams;
-  assert.equal(q.get('filter[fulltext]'), 'NATURİGA');
-  assert.equal(q.get('filter[entity.legalAddress.country]'), 'TR');
   assert.equal(istekler.length, 1);
+  const q = new URL(istekler[0]).searchParams;
+  assert.equal(q.get('filter[entity.legalName]'), 'NATURİGA GIDA ANONİM ŞİRKETİ');
+  assert.equal(q.get('filter[entity.legalAddress.country]'), 'TR');
   assert.equal(dosya.girisimler.n.lei, 'L2');
 });
 
@@ -59,7 +61,7 @@ test('yeni girişim adın ilk kelimesiyle, önce Türkçe büyük harfle aranır
 test('Türkçe büyük harf bulamazsa düz büyük harfle yeniden aranır', async () => {
   const { hent, istekler } = sahte([kayit('L8', 'AIRCAR TEKNOLOJİ VE HAVACILIK ANONİM ŞİRKETİ')]);
   const { dosya } = await guncelle({ girisimler: [{ slug: 'a', sirket: 'Aircar Teknoloji ve Havacılık A.Ş.' }], hent, ...bekleyen() });
-  assert.deepEqual(istekler.map((u) => new URL(u).searchParams.get('filter[fulltext]')), ['AİRCAR', 'AIRCAR']);
+  assert.deepEqual(istekler.map((u) => new URL(u).searchParams.get('filter[fulltext]')), [null, 'AİRCAR', 'AIRCAR']);
   assert.equal(dosya.girisimler.a.lei, 'L8');
 });
 
@@ -72,7 +74,7 @@ test('elle eşleme ad aramasından önce gelir ve sonraki çalıştırmaya taş�
 });
 
 test('belirsiz ad eşleşmez, eşleşmeyenlere yazılır; unvanı olmayan girişim atlanır', async () => {
-  const { hent } = sahte([kayit('L5', 'PROTEİN STÜDYO ANONİM ŞİRKETİ'), kayit('L6', 'PROTEİN STÜDYO A.Ş.')]);
+  const { hent } = sahte([kayit('L5', 'PROTEİN STÜDYO ANONİM ŞİRKETİ'), kayit('L6', 'PROTEİN STÜDYO ANONİM ŞİRKETİ')]);
   const { dosya } = await guncelle({ girisimler: [{ slug: 'p', sirket: 'PROTEİN STÜDYO A.Ş.' }, { slug: 'u', sirket: null }], hent, ...bekleyen() });
   assert.deepEqual(dosya.girisimler, {});
   assert.deepEqual(dosya.eslesmeyen, [{ slug: 'p', sirket: 'PROTEİN STÜDYO A.Ş.' }]);
@@ -105,6 +107,36 @@ test('istekler arasında 1,1 saniye beklenir', async () => {
   const b = bekleyen();
   const { hent, istekler } = sahte([]);
   await guncelle({ girisimler: [{ slug: 'a', sirket: 'A A.Ş.' }, { slug: 'b', sirket: 'B A.Ş.' }, { slug: 'c', sirket: 'C A.Ş.' }], hent, bekle: b.bekle });
-  assert.equal(istekler.length, 3);
-  assert.deepEqual(b.cagrilar, [1100, 1100]);
+  assert.equal(istekler.length, 6); // her biri: tam unvan + ilk kelime
+  assert.deepEqual(b.cagrilar, [1100, 1100, 1100, 1100, 1100]);
+});
+
+// ── Son inceleme düzeltmeleri ───────────────────────────────────────────
+test('LEI toplu yanıtında eksik kayıt varsa fırlar (boş 200 veriyi silmesin)', async () => {
+  const { hent } = sahte([]);
+  await assert.rejects(
+    guncelle({ girisimler: [{ slug: 'a', sirket: 'A A.Ş.' }], onceki: onceki({ a: { ...kimlik('L1', 'A ANONİM ŞİRKETİ'), kaynakUnvan: 'A A.Ş.' } }), hent, ...bekleyen() }),
+    /L1/,
+  );
+});
+
+test('kaynak unvan değişirse LEI bağı bırakılır ve adla yeniden eşlenir', async () => {
+  const { hent, istekler } = sahte([kayit('L1', 'ESKİ YANLIŞ ANONİM ŞİRKETİ'), kayit('L9', 'DOĞRU ŞİRKET ANONİM ŞİRKETİ')]);
+  const { dosya } = await guncelle({
+    girisimler: [{ slug: 'a', sirket: 'DOĞRU ŞİRKET A.Ş.' }],
+    onceki: onceki({ a: { ...kimlik('L1', 'ESKİ YANLIŞ ANONİM ŞİRKETİ'), kaynakUnvan: 'ESKİ YANLIŞ A.Ş.' } }),
+    hent, ...bekleyen(),
+  });
+  assert.equal(dosya.girisimler.a.lei, 'L9');
+  assert.equal(dosya.girisimler.a.kaynakUnvan, 'DOĞRU ŞİRKET A.Ş.');
+  assert.ok(istekler.every((u) => !new URL(u).searchParams.get('filter[lei]')));
+});
+
+// "BİLİŞİM" gibi yaygın ilk kelimede (TR'de 142 kayıt) hedef ilk 50 adayın dışına düşebilir: önce tam unvan sorulur.
+test('tam unvan filtresi önce denenir', async () => {
+  const { hent, istekler } = sahte([kayit('L10', 'BİLİŞİM SCHOOL EĞİTİM TEKNOLOJİLERİ ANONİM ŞİRKETİ')]);
+  const { dosya } = await guncelle({ girisimler: [{ slug: 'b', sirket: 'BİLİŞİM SCHOOL EĞİTİM TEKNOLOJİLERİ A.Ş.' }], hent, ...bekleyen() });
+  assert.equal(istekler.length, 1);
+  assert.equal(new URL(istekler[0]).searchParams.get('filter[entity.legalName]'), 'BİLİŞİM SCHOOL EĞİTİM TEKNOLOJİLERİ ANONİM ŞİRKETİ');
+  assert.equal(dosya.girisimler.b.lei, 'L10');
 });

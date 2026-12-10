@@ -25,6 +25,8 @@ export interface SirketKimligi {
   varlik: string;
   kayit: string;
   guncelleme: string | null;
+  /** Eşleşmenin yapıldığı kampanya unvanı: değişirse (editör düzeltmesi) LEI bağı bırakılır, adla yeniden eşlenir. */
+  kaynakUnvan?: string;
 }
 
 const KATLA: Record<string, string> = { İ: 'I', Ş: 'S', Ğ: 'G', Ü: 'U', Ö: 'O', Ç: 'C' };
@@ -74,9 +76,11 @@ export function eslestir(unvan: string, adaylar: GleifKaydi[]): GleifKaydi | nul
 
 const gunAyYil = (t: string) => `${t.slice(8, 10)}.${t.slice(5, 7)}.${t.slice(0, 4)}`;
 
-export function kunyeKimlik(k: SirketKimligi | undefined) {
+/** @param ilkBaslangic girişimin ilk kampanyasının başlangıç günü: şirket kampanyadan sonra kurulabilir (sonradan). */
+export function kunyeKimlik(k: SirketKimligi | undefined, ilkBaslangic?: string | null) {
   if (!k) return null;
   return {
+    sonradan: Boolean(k.kurulus && ilkBaslangic && k.kurulus > ilkBaslangic),
     kurulus: k.kurulus ? gunAyYil(k.kurulus) : null,
     merkez: k.il,
     lei: k.lei,

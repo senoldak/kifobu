@@ -102,7 +102,7 @@ const dd = dolar(fonlamaSonrasi, vitrin.baslangic);
 
 // Şirket kimliği (GLEIF): kuruluş, merkez, LEI, MERSİS. Eşleşmemiş girişimde hiçbiri görünmez.
 const sirketKimligi = (kimlikVeri.girisimler as Record<string, SirketKimligi>)[g.slug];
-const kimlik = kunyeKimlik(sirketKimligi);
+const kimlik = kunyeKimlik(sirketKimligi, ks[0]?.baslangic);
 
 // Künye kartı: hedef çubuğu (CSP: satır içi stil yok, SVG genişlikleri öznitelikle)
 const kartYuzde = gerceklesme(son) ?? 0;
@@ -339,7 +339,7 @@ const jsonLd = sayfaLd({ site: Astro.site!, yol, ad: `${g.ad} kitle fonlama kamp
           <div><small>Nitelikli</small><strong>{sayi(son.nitelikli)}</strong></div>
           <div><small>Başlangıç</small><strong>{kisa(son.baslangic)}</strong></div>
           <div><small>Bitiş</small><strong>{kisa(son.bitis)}</strong></div>
-          {kimlik?.kurulus && <div><small>Kuruluş</small><strong>{kimlik.kurulus}</strong></div>}
+          {kimlik?.kurulus && <div><small>Kuruluş</small><strong>{kimlik.kurulus}</strong>{kimlik.sonradan && <span class="gs-sonradan">kampanyadan sonra</span>}</div>}
           {kimlik?.merkez && <div><small>Merkez</small><strong>{kimlik.merkez}</strong></div>}
         </div>
         {gruplar.length > 0 && <p class="gs-kucuk"><a href="#pay-ilanlari">Pay ilanları</a> · {gruplar.map((p: any) => `${p.kod} ${p.grup}`).join(', ')}</p>}
@@ -411,5 +411,6 @@ const jsonLd = sayfaLd({ site: Astro.site!, yol, ad: `${g.ad} kitle fonlama kamp
   .gs-hucre strong { font-weight: 600; font-variant-numeric: tabular-nums; }
   .gs-kaynak { font-size: 0.75rem; color: var(--gri); margin: 12px 0 0; line-height: 1.5; }
   .gs-kimlik { font-size: 0.75rem; color: var(--gri); margin: 10px 0 0; line-height: 1.5; font-variant-numeric: tabular-nums; }
+  .gs-sonradan { display: block; font-size: 0.72rem; color: var(--gri); }
   .gs-kimlik a, .gs-kimlik span { color: inherit; white-space: nowrap; }
 </style>

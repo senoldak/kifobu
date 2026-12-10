@@ -54,12 +54,18 @@ const K: SirketKimligi = { lei: '789000TQZVGF3WV4OT12', unvan: 'ANCYRA', mersis:
 
 test('kunyeKimlik künye satırlarını verir, durum bilgisi vermez', () => {
   assert.equal(kunyeKimlik(undefined), null);
-  assert.deepEqual(kunyeKimlik(K), { kurulus: '28.05.2025', merkez: 'Ankara', lei: K.lei, mersis: K.mersis, gleifUrl: 'https://search.gleif.org/#/record/789000TQZVGF3WV4OT12' });
-  assert.deepEqual(kunyeKimlik({ ...K, kurulus: null, il: null, mersis: null }), { kurulus: null, merkez: null, lei: K.lei, mersis: null, gleifUrl: 'https://search.gleif.org/#/record/789000TQZVGF3WV4OT12' });
+  assert.deepEqual(kunyeKimlik(K), { sonradan: false, kurulus: '28.05.2025', merkez: 'Ankara', lei: K.lei, mersis: K.mersis, gleifUrl: 'https://search.gleif.org/#/record/789000TQZVGF3WV4OT12' });
+  assert.deepEqual(kunyeKimlik({ ...K, kurulus: null, il: null, mersis: null }), { sonradan: false, kurulus: null, merkez: null, lei: K.lei, mersis: null, gleifUrl: 'https://search.gleif.org/#/record/789000TQZVGF3WV4OT12' });
 });
 
 test('orgLd boş alanları çıkarır, leiCode her zaman var', () => {
   assert.deepEqual(orgLd(K), { leiCode: K.lei, foundingDate: '2025-05-28', address: { '@type': 'PostalAddress', addressLocality: 'Ankara', addressCountry: 'TR' } });
   assert.deepEqual(orgLd({ ...K, kurulus: null, il: null }), { leiCode: K.lei, address: { '@type': 'PostalAddress', addressCountry: 'TR' } });
   assert.deepEqual(orgLd(undefined), {});
+});
+
+test('kuruluş ilk kampanyadan sonraysa künye bunu söyler', () => {
+  assert.equal(kunyeKimlik({ ...K, kurulus: '2021-10-08' }, '2021-06-28')?.sonradan, true);
+  assert.equal(kunyeKimlik({ ...K, kurulus: '2019-10-10' }, '2025-11-04')?.sonradan, false);
+  assert.equal(kunyeKimlik({ ...K, kurulus: null }, '2025-11-04')?.sonradan, false);
 });
