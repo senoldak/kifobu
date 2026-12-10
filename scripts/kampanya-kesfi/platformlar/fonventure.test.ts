@@ -103,6 +103,8 @@ test('detay: fonlama dönemindeki kampanya (Quad Robotics)', () => {
   assert.equal(d.toplanan, 170000);
   assert.equal(d.yatirimci, 6);
   assert.equal(d.nitelikli, 1);
+  assert.equal(d.onTalep, 4747500); // fonlamada etiket yalnız "Ön Talep Toplamı"
+  assert.equal(d.onTalepKisi, 152);
   assert.equal(d.bitti, false);
   assert.equal(d.fonlandi, null);
 });
@@ -139,8 +141,13 @@ test('detay: ön talep tutarı ve kişi sayısı (Quad Robotics); etiket silinin
   const d = fonventure.detay(quad);
   assert.equal(d.onTalep, 3466500);
   assert.equal(d.onTalepKisi, 112);
-  const e = fonventure.detay(quad.replace(/Toplam Ön Talep/g, 'X').replace(/Ön Talep Sayısı/g, 'Y'));
+  const e = fonventure.detay(
+    quad.replace(/Toplam Ön Talep/g, 'X').replace(/Ön Talep Toplamı/g, 'X').replace(/Ön Talep Sayısı/g, 'Y'),
+  );
   assert.equal(e.onTalep, null);
   assert.equal(e.onTalepKisi, null);
-  assert.equal(fonventure.detay(offgrid).onTalep, null);
+  // Biten sayfa da ön talep özetini "Ön Talep Toplamı" etiketiyle gösterir; tutar kişi sayısıyla birlikte okunur.
+  const og = fonventure.detay(offgrid);
+  assert.equal(og.onTalep, 2778750);
+  assert.equal(og.onTalepKisi, 107);
 });
