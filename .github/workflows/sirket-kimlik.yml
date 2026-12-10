@@ -1,0 +1,46 @@
+# Şirket kimliği: girişim sayfalarındaki kuruluş, merkez, LEI ve MERSİS verisini (src/data/sirket-kimlik.json) GLEIF'ten tazeler.
+# Kaynak: GLEIF (api.gleif.org), anahtarsız, CC0 1.0. Eşleşmiş girişimler LEI ile toplu, yeniler adla aranır.
+# Haftada bir yeter: yeni girişimler kampanyaları kapanınca arşive girer, kimlik bilgisi seyrek değişir. Gecikme önemsiz
+# olduğu için mecmua-saat değil, GitHub cron'u kullanılır. Durum geçişleri (ACTIVE → INACTIVE) yalnız iş özetine yazılır.
+# Site ayrıca yayınlanmaz: veri, sitenin bir sonraki olağan derlemesinde görünür.
+name: Şirket kimliği (GLEIF)
+
+on:
+  schedule:
+    - cron: '15 5 * * 1' # pazartesi 05:15 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sirket-kimlik
+  cancel-in-progress: false
+
+jobs:
+  tazele:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .node-version
+
+      - name: GLEIF'ten tazele
+        run: node --experimental-strip-types scripts/sirket-kimlik.ts
+
+      - name: Commit
+        run: |
+          git config user.name "kifobu-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/sirket-kimlik.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Bot: şirket kimliği verisi [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          exit 1
