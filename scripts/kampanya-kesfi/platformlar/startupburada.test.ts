@@ -149,3 +149,16 @@ test('liste: bağlantısı olmayan kart atlanır, bozuk slug düşürmez', () =>
   assert.equal(k.length, 1);
   assert.equal(k[0].ad, 'bozuk%E0%A4%A');
 });
+
+// fonVenture'da fonlamadaki kartın ilk bağlantısı yatırım formuydu ("kampanya/yatirim-yap/<id>"), okuyucu onu kampanya
+// sayfası sandı (2026-12-10). Kampanya sayfası tek parçalıdır (kampanyalar/<slug>); alt yollu bağlantı kampanya sayılmaz.
+test('liste: alt yollu (form) bağlantı kampanya sayfası sayılmaz, kartın kendi sayfası alınır', () => {
+  const kart = (ic: string) => `<section class="x"><div class="text-default  d32">Açık</div><div class="card-main">${ic}</div></section>`;
+  const html =
+    kart('<a href="kampanyalar/abc/yatirim-yap">Yatırım Yap</a><a href="kampanyalar/abc">İncele</a>') +
+    kart('<a href="/kampanyalar/xyz/on-talep">Ön Talep</a>');
+  const k = startupburada.liste(html, LISTE_URL);
+  assert.deepEqual(k.map((x) => x.url), ['https://www.startupburada.com/kampanyalar/abc']);
+  // Yalnız form bağlantısı olan kart sessizce düşmez: bağlantısız kart olarak uyarıya girer.
+  assert.ok(startupburada.bilinmeyenKartlar!(html).length > 0);
+});

@@ -81,6 +81,10 @@ function kartAdi(href: string): string {
   }
 }
 
+/** Kampanya sayfası bağlantısı: tek parçalı `kampanyalar/<slug>`. Alt yollu bağlantılar (yatırım, ön talep formu gibi)
+ * kampanya sayfası değildir; kartta önce gelseler de alınmaz. */
+const KAMPANYA_HREF = /href="(\/?kampanyalar\/[^"/?#]+)"/i;
+
 /** Kartlar `<div class="card-main"><a href="kampanyalar/slug">`; bölüm (`<section>`) başlığı ilk `text-default`
  * satırıdır. Statik ana sayfada yalnız "Hedefine Ulaşan Kampanyalar" bölümü çizilir (biten, atlanır); Aktif/Yakında
  * sekme bloğu ve /kampanyalar listesi tarayıcıda çizilir, statik HTML'de kart yoktur. Başlığı biten sözlüğünde
@@ -96,7 +100,7 @@ function liste(html: string, listeUrl: string): ListeKaydi[] {
     if (BITTI_BASLIKLARI.some((d) => baslik.includes(d))) continue;
     const yakinda = /yakında|başlayacak/.test(baslik);
     for (const parca of icerik.split(/<div class="card-main"/i).slice(1)) {
-      const href = parca.match(/href="(kampanyalar\/[^"?#]+|\/kampanyalar\/[^"?#]+)"/i)?.[1];
+      const href = parca.match(KAMPANYA_HREF)?.[1];
       if (!href) continue;
       const url = new URL(href, listeUrl).href;
       if (gorulen.has(url)) continue;
@@ -119,7 +123,7 @@ function bilinmeyenKartlar(html: string): string[] {
     const baslik = metne(icerik.match(/<div class="text-default[^"]*"[^>]*>([\s\S]*?)<\/div>/i)?.[1] ?? '');
     etiketler.push(baslik);
     for (const kart of kartlar) {
-      if (!bitmis(baslik) && !/href="\/?kampanyalar\/[^"?#]+"/i.test(kart)) baglantisizlar.push(baslik);
+      if (!bitmis(baslik) && !KAMPANYA_HREF.test(kart)) baglantisizlar.push(baslik);
     }
   }
   return kartTurleri(etiketler, (e) => bitmis(e) || /yakında|başlayacak/.test(e) || AKTIF_ETIKET.test(e), baglantisizlar);
