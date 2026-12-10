@@ -1,0 +1,1028 @@
+{
+ "guncelleme": "2026-12-10T09:49:52.286Z",
+ "kaynak": "GLEIF (Global Legal Entity Identifier Foundation)",
+ "lisans": "CC0 1.0",
+ "girisimler": {
+  "actv": {
+   "lei": "789000MR4KXVPC6D6P34",
+   "unvan": "ACTV BİYOTEKNOLOJİ LABORATUVAR SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0005055247000019",
+   "kurulus": "2015-06-08",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "aihear": {
+   "lei": "789000COL27FPAJ6NA46",
+   "unvan": "AIHEAR TEKNOLOJİ ANONİM ŞİRKETİ",
+   "mersis": "0010166147700001",
+   "kurulus": "2021-11-18",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "aircar": {
+   "lei": "78900098K3AP1KQC0J51",
+   "unvan": "AIRCAR TEKNOLOJİ VE HAVACILIK ANONİM ŞİRKETİ",
+   "mersis": "0010151779300001",
+   "kurulus": "2019-10-10",
+   "il": "Kocaeli",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2025-12-10T22:00:00Z"
+  },
+  "alisverislio": {
+   "lei": "7890003G26AF13CJLM68",
+   "unvan": "ALIŞVERİŞLİO FİNANSAL TEKNOLOJİ VE YAZILIM GELİŞTİRME ANONİM ŞİRKETİ",
+   "mersis": "476277-5",
+   "kurulus": "2023-08-23",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "alpgen": {
+   "lei": "789000V8KOVDNP3RSM70",
+   "unvan": "ALPGEN ROBOTİCS TEKNOLOJİ ANONİM ŞİRKETİ",
+   "mersis": "0057052589700001",
+   "kurulus": "2021-12-03",
+   "il": "Ankara",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-11-19T22:00:00Z"
+  },
+  "amazoi": {
+   "lei": "789000B0KSHN1NFFZE19",
+   "unvan": "AMAZOİ TEKNİK SİMÜLASYON YAZILIM ANONİM ŞİRKETİ",
+   "mersis": "0069131570000001",
+   "kurulus": "2022-01-11",
+   "il": "Ankara",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "ancyra-studio": {
+   "lei": "789000TQZVGF3WV4OT12",
+   "unvan": "ANCYRA STÜDYO YAZILIM ANONİM ŞİRKETİ",
+   "mersis": "0069159004600001",
+   "kurulus": "2025-05-28",
+   "il": "Ankara",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-06-01T22:00:00Z"
+  },
+  "arkerobox": {
+   "lei": "789000KM9FIC6E46Y803",
+   "unvan": "ARKEROBOX EĞİTİCİ OYUN TEKNOLOJİLERİ ANONİM ŞİRKETİ",
+   "mersis": "0079077823900001",
+   "kurulus": "2021-12-09",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "atronmac": {
+   "lei": "7890004P1361IVNN4W03",
+   "unvan": "ATRONMAC MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0103144228700001",
+   "kurulus": "2022-06-22",
+   "il": "Bursa",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2025-07-07T22:00:00Z"
+  },
+  "authtake": {
+   "lei": "789000R2GJ7K90CX9X24",
+   "unvan": "AUTHTAKE TEKNOLOJİ ANONİM ŞİRKETİ",
+   "mersis": "0103134626100001",
+   "kurulus": "2021-11-12",
+   "il": "Ankara",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2025-04-02T22:00:00Z"
+  },
+  "bataryasan": {
+   "lei": "789000QZCV3H7W1A3G75",
+   "unvan": "BATARYASAN ENERJİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0149096274700001",
+   "kurulus": "2020-10-01",
+   "il": "Kayseri",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "bebehum": {
+   "lei": "7890004ZR3EBNZB6IY85",
+   "unvan": "GÜRLER GLOBAL MAĞAZACILIK SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0445016460400015",
+   "kurulus": "2016-02-01",
+   "il": "Düzce",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-11-24T22:00:00Z"
+  },
+  "bilisim-school": {
+   "lei": "789000P92GJRX5UZEE56",
+   "unvan": "BİLİŞİM SCHOOL EĞİTİM TEKNOLOJİLERİ ANONİM ŞİRKETİ",
+   "mersis": "0175094110400001",
+   "kurulus": "2021-04-21",
+   "il": "Ankara",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "bloocell": {
+   "lei": "789000BNJ84292361W08",
+   "unvan": "BLOOCELL SAĞLIK TEKNOLOJİLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0178169898100001",
+   "kurulus": "2016-03-30",
+   "il": "Sakarya",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-08-25T22:00:00Z"
+  },
+  "buky-talk": {
+   "lei": "789000Q38ZHTG3YPVB52",
+   "unvan": "BUKYTALK BİLGİ TEKNOLOJİLERİ EĞİTİM VE DANIŞMANLIK ANONİM ŞİRKETİ",
+   "mersis": "0188108570200001",
+   "kurulus": "2020-12-16",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "byqee": {
+   "lei": "789000Z4B6OIVNAPU108",
+   "unvan": "BYQEE TEKNOLOJİ ANONİM ŞİRKETİ",
+   "mersis": "0195069571700001",
+   "kurulus": "2021-12-29",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-12-13T22:00:00Z"
+  },
+  "clicksy": {
+   "lei": "789000H4UDNF8SIHCL82",
+   "unvan": "CLİCKSY YAZILIM SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0211136597300001",
+   "kurulus": "2022-05-18",
+   "il": "İstanbul",
+   "varlik": "INACTIVE",
+   "kayit": "RETIRED",
+   "guncelleme": "2026-12-01T22:00:00Z"
+  },
+  "compactive": {
+   "lei": "7890007WKG2GBY536238",
+   "unvan": "COMPACTİVE OYUN YAZILIM VE PAZARLAMA ANONİM ŞİRKETİ",
+   "mersis": "0211143741600001",
+   "kurulus": "2018-07-12",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "contentrain": {
+   "lei": "78900013HVFDCKIXCK92",
+   "unvan": "CONTENTRAIN YAZILIM TEKNOLOJİLERİ ANONİM ŞİRKETİ",
+   "mersis": "0211141869900001",
+   "kurulus": "2023-01-26",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "coprint": {
+   "lei": "789000HHNK7LLI738441",
+   "unvan": "CO PRİNT MÜHENDİSLİK MAKİNA YAZILIM SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0211134597100001",
+   "kurulus": "2022-01-18",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2025-01-03T22:00:00Z"
+  },
+  "corpus": {
+   "lei": "789000YOKPW6JFZWD051",
+   "unvan": "CORPUS ENERJİ SOLAR ÜRETİM VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0212105217700001",
+   "kurulus": "2022-08-24",
+   "il": "Antalya",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "craniocatch": {
+   "lei": "789000F2U9H7854R5N94",
+   "unvan": "CRANIOCATCH BİLİŞİM TEKNOLOJİLERİ MEDİKAL DENTAL SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0215059823700001",
+   "kurulus": "2022-01-18",
+   "il": "Eskişehir",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "curve-animation": {
+   "lei": "789000C7EGSRRZ8OCX63",
+   "unvan": "CURVE ANİMASYON PRODÜKSİYON VE YAZILIM ANONİM ŞİRKETİ",
+   "mersis": "0216148392300001",
+   "kurulus": "2014-03-27",
+   "il": "Ankara",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-10-08T22:00:00Z"
+  },
+  "d-poir-beaute": {
+   "lei": "789000LVAKBUNJ9YUQ37",
+   "unvan": "ESPOİR SUİSSE SAĞLIK ÜRÜNLERİ PAZARLAMA ANONİM ŞİRKETİ",
+   "mersis": "0380131431500001",
+   "kurulus": "2019-11-20",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "delivery-one": {
+   "lei": "7890001DZDC2CM9RQU80",
+   "unvan": "DELIVERY ONE TEKNOLOJİ ANONİM ŞİRKETİ",
+   "mersis": "0273130917100001",
+   "kurulus": "2020-09-30",
+   "il": "Ankara",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "delsa": {
+   "lei": "789000O93LCKZETZXQ47",
+   "unvan": "DELSA BİLGİ VE SAVUNMA TEKNOLOJİLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0274218137800001",
+   "kurulus": "2021-04-12",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-02-01T22:00:00Z"
+  },
+  "dugunbuketi-com": {
+   "lei": "789000BXHK1CID2QOR62",
+   "unvan": "KABİ PARTNERS BİLİŞİM TEKNOLOJİLERİ ANONİM ŞİRKETİ",
+   "mersis": "0485138242200001",
+   "kurulus": "2019-07-29",
+   "il": "İzmir",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "egirisim": {
+   "lei": "789000PZW4OFLWBP2V04",
+   "unvan": "EGİRİŞİM MEDYA HİZMETLERİ ANONİM ŞİRKETİ",
+   "mersis": "0325111137700001",
+   "kurulus": "2020-12-07",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "epts": {
+   "lei": "789000OZ9QTBGUR99J28",
+   "unvan": "EPTS ELEKTRONİK VE BİLİŞİM ANONİM ŞİRKETİ",
+   "mersis": "0336108003200001",
+   "kurulus": "2020-01-21",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "esular": {
+   "lei": "789000EFCEFFTNUPIK15",
+   "unvan": "ESG YAZILIM ELEKTRONİK ARGE HİZMETLERİ VE OTOMASYON SANAYİ TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0379084980500001",
+   "kurulus": "2019-04-25",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-04-02T22:00:00Z"
+  },
+  "evbee": {
+   "lei": "789000D8CFYU1UURSG18",
+   "unvan": "EVBEE ELEKTRİKLİ ARAÇ VE ŞARJ SİSTEMLERİ ENERJİ MÜHENDİSLİK ARGE SANAYİ TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0381099185100001",
+   "kurulus": "2022-06-16",
+   "il": "Eskişehir",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-09-27T22:00:00Z"
+  },
+  "eyes-of-solar": {
+   "lei": "789000E6IZ9F7AHSN649",
+   "unvan": "EHBA TEKNOLOJİ ANONİM ŞİRKETİ",
+   "mersis": "0326065608100001",
+   "kurulus": "2023-04-10",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "fernvaille": {
+   "lei": "789000BHAUTH6W596C44",
+   "unvan": "NEGENTRA YAZILIM VE OYUN TEKNOLOJİLERİ ANONİM ŞİRKETİ",
+   "mersis": "0385162683800001",
+   "kurulus": "2021-09-14",
+   "il": "Eskişehir",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2025-09-14T22:00:00Z"
+  },
+  "finq": {
+   "lei": "7890006IFDLX97D56330",
+   "unvan": "FİNQ TEKNOLOJİ VE İNOVASYON SANAYİ TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0386101117400001",
+   "kurulus": "2023-03-27",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "foneria": {
+   "lei": "789000O69QNYUPRVPM92",
+   "unvan": "GRİ FİNANSAL TEKNOLOJİLER ANONİM ŞİRKETİ",
+   "mersis": "0411090188500001",
+   "kurulus": "2020-09-24",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-03-08T22:00:00Z"
+  },
+  "full-egal": {
+   "lei": "789000DHP7FQA9D1R224",
+   "unvan": "LİMBİKBOX Aİ YAZILIM ANONİM ŞİRKETİ",
+   "mersis": "0609144030000001",
+   "kurulus": "2020-09-04",
+   "il": "Karabük",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2025-12-07T22:00:00Z"
+  },
+  "genoride": {
+   "lei": "7890003GVOFCGSAICV76",
+   "unvan": "GENORİDE ELEKTRİKLİ ARAÇLAR ANONİM ŞİRKETİ",
+   "mersis": "0394127843600001",
+   "kurulus": "2023-01-09",
+   "il": "Eskişehir",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "gezibilen": {
+   "lei": "789000CUAIXRWGTKGH10",
+   "unvan": "BİLEN BİLİŞİM TEKNOLOJİLERİ TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0171067228300001",
+   "kurulus": "2019-10-01",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "hamurla": {
+   "lei": "789000TFW323ROPEHV59",
+   "unvan": "HAMURLA İNŞAAT GIDA SANAYİ ANONİM ŞİRKETİ",
+   "mersis": "0456184363400001",
+   "kurulus": "2021-10-08",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "help-steps": {
+   "lei": "7890001PMCSX2JVZNJ11",
+   "unvan": "PYUA DİJİTAL YAZILIM SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0470099046900001",
+   "kurulus": "2018-04-11",
+   "il": "Ankara",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-04-02T22:00:00Z"
+  },
+  "heypungi": {
+   "lei": "789000VIO33XD4RKNG15",
+   "unvan": "DOKSANALTI DİJİTAL YAYINCILIK ANONİM ŞİRKETİ",
+   "mersis": "0309070063800001",
+   "kurulus": "2022-10-14",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2025-04-07T22:00:00Z"
+  },
+  "innfinitive": {
+   "lei": "789000NHZK8TGB6ZI142",
+   "unvan": "INNFINITIVE YAZILIM BİLİŞİM VE DANIŞMANLIK TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0465108595600001",
+   "kurulus": "2020-07-09",
+   "il": "Kocaeli",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2025-07-31T22:00:00Z"
+  },
+  "ionbee": {
+   "lei": "789000D2QBVPZ6Y8CQ23",
+   "unvan": "ESOK ENERJİ VE TEKNOLOJİ ANONİM ŞİRKETİ",
+   "mersis": "0380128547800001",
+   "kurulus": "2023-08-02",
+   "il": "Adana",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2025-11-10T22:00:00Z"
+  },
+  "jetconnect": {
+   "lei": "78900052XJ6WIWDRNJ42",
+   "unvan": "JETCONNECT PERAKENDE LOJİSTİK ANONİM ŞİRKETİ",
+   "mersis": "0484212723400001",
+   "kurulus": "2022-06-29",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "kivierp": {
+   "lei": "7890005R7Q0VJW0HJC23",
+   "unvan": "KİVİ BİLGİ SİSTEMLERİ VE TEKNOLOJİLERİ YAZILIM DANIŞMANLIK HİZMETLERİ TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0564128855400001",
+   "kurulus": "2022-09-19",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-01-12T22:00:00Z"
+  },
+  "kratos-3d": {
+   "lei": "789000UUYP29LYUM7J26",
+   "unvan": "KRATOS 3D TEKNOLOJİLERİ SANAYİ TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0589099265300001",
+   "kurulus": "2022-08-29",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "macellan-superapp": {
+   "lei": "7890001HOR4TNM97XV89",
+   "unvan": "MACELLAN İLERİ TEKNOLOJİ ANONİM ŞİRKETİ",
+   "mersis": "0609091876000001",
+   "kurulus": "2019-04-02",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-11-24T22:00:00Z"
+  },
+  "mavikanatlar": {
+   "lei": "789000AEYUW1SYO6K240",
+   "unvan": "MAVİKANATLAR TEKNOLOJİ MÜHENDİSLİK VE YAZILIM ANONİM ŞİRKETİ",
+   "mersis": "0613182074200001",
+   "kurulus": "2020-07-24",
+   "il": "Ankara",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-03-08T22:00:00Z"
+  },
+  "mediboothvr": {
+   "lei": "789000JA0IYH70ZTHI46",
+   "unvan": "MEDIBOOTH SAĞLIK YAZILIM VE TEKNOLOJİLERİ ANONİM ŞİRKETİ",
+   "mersis": "0614151767800001",
+   "kurulus": "2021-07-06",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-03-05T23:21:27Z"
+  },
+  "melo-app": {
+   "lei": "789000ZA57REMJED6A96",
+   "unvan": "MELOKNOWS BİLGİ TEKNOLOJİLERİ VE REKLAM HİZMETLERİ ANONİM ŞİRKETİ",
+   "mersis": "0614135263800001",
+   "kurulus": "2020-06-24",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "milk-app": {
+   "lei": "789000LD7ZVZIUZVRE04",
+   "unvan": "Pure Solutions Teknoloji ve Gıda Anonim Şirketi",
+   "mersis": "7331140852",
+   "kurulus": "2023-01-17",
+   "il": "Ankara",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "miniyol": {
+   "lei": "789000EQRJQ7AQ7D2W42",
+   "unvan": "MİNİYOL BİLİŞİM ANONİM ŞİRKETİ",
+   "mersis": "0621097282400001",
+   "kurulus": "2020-10-30",
+   "il": "Kayseri",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2025-12-09T22:00:00Z"
+  },
+  "naturiga": {
+   "lei": "789000LZUO0CP2R9B191",
+   "unvan": "NATURİGA GIDA ANONİM ŞİRKETİ",
+   "mersis": "0630126628700001",
+   "kurulus": "2017-06-14",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-05-31T22:00:00Z"
+  },
+  "networkdry": {
+   "lei": "7890006VJG079OZ33Y21",
+   "unvan": "KURU TAKSİ TEMİZLİK HİZMETLERİ ANONİM ŞİRKETİ",
+   "mersis": "0597038183800013",
+   "kurulus": "2009-07-17",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "nevasoft": {
+   "lei": "7890003AGM4C91LZDM18",
+   "unvan": "NEV YAZILIM SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0631192559800001",
+   "kurulus": "2021-07-09",
+   "il": "Ankara",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "noexit": {
+   "lei": "789000WYTZ71FPG46L13",
+   "unvan": "NOEXIT GAMES OYUN BİLİŞİM ANONİM ŞİRKETİ",
+   "mersis": "0631165501100001",
+   "kurulus": "2022-02-02",
+   "il": "Ankara",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-07-22T22:00:00Z"
+  },
+  "oleago": {
+   "lei": "789000BUW5BO2A5Q3H75",
+   "unvan": "OLEAGO BİO DERİ VE SÜRDÜRÜLEBİLİRLİK ÜRÜNLERİ SANAYİ TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0641066053500001",
+   "kurulus": "2021-01-14",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-11-09T22:00:00Z"
+  },
+  "onima": {
+   "lei": "7890000P35G57F274090",
+   "unvan": "ONİMA BİYOTEKNOLOJİ ANONİM ŞİRKETİ",
+   "mersis": "0643073433500001",
+   "kurulus": "2021-06-18",
+   "il": "Ankara",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "ortak": {
+   "lei": "789000OW0KZHXYFDMA17",
+   "unvan": "ORTAK ONLİNE ELEKTRONİK TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0647074098200001",
+   "kurulus": "2022-12-12",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-01-07T22:00:00Z"
+  },
+  "packard": {
+   "lei": "789000VH2JZZWXK8X050",
+   "unvan": "PACKARD KLİMA TEKNOLOJİLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0719050738700001",
+   "kurulus": "2021-11-02",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-04-08T22:00:00Z"
+  },
+  "pangeavr": {
+   "lei": "789000GVIM5W59KP5564",
+   "unvan": "ESB OYUN HİZMETLERİ ANONİM ŞİRKETİ",
+   "mersis": "0377094509400001",
+   "kurulus": "2022-08-22",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "pastacidan": {
+   "lei": "789000B7V7T78MJQO475",
+   "unvan": "PASTACIDAN GIDA SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0723081646700001",
+   "kurulus": "2021-01-29",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2025-07-06T22:00:00Z"
+  },
+  "pharus": {
+   "lei": "7890008K4WTPODGD6G72",
+   "unvan": "PHARUS TECH MÜHENDİSLİK VE TEKNOLOJİ ANONİM ŞİRKETİ",
+   "mersis": "468972",
+   "kurulus": "2021-12-27",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "plantero": {
+   "lei": "789000XTVD6B3913IO17",
+   "unvan": "BİGETAŞ BİYOTEKNOLOJİ ANONİM ŞİRKETİ",
+   "mersis": "0170072731400001",
+   "kurulus": "2023-05-31",
+   "il": "İzmir",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "pocket-wifi-turkey": {
+   "lei": "7890005ANM5KLMPQ3N94",
+   "unvan": "PWT TEKNOLOJİ ANONİM ŞİRKETİ",
+   "mersis": "0733102485800001",
+   "kurulus": "2022-01-17",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2025-11-02T22:00:00Z"
+  },
+  "promoseed": {
+   "lei": "78900076Y93760SRRI83",
+   "unvan": "PROMOSEED BİYOTEKNOLOJİ ANONİM ŞİRKETİ",
+   "mersis": "0733083083300001",
+   "kurulus": "2019-10-15",
+   "il": "Kayseri",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-22T22:00:00Z"
+  },
+  "qcharge": {
+   "lei": "789000GGKMPRKOL4R898",
+   "unvan": "META MOBİLİTE ENERJİ ANONİM ŞİRKETİ",
+   "mersis": "0619117087400001",
+   "kurulus": "2022-05-06",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "rawsome": {
+   "lei": "7890004Z2RCS7WHG1D91",
+   "unvan": "PACHAMAMA GIDA TARIM TEKSTİL DANIŞMANLIK SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0719037955700001",
+   "kurulus": "2015-07-02",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-07-01T22:00:00Z"
+  },
+  "retinow": {
+   "lei": "7890004RZUF6QOO51M34",
+   "unvan": "RETİNOW SAĞLIK TEKNOLOJİLERİ VE ARGE SANAYİ ANONİM ŞİRKETİ",
+   "mersis": "0734247620900001",
+   "kurulus": "2020-01-16",
+   "il": "Ankara",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "robotic-mobi": {
+   "lei": "789000KVQ3H7TP977R24",
+   "unvan": "TESTSUİTE BİLİŞİM VE DANIŞMANLIK ANONİM ŞİRKETİ",
+   "mersis": "0840076814600001",
+   "kurulus": "2016-04-06",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "saastech-io": {
+   "lei": "789000TRE2BLTOCT1A07",
+   "unvan": "SAASTECH TEMİZLİKYOLDA İNTERNET HİZMETLERİ ANONİM ŞİRKETİ",
+   "mersis": "0838044170000016",
+   "kurulus": "2015-01-15",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2025-12-01T22:00:00Z"
+  },
+  "saffon-a": {
+   "lei": "78900027JEM5RMNECM95",
+   "unvan": "SAFFON A TARIM ANONİM ŞİRKETİ",
+   "mersis": "0737122810100001",
+   "kurulus": "2023-05-22",
+   "il": "Eskişehir",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-06-03T22:00:00Z"
+  },
+  "saksi-kampus": {
+   "lei": "78900005SKO1ZSJ1B672",
+   "unvan": "ZENOTECH YAZILIM VE EĞİTİM TEKNOLOJİLERİ TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0997176706900001",
+   "kurulus": "2021-03-19",
+   "il": "Ankara",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2025-08-10T22:00:00Z"
+  },
+  "scoper": {
+   "lei": "789000TQWMJHXR5AKC11",
+   "unvan": "TECHNOMEDİCARE MEDİKAL TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0833111155700001",
+   "kurulus": "2017-11-22",
+   "il": "Ankara",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-07-13T22:00:00Z"
+  },
+  "scoutium": {
+   "lei": "789000HIY5HLL6D88H72",
+   "unvan": "SCOUTİUM FUTBOL TEKNOLOJİLERİ ANONİM ŞİRKETİ",
+   "mersis": "0757066276700001",
+   "kurulus": "2017-12-04",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "scoutli": {
+   "lei": "789000A9EU2QKV6JVG28",
+   "unvan": "SCOUTLİ TEKNOLOJİ VE YAZILIM ANONİM ŞİRKETİ",
+   "mersis": "0757095477100001",
+   "kurulus": "2022-07-28",
+   "il": "İzmir",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "securifyid": {
+   "lei": "789000OF47JJ8IXZGN71",
+   "unvan": "SECURİFY BİLİŞİM TEKNOLOJİLERİ VE GÜVENLİĞİ EĞİTİM DANIŞMANLIK SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0757093245100001",
+   "kurulus": "2016-03-10",
+   "il": "Ankara",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-02-03T22:00:00Z"
+  },
+  "sensiball": {
+   "lei": "789000NHMBAEVF2EI828",
+   "unvan": "SENSİBALL VR ARGE ANONİM ŞİRKETİ",
+   "mersis": "0761102417100001",
+   "kurulus": "2021-09-20",
+   "il": "Eskişehir",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "seracell": {
+   "lei": "789000QKE5MLXBF7JI85",
+   "unvan": "SERACELL BİLİŞİM VE TARIM TEKNOLOJİLERİ ANONİM ŞİRKETİ",
+   "mersis": "0761101888400001",
+   "kurulus": "2021-07-05",
+   "il": "Ankara",
+   "varlik": "INACTIVE",
+   "kayit": "RETIRED",
+   "guncelleme": "2026-12-01T22:00:00Z"
+  },
+  "shiftplanner": {
+   "lei": "789000MAKUI70I2FFW83",
+   "unvan": "SHİFTPLANNER TEKNOLOJİ ANONİM ŞİRKETİ",
+   "mersis": "0769185784400001",
+   "kurulus": "2021-01-25",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-06-14T22:00:00Z"
+  },
+  "shopalm": {
+   "lei": "789000CR4K04RTPO9N26",
+   "unvan": "SHOPALM ÖDEME ÇÖZÜMLERİ VE TEKNOLOJİLERİ ANONİM ŞİRKETİ",
+   "mersis": "0769187265500001",
+   "kurulus": "2021-12-31",
+   "il": "Ankara",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "shopiverse": {
+   "lei": "789000UNC8UZ0X9CJH09",
+   "unvan": "SHOPİVERSE TEKNOLOJİ VE YAZILIM ANONİM ŞİRKETİ",
+   "mersis": "0769225948000001",
+   "kurulus": "2022-05-16",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "sitrettmx": {
+   "lei": "789000BDCSLHIRHNEG75",
+   "unvan": "NOGAYT ENDÜSTRİ KİMYA ARGE İÇ VE DIŞ TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0631104473000001",
+   "kurulus": "2018-02-09",
+   "il": "Konya",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "size-me": {
+   "lei": "789000R40Z0IIIVFDD06",
+   "unvan": "SİZEANDME YAZILIM ANONİM ŞİRKETİ",
+   "mersis": "0772138327300001",
+   "kurulus": "2021-06-01",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "sparga1": {
+   "lei": "789000H7RC62XIHJBO95",
+   "unvan": "SPARGA1 TARIM ANONİM ŞİRKETİ",
+   "mersis": "0781100356000001",
+   "kurulus": "2022-10-10",
+   "il": "Antalya",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2025-12-09T22:00:00Z"
+  },
+  "sparga2": {
+   "lei": "789000S5HBO573SWX052",
+   "unvan": "SPARGA2 TARIM ANONİM ŞİRKETİ",
+   "mersis": "0781104514300001",
+   "kurulus": "2023-04-04",
+   "il": "Antalya",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2025-12-09T22:00:00Z"
+  },
+  "spechtlab": {
+   "lei": "789000OL3VG2HO31D851",
+   "unvan": "SPECHTLAB YAZILIM İMALAT İTHALAT İHRACAT SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0781107004800001",
+   "kurulus": "2019-05-29",
+   "il": "Ankara",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "steto": {
+   "lei": "7890004EWE055D8M1611",
+   "unvan": "STETO SAĞLIK BİLİŞİM TURİZM SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0781085359900001",
+   "kurulus": "2020-03-17",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "sugar": {
+   "lei": "789000W6LPIUBMBP9Y60",
+   "unvan": "SUGAR TECHNOLOGY YAZILIM ANONİM ŞİRKETİ",
+   "mersis": "0782118049500001",
+   "kurulus": "2019-12-26",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "tamamliyo": {
+   "lei": "7890000P7BP3BXX7DR54",
+   "unvan": "TAMAMLIYO TEKNOLOJİ ANONİM ŞİRKETİ",
+   "mersis": "0817062938600001",
+   "kurulus": "2022-02-02",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "taze-yore": {
+   "lei": "789000YBOISSKBWGGU02",
+   "unvan": "YÖRESİ ELEKTRONİK TİCARET PERAKENDE GIDA LOJİSTİK ANONİM ŞİRKETİ",
+   "mersis": "0983079568800001",
+   "kurulus": "2021-09-24",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "tech2bio": {
+   "lei": "789000EICE5MUI425W17",
+   "unvan": "TECH2BIOLOGY ENDÜSTRİYEL OTOMASYON TEKNOLOJİLERİ ANONİM ŞİRKETİ",
+   "mersis": "0833115071600001",
+   "kurulus": "2023-01-23",
+   "il": "Kocaeli",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "toger": {
+   "lei": "7890008CARA0PM1CST19",
+   "unvan": "MİONTİ ENERJİ VE TEKNOLOJİ ANONİM ŞİRKETİ",
+   "mersis": "0621109957700001",
+   "kurulus": "2022-12-14",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-30T22:00:00Z"
+  },
+  "tourist": {
+   "lei": "789000US6551FP8BXW35",
+   "unvan": "TOURİST MOBİL YAZILIM ANONİM ŞİRKETİ",
+   "mersis": "0858096987200001",
+   "kurulus": "2022-08-24",
+   "il": "Bursa",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-07-19T22:00:00Z"
+  },
+  "trexo": {
+   "lei": "789000I098M8ODD4IQ33",
+   "unvan": "TREXO İNOVASYON ANONİM ŞİRKETİ",
+   "mersis": "0859062637700014",
+   "kurulus": "2016-01-20",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2025-11-20T22:00:00Z"
+  },
+  "triber": {
+   "lei": "789000OV8XB3KM1S5J98",
+   "unvan": "TRİBER TEKNOLOJİ ANONİM ŞİRKETİ",
+   "mersis": "0859118081700001",
+   "kurulus": "2020-08-25",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "triwi": {
+   "lei": "789000RFKQFJHQJPOO06",
+   "unvan": "TRİWİ TEKNOLOJİ YAZILIM VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0859120505400001",
+   "kurulus": "2019-12-13",
+   "il": "İzmir",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "tungasoft": {
+   "lei": "789000OMM3BSWM1W6009",
+   "unvan": "TUNGASOFT YAZILIM EĞİTİM VE DANIŞMANLIK ANONİM ŞİRKETİ",
+   "mersis": "0867089265600001",
+   "kurulus": "2021-10-28",
+   "il": "Bilecik",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  },
+  "uniq2go": {
+   "lei": "789000IUHVNWGQUHZ349",
+   "unvan": "PROTEİN STÜDYO GIDA SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "825053",
+   "kurulus": "2015-01-28",
+   "il": "İstanbul",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-03-30T22:00:00Z"
+  },
+  "woxis": {
+   "lei": "789000S1JD01WX5JR752",
+   "unvan": "ION TEKNOLOJİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "mersis": "0465147259500001",
+   "kurulus": "2017-09-06",
+   "il": "İzmir",
+   "varlik": "ACTIVE",
+   "kayit": "ISSUED",
+   "guncelleme": "2026-07-07T22:00:00Z"
+  },
+  "yapisoft": {
+   "lei": "789000PEDJQF7B0AFH54",
+   "unvan": "YAPISOFT YAZILIM ANONİM ŞİRKETİ",
+   "mersis": "0937146747800001",
+   "kurulus": "2022-06-14",
+   "il": "Bursa",
+   "varlik": "ACTIVE",
+   "kayit": "LAPSED",
+   "guncelleme": "2024-09-01T22:00:00Z"
+  }
+ },
+ "eslesmeyen": [
+  {
+   "slug": "classest",
+   "sirket": "CLASSEST TEKNOLOJİ A.Ş."
+  }
+ ],
+ "elle": {
+  "bebehum": "7890004ZR3EBNZB6IY85",
+  "hamurla": "789000TFW323ROPEHV59",
+  "saastech-io": "789000TRE2BLTOCT1A07"
+ }
+}
