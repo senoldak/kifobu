@@ -1,7 +1,7 @@
 ---
 title: "Naturiga eczane ve klinik kanalına giriyor, kanalı Erdi Uğur yönetecek"
 description: "Fonbulucu'da iki kitle fonlaması kampanyası yapan Naturiga Gıda, Aralık 2026 yatırımcı bülteninde ürünlerini eczane, diyetisyen kliniği, fonksiyonel tıp merkezi ve özel hastanelerde satmaya karar verdiğini ve bu kanalın başına diyetisyen Erdi Uğur'u getirdiğini açıkladı."
-date: 2026-12-10T13:00:00+03:00
+date: 2026-12-10T12:40:00+03:00
 category: girisimler
 girisim: "Naturiga"
 why_matters: "Naturiga ürünlerini bugüne kadar perakende kanalında ve internette satıyordu. Medikal kanalda ürün eczacı ya da diyetisyen tavsiyesiyle satılacak ve şirket burada pazaryerlerinden farklı bir fiyat politikası kurmayı planlıyor. Kampanya ortakları için bülten, şirketin büyümeyi hangi satış yolunda aradığını gösteriyor."
