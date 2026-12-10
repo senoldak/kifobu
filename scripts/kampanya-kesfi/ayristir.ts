@@ -84,7 +84,7 @@ export function tarih(s: string | null | undefined): string | null {
 }
 
 /** Çoğu platformda yatırıma açık kampanyayı gösteren etiketler (tr-TR küçük harfli metinde aranır). */
-export const AKTIF_ETIKET = /aktif|açık|devam eden|fonlamada|yatırım fırsat/;
+export const AKTIF_ETIKET = /aktif|açık|devam eden|fonlamada|kampanyada|yatırım fırsat/;
 
 /**
  * Okuyucunun bilinmeyenKartlar() sonucu: tanınmayan etiketler ve kaydı çıkmayan (bağlantısı eşleşmeyen) kartlar.

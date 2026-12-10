@@ -73,10 +73,14 @@ function kartAdi(href: string): string {
   }
 }
 
-/** Ana sayfadaki proje kartları `<article class="pl-card" data-status="...">`; "pre_demand" = ön talep → yakinda.
- * Biten projeler ayrı `hp-card--success` bölümünde durur ve okunmaz. Tanınmayan durum BİLEREK 'aktif' sayılır
- * (fail-open): açık kampanya örneği kaydedilemedi, keşif adımı detay().bitti ile eler. Aynı kart masaüstü ve
- * mobil kaydırıcıda iki kez geçer; adrese göre tekilleştirilir. */
+/** Kartın kampanya sayfası bağlantısı. Ön talep (`on-yatirim-yap/`) ve yatırım (`yatirim-yap/`) formları
+ * aynı kartta önce gelir ve giriş ister; kampanya sayfası değildir. */
+const KAMPANYA_HREF = /href="(\/kampanya\/(?!(?:on-)?yatirim-yap\/)[^"?#]+)"/i;
+
+/** Ana sayfadaki proje kartları `<article class="pl-card" data-status="...">`; "pre_demand" = ön talep → yakinda,
+ * "campaign" (rozet "Kampanyada") = fonlamada → aktif. Biten projeler ayrı `hp-card--success` bölümünde durur ve
+ * okunmaz. Tanınmayan durum BİLEREK 'aktif' sayılır (fail-open); keşif adımı detay().bitti ile eler. Aynı kart
+ * masaüstü ve mobil kaydırıcıda iki kez geçer; adrese göre tekilleştirilir. */
 function liste(html: string, listeUrl: string): ListeKaydi[] {
   const sonuc: ListeKaydi[] = [];
   const gorulen = new Set<string>();
@@ -87,7 +91,7 @@ function liste(html: string, listeUrl: string): ListeKaydi[] {
     const rozet = metne(kart.match(/<span class="pl-badge">([\s\S]*?)<\/span>/i)?.[1] ?? '').toLocaleLowerCase('tr-TR');
     const yakinda = durum === 'pre_demand';
     if (!yakinda && BITTI_DURUMLARI.some((d) => durum.includes(d) || rozet.includes(d))) continue;
-    const href = kart.match(/href="(\/kampanya\/(?!on-yatirim-yap)[^"?#]+)"/i)?.[1];
+    const href = kart.match(KAMPANYA_HREF)?.[1];
     if (!href) continue;
     const url = new URL(href, listeUrl).href;
     if (gorulen.has(url)) continue;
@@ -108,7 +112,7 @@ function bilinmeyenKartlar(html: string): string[] {
     const etiket = metne(kart.match(/<span class="pl-badge">([\s\S]*?)<\/span>/i)?.[1] ?? '') || durum;
     const onTalep = durum === 'pre_demand';
     if (!onTalep) etiketler.push(etiket);
-    const bagli = /href="\/kampanya\/(?!on-yatirim-yap)[^"?#]+"/i.test(kart);
+    const bagli = KAMPANYA_HREF.test(kart);
     if ((onTalep || !bitmis(etiket)) && !bagli) baglantisizlar.push(etiket);
   }
   return kartTurleri(etiketler, (e) => bitmis(e) || /ön talep|yakında/.test(e) || AKTIF_ETIKET.test(e), baglantisizlar);

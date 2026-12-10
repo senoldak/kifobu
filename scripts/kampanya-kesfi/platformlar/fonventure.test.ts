@@ -7,6 +7,8 @@ const oku = (ad: string) => readFileSync(new URL(`./__ornekler__/${ad}`, import.
 const liste = oku('fonventure-liste.html');
 const offgrid = oku('fonventure-offgrid.html'); // biten, hedefine ulaşan
 const quad = oku('fonventure-quad.html'); // ön talep dönemi
+const listeKampanyada = oku('fonventure-liste-kampanyada.html'); // Quad fonlamada (2026-12-10)
+const quadKampanyada = oku('fonventure-quad-kampanyada.html'); // fonlama dönemi
 const LISTE_URL = 'https://fonventure.com/';
 const QUAD_URL = 'https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5';
 
@@ -79,8 +81,33 @@ test('liste: ön talep kartı yakinda, mükerrer kart tek kayıt, biten projeler
   assert.ok(!k.some((x) => x.url.includes('on-yatirim-yap')), 'ön talep formu bağlantısı kayıt olmaz');
 });
 
-// Açık kampanya örneği kaydedilemedi (kayıt anında açık kampanya yoktu): bilinmeyen durum
-// BİLEREK aktif sayılır (fail-open); keşif adımı detay().bitti ile eler.
+// Fonlamadaki kartın ilk bağlantısı giriş isteyen yatırım formudur; kampanya sayfası "İncele" bağlantısıdır.
+// Form bağlantısı okunursa kayıt "GİRİŞ YAP" adıyla açılır, gerçek kayıt "kayboldu" sayılır (2026-12-10).
+test('liste: fonlamadaki (Kampanyada) kart kampanya sayfasına aktif olarak gider', () => {
+  const k = fonventure.liste(listeKampanyada, LISTE_URL);
+  assert.deepEqual(k.map((x) => [x.url, x.bolum]), [[QUAD_URL, 'aktif']]);
+  assert.ok(!k.some((x) => x.url.includes('yatirim-yap')), 'yatırım formu bağlantısı kayıt olmaz');
+});
+
+test('bilinmeyenKartlar: "Kampanyada" rozeti tanınır', () => {
+  assert.deepEqual(fonventure.bilinmeyenKartlar!(listeKampanyada), []);
+});
+
+test('detay: fonlama dönemindeki kampanya (Quad Robotics)', () => {
+  const d = fonventure.detay(quadKampanyada);
+  assert.equal(d.ad, 'Quad Robotics');
+  assert.equal(d.hedef, 8000000);
+  assert.equal(d.arzOrani, 0.04);
+  assert.equal(d.baslangic, '2026-12-09');
+  assert.equal(d.bitis, '2027-02-06');
+  assert.equal(d.toplanan, 170000);
+  assert.equal(d.yatirimci, 6);
+  assert.equal(d.nitelikli, 1);
+  assert.equal(d.bitti, false);
+  assert.equal(d.fonlandi, null);
+});
+
+// Tanınmayan durum BİLEREK aktif sayılır (fail-open); keşif adımı detay().bitti ile eler.
 test('liste: tanınmayan durumlu kart aktif, bilinen biten durumlar atlanır', () => {
   const kart = (durum: string, rozet = 'Yatırıma Açık') =>
     `<article class="pl-card" data-status="${durum}"><span class="pl-badge">${rozet}</span><a href="/kampanya/abc-${durum}" class="pl-btn">İncele</a></article>`;

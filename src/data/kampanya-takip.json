@@ -252,31 +252,6 @@
     "degerleme"
    ],
    "kayipTur": 0
-  },
-  {
-   "ad": "GİRİŞ YAP",
-   "platform": "fonventure",
-   "url": "https://fonventure.com/kampanya/yatirim-yap/9eade97b-9d7a-4962-bf2a-c49f9a312ee5",
-   "durum": "aktif",
-   "hedef": null,
-   "arzOrani": null,
-   "degerleme": null,
-   "baslangic": null,
-   "bitis": null,
-   "toplanan": null,
-   "yatirimci": null,
-   "nitelikli": null,
-   "fonlandi": null,
-   "onTalep": null,
-   "onTalepKisi": null,
-   "ilkGorulme": "2026-12-09",
-   "sonGorulme": "2026-12-10",
-   "bittiGorulme": null,
-   "eksik": [
-    "hedef",
-    "degerleme"
-   ],
-   "kayipTur": 0
   }
  ],
  "alarmlar": {
