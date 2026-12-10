@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-09T15:02:30.646Z
+ * Son güncelleme: 2026-12-10T07:02:15.840Z
  */
 export interface Girisim {
   ad: string;
@@ -39,8 +39,8 @@ export interface Yakinda {
 }
 
 export const BULTEN = {
-  tarih: '9 Aralık 2026',
-  sayi: 1583,
+  tarih: '10 Aralık 2026',
+  sayi: 1584,
   girisimler: [
     {
         "ad": "VISITEXTRA",
@@ -50,18 +50,18 @@ export const BULTEN = {
         "kalan": 3692750,
         "degerleme": 50000000,
         "yuzde": 26.14,
-        "durum": "son 36 gün",
+        "durum": "son 35 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 127300,
-        "alinan": 2030550,
-        "kalan": 9969450,
+        "bugun": 1000,
+        "alinan": 2031550,
+        "kalan": 9968450,
         "degerleme": 100000000,
         "yuzde": 16.92,
-        "durum": "son 57 gün",
+        "durum": "son 56 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
     {
@@ -72,35 +72,35 @@ export const BULTEN = {
         "kalan": 23686200,
         "degerleme": 0,
         "yuzde": 1.3,
-        "durum": "son 58 gün",
+        "durum": "Aktif",
         "url": "https://kfs.trinkfon.com/projeler/ecohub/kampanya/"
     },
     {
         "ad": "GOVITO",
         "platform": "trinkfon",
-        "bugun": 0,
-        "alinan": 5000,
-        "kalan": 2495000,
+        "bugun": 1500,
+        "alinan": 6500,
+        "kalan": 2493500,
         "degerleme": 71389000,
-        "yuzde": 0.2,
-        "durum": "son 47 gün",
+        "yuzde": 0.26,
+        "durum": "Aktif",
         "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/"
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 127300,
-    toplam: 3656600,
+    bugun: 2500,
+    toplam: 3659100,
     liste: [
     {
         "ad": "fonangels",
-        "toplam": 3337800,
+        "toplam": 3338800,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
     },
     {
         "ad": "trinkfon",
-        "toplam": 318800,
+        "toplam": 320300,
         "girisim": 2,
         "renk": "#7c3aed",
         "url": "https://kfs.trinkfon.com"
@@ -136,7 +136,7 @@ export const BULTEN = {
         "ad": "AİRCAR",
         "platform": "fonbulucu",
         "url": "https://invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42",
-        "onTalep": 23656707,
+        "onTalep": 24044429,
         "renk": "#e5243e"
     },
     {
