@@ -29,8 +29,9 @@ export interface SirketKimligi {
   kaynakUnvan?: string;
 }
 
-const KATLA: Record<string, string> = { İ: 'I', Ş: 'S', Ğ: 'G', Ü: 'U', Ö: 'O', Ç: 'C' };
-const katla = (s: string) => s.toLocaleUpperCase('tr').replace(/[İŞĞÜÖÇ]/g, (h) => KATLA[h]);
+// Türkçe harflerin yanında Â, Î, Û (eski yazımlı ve yabancı adlar) da ASCII'ye katlanır; yoksa anahtarda boşluğa dönüşür.
+const KATLA: Record<string, string> = { İ: 'I', Ş: 'S', Ğ: 'G', Ü: 'U', Ö: 'O', Ç: 'C', Â: 'A', Î: 'I', Û: 'U' };
+const katla = (s: string) => s.toLocaleUpperCase('tr').replace(/[İŞĞÜÖÇÂÎÛ]/g, (h) => KATLA[h]);
 
 /** Karşılaştırma anahtarı: Türkçe büyük harf, ASCII'ye katlanmış; şirket türü kalıpları tek "AS". */
 export function unvanAnahtari(ad: string): string {
@@ -42,7 +43,11 @@ export function unvanAnahtari(ad: string): string {
 }
 
 // GLEIF kuruluş tarihini Türkiye gece yarısının UTC karşılığı olarak verir (2025-05-27T22:00:00Z = 28 Mayıs).
-const turkiyeGunu = (t: string) => new Date(Date.parse(t) + 3 * 3600_000).toISOString().slice(0, 10);
+// Çözülemeyen tarih null verir (fırlatmaz): tek bozuk kayıt haftalık çalışmayı durdurmasın.
+const turkiyeGunu = (t: string) => {
+  const ms = Date.parse(t);
+  return Number.isNaN(ms) ? null : new Date(ms + 3 * 3600_000).toISOString().slice(0, 10);
+};
 
 const baslikBicimi = (s: string) => s.toLocaleLowerCase('tr').replace(/(^|[\s-])(\p{L})/gu, (_, a, h) => a + h.toLocaleUpperCase('tr'));
 
@@ -89,11 +94,12 @@ export function kunyeKimlik(k: SirketKimligi | undefined, ilkBaslangic?: string 
   };
 }
 
-/** schema.org Organization alanları (leiCode, foundingDate, address). */
+/** schema.org Organization alanları (leiCode, legalName, foundingDate, address). */
 export function orgLd(k: SirketKimligi | undefined): Record<string, unknown> {
   if (!k) return {};
   return {
     leiCode: k.lei,
+    legalName: k.unvan,
     ...(k.kurulus ? { foundingDate: k.kurulus } : {}),
     address: { '@type': 'PostalAddress', ...(k.il ? { addressLocality: k.il } : {}), addressCountry: 'TR' },
   };

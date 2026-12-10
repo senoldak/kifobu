@@ -25,6 +25,11 @@ test('unvanAnahtari büyük-küçük harf, i/İ ve şirket türü yazımını yo
   for (const y of ['NATURİGA GIDA A.Ş.', 'NATURİGA GIDA AŞ', 'NATURİGA  GIDA A.Ş', 'Naturiga Gıda Anonim Şirketi', 'NATURİGA GIDA ANONİM ŞİRTKETİ']) assert.equal(unvanAnahtari(y), a, y);
 });
 
+test('katla Â, Î, Û harflerini A, I, U\'ya katlar (boşluğa çevirmez)', () => {
+  assert.equal(unvanAnahtari('Âlem Îman Ûtopya Anonim Şirketi'), unvanAnahtari('ALEM IMAN UTOPYA A.Ş.'));
+  assert.equal(unvanAnahtari('âlem îman ûtopya'), 'ALEM IMAN UTOPYA');
+});
+
 test('kayitOku Türkiye gününü, ili ve MERSİS numarasını verir', () => {
   const k = kayitOku(kayit('ANCYRA STÜDYO YAZILIM ANONİM ŞİRKETİ'), IL);
   assert.deepEqual(k, {
@@ -37,6 +42,10 @@ test('kayitOku Türkiye gününü, ili ve MERSİS numarasını verir', () => {
   for (const [sehir, beklenen] of [['ESKISEHIR', 'Eskişehir'], ['ESKİŞEHİR', 'Eskişehir'], ['İSTANBUL', 'İstanbul'], ['ISTANBUL', 'İstanbul'], ['IĞDIR', 'Iğdır'], ['ATAŞEHİR', 'Ataşehir']]) {
     assert.equal(kayitOku(kayit('X', { city: sehir }), IL).il, beklenen, sehir);
   }
+});
+
+test('kayitOku çözülemeyen kuruluş tarihinde fırlatmaz, kurulus null olur', () => {
+  assert.equal(kayitOku(kayit('X', { creationDate: 'bozuk' }), IL).kurulus, null);
 });
 
 test('eslestir yalnız tekil tam eşleşmeyi kabul eder', () => {
@@ -58,9 +67,9 @@ test('kunyeKimlik künye satırlarını verir, durum bilgisi vermez', () => {
   assert.deepEqual(kunyeKimlik({ ...K, kurulus: null, il: null, mersis: null }), { sonradan: false, kurulus: null, merkez: null, lei: K.lei, mersis: null, gleifUrl: 'https://search.gleif.org/#/record/789000TQZVGF3WV4OT12' });
 });
 
-test('orgLd boş alanları çıkarır, leiCode her zaman var', () => {
-  assert.deepEqual(orgLd(K), { leiCode: K.lei, foundingDate: '2025-05-28', address: { '@type': 'PostalAddress', addressLocality: 'Ankara', addressCountry: 'TR' } });
-  assert.deepEqual(orgLd({ ...K, kurulus: null, il: null }), { leiCode: K.lei, address: { '@type': 'PostalAddress', addressCountry: 'TR' } });
+test('orgLd boş alanları çıkarır, leiCode ve legalName her zaman var', () => {
+  assert.deepEqual(orgLd(K), { leiCode: K.lei, legalName: K.unvan, foundingDate: '2025-05-28', address: { '@type': 'PostalAddress', addressLocality: 'Ankara', addressCountry: 'TR' } });
+  assert.deepEqual(orgLd({ ...K, kurulus: null, il: null }), { leiCode: K.lei, legalName: K.unvan, address: { '@type': 'PostalAddress', addressCountry: 'TR' } });
   assert.deepEqual(orgLd(undefined), {});
 });
 
