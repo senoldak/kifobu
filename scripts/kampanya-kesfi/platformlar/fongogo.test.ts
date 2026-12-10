@@ -135,3 +135,20 @@ test('ekSayfalar: detay adresinden Yatırımcı Özeti adresi; bozuk adres istis
   assert.deepEqual(fongogo.ekSayfalar!('bozuk adres'), []);
   assert.deepEqual(fongogo.ekSayfalar!('https://yatirim.fongogo.com/'), []);
 });
+
+// Ön talep sayfasının yatırım kutusunda "hedef fon" satırı yoktur; hedef Yatırımcı Özeti'nde
+// "Hedeflediği Fon ₺4.000.000 (Ek Fon İle ₺4.800.000)" diye yazar (2026-12-10).
+test('detay: ön talepteki kampanyanın hedefi Yatırımcı Özeti\'nden okunur, ek fonlu tutar alınmaz (BioCoder)', () => {
+  const ana = oku('fongogo-biocoder-ontalep.html');
+  const d = fongogo.detay(`${ana}\n${oku('fongogo-biocoder-ontalep-ozet.html')}`);
+  assert.equal(d.ad, 'BioCoder');
+  assert.equal(d.hedef, 4000000);
+  assert.equal(d.bitti, false);
+  assert.equal(fongogo.detay(ana).hedef, null); // özet gelmezse uydurulmaz
+});
+
+test('detay: yatırım kutusundaki hedef özetteki hedefe üstün gelir', () => {
+  const html = tam.replace('₺2.100.000 (Ek Fon İle', '₺9.999.000 (Ek Fon İle');
+  assert.notEqual(html, tam, 'mutasyon uygulanmalı');
+  assert.equal(fongogo.detay(html).hedef, 2100000);
+});

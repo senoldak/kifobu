@@ -148,3 +148,20 @@ test('detay: açık kampanyada "N Gün Var" kalan gün sayılır', () => {
   const ana = oku('trinkfon-govito.html').replace(/>\s*Yakında\s*</, '>Devam Ediyor<');
   assert.equal(trinkfon.detay(ana).kalanGun, 1);
 });
+
+// Aktif sayfa tarihleri "Kampanya Başlangıç/Bitiş" değil, durum kartında yalnız "Başlangıç … Bitiş" diye yazar (2026-12-10).
+// Okunmazsa yakından aktife geçişte kayıttaki tarihler silinir ve bitiş tarihi kuralı çalışmaz.
+test('detay: aktif kampanyanın tarihleri durum kartından okunur (Ecohub)', () => {
+  const d = trinkfon.detay(oku('trinkfon-ecohub-aktif.html'));
+  assert.equal(d.ad, 'Ecohub');
+  assert.equal(d.baslangic, '2026-12-09');
+  assert.equal(d.bitis, '2027-02-05');
+  assert.equal(d.bitti, false);
+});
+
+test('detay: tarih etiketi tarih yerine başka sözcükle sürerse okunmaz', () => {
+  const html = '<p>Fon kullanımı Başlangıç Tarihi 01.05.2027</p><p>Bitiş Tarihi 01.05.2028</p>';
+  const d = trinkfon.detay(html);
+  assert.equal(d.baslangic, null);
+  assert.equal(d.bitis, null);
+});

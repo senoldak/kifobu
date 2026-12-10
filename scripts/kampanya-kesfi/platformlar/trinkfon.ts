@@ -43,6 +43,13 @@ function fonlama(t: string, hedef: number | null): { degerleme: number | null; a
   return { degerleme, arzOrani };
 }
 
+/** Ön talep ve biten sayfa "Kampanya Başlangıç/Bitiş" yazar; aktif sayfanın durum kartı yalnız "Başlangıç … Bitiş".
+ * Önce açık etiket aranır; yalın etiket yalnız tarih hemen ardından geliyorsa sayılır ("Başlangıç Tarihi" sayılmaz). */
+function kampanyaTarihi(t: string, etiket: 'Başlangıç' | 'Bitiş'): string | null {
+  const acik = alan(t, new RegExp(`Kampanya ${etiket}\\s+${TARIH}`, 'u'));
+  return tarih(acik ?? alan(t, new RegExp(`(?<!\\p{L})${etiket}\\s+${TARIH}`, 'u')));
+}
+
 function detay(html: string): KampanyaDetay {
   const t = metne(html);
   // Ek sayfa (Fonlama sekmesi) kendi <h1>'ini taşır; ad yalnız ana sayfadan okunur.
@@ -68,8 +75,8 @@ function detay(html: string): KampanyaDetay {
     onTalepKisi: null,
     hedef,
     ...fonlama(t, hedef),
-    baslangic: tarih(alan(t, new RegExp(`Kampanya Başlangıç\\s+${TARIH}`, 'u'))),
-    bitis: tarih(alan(t, new RegExp(`Kampanya Bitiş\\s+${TARIH}`, 'u'))),
+    baslangic: kampanyaTarihi(t, 'Başlangıç'),
+    bitis: kampanyaTarihi(t, 'Bitiş'),
     toplanan,
     yatirimci: tamSayi(alan(t, /Toplam Yatırımcı:\s*(\d[\d.]*)/)),
     nitelikli: tamSayi(alan(t, /Nitelikli Yatırımcı:\s*(\d[\d.]*)/)),

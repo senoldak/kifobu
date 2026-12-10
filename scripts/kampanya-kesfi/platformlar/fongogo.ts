@@ -91,7 +91,10 @@ function detay(html: string): KampanyaDetay {
   const durum = kucuk(`${metne(rozet)} ${kutuDurumu}`);
 
   const toplanan = tutar(kutu.match(/₺\s*([\d.,]+)\s*%\s*[\d.,]+\s*Fonland[ıi]/)?.[1]);
-  const hedef = tutar(kutu.match(/hedef fon\s*₺\s*([\d.,]+)/i)?.[1]);
+  // Ön talep sayfasının kutusunda hedef yoktur; o zaman Yatırımcı Özeti'ndeki ek fon HARİÇ tutar alınır
+  // ("Hedeflediği Fon ₺4.000.000 (Ek Fon İle ₺4.800.000)"). Kutuda hedef varsa kutu kazanır.
+  const hedef =
+    tutar(kutu.match(/hedef fon\s*₺\s*([\d.,]+)/i)?.[1]) ?? tutar(metne(html).match(/Hedeflediği Fon\s*₺\s*([\d.,]+)/)?.[1]);
 
   const bitti = icerir(durum, BITTI_DURUMLARI);
   let fonlandi: boolean | null = null;
