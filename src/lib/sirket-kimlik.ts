@@ -67,3 +67,30 @@ export function eslestir(unvan: string, adaylar: GleifKaydi[]): GleifKaydi | nul
   const uyan = adaylar.filter((r) => unvanAnahtari(r.attributes.entity.legalName.name) === a);
   return uyan.length === 1 ? uyan[0] : null;
 }
+
+// ── Girişim sayfası ─────────────────────────────────────────────────────
+// Yalnız kimlik gösterilir; LAPSED/INACTIVE gibi durumlar gösterilmez: LEI'nin yenilenmemesi şirketin kapandığı
+// anlamına gelmez, GLEIF pasif kayıt için neden de vermez.
+
+const gunAyYil = (t: string) => `${t.slice(8, 10)}.${t.slice(5, 7)}.${t.slice(0, 4)}`;
+
+export function kunyeKimlik(k: SirketKimligi | undefined) {
+  if (!k) return null;
+  return {
+    kurulus: k.kurulus ? gunAyYil(k.kurulus) : null,
+    merkez: k.il,
+    lei: k.lei,
+    mersis: k.mersis,
+    gleifUrl: `https://search.gleif.org/#/record/${encodeURIComponent(k.lei)}`,
+  };
+}
+
+/** schema.org Organization alanları (leiCode, foundingDate, address). */
+export function orgLd(k: SirketKimligi | undefined): Record<string, unknown> {
+  if (!k) return {};
+  return {
+    leiCode: k.lei,
+    ...(k.kurulus ? { foundingDate: k.kurulus } : {}),
+    address: { '@type': 'PostalAddress', ...(k.il ? { addressLocality: k.il } : {}), addressCountry: 'TR' },
+  };
+}

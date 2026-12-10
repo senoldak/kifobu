@@ -23,6 +23,8 @@ import veri from '../../data/kampanya-gecmis.json';
 import usd from '../../data/sekundery/usd-try.json';
 import payGruplari from '../../data/girisim-pay-gruplari.json';
 import sekKampanya from '../../data/sekundery/kampanyalar.json';
+import kimlikVeri from '../../data/sirket-kimlik.json';
+import { kunyeKimlik, orgLd, type SirketKimligi } from '../../lib/sirket-kimlik';
 import type { Kampanya } from '../../lib/kampanya';
 import type { Haber } from '../../lib/news';
 
@@ -98,6 +100,10 @@ const sure = (() => {
 })();
 const dd = dolar(fonlamaSonrasi, vitrin.baslangic);
 
+// Şirket kimliği (GLEIF): kuruluş, merkez, LEI, MERSİS. Eşleşmemiş girişimde hiçbiri görünmez.
+const sirketKimligi = (kimlikVeri.girisimler as Record<string, SirketKimligi>)[g.slug];
+const kimlik = kunyeKimlik(sirketKimligi);
+
 // Künye kartı: hedef çubuğu (CSP: satır içi stil yok, SVG genişlikleri öznitelikle)
 const kartYuzde = gerceklesme(son) ?? 0;
 const olcek = cubukOlcegi(kartYuzde);
@@ -106,7 +112,7 @@ const aciklama = cokTurlu
   ? `${g.ad} girişiminin ${ks.length} kitle fonlama kampanyası (${platformlar.join(', ')}): hedef, toplanan tutar, pay arz oranı, değerleme ve yatırımcı sayısı.`
   : `${g.ad} girişiminin ${son.platform} platformundaki kitle fonlama kampanyası: ${gun(son.baslangic)} başladı, hedef ${paraTam(son.hedef)}, toplanan ${paraTam(son.alinan)}.`;
 const adimlar = [{ ad: 'Anasayfa', url: '/' }, { ad: 'Kampanyalar', url: '/kampanya/' }, { ad: g.ad, url: yol }];
-const jsonLd = sayfaLd({ site: Astro.site!, yol, ad: `${g.ad} kitle fonlama kampanyaları`, aciklama, tur: 'WebPage', adimlar, ek: { about: { '@type': 'Organization', name: unvan ?? g.ad } } });
+const jsonLd = sayfaLd({ site: Astro.site!, yol, ad: `${g.ad} kitle fonlama kampanyaları`, aciklama, tur: 'WebPage', adimlar, ek: { about: { '@type': 'Organization', name: unvan ?? g.ad, ...orgLd(sirketKimligi) } } });
 ---
 
 <Base title={`${g.ad}: kitle fonlama kampanyaları`} description={aciklama}>
@@ -333,9 +339,16 @@ const jsonLd = sayfaLd({ site: Astro.site!, yol, ad: `${g.ad} kitle fonlama kamp
           <div><small>Nitelikli</small><strong>{sayi(son.nitelikli)}</strong></div>
           <div><small>Başlangıç</small><strong>{kisa(son.baslangic)}</strong></div>
           <div><small>Bitiş</small><strong>{kisa(son.bitis)}</strong></div>
+          {kimlik?.kurulus && <div><small>Kuruluş</small><strong>{kimlik.kurulus}</strong></div>}
+          {kimlik?.merkez && <div><small>Merkez</small><strong>{kimlik.merkez}</strong></div>}
         </div>
         {gruplar.length > 0 && <p class="gs-kucuk"><a href="#pay-ilanlari">Pay ilanları</a> · {gruplar.map((p: any) => `${p.kod} ${p.grup}`).join(', ')}</p>}
-        <p class="gs-kaynak">Rakamlar platformların kampanya sayfalarından ve kampanya raporlarından derlendi.</p>
+        {kimlik && (
+          <p class="gs-kimlik">
+            <a href={kimlik.gleifUrl} rel="noopener">LEI&nbsp;{kimlik.lei}</a>{kimlik.mersis && <> · <span>MERSİS&nbsp;{kimlik.mersis}</span></>}
+          </p>
+        )}
+        <p class="gs-kaynak">Rakamlar platformların kampanya sayfalarından ve kampanya raporlarından derlendi{kimlik ? "; şirket kimliği GLEIF'ten" : ''}.</p>
       </aside>
     </div>
   </div>
@@ -397,4 +410,6 @@ const jsonLd = sayfaLd({ site: Astro.site!, yol, ad: `${g.ad} kitle fonlama kamp
   .gs-hucre div:nth-child(even) { padding-left: 12px; }
   .gs-hucre strong { font-weight: 600; font-variant-numeric: tabular-nums; }
   .gs-kaynak { font-size: 0.75rem; color: var(--gri); margin: 12px 0 0; line-height: 1.5; }
+  .gs-kimlik { font-size: 0.75rem; color: var(--gri); margin: 10px 0 0; line-height: 1.5; font-variant-numeric: tabular-nums; }
+  .gs-kimlik a, .gs-kimlik span { color: inherit; white-space: nowrap; }
 </style>
