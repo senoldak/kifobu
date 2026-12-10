@@ -33,8 +33,8 @@ const bekleyen = () => {
   const cagrilar: number[] = [];
   return { bekle: async (ms: number) => void cagrilar.push(ms), cagrilar };
 };
-const onceki = (girisimler: KimlikDosyasi['girisimler'], elle: Record<string, string> = {}): KimlikDosyasi => ({
-  guncelleme: '2026-12-01T00:00:00.000Z', kaynak: 'GLEIF', lisans: 'CC0 1.0', girisimler, eslesmeyen: [], elle,
+const onceki = (girisimler: KimlikDosyasi['girisimler']): KimlikDosyasi => ({
+  guncelleme: '2026-12-01T00:00:00.000Z', kaynak: 'GLEIF', lisans: 'CC0 1.0', girisimler, eslesmeyen: [],
 });
 const kimlik = (lei: string, unvan: string, varlik = 'ACTIVE') => ({ lei, unvan, mersis: null, kurulus: null, il: null, varlik, kayit: 'ISSUED', guncelleme: null });
 
@@ -65,12 +65,53 @@ test('Türkçe büyük harf bulamazsa düz büyük harfle yeniden aranır', asyn
   assert.equal(dosya.girisimler.a.lei, 'L8');
 });
 
-test('elle eşleme ad aramasından önce gelir ve sonraki çalıştırmaya taşınır', async () => {
+// Elle eşleme ayrı, elle düzenlenen dosyadadır (src/data/sirket-kimlik-elle.json): bot dosyası onu yazmaz, taşımaz.
+test('elle eşleme girdi olarak verilir, ad aramasından önce gelir ve bot dosyasına yazılmaz', async () => {
   const { hent, istekler } = sahte([kayit('L4', 'GÜRLER GLOBAL MAĞAZACILIK SANAYİ VE TİCARET ANONİM ŞİRKETİ')]);
-  const { dosya } = await guncelle({ girisimler: [{ slug: 'g', sirket: 'GÜRLER GLOBAL A.Ş.' }], onceki: onceki({}, { g: 'L4' }), hent, ...bekleyen() });
+  const { dosya } = await guncelle({ girisimler: [{ slug: 'g', sirket: 'GÜRLER GLOBAL A.Ş.' }], elle: { g: 'L4' }, hent, ...bekleyen() });
   assert.equal(istekler.length, 1);
   assert.equal(dosya.girisimler.g.lei, 'L4');
-  assert.deepEqual(dosya.elle, { g: 'L4' });
+  assert.equal('elle' in dosya, false);
+});
+
+test('hiçbir girişim slug\'ına uymayan elle anahtarı uyarı olarak bildirilir', async () => {
+  const { hent } = sahte([kayit('L4', 'A ANONİM ŞİRKETİ'), kayit('L5', 'B ANONİM ŞİRKETİ')]);
+  const { uyarilar } = await guncelle({ girisimler: [{ slug: 'a', sirket: 'A A.Ş.' }], elle: { a: 'L4', eski_slug: 'L5' }, hent, ...bekleyen() });
+  assert.equal(uyarilar.length, 1);
+  assert.match(uyarilar[0], /eski_slug/);
+});
+
+test('çözülemeyen GLEIF kuruluş tarihi yalnız o kaydı etkiler: tarih yok, uyarı var, çalışma sürer', async () => {
+  const bozuk = kayit('L1', 'A ANONİM ŞİRKETİ');
+  bozuk.attributes.entity.creationDate = 'dün akşam';
+  const { hent } = sahte([bozuk, kayit('L2', 'B ANONİM ŞİRKETİ')]);
+  const { dosya, uyarilar } = await guncelle({ girisimler: [{ slug: 'a', sirket: 'A A.Ş.' }, { slug: 'b', sirket: 'B A.Ş.' }], hent, ...bekleyen() });
+  assert.equal(dosya.girisimler.a.lei, 'L1');
+  assert.equal(dosya.girisimler.a.kurulus, null);
+  assert.equal(dosya.girisimler.b.kurulus, '2021-07-05');
+  assert.equal(uyarilar.length, 1);
+  assert.match(uyarilar[0], /a.*dün akşam|dün akşam.*a/);
+});
+
+test('son kampanya unvanı eşleşmezse eski kampanyaların unvanları yeniden eskiye denenir; kaynakUnvan eşleşeni kaydeder', async () => {
+  const { hent } = sahte([kayit('L1', 'ESKİ ÇATI ANONİM ŞİRKETİ')]);
+  const girisimler = [{ slug: 'a', sirket: 'YENİ ÇATI A.Ş.', eskiSirketler: ['ARA ÇATI A.Ş.', 'ESKİ ÇATI A.Ş.', 'YENİ ÇATI A.Ş.'] }];
+  const { dosya, uyarilar } = await guncelle({ girisimler, hent, ...bekleyen() });
+  assert.equal(dosya.girisimler.a.lei, 'L1');
+  assert.equal(dosya.girisimler.a.kaynakUnvan, 'ESKİ ÇATI A.Ş.');
+  assert.deepEqual(dosya.eslesmeyen, []);
+  assert.deepEqual(uyarilar, []);
+  // Sonraki çalıştırma: bağ korunur, LEI ile tek istekte tazelenir.
+  const ikinci = sahte([kayit('L1', 'ESKİ ÇATI ANONİM ŞİRKETİ')]);
+  const { dosya: d2 } = await guncelle({ girisimler, onceki: dosya, hent: ikinci.hent, ...bekleyen() });
+  assert.equal(ikinci.istekler.length, 1);
+  assert.equal(d2.girisimler.a.kaynakUnvan, 'ESKİ ÇATI A.Ş.');
+});
+
+test('hiçbir kampanya unvanı eşleşmezse eşleşmeyene son kampanya unvanı yazılır', async () => {
+  const { hent } = sahte([]);
+  const { dosya } = await guncelle({ girisimler: [{ slug: 'a', sirket: 'YENİ A.Ş.', eskiSirketler: ['ESKİ A.Ş.'] }], hent, ...bekleyen() });
+  assert.deepEqual(dosya.eslesmeyen, [{ slug: 'a', sirket: 'YENİ A.Ş.' }]);
 });
 
 test('belirsiz ad eşleşmez, eşleşmeyenlere yazılır; unvanı olmayan girişim atlanır', async () => {
