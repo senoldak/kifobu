@@ -10,7 +10,7 @@ export const TASLAK_SEMASI = {
     ayniOlay: { type: 'boolean', description: 'Kaynakların hepsi aynı olayı mı anlatıyor?' },
     uygun: { type: 'boolean', description: 'Haber kifobu için uygun mu?' },
     neden: { type: 'string', description: 'Uygun değilse ya da aynı olay değilse kısa gerekçe' },
-    title: { type: 'string', description: 'En fazla 90 karakter başlık; girişim, platform ya da kurum adıyla başlar, iki noktalı önek yok' },
+    title: { type: 'string', description: 'Tek olguyu söyleyen başlık, en çok 80 karakter (hedef 50-70); girişim, platform ya da kurum adıyla başlar, iki noktalı önek yok' },
     description: { type: 'string', description: '1-2 cümlelik spot' },
     body: { type: 'string', description: 'Markdown haber metni, 250-400 kelime, 4-6 paragraf; ilk paragrafta rakamlar' },
     category: { type: 'string', enum: KATEGORILER },
@@ -51,8 +51,12 @@ export const YAZIM_KURALLARI = `Yazım kuralları:
 - Doğrudan alıntı yapacaksan kaynaktaki sözü kelimesi kelimesine, “ ” işaretleri içinde ve kime ait olduğunu yazarak ver. Alıntı şart değil.
 - "bugün", "dün", "yarın", "bu hafta" gibi göreli zaman ifadeleri kullanma; gerekiyorsa tarihi yaz.
 - Tarafsız ve sade ol: övgü, abartı ("dev", "çığır açan", "şok"), tık tuzağı, reklam dili ve yatırım tavsiyesi yok.
-- Başlık olguyu söylesin, merak tuzağı kurmasın. Yatırım haberinde: kim, hangi turda, ne kadar aldı. Sonunda nokta yok.
-- Başlık okurun arayacağı kelimeyle başlasın: girişimin, platformun ya da kurumun adı ya da konunun kendisi (ör. "Örnek Girişim, Seri A turunda 5 milyon dolar yatırım aldı"; "SPK, kitle fonlama platformlarına yeni yükümlülük getirdi"). "SPK: ...", "Kurum: ...", "Son dakika: ..." gibi iki noktalı önekle başlama. "Bu girişim", "Bir şirket", "Neden ...", "İşte ..." gibi belirsiz başlangıç ve soru başlık kullanma.
+- Başlık tek olguyu düz bir cümleyle söyler, merak tuzağı kurmaz. En çok 80 karakter, hedef 50-70. Sonunda nokta yok.
+- Başlık okurun arayacağı adla başlar: girişim, platform, kurum ya da konu. Okurun tanımadığı girişimi ilk kelimelerde ne iş yaptığıyla tanıt ("Otonom tarım girişimi AgXeed 20 milyon euro topladı"); Nvidia, SPK, Getir gibi bilinen adlar tanıtım istemez.
+- Fiili olaya göre seç: topladı, aldı, satın aldı, turu kapattı, fon kurdu, erteledi, kapandı. Her başlığı "yatırım aldı" kalıbıyla bitirme.
+- İkinci olguyu "-arak/-erek", "ve" ya da virgülle başlığa ekleme, spota bırak. "Mecka, Seri C turunda 126 milyon dolar yatırım alarak 1,4 milyar dolar değerlemeye ulaştı" yerine "Mecka 1,4 milyar dolar değerlemeyle 126 milyon dolar topladı". Başlıkta en çok iki rakam olsun.
+- Etken çatı kur: "X, Y tarafından satın alındı" değil, "Y, X'i satın aldı". "Düşüş yaşadı", "önemli ölçüde" gibi çeviri kalıpları yok.
+- "SPK: ...", "Kurum: ...", "Son dakika: ..." gibi iki noktalı önek; "Bu girişim", "Bir şirket", "Neden ...", "İşte ..." gibi belirsiz başlangıç; soru, ünlem, noktalı virgül ve uzun tire kullanma.
 - Uzunluk: gövde 250-400 kelime, 4-6 paragraf. Bu uzunluğu yalnızca kaynaklardaki olgularla doldur; kaynakta olmayan arka plan, yorum ya da tahmin ekleme.
 - Sıra: önce rakamlar ve somut olgu. Yatırım/fonlama haberinde ilk paragraf: kim, ne kadar (tutar), hedef, hangi platform ya da hangi tur, hangi tarih. Yatırım dışı girişim haberinde ilk paragraf: hangi girişim ya da kurum, ne yaptı (yeni ürün, pazar açılımı, iş birliği, kapanış/pivot, hızlandırıcı/destek programı), hangi tarih ve varsa somut metrik (kullanıcı, gelir, destek tutarı, kontenjan). Sonraki paragraflarda kaynaklardaki bağlam: girişimin ne yaptığı, yatırımcılar veya ortaklar, paranın ya da hamlenin amacı, önceki adımlar, kararın ayrıntıları. Başlık (#) ekleme.
 - Dil: doğal, akıcı Türkçe; çeviri kokan ifadeler yok.`;
@@ -131,7 +135,7 @@ export function derlemeIstemi(grup) {
   const { alt, ust } = derlemeHedefi(grup.length);
   return `Sen kifobu'nun muhabirisin. Aşağıda aynı zaman diliminden ${grup.length} kısa haber var; her biri tek başına tam bir haber taşıyacak kadar kaynak içermiyor.
 Bunları tek bir Türkçe derleme haberinde topla:
-- title: dilimin öne çıkan konularını anlatan başlık; okurun arayacağı kelimeyle (konu, platform, kurum) başlar, iki noktalı önek yok, tek bir haberi öne çıkarmaz, tarih ve saat yazma.
+- title: dilimin öne çıkan konularını anlatan başlık, en çok 62 karakter (sonuna dilim eki eklenir); okurun arayacağı kelimeyle (konu, platform, kurum) başlar, iki noktalı önek yok, tek bir haberi öne çıkarmaz, tarih ve saat yazma.
 - description: derlemenin ana noktası, 1-2 cümle.
 - body: Markdown, ${alt}-${ust} kelime. Her kategori için bir ara başlık ("## Kategori adı", HABERLER'deki sırayla), altında o kategorideki her haber için bir paragraf. Her paragraf 50-80 kelime (3-4 cümle): haberin öznesiyle (girişim, platform, kurum) başlar; önce rakamları, ne olduğunu ve kimin açıkladığını anlatır. Tek cümlelik özet yazma.
   Her paragraf YALNIZCA o haberin KAYNAK bölümündeki olgularla yazılır; bir haberin kaynağında yetmeyen bilgi için başka haberin kaynağını kullanma, uydurma, dolgu cümlesi ekleme.

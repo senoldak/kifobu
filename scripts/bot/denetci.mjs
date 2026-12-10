@@ -12,6 +12,7 @@ import { gemini } from './lib.mjs';
 import { YAZIM_KURALLARI } from './yazar.mjs';
 import { ZAMAN, MEDYA, medyaGizle, yerelDuzelt, ilgiliKisim } from './yerel.mjs';
 import { olcekKontrol } from './olcek.mjs';
+import { BASLIK_EN_FAZLA, baslikKurallari } from './baslik-kural.mjs';
 import { dilDuzeltTr, dilSorunlariTr, kesinSorunlar, sorunListesi, REDAKSIYON_KURALLARI_TR } from './dil-tr.mjs';
 import { DUZELTME_SEMASI, duzeltmeBicimi, duzeltmeleriUygula, govdeSiniri } from './duzeltme.mjs';
 
@@ -177,7 +178,9 @@ export function uzunlukKontrol(govde, enAz = EN_AZ_KELIME, hedef = HEDEF_KELIME)
 // Yalnız yeni yazılan haberlere uygulanır; yayımlanmış başlıklar ve adresler değiştirilmez.
 const BELIRSIZ_BAS = /^(?:bu|şu|o|işte|neden|nasıl|hangi|kim|ne|bir|birkaç|bazı)(?![\p{L}\p{N}])/iu;
 export const EN_AZ_BASLIK_KELIMESI = 4;
-export function baslikKontrol(baslik = '') {
+// Derleme başlığının sonuna " · 18 Ekim, öğle" (~17 karakter) eklenir; toplam 80'i geçmesin.
+export const DERLEME_BASLIK_EN_FAZLA = 62;
+export function baslikKontrol(baslik = '', { enFazla = BASLIK_EN_FAZLA } = {}) {
   const b = String(baslik).trim();
   const sorunlar = [];
   // Saat (10:30) ya da oran (1:2) değil, "Önek: başlık" kalıbı: ilk 40 karakterde iki nokta ve ardından boşluk.
@@ -192,6 +195,8 @@ export function baslikKontrol(baslik = '') {
   if ((b.match(/[\p{L}\d]+/gu) ?? []).length < EN_AZ_BASLIK_KELIMESI) {
     sorunlar.push(`Başlık çok kısa ve belirsiz (en az ${EN_AZ_BASLIK_KELIMESI} kelime): kim, ne yaptı, ne kadar`);
   }
+  // Ortak kurallar (standartlar/BASLIK-VE-ADRES.md): uzunluk, noktalı virgül, uzun tire, sondaki nokta, çeviri kalıpları.
+  sorunlar.push(...baslikKurallari(b, { dil: 'tr', enFazla }));
   return sorunlar;
 }
 
@@ -225,9 +230,9 @@ export function alfabeKontrol(metin = '') {
 // Standartlar Faz 1 ölçek kontrolü: metindeki ve künyedeki tutar, kaynaktaki tutardan 10 kat ya da daha fazla
 // kaymışsa (crore/lakh/milyar çevirisi) sorun olur; düzelmezse haber yayımlanmaz.
 const kunyeTutarlari = (k = {}) => [k.toplanan, k.hedef].map(Number).filter((n) => n > 0);
-export function kesinKontroller(h, kaynak, { enAz, hedef } = {}) {
+export function kesinKontroller(h, kaynak, { enAz, hedef, baslikEnFazla } = {}) {
   const m = tamMetin(h);
-  return [...baslikKontrol(h.title), ...uzunlukKontrol(h.body, enAz, hedef), ...rakamKontrol(m, kaynak), ...olcekKontrol(m, kaynak, { mutlak: kunyeTutarlari(h.kunye) }), ...kunyeKontrol(h.kunye ?? {}, kaynak), ...alintiKontrol(m, kaynak), ...adKontrol(m, kaynak), ...kopyaKontrol(h.body, kaynak), ...zamanKontrol(m), ...medyaKontrol(m), ...turkceHarfKontrol(`${h.title}\n${h.body}`), ...alfabeKontrol(m)];
+  return [...baslikKontrol(h.title, { enFazla: baslikEnFazla }), ...uzunlukKontrol(h.body, enAz, hedef), ...rakamKontrol(m, kaynak), ...olcekKontrol(m, kaynak, { mutlak: kunyeTutarlari(h.kunye) }), ...kunyeKontrol(h.kunye ?? {}, kaynak), ...alintiKontrol(m, kaynak), ...adKontrol(m, kaynak), ...kopyaKontrol(h.body, kaynak), ...zamanKontrol(m), ...medyaKontrol(m), ...turkceHarfKontrol(`${h.title}\n${h.body}`), ...alfabeKontrol(m)];
 }
 
 // "Neden önemli" ve kısa maddeler düzeltme turunda yeniden yazılmaz (muhabir yalnız başlık/spot/metin döndürür);
@@ -434,7 +439,8 @@ export async function redakteDene(h, kaynak, { derleme = false, uzunluk = {}, so
  */
 export async function denetle(h, kaynak, opts = {}) {
   const { enAz, hedef, uzat } = opts;
-  const uzunluk = { enAz, hedef };
+  // uzat yalnız derlemede verilir; derleme başlığına dilim eki eklendiği için sınırı daha kısadır.
+  const uzunluk = { enAz, hedef, ...(uzat ? { baslikEnFazla: DERLEME_BASLIK_EN_FAZLA } : {}) };
   const kisa = (t) => enAz !== undefined && kelimeSayisi(t.body) < enAz;
   let uzatmaOncesi = null; // son durdurma gerekçesinde uzatmanın çalışıp çalışmadığı görünsün
   const uzatmayi = async (t, neden) => {

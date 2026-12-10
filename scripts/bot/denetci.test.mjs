@@ -28,7 +28,18 @@ test('aranan kelimeyle başlayan düz başlık geçer; saat ve özel adlar takı
 test('başlık kuralı kesin kontrollere ve yazım kurallarına dahil', () => {
   const sorunlar = kesinKontroller({ title: 'SPK: Örnek karar', description: '', body: '', kunye: {} }, '');
   assert.ok(sorunlar.some((s) => /iki noktalı/.test(s)));
-  assert.match(YAZIM_KURALLARI, /iki noktalı önekle başlama/);
+  assert.match(YAZIM_KURALLARI, /iki noktalı önek/);
+  assert.match(YAZIM_KURALLARI, /En çok 80 karakter/);
+});
+
+test('ortak başlık kuralları kesin kontrolde: uzunluk sınırı, derlemede daha kısa sınır, çeviri kalıbı', () => {
+  const h = (title) => ({ title, description: '', body: '', kunye: {} });
+  const uzun = 'Otonom tarım girişimi AgXeed Avrupa genişlemesi için yeni yatırım turunda 20 milyon euro topladı';
+  assert.ok(kesinKontroller(h(uzun), '').some((s) => /en çok 80/.test(s)));
+  const orta = 'Otonom tarım girişimi AgXeed Avrupa için 20 milyon euro topladı';
+  assert.ok(!kesinKontroller(h(orta), '').some((s) => /en çok/.test(s)));
+  assert.ok(kesinKontroller(h(orta), '', { baslikEnFazla: 62 }).some((s) => /en çok 62/.test(s)));
+  assert.ok(kesinKontroller(h('Liminary Adobe tarafından satın alındı'), '').some((s) => /tarafından/.test(s)));
 });
 
 // Standartlar Faz 1: ölçek kontrolü (Tonbo/Zetwerk vakası: crore milyara çevrilirken 100 kat şişti).

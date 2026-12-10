@@ -6,6 +6,7 @@ import { geminiCagir } from './istemci.mjs';
 import { hintBirimleriniCevir } from './hint-birimleri.mjs';
 import { kalkanNotlari, ozetAlaniTemizle, paragraflaraBol } from './dil-tr.mjs';
 import { araBasliklariDuzenle, cumleDuzeni } from './baslik-duzeni.mjs';
+import { haberAdresi } from './haber-adresi.mjs';
 
 export const USER_AGENT = 'kifobu-bot/1.0 (+https://kifobu.com; contact@kifobu.com)';
 
@@ -259,11 +260,14 @@ export async function haberYaz(rot, h) {
     ...(typeof h.why_matters === 'string' ? { why_matters: hb(h.why_matters) } : {}),
   };
   const base = path.join(rot, 'src/content/haberler');
-  let slug = slugify(h.title) || 'haber';
+  // Yeni adres kelime sınırında en çok 60 karakter, sonda bağlaç yok (standartlar/BASLIK-VE-ADRES.md). slugify
+  // yalnız ad eşleştirmede kalır; yayımlanmış adresler değişmez.
+  const taban = haberAdresi(h.title) || 'haber';
+  let slug = taban;
   for (let i = 2; ; i++) {
     try {
       await access(path.join(base, slug));
-      slug = `${slugify(h.title)}-${i}`;
+      slug = `${taban}-${i}`;
     } catch {
       break;
     }
