@@ -225,3 +225,8 @@
 # Girişim adı düzeltmesi: TEKTAŞ TEKNOLOJİ -> TEKBAŞ TEKNOLOJİ (platform ve kampanya adresi "Tekbaş Teknoloji", 2026-12-05)
 /girisim/tektas-teknoloji/ /girisim/tekbas-teknoloji/ 301
 /girisim/tektas-teknoloji /girisim/tekbas-teknoloji/ 301
+
+# Başlığı değişen haberin eski adresi (10.12.2026)
+/haber/naturiga-medikal-kanal-erdi-ugur/ /haber/naturiga-urunlerini-eczanelere-ve-diyetisyen-kliniklerine/ 301
+/haber/naturiga-medikal-kanal-erdi-ugur /haber/naturiga-urunlerini-eczanelere-ve-diyetisyen-kliniklerine/ 301
+/kapak/naturiga-medikal-kanal-erdi-ugur.png /kapak/naturiga-urunlerini-eczanelere-ve-diyetisyen-kliniklerine.png 301
