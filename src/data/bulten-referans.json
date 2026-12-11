@@ -1,9 +1,9 @@
 {
-  "tarih": "10 Aralık 2026",
-  "sayi": 1584,
+  "tarih": "11 Aralık 2026",
+  "sayi": 1585,
   "girisimler": {
-    "VISITEXTRA": 1312250,
-    "NEUROX": 2053050,
+    "VISITEXTRA": 1315250,
+    "NEUROX": 2286560,
     "QUAD ROBOTICS": 170000,
     "GOVITO": 6500,
     "ECOHUB": 313800
@@ -11,7 +11,7 @@
   "mkk": {
     "platform": 18,
     "sirket": 180,
-    "yatirimci": 47236,
+    "yatirimci": 47235,
     "fon": "₺1,62 Milyar"
   }
 }
