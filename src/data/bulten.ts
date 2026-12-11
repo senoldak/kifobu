@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-10T15:02:13.615Z
+ * Son güncelleme: 2026-12-11T07:02:14.680Z
  */
 export interface Girisim {
   ad: string;
@@ -39,29 +39,29 @@ export interface Yakinda {
 }
 
 export const BULTEN = {
-  tarih: '10 Aralık 2026',
-  sayi: 1584,
+  tarih: '11 Aralık 2026',
+  sayi: 1585,
   girisimler: [
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 5000,
+        "bugun": 0,
         "alinan": 1312250,
         "kalan": 3687750,
         "degerleme": 50000000,
         "yuzde": 26.24,
-        "durum": "son 35 gün",
+        "durum": "son 34 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 22500,
-        "alinan": 2053050,
-        "kalan": 9946950,
+        "bugun": 110,
+        "alinan": 2053160,
+        "kalan": 9946840,
         "degerleme": 100000000,
         "yuzde": 17.1,
-        "durum": "son 56 gün",
+        "durum": "son 55 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
     {
@@ -89,7 +89,7 @@ export const BULTEN = {
     {
         "ad": "GOVITO",
         "platform": "trinkfon",
-        "bugun": 1500,
+        "bugun": 0,
         "alinan": 6500,
         "kalan": 2493500,
         "degerleme": 71389000,
@@ -99,12 +99,12 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 29000,
-    toplam: 3855600,
+    bugun: 110,
+    toplam: 3855710,
     liste: [
     {
         "ad": "fonangels",
-        "toplam": 3365300,
+        "toplam": 3365410,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
@@ -154,14 +154,14 @@ export const BULTEN = {
         "ad": "AİRCAR",
         "platform": "fonbulucu",
         "url": "https://invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42",
-        "onTalep": 24159229,
+        "onTalep": 24226229,
         "renk": "#e5243e"
     }
 ] as Yakinda[],
   mkk: {
     "platform": 18,
     "sirket": 180,
-    "yatirimci": 47236,
+    "yatirimci": 47235,
     "fon": "₺1,62 Milyar"
 },
 };
