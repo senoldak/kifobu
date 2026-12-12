@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-12T13:01:17.441Z
+ * Son güncelleme: 2026-12-12T15:02:37.386Z
  */
 export interface Girisim {
   ad: string;
@@ -154,7 +154,7 @@ export const BULTEN = {
         "ad": "AİRCAR",
         "platform": "fonbulucu",
         "url": "https://invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42",
-        "onTalep": 24103917,
+        "onTalep": 24059417,
         "renk": "#e5243e"
     },
     {
@@ -170,6 +170,6 @@ export const BULTEN = {
     "platform": 18,
     "sirket": 181,
     "yatirimci": 47234,
-    "fon": "��1,62 Milyar"
+    "fon": "₺1,62 Milyar"
 },
 };
