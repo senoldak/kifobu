@@ -5220,7 +5220,13 @@
     "ffa57089da8d9203": "2026-12-12T07:20:51.353Z",
     "f07c02fd617ca854": "2026-12-12T07:20:51.353Z",
     "828f8d900e93b3eb": "2026-12-12T09:20:53.700Z",
-    "403d2b7526d8ebd9": "2026-12-12T09:20:53.700Z"
+    "403d2b7526d8ebd9": "2026-12-12T09:20:53.700Z",
+    "4c970e6511cb49e1": "2026-12-12T11:20:47.597Z",
+    "614c282e41de96aa": "2026-12-12T11:20:47.597Z",
+    "53a96fa5aaa56ef6": "2026-12-12T11:20:47.597Z",
+    "056ee75ecfbe6f3b": "2026-12-12T11:20:47.597Z",
+    "42763b5f99a340e9": "2026-12-12T11:20:47.597Z",
+    "5af1f1c7ce9d53bb": "2026-12-12T11:20:47.597Z"
   },
   "hatalar": {
     "4456634fade3e52e": {
@@ -9297,7 +9303,8 @@
     "8c46dfe58670cc2c|e8d15a519c466e6d": "2026-12-12T03:20:52.666Z",
     "873b4d30862d2cf6|8c46dfe58670cc2c": "2026-12-12T03:20:52.666Z",
     "52781670c3f9e937|cc4ab92e16b37260": "2026-12-12T03:20:52.666Z",
-    "cc4ab92e16b37260|ffa57089da8d9203": "2026-12-12T07:20:51.353Z"
+    "cc4ab92e16b37260|ffa57089da8d9203": "2026-12-12T07:20:51.353Z",
+    "271289260070591a|53a96fa5aaa56ef6": "2026-12-12T11:20:47.597Z"
   },
   "ayni": {
     "3070aab897bc4d22|65a50bd0e8696342": "2026-11-12T11:20:52.838Z",
@@ -14609,109 +14616,60 @@
       "surum": 2,
       "kaynak": "karar",
       "zaman": "2026-12-12T09:20:53.700Z"
+    },
+    "4c970e6511cb49e1": {
+      "puan": 44,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-12T11:20:47.597Z"
+    },
+    "614c282e41de96aa": {
+      "puan": 0,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-12T11:20:47.597Z"
+    },
+    "5af1f1c7ce9d53bb": {
+      "puan": 57,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-12T11:20:47.597Z"
+    },
+    "53a96fa5aaa56ef6": {
+      "puan": 11,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-12T11:20:47.597Z"
+    },
+    "056ee75ecfbe6f3b": {
+      "puan": 21,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-12T11:20:47.597Z"
+    },
+    "42763b5f99a340e9": {
+      "puan": 23,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-12T11:20:47.597Z"
     }
   },
   "kimlik": "hmac-v1",
-  "havuz": [],
+  "havuz": [
+    {
+      "id": "5af1f1c7ce9d53bb",
+      "kategori": "girisimler",
+      "havuzaGirdi": "2026-12-12T11:20:47.597Z",
+      "sifreli": "v1.W9lp8XM7WIEkRba/.MYuWjmkcmwgPUQSwOoeFz95QStBMQgN5re5cmSOzykF7lgFT2bnP3e/+6Rg9V3AxOaGXV2n1YlA4LIZtjI7clKBdhC7JUW4kn+PRJHnwXN/co8BMRtrLv6evqJbvmXuWVGfueTxx50LSzkiCSAxd1ExBqh5CVDcpDeuAJ6b6DdZ5Zkez0R23YhIEfBgf+u8ATIMcZqr25Zwr2LzK+ehxknU3ZeBUvROe/msl0H3O1YKNWdssZHMH2iRvovFCzMCPxmKdKcqXBvcBB8huA1lwdsoldryPbLomxN3EPI43HAxUpKbcXEefKHTjmNfVbe90FoqUs+aD0Qyxgqv0OlEpY3FXIyRE0nYKO47xgcOMv51bqPWhFvL42BJ8EEgDPZVxdPtMCRAEXM4L3BZjrsq58h72X6//1hP15WXxUUaIHq2KRhCqM5o56XryfAyoom/9/QAVwBe91DoxqhrzZOuFz3H7J5DxcGRPD8GrxbL7fD7geCyZoS91TjVfD37OqR4Fg0bqhFu3OB7dvybir/rlxGxy+6d5z3EbsjwlLH00Dq7RYNvIT/OEMXVBiELhGa8O9MIRuwURXjdMKY2aw6jGekqlZIaeox6suzcc5WaoHMbJ5A7zdaTOKFAMQUIRlkpoqtF/9LT3J5eXhouVEU+q2q4mvg/bA4AAFylKwz6ovbmVSR1Gnub0pKwvEakLTHcFnnv83LHlwyZLYbc0bjThfwR1l/3v2z5L0KVT5TS4njQ4fHggpGqD54h5K/ODjSDSyb1g8t3BAw9liFNXu8IXdj/QQCF46EyxxPv+drFXn5qh5Oe43CsHuvREzq2W32GelAIm4Jty+krqINQsnHYEEfADrq7JiK1i0TUFvtcoBmSTAFc018afWZJr5t2U7oZbXUHtQfiq62trM2arTlwCZRZ93jDbLV3N7er9QBaI2bGMt/oslSKNQ4L9DERgIAdK/2Tkrjn0hY9Zmpq0qv9UVc0jZ8EtEpP6Ja4lso5i3ZGIQM90APlKkFb4e7MFfYs6IxMvFnseCunGLnaGbL+btLRcEQnU2IedeKMIdMfojxCzbfaONZTUeN0cvjLjMO8ghTvLPr3BlB2EEjXnlSO5PoYhwFqJPd1zxC1NtgOKtJIGMPuVSDfRqBXMyyksT7dXYUKVsRqzWoG7jO9P09ClqEs1xqIM96lgyOapmLUUr1RDqsbK+THZy2tKemqVVJHdcFQn+Pt8MkKbAueh3XcW+iKChR7yvB106VdGNQE7GYRbv64rB9JEQjk7WeiFaxadkymmxZPGOXjbLw5jdUyPDqXlyrhSFfPYuDOTkJzAy02T9qxd1K85y6T0qPWqxeCYoGzxpMROCV+5I9SZzq/mVOpzIu2huQnpushukiVFuRdVpXgZ+a3PkoOviNfOnq+M5ZfHID5FGI79rBNPd28wb6K8dmQbQmvIWJsVJxbQ4rLWM7R6hwhzI7R7DWeET+SBmXY1C0x+ogsLUNPQoY8C/7sT15tYOUkDA8pqt2SuTxfQjUVHiCInw5W8DHmAEzMZRYgNKKsZamoo9ssFf1V0+sDzVqVxnXNfr4V6PIg0Hi1PpswLLzZsr6EXAYM2hgy3nzC7XhgYwwPkz35bC6uWsB+F2NWsjXABkpxb/87jEwDAtuWW7XBDN+CCCEiOoD1EVSgKUSi49uW1Ge+WEuoka1DeoZx5PRqmvVMGUb/ZDOpioHRVAR2OfYcjDUbvhp5vkcDF1a4R+Q1pQ4i4a8ZJjXMZ55SGJABvuG17dKwcRSQqXHyB9XzjP/yKv7MiKMTgC4Jlj6gwFN7xkSAg+R5DjAQdEujXR/hvS2xYaA6GjWvZQh3/kkkVWF+d+hxCXj8zDQpg8QO+y/wXXChZS82/jHOB0/rNMgKFoTL6vl5DsyWkilSc3AxqIzcOhZtOlwDINTldiPNmcEeu+LYzvvhL1qIIN9dTISx+gGEgqgz4BFCBzQ7NJdZI46/WQsQ9c7zsl0EoufmsTWSexieUhKSqPt7heKky0u3LdXAic9n895jGDBoslCbmyKhpb+fwP+/5/AGlf/RlFYI113q2ImxM8Azxrwud49Kp50bv5xXVBMoKcsW4nEmWmW5XOPdZnhpnZKFB1pV0lPyvZOXyKPlvCZZucsjza2Fj8M/voc+biMKuqtXu1m/BZtAQkxbfQLiQD4qHnPgrz2aDQFrBO3qylwkCH1hJdJTFyqYMM21ejdU9rT4GPWQoTBfQAWllqSBKhyIE64LtQLY1gsxF7cqTflydQotc87JwzGN1VUIaWWTibXlHXA8jSAxJYHrf9ljsmexeiIB4vWmDkcDphkPx2lXk8a7MuwXbiHyy/z7XRIHxJTYhD91Mi0tz4sxQHoRtE7js1cO8K2N9jShFb/AsZRaospSRa7P2IMZT3LWO/T1o6QYV/Do8Nl6aayBZjqIx2cJDOsQ2thb1i4Ozl5i0QnD/R58jyjxzsf1UUTtyvhr0mY0xFUjuqvJitfRD1DWeOKtRYOsgQvKRjvAeF2S6Xr7eoPI5Fvf6BaT9zr78JC+VR7piH4xbgUcHNY5Fe3GVwqNBkoJXUuIikM34l4CXSzZr5ZVLH4wt8BCSw4qsK388LiHhamTsbq+DhFv18dejNH5lpvNVEqzNTwfvhdGh6mjAkCVlJEaI2C5gswUD7S3WYDv5VthvBr8b3NgMCD9wQFXLoJ18Vvp+g/qORkNbeOt43BKlmT6/ST6gXJg+rkDmiaw3GcJw6v96s5b18zd6RaMTasbwk6FCly2ZMX3umzPWxhfkarm9Ne6ZI/Ld27eNi09SV6EwXQyYErGP4YhPm39glP//ZIXZ2pRkbYc1ifK0WBqc/86bcGZqGAbFSQP24h4MHtkYbH352p9VNnO2mASonIb5Df/p3hlhWvR0fN3fvL8Tk7qVuvv4xznZsIkFin6iDkIEE5mIXvyJ2CXlPIHiYbMXpsCnf2be0XfuQFPD8XkbWpih9Ju9klzMq5Ujovdc2omfcX4GpPQaBhHCxxT6xFWroVg5ypvN/0julxWlrLSdK2xmaBs/TvQHQ7oogDsV4XURVbyWEeAixotzc/DzB3DrZ+GhX76qzp939ozhelrbNEcNAW4zyRC6615RGI6mHxOHvHU6Ge6vQP0A0O3tCcrBN4CEoNAw0Ce4eaJuPbk4Bgx7V+qe7d3Q54A5ygD/IFml1AjDHCR/ox+NPjJ7wX9wpzlXNXLxKuIGv/RO+4uVF0otEgqHcgVz3lh3nNYnrDCvYLW5A8iEm2VAQVnuff8S9+9Gdn9UclBg+ol4QwEbxD+wvdL3wH+0LKI+5U84IqTyuyiSlluhAJ6LCsEaQBtzkLKqfBjdTBWxLJx+cuLRjRDRKsCJsweSv9iS2/dvXqkIsk5+C4AJxkY422j9cUFHZffiVDQGQYdnFFP9qUWFj49DLcYHwpomvwMBnCFZucHvtSyWCv5vI2y6yy/G5H8mqrFWW1vKYJyDIIPHrunPMGS+uuxwPq71l9o1qsWWng4kSQBXxIaGmjr24W+pSVpb76cHEZ4T1iul79+exP8P7IthgnTiX6FqVTuLYbF6MiTqLALLyPNCW9GFstAttP7pJfBYI+nhZss+aIzirZglkAaFogrTBByIQRosWiIPsdywtRFXJQj++ylbhGCR6FIotuOPHyEtyrtMszTlTj4sFgJ5m5kAxcAHvrb2Q134AOYE+aD2SRWtizfCeutl81jN97rCaakgmnFzOHaPcV+glTRemTgLxhMSCtSYwvwKYRUYrvwNLsZrrT0t1PGg4d38MasE5vfn1Gr2CqV9ZKXvJPQVdbTi9OVBUauhEE8KtIQ6OG9VMg/5EdpADgFbVqcMSbkNzsx0bZ6aaytj7q+5HeSbMiw8PJWZd8r76sZ8JSPS+N8vl7NFTLGA0UzRw1C/mT7nK8AVx0qM3HUu5e0LLS854pjftJFPaeSaF/dE80oqkPzSIPUhqQdjWesbEnXL+xrHoOK5b8Mtqr1a/py7qMnu7kMfPAm1DvIrbziv0oTXpJ++l0ocQzQt+m2iCgfOm3tKuXzLqmdo3Xr5DtNpFyyhDET3j5gHnBSjtnfw0ZahmZON2HCf+4fbc9PtQ+hXRij+IjtM9YILurLhfbOC8ZbWnxPWDkZrdOSc2Pyf9AnD3Je8iNy3peHDkM8XB2OyayT7TtlUCl23NwRvXz1dWLDuIzxzo93QAWGGmxQUrRWNkIgssWVxCEqCsnaSR6NfLRNgtSSPK+D8XGZGDskPRm1mvr0y1y0xCWuLNr8ey3PnpADXJyiX/+slrKxeh8K6puw4NcTBPjsT8NbUHmEyoHSwxJEOekjWTB0AniolWXIDsrpu0dwiQ7ki/69nJjgn6qppthZMQk+epYTUwkk3jvh9OEl3orv5qpcS9PpQba4E+1lzO1MYjRP6Ch8pn+Rnsg52E2Wx/W448xWU9FsM1am/r2y6gTD2tzgssJTRKZy5Aiir4HZn59dtwaS0/BYrPdRegtoN+30Lk0u9BTzfjQDV1TaXybg7hrLuPU2+sHlzRFg2LeKAB6FXovrBQEN0oJPyXSHQbufwPf0X500/hrFewLnOTMV9e4mq0bxTuawhRl7MxI8NYd5jO2KSJNc4gJ3Pd3jTzpimCB2gVLlscm0xDkCUohZGVV36oATNP9jzhYXIKJMAuYvRKgHXYbH8oR7oCMYuWCkADU97j//Bq6CsiWnhH5VQ/HsXhaePPnefhTeXzM3ITgiQc52T3b6VFuGom5Fsn6wi30OYftrrRx/l06vzMtxYdStDMkPxKGrs8RlQ2UUFyboAqJgVqvOvnXQmzJZbIDBFlf3vK3EfiroDFARmu+KtJsD7Y8O0t6/i0FMUhcunbHyZdJy12vc3p5aMTQRX0wx4FKH2KEusTiCyU50uRFg2c9R7JODrn+gyGgL51BfNz8L/oslgZguyvEqCDl5hmcfCpObA1zDSwY1+De6FI8AXmS+wqrw/c3r/YhiTuQC2gXimtgpKJ90nXWnaeQjHTyxZeYlPKiKEBGSG1ej8dMf1QMplpgYvs5cfy85+zL2BN7FRKW838ItmrNqfRIysHogJI0Yn3UV/QRSo2cU62vlDXGuBsp0gcob2smbQCisQKAE171UJSGiuW2/hwKh6VrunZpPEXzyQAgiiK0E7nCTdlcUI+U3ovXi1ZH1lgtVgcjsuhuIxsYkxX4n18xAbgKTxQES5CZpfM+yTTIcceM+cnfRLtwQShav5dvaE9tI9YxXUR8G3MBIXxM5sU9qGGt8dojhwMbr4qJPKM+61a5nLcevNrPtuUs856lEDo/K5gR775E5ZPzLyF/bfxCYwp9zkDE35aeVBn16SFiIHtI4cOtIavVIVePEUH+Wb9d2jGiFsNmxl6JByf3WwpGywesNr6JssROwGowMYtFU3rGpc4/MIq5PJ3kfhUm0nGTrtGY5C3kYdiB6bLES7X4oD9l3gbFYyipG85316+nGbPWsbow=="
+    }
+  ],
   "taranan": {
-    "3070aab897bc4d22": {
-      "zaman": "2026-11-12T11:00:00.000Z",
-      "kod": "k96a33d",
-      "yerli": true
-    },
-    "283507d1900324e4": {
-      "zaman": "2026-11-12T10:37:00.000Z",
-      "kod": "k96a33d",
-      "yerli": true
-    },
-    "71a33f5edb012221": {
-      "zaman": "2026-11-12T10:00:00.000Z",
-      "kod": "k96a33d",
-      "yerli": true
-    },
-    "65a50bd0e8696342": {
-      "zaman": "2026-11-12T10:29:40.000Z",
-      "kod": "ke3a262",
-      "yerli": true
-    },
-    "c70e119b31216567": {
-      "zaman": "2026-11-12T10:09:12.000Z",
-      "kod": "ke3a262",
-      "yerli": true
-    },
-    "ccdcec248c047523": {
-      "zaman": "2026-11-12T10:15:00.000Z",
-      "kod": "kf4b20d"
-    },
-    "93055082fb1dd30b": {
-      "zaman": "2026-11-12T10:03:07.000Z",
-      "kod": "kf4b20d"
-    },
-    "cf983e9d4d501812": {
-      "zaman": "2026-11-12T10:00:00.000Z",
-      "kod": "kf4b20d"
-    },
-    "02b70c7daec58953": {
-      "zaman": "2026-11-12T09:41:04.000Z",
-      "kod": "ke3ffac",
-      "yerli": true
-    },
-    "ed7a3a1d696a3090": {
-      "zaman": "2026-11-12T11:00:00.000Z",
-      "kod": "k1e5e50"
-    },
-    "f17ffcc9d3acd963": {
-      "zaman": "2026-11-12T10:15:18.000Z",
-      "kod": "k40d079"
-    },
-    "decc7a58480df09f": {
-      "zaman": "2026-11-12T10:15:16.000Z",
-      "kod": "k40d079"
-    },
-    "c448e3938fedee93": {
-      "zaman": "2026-11-12T09:29:17.000Z",
-      "kod": "k40d079"
-    },
-    "9084abb2278be301": {
-      "zaman": "2026-11-12T09:29:15.000Z",
-      "kod": "k40d079"
-    },
-    "38974e9be36e54b3": {
-      "zaman": "2026-11-12T09:22:18.000Z",
-      "kod": "k40d079"
-    },
-    "61421e60a69527a2": {
-      "zaman": "2026-11-12T09:22:17.000Z",
-      "kod": "k40d079"
-    },
-    "6d0ab6a885cb5021": {
-      "zaman": "2026-11-12T10:35:40.000Z",
-      "kod": "k4d9e21"
-    },
-    "6097cc5995a9c2c6": {
-      "zaman": "2026-11-12T10:24:11.000Z",
-      "kod": "k4d9e21"
-    },
-    "29e5f6d5d68ffa0b": {
-      "zaman": "2026-11-12T10:17:17.000Z",
-      "kod": "k4d9e21"
-    },
-    "e98ab69eb2c46f0f": {
-      "zaman": "2026-11-12T10:09:08.000Z",
-      "kod": "k4d9e21"
-    },
-    "9601f5f5d2a5b032": {
-      "zaman": "2026-11-12T09:58:44.000Z",
-      "kod": "k4d9e21"
-    },
-    "873f5f40a7da1068": {
-      "zaman": "2026-11-12T09:52:38.000Z",
-      "kod": "k4d9e21"
-    },
-    "45a5bf42a5672ac1": {
-      "zaman": "2026-11-12T09:49:00.000Z",
-      "kod": "k4d9e21"
-    },
     "3d54666121aa1c9c": {
       "zaman": "2026-11-12T13:00:00.000Z",
       "kod": "k96a33d",
@@ -14850,10 +14808,6 @@
     },
     "f7a34864a2469d5e": {
       "zaman": "2026-11-12T11:42:43.000Z",
-      "kod": "k30b7cb"
-    },
-    "b236176de99470ef": {
-      "zaman": "2026-11-12T11:00:47.000Z",
       "kod": "k30b7cb"
     },
     "8a71e10d6c1ff289": {
@@ -16136,18 +16090,6 @@
     },
     "4125c746150be907": {
       "zaman": "2026-11-12T11:30:00.000Z",
-      "kod": "kd8ec39"
-    },
-    "ad00669b330eabb7": {
-      "zaman": "2026-11-12T11:00:00.000Z",
-      "kod": "kd8ec39"
-    },
-    "d940845dbe1a9f7c": {
-      "zaman": "2026-11-12T10:51:00.000Z",
-      "kod": "kd8ec39"
-    },
-    "2cbc0fc77637d8e2": {
-      "zaman": "2026-11-12T10:29:14.000Z",
       "kod": "kd8ec39"
     },
     "d72eebcb5d8dfda9": {
@@ -36065,6 +36007,31 @@
     },
     "828f8d900e93b3eb": {
       "zaman": "2026-12-12T08:31:02.000Z",
+      "kod": "kce4975"
+    },
+    "614c282e41de96aa": {
+      "zaman": "2026-12-12T10:55:00.000Z",
+      "kod": "kb25ed9",
+      "yerli": true
+    },
+    "4c970e6511cb49e1": {
+      "zaman": "2026-12-12T11:19:47.000Z",
+      "kod": "k2ac254"
+    },
+    "5af1f1c7ce9d53bb": {
+      "zaman": "2026-12-12T10:13:29.000Z",
+      "kod": "kce4975"
+    },
+    "53a96fa5aaa56ef6": {
+      "zaman": "2026-12-12T09:59:35.000Z",
+      "kod": "kce4975"
+    },
+    "056ee75ecfbe6f3b": {
+      "zaman": "2026-12-12T09:47:04.000Z",
+      "kod": "kce4975"
+    },
+    "42763b5f99a340e9": {
+      "zaman": "2026-12-12T09:30:44.000Z",
       "kod": "kce4975"
     }
   }
