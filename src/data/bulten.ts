@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-12T15:02:37.386Z
+ * Son güncelleme: 2026-12-13T07:03:36.594Z
  */
 export interface Girisim {
   ad: string;
@@ -39,8 +39,8 @@ export interface Yakinda {
 }
 
 export const BULTEN = {
-  tarih: '12 Aralık 2026',
-  sayi: 1586,
+  tarih: '13 Aralık 2026',
+  sayi: 1587,
   girisimler: [
     {
         "ad": "VISITEXTRA",
@@ -50,24 +50,24 @@ export const BULTEN = {
         "kalan": 3684750,
         "degerleme": 50000000,
         "yuzde": 26.3,
-        "durum": "son 33 gün",
+        "durum": "son 32 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 61450,
+        "bugun": 0,
         "alinan": 2348010,
         "kalan": 9651990,
         "degerleme": 100000000,
         "yuzde": 19.56,
-        "durum": "son 54 gün",
+        "durum": "son 53 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
     {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
-        "bugun": 13500,
+        "bugun": 0,
         "alinan": 183500,
         "kalan": 7816500,
         "degerleme": 200000000,
@@ -99,7 +99,7 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 74950,
+    bugun: 0,
     toplam: 4167060,
     liste: [
     {
@@ -154,7 +154,7 @@ export const BULTEN = {
         "ad": "AİRCAR",
         "platform": "fonbulucu",
         "url": "https://invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42",
-        "onTalep": 24059417,
+        "onTalep": 24163917,
         "renk": "#e5243e"
     },
     {
