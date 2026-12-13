@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-13T07:03:36.594Z
+ * Son güncelleme: 2026-12-13T15:02:15.041Z
  */
 export interface Girisim {
   ad: string;
@@ -78,11 +78,11 @@ export const BULTEN = {
     {
         "ad": "ECOHUB",
         "platform": "trinkfon",
-        "bugun": 0,
-        "alinan": 313800,
-        "kalan": 23686200,
+        "bugun": 7800,
+        "alinan": 321600,
+        "kalan": 23678400,
         "degerleme": 0,
-        "yuzde": 1.3,
+        "yuzde": 1.34,
         "durum": "Aktif",
         "url": "https://kfs.trinkfon.com/projeler/ecohub/kampanya/"
     },
@@ -99,8 +99,8 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 0,
-    toplam: 4167060,
+    bugun: 7800,
+    toplam: 4174860,
     liste: [
     {
         "ad": "fonangels",
@@ -111,7 +111,7 @@ export const BULTEN = {
     },
     {
         "ad": "trinkfon",
-        "toplam": 320300,
+        "toplam": 328100,
         "girisim": 2,
         "renk": "#7c3aed",
         "url": "https://kfs.trinkfon.com"
