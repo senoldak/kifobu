@@ -1,0 +1,100 @@
+{
+  "tarih": "2026-12-14",
+  "sayi": 1588,
+  "baslangic": false,
+  "girisimler": [
+    {
+      "ad": "VISITEXTRA",
+      "platform": "fonangels",
+      "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803",
+      "bugun": 2500,
+      "alinan": 1317750,
+      "kalan": 3682250,
+      "hedef": 5000000,
+      "degerleme": 50000000,
+      "yuzde": 26.36,
+      "durum": "son 31 gün",
+      "veriAlinamadi": false,
+      "birikmis": false
+    },
+    {
+      "ad": "NEUROX",
+      "platform": "fonangels",
+      "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982",
+      "bugun": 52600,
+      "alinan": 2400610,
+      "kalan": 9599390,
+      "hedef": 12000000,
+      "degerleme": 100000000,
+      "yuzde": 20.01,
+      "durum": "son 52 gün",
+      "veriAlinamadi": false,
+      "birikmis": false
+    },
+    {
+      "ad": "QUAD ROBOTICS",
+      "platform": "fonventure",
+      "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5",
+      "bugun": 95000,
+      "alinan": 278500,
+      "kalan": 7721500,
+      "hedef": 8000000,
+      "degerleme": 200000000,
+      "yuzde": 3.48,
+      "durum": "Aktif",
+      "veriAlinamadi": false,
+      "birikmis": false
+    },
+    {
+      "ad": "GOVITO",
+      "platform": "trinkfon",
+      "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/",
+      "bugun": 0,
+      "alinan": 6500,
+      "kalan": 2493500,
+      "hedef": 2500000,
+      "degerleme": 71389000,
+      "yuzde": 0.26,
+      "durum": "Aktif",
+      "veriAlinamadi": false,
+      "birikmis": false
+    },
+    {
+      "ad": "ECOHUB",
+      "platform": "trinkfon",
+      "url": "https://kfs.trinkfon.com/projeler/ecohub/kampanya/",
+      "bugun": 0,
+      "alinan": 321600,
+      "kalan": 23678400,
+      "hedef": 24000000,
+      "degerleme": 0,
+      "yuzde": 1.34,
+      "durum": "Aktif",
+      "veriAlinamadi": false,
+      "birikmis": false
+    }
+  ],
+  "platformlar": [
+    {
+      "anahtar": "fonangels",
+      "ad": "fonangels",
+      "renk": "#f47b3d",
+      "bugun": 55100,
+      "toplam": 3718360
+    },
+    {
+      "anahtar": "fonventure",
+      "ad": "fonventure",
+      "renk": "#4f46e5",
+      "bugun": 95000,
+      "toplam": 278500
+    },
+    {
+      "anahtar": "trinkfon",
+      "ad": "trinkfon",
+      "renk": "#7c3aed",
+      "bugun": 0,
+      "toplam": 328100
+    }
+  ]
+}
