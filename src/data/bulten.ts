@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-14T09:01:17.397Z
+ * Son güncelleme: 2026-12-14T11:01:24.439Z
  */
 export interface Girisim {
   ad: string;
@@ -56,22 +56,22 @@ export const BULTEN = {
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 51600,
-        "alinan": 2399610,
-        "kalan": 9600390,
+        "bugun": 52600,
+        "alinan": 2400610,
+        "kalan": 9599390,
         "degerleme": 100000000,
-        "yuzde": 19.99,
+        "yuzde": 20,
         "durum": "son 52 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
     {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
-        "bugun": 55000,
-        "alinan": 238500,
-        "kalan": 7761500,
+        "bugun": 85000,
+        "alinan": 268500,
+        "kalan": 7731500,
         "degerleme": 200000000,
-        "yuzde": 2.98,
+        "yuzde": 3.35,
         "durum": "Aktif",
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5"
     },
@@ -99,12 +99,12 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 109100,
-    toplam: 4283960,
+    bugun: 140100,
+    toplam: 4314960,
     liste: [
     {
         "ad": "fonangels",
-        "toplam": 3717360,
+        "toplam": 3718360,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
@@ -118,7 +118,7 @@ export const BULTEN = {
     },
     {
         "ad": "fonventure",
-        "toplam": 238500,
+        "toplam": 268500,
         "girisim": 1,
         "renk": "#4f46e5",
         "url": "https://fonventure.com"
