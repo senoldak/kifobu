@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T10:07:08.166Z",
+ "guncelleme": "2026-12-14T22:25:27.297Z",
  "kaynak": "GLEIF (Global Legal Entity Identifier Foundation)",
  "lisans": "CC0 1.0",
  "girisimler": {
@@ -32,7 +32,7 @@
    "kurulus": "2019-10-10",
    "il": "Kocaeli",
    "varlik": "ACTIVE",
-   "kayit": "ISSUED",
+   "kayit": "LAPSED",
    "guncelleme": "2025-12-10T22:00:00Z",
    "kaynakUnvan": "Aircar Teknoloji ve Havacılık A.Ş."
   },
@@ -649,7 +649,7 @@
    "il": "İstanbul",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2026-01-07T22:00:00Z",
+   "guncelleme": "2026-12-13T22:00:00Z",
    "kaynakUnvan": "ORTAK ONLİNE ELEKTRONİK TİCARET A.Ş."
   },
   "packard": {
@@ -935,7 +935,7 @@
    "il": "Antalya",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2025-12-09T22:00:00Z",
+   "guncelleme": "2026-12-09T22:00:00Z",
    "kaynakUnvan": "SPARGA1 TARIM A.Ş."
   },
   "sparga2": {
@@ -946,7 +946,7 @@
    "il": "Antalya",
    "varlik": "ACTIVE",
    "kayit": "ISSUED",
-   "guncelleme": "2025-12-09T22:00:00Z",
+   "guncelleme": "2026-12-09T22:00:00Z",
    "kaynakUnvan": "SPARGA2 TARIM A.Ş."
   },
   "spechtlab": {
