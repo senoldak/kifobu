@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-14T07:02:14.401Z
+ * Son güncelleme: 2026-12-14T09:01:17.397Z
  */
 export interface Girisim {
   ad: string;
@@ -67,11 +67,11 @@ export const BULTEN = {
     {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
-        "bugun": 5000,
-        "alinan": 188500,
-        "kalan": 7811500,
+        "bugun": 55000,
+        "alinan": 238500,
+        "kalan": 7761500,
         "degerleme": 200000000,
-        "yuzde": 2.35,
+        "yuzde": 2.98,
         "durum": "Aktif",
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5"
     },
@@ -99,8 +99,8 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 59100,
-    toplam: 4233960,
+    bugun: 109100,
+    toplam: 4283960,
     liste: [
     {
         "ad": "fonangels",
@@ -118,7 +118,7 @@ export const BULTEN = {
     },
     {
         "ad": "fonventure",
-        "toplam": 188500,
+        "toplam": 238500,
         "girisim": 1,
         "renk": "#4f46e5",
         "url": "https://fonventure.com"
