@@ -128,7 +128,8 @@ export type OlayTuru =
   | 'arsivlenemedi'
   | 'eski-kart'
   | 'adres-degisti'
-  | 'bilinmeyen-kart';
+  | 'bilinmeyen-kart'
+  | 'supheli-ad';
 
 export interface Olay {
   tur: OlayTuru;
@@ -188,6 +189,17 @@ function sade(s: string): string {
 
 const HEDEFSIZ_NOT = ' Hedef okunamadığı için bültene alınmadı.';
 
+/** Bu kadar tur listede görünmeyen kayıt "kayboldu" sayılır; yakında kaydıysa bültene alınmaz. */
+const KAYIP_ESIGI = 2;
+
+/**
+ * Sayfa başlığından gelen ad girişim adı gibi durmuyor mu: ayraçlı slogan (" - ", ":", "|"), ünlem/soru ya da
+ * arşivdeki en uzun gerçek addan (30 harf) uzun. Ad kırpılmaz, yalnız uyarılır; düzeltme el.duzelt ile yapılır.
+ */
+function adSupheli(ad: string): boolean {
+  return /\s[-–—|]\s|:|[!?]/.test(ad) || ad.length > 30;
+}
+
 function olayMetni(baslik: string, k: TakipKaydi): string {
   return `${baslik}\n${k.ad} (${k.platform})\nHedef: ${tl(k.hedef)}\nDeğerleme: ${tl(k.degerleme)}\n${k.url}`;
 }
@@ -225,7 +237,19 @@ export function kesfiUygula(a: {
     olayEkle({ tur: 'okuyucu-bozuk', anahtar: `${platform}:okuyucu-bozuk`, metin: `${platform} okuyucusu bozuk görünüyor: ${neden}` });
 
   const cikar = new Set(a.el.cikar.map(guvenliAnahtar).filter((x): x is string => x !== null));
+  const elAdi = new Set(
+    Object.entries(a.el.duzelt).filter(([, d]) => d.ad !== undefined).map(([url]) => guvenliAnahtar(url)).filter((x): x is string => x !== null),
+  );
   const arsiv = a.arsivAdlari.map((ad) => ({ ad, slug: slugTr(ad), sade: sade(ad) }));
+
+  const adiDenetle = (k: TakipKaydi, an: string) => {
+    if (elAdi.has(an) || !adSupheli(k.ad)) return;
+    olayEkle({
+      tur: 'supheli-ad',
+      anahtar: `${k.platform}:supheli-ad:${an}`,
+      metin: `Girişim adı sayfa başlığından geldi ve slogan ya da fazla uzun görünüyor; bültene bu adla girer.\n${k.ad} (${k.platform})\nDüzeltmek için bulten-kaynaklari.ts > EL_LISTESI.duzelt'e { ad: '...' } ekle.\n${k.url}`,
+    });
+  };
 
   const anahtarDizini = () => {
     const m = new Map<string, TakipKaydi>();
@@ -359,6 +383,7 @@ export function kesfiUygula(a: {
         kampanyalar.push(k);
         dizin.set(an, k);
         buTurEklenen.add(k);
+        adiDenetle(k, an);
         olayEkle({
           tur: 'yeni',
           anahtar: `${s.platform}:yeni:${an}`,
@@ -456,6 +481,7 @@ ${liste.url}`,
       dizin.set(an, k);
       buTurEklenen.add(k);
       olayEkle({ tur: 'yeni', anahtar: `${s.platform}:yeni:${an}`, metin: olayMetni('Yeni kampanya bulundu.', k) + (k.durum === 'aktif' && k.hedef === null ? HEDEFSIZ_NOT : '') });
+      adiDenetle(k, an);
       olasiCift(k, an);
     }
 
@@ -472,8 +498,11 @@ ${liste.url}`,
         if (detayiIsle(k, d, null, s.platform, an!)) continue;
       }
       k.kayipTur += 1;
-      if (k.kayipTur === 2) {
-        olayEkle({ tur: 'kayboldu', anahtar: `${s.platform}:kayboldu:${an ?? k.url}`, metin: olayMetni('Kampanya iki turdur listede görünmüyor.', k) });
+      if (k.kayipTur === KAYIP_ESIGI) {
+        const baslik = k.durum === 'yakinda'
+          ? 'Ön talep kaydı iki turdur listede görünmüyor; bültenden çıkarıldı (yeniden görünürse geri gelir).'
+          : 'Kampanya iki turdur listede görünmüyor.';
+        olayEkle({ tur: 'kayboldu', anahtar: `${s.platform}:kayboldu:${an ?? k.url}`, metin: olayMetni(baslik, k) });
       }
     }
   }
@@ -630,6 +659,9 @@ export function bultenListesi(
   for (const k of takip.kampanyalar) {
     const an = guvenliAnahtar(k.url);
     if (an === null || cikar.has(an) || adaylar.has(an)) continue;
+    // Platformdan kalkmış ön talep kartı (ör. canlı kampanyaya dönüşen) bültende kalmaz. Aktif kayıt kalır:
+    // onu liste okuyucusunun bir aksaması da düşürebilir, bitişi detay sayfası ve tarih kuralı belirler.
+    if (k.durum === 'yakinda' && k.kayipTur >= KAYIP_ESIGI) continue;
     adaylar.set(an, { ad: k.ad, platform: k.platform, url: k.url, durum: k.durum, hedef: k.hedef, degerleme: k.degerleme, toplanan: k.toplanan, fonlandi: k.fonlandi, onTalep: k.onTalep ?? null, onTalepKisi: k.onTalepKisi ?? null, ilk: k.ilkGorulme, an });
     takipAnahtarlari.add(an);
   }

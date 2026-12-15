@@ -191,6 +191,28 @@ test('kesfiUygula 9: listede olmayan kayıt için kayipTur artar, ikinci turda k
   assert.equal(r2.olaylar.filter((x) => x.tur === 'kayboldu').length, 1);
 });
 
+test('kesfiUygula 9b: kaybolan yakinda kaydının uyarısı bültenden çıktığını söyler', () => {
+  const diger = tekListe('beta', U2, 'aktif', detay());
+  const r1 = uygula(takip([kayit({ durum: 'yakinda' })]), [diger]);
+  const r2 = uygula(r1.takip, [diger], { gun: '2026-11-18' });
+  const o = r2.olaylar.find((x) => x.tur === 'kayboldu')!;
+  assert.match(o.metin, /bültenden çıkarıldı/);
+});
+
+test('kesfiUygula: slogan taşıyan ya da çok uzun yeni ad uyarı üretir; normal ad ve el.duzelt adı üretmez', () => {
+  // AIRCAR (15 Aralık): sayfa başlığı "AIRCAR II - ŞİMDİ DAHA YÜKSEĞE" girişim adı diye bültene girdi.
+  const supheli = (ad: string, el: ElListesi = bosEl) =>
+    uygula(takip(), [tekListe('x', U1, 'aktif', detay({ ad }))], { el }).olaylar.filter((x) => x.tur === 'supheli-ad');
+  for (const ad of ['Aircar II - Şimdi Daha Yükseğe', 'Alfa: Yeni Tur', 'Alfa | Kampanya', 'Şimdi Yatırım Yap!', 'Çok Uzun Bir Girişim Adı Teknolojileri']) {
+    const o = supheli(ad);
+    assert.equal(o.length, 1, ad);
+    assert.equal(o[0].anahtar, `${P}:supheli-ad:${urlAnahtari(U1)}`);
+    assert.ok(o[0].metin.includes(U1), ad);
+  }
+  for (const ad of ['E-Loops Akademi', 'GD İklimlendirme Teknolojileri', 'Düğünbuketi.com']) assert.equal(supheli(ad).length, 0, ad);
+  assert.equal(supheli('Alfa - Yeni Tur', { ekle: [], cikar: [], duzelt: { [U1]: { ad: 'ALFA' } } }).length, 0);
+});
+
 test('kesfiUygula 10: el.cikar içindeki URL eklenmez', () => {
   const r = uygula(takip(), [tekListe('alfa', U1, 'aktif', detay())], { el: { ekle: [], cikar: [U1], duzelt: {} } });
   assert.equal(r.takip.kampanyalar.length, 0);
@@ -433,6 +455,17 @@ test('bultenListesi: yakinda kayıt yakinda listesine gider, tutar gerekmez', ()
 test('bultenListesi: aktifte aynı adı taşıyan yakinda kaydı çıkarılır', () => {
   const r = bul([kayit(), kayit({ url: U2, durum: 'yakinda' })]);
   assert.equal(r.yakinda.length, 0);
+});
+
+test('bultenListesi: iki turdur listede görünmeyen yakinda kaydı girmez; aktif kayıt kalır', () => {
+  // AIRCAR (15 Aralık): ön talep kartı platformdan kalktıktan sonra da bültende çizildi.
+  const r = bul([
+    kayit({ durum: 'yakinda', kayipTur: 2 }),
+    kayit({ url: U2, ad: 'BETA', durum: 'yakinda', kayipTur: 1 }),
+    kayit({ url: 'https://fonx.example.com/kampanya/gama', ad: 'GAMA', kayipTur: 2 }),
+  ]);
+  assert.deepEqual(r.yakinda.map((x) => x.ad), ['BETA']);
+  assert.deepEqual(r.aktif.map((x) => x.ad), ['GAMA']);
 });
 
 test('bultenListesi: sıra platform sonra ilkGorulme', () => {
