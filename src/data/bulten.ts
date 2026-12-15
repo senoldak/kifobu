@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-14T15:02:32.173Z
+ * Son güncelleme: 2026-12-15T07:02:32.884Z
  */
 export interface Girisim {
   ad: string;
@@ -39,39 +39,39 @@ export interface Yakinda {
 }
 
 export const BULTEN = {
-  tarih: '14 Aralık 2026',
-  sayi: 1588,
+  tarih: '15 Aralık 2026',
+  sayi: 1589,
   girisimler: [
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 2500,
+        "bugun": 0,
         "alinan": 1317750,
         "kalan": 3682250,
         "degerleme": 50000000,
         "yuzde": 26.35,
-        "durum": "son 31 gün",
+        "durum": "son 30 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 52600,
+        "bugun": 0,
         "alinan": 2400610,
         "kalan": 9599390,
         "degerleme": 100000000,
         "yuzde": 20,
-        "durum": "son 52 gün",
+        "durum": "son 51 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
     {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
-        "bugun": 95000,
-        "alinan": 278500,
-        "kalan": 7721500,
+        "bugun": 40000,
+        "alinan": 318500,
+        "kalan": 7681500,
         "degerleme": 200000000,
-        "yuzde": 3.48,
+        "yuzde": 3.98,
         "durum": "Aktif",
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5"
     },
@@ -96,11 +96,22 @@ export const BULTEN = {
         "yuzde": 0.26,
         "durum": "Aktif",
         "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/"
+    },
+    {
+        "ad": "AIRCAR II - ŞİMDİ DAHA YÜKSEĞE",
+        "platform": "fonbulucu",
+        "bugun": 0,
+        "alinan": 0,
+        "kalan": 20000000,
+        "degerleme": 5000000000,
+        "yuzde": 0,
+        "durum": "Aktif",
+        "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 150100,
-    toplam: 4324960,
+    bugun: 40000,
+    toplam: 4364960,
     liste: [
     {
         "ad": "fonangels",
@@ -118,10 +129,17 @@ export const BULTEN = {
     },
     {
         "ad": "fonventure",
-        "toplam": 278500,
+        "toplam": 318500,
         "girisim": 1,
         "renk": "#4f46e5",
         "url": "https://fonventure.com"
+    },
+    {
+        "ad": "fonbulucu",
+        "toplam": 0,
+        "girisim": 1,
+        "renk": "#e5243e",
+        "url": "https://invest.fonbulucu.com"
     }
 ] as Platform[],
   },
@@ -156,20 +174,12 @@ export const BULTEN = {
         "url": "https://invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42",
         "onTalep": 24402000,
         "renk": "#e5243e"
-    },
-    {
-        "ad": "AIRCAR II - ŞİMDİ DAHA YÜKSEĞE",
-        "platform": "fonbulucu",
-        "url": "https://invest.fonbulucu.com/kampanya/2PJ82S",
-        "hedef": 20000000,
-        "degerleme": 5000000000,
-        "renk": "#e5243e"
     }
 ] as Yakinda[],
   mkk: {
     "platform": 18,
     "sirket": 181,
-    "yatirimci": 47234,
+    "yatirimci": 47423,
     "fon": "₺1,62 Milyar"
 },
 };

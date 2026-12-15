@@ -1,5 +1,5 @@
 {
- "sonKesif": "2026-12-14",
+ "sonKesif": "2026-12-15",
  "kampanyalar": [
   {
    "ad": "VISITEXTRA",
@@ -18,7 +18,7 @@
    "onTalep": 4087000,
    "onTalepKisi": 255,
    "ilkGorulme": "2026-11-17",
-   "sonGorulme": "2026-12-14",
+   "sonGorulme": "2026-12-15",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
@@ -33,14 +33,14 @@
    "degerleme": 200000000,
    "baslangic": "2026-12-09",
    "bitis": "2027-02-06",
-   "toplanan": 278500,
-   "yatirimci": 15,
-   "nitelikli": 3,
+   "toplanan": 318500,
+   "yatirimci": 19,
+   "nitelikli": 5,
    "fonlandi": null,
    "onTalep": 4747500,
    "onTalepKisi": 152,
    "ilkGorulme": "2026-11-18",
-   "sonGorulme": "2026-12-14",
+   "sonGorulme": "2026-12-15",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
@@ -62,7 +62,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-18",
-   "sonGorulme": "2026-12-14",
+   "sonGorulme": "2026-12-15",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0,
@@ -85,7 +85,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-18",
-   "sonGorulme": "2026-12-14",
+   "sonGorulme": "2026-12-15",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0,
@@ -108,7 +108,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-18",
-   "sonGorulme": "2026-12-14",
+   "sonGorulme": "2026-12-15",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0,
@@ -131,7 +131,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-23",
-   "sonGorulme": "2026-12-14",
+   "sonGorulme": "2026-12-15",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
@@ -153,7 +153,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-30",
-   "sonGorulme": "2026-12-14",
+   "sonGorulme": "2026-12-15",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0,
@@ -182,7 +182,7 @@
     "hedef",
     "degerleme"
    ],
-   "kayipTur": 0
+   "kayipTur": 1
   },
   {
    "ad": "NEUROX",
@@ -201,7 +201,7 @@
    "onTalep": 9554660,
    "onTalepKisi": 254,
    "ilkGorulme": "2026-12-06",
-   "sonGorulme": "2026-12-14",
+   "sonGorulme": "2026-12-15",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
@@ -223,7 +223,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-12-08",
-   "sonGorulme": "2026-12-14",
+   "sonGorulme": "2026-12-15",
    "bittiGorulme": null,
    "eksik": [
     "degerleme"
@@ -234,7 +234,7 @@
    "ad": "AIRCAR II - ŞİMDİ DAHA YÜKSEĞE",
    "platform": "fonbulucu",
    "url": "https://invest.fonbulucu.com/kampanya/2PJ82S",
-   "durum": "yakinda",
+   "durum": "aktif",
    "hedef": 20000000,
    "arzOrani": 0.004,
    "degerleme": 5000000000,
@@ -247,7 +247,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-12-12",
-   "sonGorulme": "2026-12-14",
+   "sonGorulme": "2026-12-15",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
