@@ -11,8 +11,8 @@
    "degerleme": 50000000,
    "baslangic": "2026-11-16",
    "bitis": "2027-01-14",
-   "toplanan": 1317750,
-   "yatirimci": 150,
+   "toplanan": 1319750,
+   "yatirimci": 151,
    "nitelikli": 22,
    "fonlandi": null,
    "onTalep": 4087000,
@@ -33,9 +33,9 @@
    "degerleme": 200000000,
    "baslangic": "2026-12-09",
    "bitis": "2027-02-06",
-   "toplanan": 318500,
-   "yatirimci": 19,
-   "nitelikli": 5,
+   "toplanan": 338500,
+   "yatirimci": 20,
+   "nitelikli": 6,
    "fonlandi": null,
    "onTalep": 4747500,
    "onTalepKisi": 152,
@@ -182,7 +182,7 @@
     "hedef",
     "degerleme"
    ],
-   "kayipTur": 1
+   "kayipTur": 2
   },
   {
    "ad": "NEUROX",
@@ -194,8 +194,8 @@
    "degerleme": 100000000,
    "baslangic": "2026-12-07",
    "bitis": "2027-02-04",
-   "toplanan": 2400610,
-   "yatirimci": 120,
+   "toplanan": 2403710,
+   "yatirimci": 123,
    "nitelikli": 1,
    "fonlandi": null,
    "onTalep": 9554660,
@@ -240,9 +240,9 @@
    "degerleme": 5000000000,
    "baslangic": "2026-12-15",
    "bitis": "2027-01-14",
-   "toplanan": 0,
-   "yatirimci": 0,
-   "nitelikli": 0,
+   "toplanan": 7278023,
+   "yatirimci": 527,
+   "nitelikli": 5,
    "fonlandi": null,
    "onTalep": null,
    "onTalepKisi": null,
@@ -261,6 +261,7 @@
   "fonventure:bilinmeyen-kart:Kampanyada": "2026-12-10",
   "fonventure:kayboldu:fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5": "2026-12-10",
   "fonbulucu:olasi-cift:invest.fonbulucu.com/kampanya/2pj82s": "2026-12-12",
-  "trinkfon:okuyucu-bozuk": "2026-12-13"
+  "trinkfon:okuyucu-bozuk": "2026-12-13",
+  "fonbulucu:kayboldu:invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42": "2026-12-15"
  }
 }

@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-15T13:01:29.987Z
+ * Son güncelleme: 2026-12-15T15:02:36.458Z
  */
 export interface Girisim {
   ad: string;
@@ -46,10 +46,10 @@ export const BULTEN = {
         "ad": "AIRCAR II - ŞİMDİ DAHA YÜKSEĞE",
         "platform": "fonbulucu",
         "bugun": 0,
-        "alinan": 6437023,
-        "kalan": 13562977,
+        "alinan": 7303023,
+        "kalan": 12696977,
         "degerleme": 5000000000,
-        "yuzde": 32.18,
+        "yuzde": 36.51,
         "durum": "Aktif",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
@@ -67,11 +67,11 @@ export const BULTEN = {
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 2100,
-        "alinan": 2402710,
-        "kalan": 9597290,
+        "bugun": 3100,
+        "alinan": 2403710,
+        "kalan": 9596290,
         "degerleme": 100000000,
-        "yuzde": 20.02,
+        "yuzde": 20.03,
         "durum": "son 51 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
@@ -110,19 +110,19 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 64100,
-    toplam: 10826083,
+    bugun: 65100,
+    toplam: 11693083,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 6437023,
+        "toplam": 7303023,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
     },
     {
         "ad": "fonangels",
-        "toplam": 3722460,
+        "toplam": 3723460,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
