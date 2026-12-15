@@ -43,7 +43,7 @@ export const BULTEN = {
   sayi: 1589,
   girisimler: [
     {
-        "ad": "AIRCAR II - ŞİMDİ DAHA YÜKSEĞE",
+        "ad": "AIRCAR",
         "platform": "fonbulucu",
         "bugun": 0,
         "alinan": 7303023,
@@ -166,13 +166,6 @@ export const BULTEN = {
         "ad": "AGROBRAIN",
         "platform": "fonbulucu",
         "url": "https://invest.fonbulucu.com/#yakinda-yeni-nesil-tarim",
-        "renk": "#e5243e"
-    },
-    {
-        "ad": "AİRCAR",
-        "platform": "fonbulucu",
-        "url": "https://invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42",
-        "onTalep": 24402000,
         "renk": "#e5243e"
     }
 ] as Yakinda[],

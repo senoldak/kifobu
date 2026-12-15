@@ -54,6 +54,8 @@ export const EL_LISTESI: ElListesi = {
     // fonbulucu "Şimdi Daha Yükseğe!" yakında kartı AIRCAR'ın; AIRCAR "Ön Yatırım Talebi" bölümünden şerit olarak geliyor
     // (2 Aralık, sahibinin bildirimi). Aynı girişim iki kez çizilmesin.
     'https://invest.fonbulucu.com/#yakinda-simdi-daha-yuksege',
+    // AIRCAR ön talebi 15 Aralık'ta canlı kampanyaya (kampanya/2PJ82S) döndü; ön talep kartı ikinci kez çizilmesin.
+    'https://invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42',
   ],
   // fonbulucu "yakında" kartlarında girişim adı yalnız logoda; kart başlığı kategori (18 Kasım, sahibinin ekran görüntüsünden).
   duzelt: {
@@ -61,5 +63,7 @@ export const EL_LISTESI: ElListesi = {
     'https://invest.fonbulucu.com/#yakinda-akilli-yuzeyler': { ad: 'DEXCOOK' },
     'https://invest.fonbulucu.com/#yakinda-giyilebilir-saglik': { ad: 'MEDICALTEX' },
     'https://invest.fonbulucu.com/#yakinda-yeni-nesil-tarim': { ad: 'AGROBRAIN' }, // 2 Aralık, sahibinin bildirimi
+    // Sayfa başlığı "AIRCAR II - ŞİMDİ DAHA YÜKSEĞE"; slogan girişim adı değil (15 Aralık, sahibinin bildirimi).
+    'https://invest.fonbulucu.com/kampanya/2PJ82S': { ad: 'AIRCAR' },
   },
 };
