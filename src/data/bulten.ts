@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-15T11:01:19.278Z
+ * Son güncelleme: 2026-12-15T13:01:29.987Z
  */
 export interface Girisim {
   ad: string;
@@ -46,32 +46,32 @@ export const BULTEN = {
         "ad": "AIRCAR II - ŞİMDİ DAHA YÜKSEĞE",
         "platform": "fonbulucu",
         "bugun": 0,
-        "alinan": 5660618,
-        "kalan": 14339382,
+        "alinan": 6437023,
+        "kalan": 13562977,
         "degerleme": 5000000000,
-        "yuzde": 28.3,
+        "yuzde": 32.18,
         "durum": "Aktif",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 1000,
-        "alinan": 1318750,
-        "kalan": 3681250,
+        "bugun": 2000,
+        "alinan": 1319750,
+        "kalan": 3680250,
         "degerleme": 50000000,
-        "yuzde": 26.37,
+        "yuzde": 26.39,
         "durum": "son 30 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 100,
-        "alinan": 2400710,
-        "kalan": 9599290,
+        "bugun": 2100,
+        "alinan": 2402710,
+        "kalan": 9597290,
         "degerleme": 100000000,
-        "yuzde": 20,
+        "yuzde": 20.02,
         "durum": "son 51 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
@@ -110,19 +110,19 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 61100,
-    toplam: 10046678,
+    bugun: 64100,
+    toplam: 10826083,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 5660618,
+        "toplam": 6437023,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
     },
     {
         "ad": "fonangels",
-        "toplam": 3719460,
+        "toplam": 3722460,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
