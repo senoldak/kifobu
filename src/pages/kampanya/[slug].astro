@@ -5,6 +5,8 @@ import { jsonLdMetni } from '../../lib/json-ld.mjs';
 import Base from '../../layouts/Base.astro';
 import HaberSatiri from '../../components/HaberSatiri.astro';
 import Yol from '../../components/Yol.astro';
+import YatirimciDagilimi from '../../components/YatirimciDagilimi.astro';
+import { ozetBul, type YatirimciOzeti } from '../../lib/yatirimci-dagilimi';
 import { dizinVerisi, platformUrl } from '../../lib/dizin';
 import { girisimEslesir, type Kampanya } from '../../lib/kampanya';
 import { gunUrl } from '../../lib/gunler';
@@ -27,6 +29,8 @@ interface Props {
 }
 
 const { k, haberler } = Astro.props;
+const ozetler = Object.values(import.meta.glob<YatirimciOzeti>('../../data/yatirimci-dagilimi/*/*.json', { eager: true, import: 'default' }));
+const dagilim = ozetBul(k.url, ozetler);
 const yol = `/kampanya/${k.slug}/`;
 const gun = (t: string) => formatDate(new Date(`${t}T12:00:00+03:00`));
 const aciklama = `${k.ad} kitle fonlama kampanyası (${k.platform}): ${gun(k.sonTarih)} kaydına göre ${paraTam(k.son.alinan)} toplandı, hedef ${paraTam(k.hedef)}, gerçekleşme ${yuzdeBicim(k.son.yuzde)}. Günlük seyir.`;
@@ -154,6 +158,8 @@ const jsonLd = sayfaLd({
         girişini de içerir.
       </p>
     </section>
+
+    {dagilim && <YatirimciDagilimi o={dagilim} />}
 
     {
       haberler.length > 0 && (

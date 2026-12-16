@@ -1,0 +1,81 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { kurumsalMi, ozetBul, ozetle, yogunluk, type Yatirim } from './yatirimci-dagilimi.ts';
+
+// Uydurma kayıtlar: gerçek ad, maskeli ad ya da gerçek kampanya kaydı yok.
+const kimlik = { kampanyaKodu: 'TEST01', platform: 'fonbulucu', campaignId: 1, durum: 'suruyor' as const, platformToplami: 1000, platformYatirimci: 3 };
+const y = (gun: string, tutar: number, kurumsal = false): Yatirim => ({ gun, tutar, kurumsal });
+
+test('tek yatırım: HHI 10.000, en büyük pay %100', () => {
+  const o = ozetle([y('2026-01-01', 1000)], kimlik);
+  assert.equal(o.hhi, 10_000);
+  assert.equal(o.enBuyukPay, 100);
+  assert.equal(o.yarisiniGetiren, 1);
+});
+
+test('eşit n yatırım: HHI 10.000/n', () => {
+  const o = ozetle(Array.from({ length: 4 }, () => y('2026-01-01', 250)), kimlik);
+  assert.equal(o.hhi, 2_500);
+  assert.equal(o.yarisiniGetiren, 2);
+  assert.equal(o.ilk50Pay, 100);
+});
+
+test('0 TL kayıtlar atılır', () => {
+  const o = ozetle([y('2026-01-01', 1000), y('2026-01-01', 0)], kimlik);
+  assert.equal(o.yatirimSayisi, 1);
+});
+
+test('boş günler 0 ile doldurulur, ay sonu geçilir', () => {
+  const o = ozetle([y('2026-01-30', 600), y('2026-02-02', 400)], kimlik);
+  assert.deepEqual(o.gunluk, [
+    { tarih: '2026-01-30', tutar: 600 },
+    { tarih: '2026-01-31', tutar: 0 },
+    { tarih: '2026-02-01', tutar: 0 },
+    { tarih: '2026-02-02', tutar: 400 },
+  ]);
+});
+
+test('dilimler, ortanca, kurumsal pay', () => {
+  const o = ozetle([y('2026-01-01', 500), y('2026-01-01', 2_000, true), y('2026-01-01', 300_000)], { ...kimlik, platformToplami: 302_500 });
+  assert.deepEqual(
+    o.dilimler.map((d) => d.yatirim),
+    [1, 1, 0, 0, 0, 1],
+  );
+  assert.equal(o.ortanca, 2_000);
+  assert.ok(Math.abs(o.kurumsalPay - (2_000 / 302_500) * 100) < 1e-5);
+  assert.equal(o.enBuyukKurumsal, false);
+  assert.equal(o.uyari, null);
+});
+
+test('platform toplamıyla %1’den büyük fark ya da okunamayan toplam uyarı verir', () => {
+  assert.equal(ozetle([y('2026-01-01', 990)], kimlik).uyari, null);
+  assert.match(ozetle([y('2026-01-01', 980)], kimlik).uyari ?? '', /platform toplamı/);
+  assert.match(ozetle([y('2026-01-01', 1000)], { ...kimlik, platformToplami: null }).uyari ?? '', /okunamadı/);
+});
+
+test('kurumsal tespit', () => {
+  assert.ok(kurumsalMi('Örnek Girişim Sermayesi Yatırım Fonu'));
+  assert.ok(kurumsalMi('ÖRNEK GSYF'));
+  assert.ok(kurumsalMi('Deneme Teknoloji A.Ş.'));
+  assert.ok(!kurumsalMi('A*** B***'));
+  assert.ok(!kurumsalMi('Fonda Yılmaz'));
+});
+
+test('yoğunluk eşikleri', () => {
+  assert.equal(yogunluk(999), 'Dağınık');
+  assert.equal(yogunluk(1_000), 'Orta yoğunluk');
+  assert.equal(yogunluk(1_800), 'Yüksek yoğunluk');
+});
+
+test('ozetBul kampanya koduyla eşler, uyarılı özeti vermez', () => {
+  const o = ozetle([y('2026-01-01', 1000)], kimlik);
+  assert.equal(ozetBul('https://invest.example.com/kampanya/TEST01', [o]), o);
+  assert.equal(ozetBul('https://invest.example.com/kampanya/TEST02', [o]), null);
+  assert.equal(ozetBul(undefined, [o]), null);
+  assert.equal(ozetBul('https://invest.example.com/kampanya/TEST01', [{ ...o, uyari: 'x' }]), null);
+});
+
+test('özet adsızdır: hiçbir alanda harf+*** kalıbı yok', () => {
+  const o = ozetle([y('2026-01-01', 1000, true)], kimlik);
+  assert.doesNotMatch(JSON.stringify(o), /\p{L}\*{2,}/u);
+});

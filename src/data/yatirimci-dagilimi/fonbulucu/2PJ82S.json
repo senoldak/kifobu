@@ -1,0 +1,75 @@
+{
+ "kampanyaKodu": "2PJ82S",
+ "platform": "fonbulucu",
+ "campaignId": 8975,
+ "durum": "suruyor",
+ "platformToplami": 10521757,
+ "platformYatirimci": 730,
+ "uretildi": "2026-12-16T19:37:27.509Z",
+ "yatirimSayisi": 758,
+ "toplam": 10521757,
+ "uyari": null,
+ "hhi": 70,
+ "enBuyukPay": 4.752058,
+ "enBuyukKurumsal": false,
+ "ilk10Pay": 17.629185,
+ "ilk50Pay": 42.25435,
+ "yarisiniGetiren": 78,
+ "dilimler": [
+  {
+   "alt": 0,
+   "ust": 1000,
+   "yatirim": 0,
+   "yatirimPay": 0,
+   "tutarPay": 0
+  },
+  {
+   "alt": 1000,
+   "ust": 5000,
+   "yatirim": 217,
+   "yatirimPay": 28.627968,
+   "tutarPay": 5.609206
+  },
+  {
+   "alt": 5000,
+   "ust": 10000,
+   "yatirim": 168,
+   "yatirimPay": 22.163588,
+   "tutarPay": 8.145978
+  },
+  {
+   "alt": 10000,
+   "ust": 50000,
+   "yatirim": 326,
+   "yatirimPay": 43.007916,
+   "tutarPay": 45.140465
+  },
+  {
+   "alt": 50000,
+   "ust": 250000,
+   "yatirim": 44,
+   "yatirimPay": 5.804749,
+   "tutarPay": 31.12503
+  },
+  {
+   "alt": 250000,
+   "ust": null,
+   "yatirim": 3,
+   "yatirimPay": 0.395778,
+   "tutarPay": 9.979322
+  }
+ ],
+ "ortalama": 13881,
+ "ortanca": 6000,
+ "kurumsalPay": 0,
+ "gunluk": [
+  {
+   "tarih": "2026-12-15",
+   "tutar": 7820223
+  },
+  {
+   "tarih": "2026-12-16",
+   "tutar": 2701534
+  }
+ ]
+}
