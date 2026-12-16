@@ -1,0 +1,121 @@
+{
+  "tarih": "2026-12-16",
+  "sayi": 1590,
+  "baslangic": false,
+  "girisimler": [
+    {
+      "ad": "VISITEXTRA",
+      "platform": "fonangels",
+      "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803",
+      "bugun": 0,
+      "alinan": 1319750,
+      "kalan": 3680250,
+      "hedef": 5000000,
+      "degerleme": 50000000,
+      "yuzde": 26.4,
+      "durum": "son 29 gün",
+      "veriAlinamadi": false,
+      "birikmis": false
+    },
+    {
+      "ad": "NEUROX",
+      "platform": "fonangels",
+      "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982",
+      "bugun": 6000,
+      "alinan": 2409710,
+      "kalan": 9590290,
+      "hedef": 12000000,
+      "degerleme": 100000000,
+      "yuzde": 20.08,
+      "durum": "son 50 gün",
+      "veriAlinamadi": false,
+      "birikmis": false
+    },
+    {
+      "ad": "AIRCAR",
+      "platform": "fonbulucu",
+      "url": "https://invest.fonbulucu.com/kampanya/2PJ82S",
+      "bugun": null,
+      "alinan": 9845607,
+      "kalan": 10154393,
+      "hedef": 20000000,
+      "degerleme": 5000000000,
+      "yuzde": 49.23,
+      "durum": "Aktif",
+      "veriAlinamadi": false,
+      "birikmis": false
+    },
+    {
+      "ad": "QUAD ROBOTICS",
+      "platform": "fonventure",
+      "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5",
+      "bugun": 15000,
+      "alinan": 353500,
+      "kalan": 7646500,
+      "hedef": 8000000,
+      "degerleme": 200000000,
+      "yuzde": 4.42,
+      "durum": "Aktif",
+      "veriAlinamadi": false,
+      "birikmis": false
+    },
+    {
+      "ad": "GOVITO",
+      "platform": "trinkfon",
+      "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/",
+      "bugun": 0,
+      "alinan": 6500,
+      "kalan": 2493500,
+      "hedef": 2500000,
+      "degerleme": 71389000,
+      "yuzde": 0.26,
+      "durum": "Aktif",
+      "veriAlinamadi": false,
+      "birikmis": false
+    },
+    {
+      "ad": "ECOHUB",
+      "platform": "trinkfon",
+      "url": "https://kfs.trinkfon.com/projeler/ecohub/kampanya/",
+      "bugun": 6000,
+      "alinan": 327600,
+      "kalan": 23672400,
+      "hedef": 24000000,
+      "degerleme": 0,
+      "yuzde": 1.37,
+      "durum": "Aktif",
+      "veriAlinamadi": false,
+      "birikmis": false
+    }
+  ],
+  "platformlar": [
+    {
+      "anahtar": "fonangels",
+      "ad": "fonangels",
+      "renk": "#f47b3d",
+      "bugun": 6000,
+      "toplam": 3729460
+    },
+    {
+      "anahtar": "fonbulucu",
+      "ad": "fonbulucu",
+      "renk": "#e5243e",
+      "bugun": 0,
+      "toplam": 9845607
+    },
+    {
+      "anahtar": "fonventure",
+      "ad": "fonventure",
+      "renk": "#4f46e5",
+      "bugun": 15000,
+      "toplam": 353500
+    },
+    {
+      "anahtar": "trinkfon",
+      "ad": "trinkfon",
+      "renk": "#7c3aed",
+      "bugun": 6000,
+      "toplam": 334100
+    }
+  ]
+}
