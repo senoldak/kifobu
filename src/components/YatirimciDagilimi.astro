@@ -100,8 +100,10 @@ const isiSatirlari = haftalik
     }))
   : izgara.map((g) => ({ navn: kisaGun(g.tarih), adet: g.adet }));
 
-// Saat farkını okunur süreye çevirir: 0 → "ilk saatte", 47 → "48 saat içinde".
-const sureMetni = (h: number | null | undefined) => (h === null || h === undefined ? '—' : h === 0 ? 'ilk saatte' : `${formatNumber(h + 1)} saat içinde`);
+// Saat farkını okunur süreye çevirir: 0 → "ilk saatte", 47 → "48 saat", 100 → "5 gün".
+// 48 saate kadar saat, sonrası gün (yukarı yuvarlanır).
+const sureMetni = (h: number | null | undefined) =>
+  h === null || h === undefined ? '—' : h === 0 ? 'ilk saatte' : h + 1 <= 48 ? `${formatNumber(h + 1)} saat` : `${formatNumber(Math.ceil((h + 1) / 24))} gün`;
 const ay = (t: string) => new Date(`${t}T12:00:00Z`).toLocaleDateString('tr-TR', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 const gunSayisi = (a: string, b: string | null) => (b ? Math.round((Date.parse(b) - Date.parse(a)) / 86_400_000) + 1 : null);
 
@@ -236,8 +238,7 @@ const olcuBicim = (olcu: Olcu, v: number) =>
     </div>
     <div>
       <small>YATIRIM · YATIRIMCI</small><strong>{formatNumber(n)}{o.platformYatirimci !== null && ` · ${formatNumber(o.platformYatirimci)}`}</strong>
-      {o.platformYatirimci !== null && o.platformYatirimci < n ? 'bazı yatırımcılar birden çok kez yatırdı' : 'listedeki yatırım sayısı'}
-      {o.platformNitelikli != null && <>; platforma göre {formatNumber(o.platformNitelikli)} nitelikli yatırımcı</>}
+      {o.platformYatirimci !== null && o.platformYatirimci < n ? 'bazı yatırımcılar birden çok kez yatırdı' : 'listedeki yatırım sayısı'}{o.platformNitelikli != null && `; platforma göre ${formatNumber(o.platformNitelikli)} nitelikli yatırımcı`}
     </div>
     <div>
       <small>KURUMSAL</small><strong>{yuzdeBicim(o.kurumsalPay)}</strong>adı açık fon ve şirketlerin payı
@@ -247,8 +248,7 @@ const olcuBicim = (olcu: Olcu, v: number) =>
         <div>
           <small>ÖN TALEBİN KARŞILIĞI</small>
           <strong>{yuzdeBicim(kes((o.toplam / onTalep.tutar) * 100))}</strong>
-          ön talepte {formatNumber(onTalep.kisi)} yatırımcı {paraTam(onTalep.tutar)} bildirmişti
-          {o.platformYatirimci !== null && <>; yatırımcı sayısı bunun {yuzdeEkli(kes((o.platformYatirimci / onTalep.kisi) * 100))}</>}
+          {`ön talepte ${formatNumber(onTalep.kisi)} yatırımcı ${paraTam(onTalep.tutar)} bildirmişti`}{o.platformYatirimci !== null && `; yatırımcı sayısı bunun ${yuzdeEkli(kes((o.platformYatirimci / onTalep.kisi) * 100))}`}
         </div>
       )
     }
@@ -339,8 +339,8 @@ const olcuBicim = (olcu: Olcu, v: number) =>
               <tr>
                 <th scope="col" />
                 <th scope="col" class="sayi">Bu kampanya</th>
-                <th scope="col" class="sayi">Ötekilerin ortancası</th>
-                <th scope="col" class="sayi">En düşük – en yüksek</th>
+                <th scope="col" class="sayi">Ötekilerde ortanca</th>
+                <th scope="col" class="sayi">Ötekilerde aralık</th>
               </tr>
             </thead>
             <tbody>
@@ -401,6 +401,10 @@ const olcuBicim = (olcu: Olcu, v: number) =>
     padding-top: 12px;
     border-top: 3px solid var(--marka-sari);
   }
+  .yd-blok :global(.veri-tablo) :is(th, td) {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
   .yd-alt {
     margin: 0 0 10px;
     font-size: 1.12rem;
@@ -416,13 +420,13 @@ const olcuBicim = (olcu: Olcu, v: number) =>
   }
   .yd-kutu {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-    gap: 1px;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
     margin: 8px 0;
-    border: 1px solid var(--cizgi);
-    background: var(--cizgi);
+    padding: 1px 0 0 1px;
   }
   .yd-kutu div {
+    margin: -1px 0 0 -1px;
+    border: 1px solid var(--cizgi);
     padding: 10px 12px;
     background: var(--beyaz);
     font-size: 0.82rem;

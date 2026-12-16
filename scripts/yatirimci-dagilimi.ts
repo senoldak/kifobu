@@ -8,7 +8,6 @@
  * Kullanım: npm run yatirimci -- 2PJ82S [BASKA1 ...] [--yenile]
  *          npm run yatirimci -- --takip   (18:00 kapanışı: takipteki aktif fonbulucu kampanyaları ve sürmekte olan özetler)
  *          npm run yatirimci -- --gecmis 2025-01-01   (o günden sonra başlamış kapanmış fonbulucu kampanyaları; karşılaştırma için)
- * Proxy: YATIRIMCI_PROXYLER="http://a:8080,http://b:8080" (platformun izniyle); engelde sıradakine geçilir.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -19,7 +18,7 @@ import { kurumsalMi, ozetle, type Yatirim, type YatirimciOzeti } from '../src/li
 
 const KOK = 'https://invest.fonbulucu.com';
 const DIZIN = fileURLToPath(new URL('../src/data/yatirimci-dagilimi/fonbulucu/', import.meta.url));
-const BEKLE_MS = 800;
+const BEKLE_MS = 5000; // fonbulucu dakikada ~20 istekten sonra bir süre engelliyor (16.12.2026).
 const SAYFA_SINIRI = 200; // 20.000 yatırım; aşılırsa yarım özet yazılmaz.
 
 const TAKIP = fileURLToPath(new URL('../src/data/kampanya-takip.json', import.meta.url));
@@ -102,55 +101,10 @@ export function yatirimOku(parca: string): Yatirim {
 
 const bekle = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-/**
- * Bağlantı yolları: YATIRIMCI_PROXYLER (virgülle ayrılmış proxy adresleri, platformun izniyle; adresler gizlidir, loga
- * yazılmaz) ve en sonda doğrudan bağlantı. Boşsa yalnız doğrudan.
- */
-export function baglantiYollari(ortam: string | undefined): Array<string | null> {
-  const proxyler = (ortam ?? '')
-    .split(',')
-    .map((x) => x.trim())
-    .filter((x) => /^https?:\/\//.test(x));
-  return [...proxyler, null];
-}
-
-/** Engel ya da geçici hata: başka yoldan yeniden denenir. 404 gibi kalıcı hatalar denenmez. */
-export const yenidenDenenir = (durum: number) => durum === 403 || durum === 407 || durum === 408 || durum === 429 || durum >= 500;
-
-const yollar = baglantiYollari(process.env.YATIRIMCI_PROXYLER);
-const araclar = new Map<string, unknown>();
-let sira = 0;
-
-async function arac(yol: string | null) {
-  if (yol === null) return undefined;
-  if (!araclar.has(yol)) {
-    const { ProxyAgent } = await import('undici');
-    araclar.set(yol, new ProxyAgent(yol));
-  }
-  return araclar.get(yol);
-}
-
-/** Sıradaki yoldan ister; engel ya da bağlantı hatasında bir sonraki yola geçer, her yol en çok bir kez denenir. */
 async function getir(url: string): Promise<Response> {
-  let son = '';
-  for (let d = 0; d < yollar.length; d++) {
-    const i = (sira + d) % yollar.length;
-    const etiket = yollar[i] === null ? 'doğrudan' : `proxy ${i + 1}`;
-    try {
-      const r = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0 (kifobu)' }, signal: AbortSignal.timeout(30_000), ...{ dispatcher: await arac(yollar[i]) } } as RequestInit);
-      if (r.ok) {
-        sira = i;
-        return r;
-      }
-      son = `${r.status} ${new URL(url).pathname} (${etiket})`;
-      if (!yenidenDenenir(r.status)) break;
-    } catch (e) {
-      son = `${(e as Error).name} ${new URL(url).pathname} (${etiket})`;
-    }
-    if (yollar.length > 1) console.error(`${son}; sıradaki yol deneniyor`);
-    await bekle(2_000);
-  }
-  throw new Error(son);
+  const r = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0 (kifobu)' }, signal: AbortSignal.timeout(30_000) });
+  if (!r.ok) throw new Error(`${r.status} ${new URL(url).pathname}`);
+  return r;
 }
 
 async function topla(kod: string): Promise<YatirimciOzeti> {

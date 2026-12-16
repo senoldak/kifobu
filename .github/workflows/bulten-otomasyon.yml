@@ -74,9 +74,6 @@ jobs:
       - name: Yatırımcı dağılımı
         if: steps.dur.outputs.durdu != '1' && github.event.inputs.mod == 'kapanis'
         continue-on-error: true
-        env:
-          # Platformun izniyle kullanılan proxyler (virgülle ayrılmış); boşsa doğrudan bağlanır.
-          YATIRIMCI_PROXYLER: ${{ secrets.YATIRIMCI_PROXYLER }}
         run: npm run yatirimci -- --takip
 
       - name: Bülten Botunu Çalıştır

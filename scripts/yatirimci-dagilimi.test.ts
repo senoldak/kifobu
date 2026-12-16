@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { baglantiYollari, gecmisKodlari, sayfaOku, takipKodlari, yatirimOku, yenidenDenenir } from './yatirimci-dagilimi.ts';
+import { gecmisKodlari, sayfaOku, takipKodlari, yatirimOku } from './yatirimci-dagilimi.ts';
 
 // Uydurma HTML: platformun biçimini taklit eder, gerçek kayıt içermez.
 const sayfa = `<script>var x = { campaignId: 1234 };</script>
@@ -67,13 +67,6 @@ test('takipKodlari: aktif fonbulucu kampanyaları ve sürmekte olan özetler; ya
     ],
   };
   assert.deepEqual(takipKodlari(takip, { ES0001: 'suruyor', BT0001: 'bitti', AB12CD: 'suruyor', 'kotu kod': 'suruyor' }), ['AB12CD', 'ES0001']);
-});
-
-test('baglantiYollari: proxyler sırayla, doğrudan bağlantı en sonda; geçersiz girdi atılır', () => {
-  assert.deepEqual(baglantiYollari(undefined), [null]);
-  assert.deepEqual(baglantiYollari(' http://a.test:8080 , ,ftp://x, https://u:p@b.test:3128 '), ['http://a.test:8080', 'https://u:p@b.test:3128', null]);
-  assert.ok(yenidenDenenir(429) && yenidenDenenir(403) && yenidenDenenir(502));
-  assert.ok(!yenidenDenenir(404));
 });
 
 test('gecmisKodlari: verilen günden sonra başlamış fonbulucu kampanyaları, adres parçası atılır', () => {
