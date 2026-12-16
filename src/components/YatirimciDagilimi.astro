@@ -107,16 +107,25 @@ const uretildi = formatDate(new Date(o.uretildi), true);
       {yarisi && <>Toplamın yarısı {yarisi.x} itibarıyla toplanmıştı.</>}
     </p>
 
-    <Graf
-      form="manual"
-      tittel="Yatırımlar küçük, para büyük yatırımlarda"
-      under="Tutar dilimine göre yatırım sayısındaki ve fondaki pay, yüzde"
-      kilde={kaynak}
-      enhet="%"
-      desimaler={2}
-      valg={{ gruppenavn: ['Yatırımların payı', 'Fonun payı'], sorter: false }}
-      serier={[{ navn: 'Pay', punkter: dilimler.map((d) => ({ x: dilimAdi(d.alt, d.ust), y: kes(d.yatirimPay), y2: kes(d.tutarPay) })) }]}
-    />
+    <Fragment>
+      {
+        [
+          { tittel: 'Yatırım sayısı, tutar dilimine göre', under: 'Yatırımların yüzdesi', y: (d: (typeof dilimler)[number]) => d.yatirimPay },
+          { tittel: 'Para, tutar dilimine göre', under: 'Fonun yüzdesi', y: (d: (typeof dilimler)[number]) => d.tutarPay },
+        ].map((g) => (
+          <Graf
+            form="rangering"
+            tittel={g.tittel}
+            under={g.under}
+            kilde={kaynak}
+            enhet="%"
+            desimaler={2}
+            valg={{ sorter: false }}
+            serier={[{ navn: g.tittel, punkter: dilimler.map((d) => ({ x: dilimAdi(d.alt, d.ust), y: kes(g.y(d)) })) }]}
+          />
+        ))
+      }
+    </Fragment>
     <p class="yd-metin">
       Yatırımların {yuzdeEkli(besYatirim)} 5 bin TL’nin altında; bu yatırımlar fonun {ekliBelirtme(besTutar)} oluşturuyor.
       {ust.yatirim > 0 && <>250 bin TL ve üstündeki {formatNumber(ust.yatirim)} yatırım fonun {ekliBelirtme(ust.tutarPay)} getirdi.</>}
