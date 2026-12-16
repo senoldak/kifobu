@@ -32,9 +32,10 @@ const parca = (ad: string, tarih: string, tutar: string) => `
     </div>
 </div>`;
 
-test('yatirimOku: gün, tutar, kurumsal bayrağı; ad dönmez', () => {
+test('yatirimOku: gün, saat, tutar, kurumsal bayrağı; ad dönmez', () => {
   const k = yatirimOku(parca('X*** Y***', '05.03.2026 23:59', '₺ 12.500'));
-  assert.deepEqual(k, { gun: '2026-03-05', tutar: 12_500, kurumsal: false });
+  assert.deepEqual(k, { gun: '2026-03-05', saat: 23, tutar: 12_500, kurumsal: false });
+  assert.equal(yatirimOku(parca('X*** Y***', '05.03.2026', '₺ 1')).saat, undefined);
   assert.equal(yatirimOku(parca('Örnek Yatırım Fonu', '05.03.2026 10:00', '₺ 1.000')).kurumsal, true);
 });
 

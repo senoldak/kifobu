@@ -1,7 +1,8 @@
 ---
 // "Parayı kim koydu": kampanyanın yatırım listesinden isimsiz dağılım (src/lib/yatirimci-dagilimi.ts).
-// Görünüm: docs/superpowers/specs/2026-10-20-yatirimci-dagilimi-mockup.html. JS'siz; grafikler sunucuda SVG.
+// Grafikler sitenin grafik setinden (Graf.astro): ipucu, tablo görünümü ve stil yazılardaki grafiklerle ortak.
 // Yalnız sabit kalıplı rakam cümleleri: niyet yorumu yok (AGENTS.md, hukuki risk).
+import Graf from './graf/Graf.astro';
 import { paraTam, yuzdeBicim, yuzdeEkli } from '../lib/arsiv/bicim.ts';
 import { formatDate, formatNumber } from '../lib/site';
 import { yogunluk, type YatirimciOzeti } from '../lib/yatirimci-dagilimi';
@@ -17,39 +18,48 @@ const ekliBelirtme = (n: number) => {
   const unlu = e.match(/[aeıioöuü](?!.*[aeıioöuü])/)?.[0] ?? 'i';
   return `${e}n${unlu}`;
 };
-const gunMetni = (t: string) => formatDate(new Date(`${t}T12:00:00+03:00`));
+/** Yüzdeler BRAND.md gereği iki ondalığa kesilir; grafik seti yuvarladığı için önce kesilir. */
+const kes = (n: number) => Math.floor(n * 100 + 1e-9) / 100;
 const kisaGun = (t: string) => `${t.slice(8, 10)}.${t.slice(5, 7)}`;
+const kaynak = { navn: 'fonbulucu yatırım listesi', url: `https://invest.fonbulucu.com/kampanya/${o.kampanyaKodu}` };
 
 const etiket = yogunluk(o.hhi);
 const etiketSinif = etiket === 'Dağınık' ? 'etiket etiket--gri' : etiket === 'Orta yoğunluk' ? 'etiket' : 'etiket etiket--murekkep';
-
-// Yığın çubuk: en büyük · 2–10. · 11–50. · kalan.
 const n = o.yatirimSayisi;
-const yigin = [
-  { ad: 'en büyük yatırım', pay: o.enBuyukPay, sinif: 'y1' },
-  { ad: '2–10.', pay: o.ilk10Pay - o.enBuyukPay, sinif: 'y2' },
-  ...(n > 10 ? [{ ad: n > 50 ? '11–50.' : `11–${n}.`, pay: o.ilk50Pay - o.ilk10Pay, sinif: 'y3' }] : []),
-  ...(n > 50 ? [{ ad: `kalan ${formatNumber(n - 50)} yatırım`, pay: 100 - o.ilk50Pay, sinif: 'y4' }] : []),
-].filter((d) => d.pay > 0);
-
-// Günlük çubuk + birikim çizgisi (ölçek: toplamın yüzdesi).
-const G = { sol: 8, sag: 596, ust: 14, alt: 156 };
-const yuk = G.alt - G.ust;
-const adim = (G.sag - G.sol) / o.gunluk.length;
-const enBuyukGun = o.gunluk.reduce((a, b) => (b.tutar > a.tutar ? b : a));
 const pay = (t: number) => (t / o.toplam) * 100;
-let birikim = 0;
-const noktalar = o.gunluk.map((g, i) => {
-  birikim += g.tutar;
-  return `${(G.sol + adim * (i + 0.5)).toFixed(1)},${(G.alt - (birikim / o.toplam) * yuk).toFixed(1)}`;
-});
-const etiketAraligi = Math.max(1, Math.ceil(o.gunluk.length / 6));
-const ilk2 = pay(o.gunluk.slice(0, 2).reduce((s, g) => s + g.tutar, 0));
-const son2 = pay(o.gunluk.slice(-2).reduce((s, g) => s + g.tutar, 0));
 
-// Dilimler.
+// 1. En büyük yatırımlar: sıra grupları ve fondaki payları.
+const gruplar = [
+  { x: 'En büyük yatırım', y: o.enBuyukPay },
+  { x: '2.–10. yatırımlar', y: o.ilk10Pay - o.enBuyukPay },
+  ...(n > 10 ? [{ x: n > 50 ? '11.–50. yatırımlar' : `11.–${n}. yatırımlar`, y: o.ilk50Pay - o.ilk10Pay }] : []),
+  ...(n > 50 ? [{ x: `Kalan ${formatNumber(n - 50)} yatırım`, y: 100 - o.ilk50Pay }] : []),
+].map((g) => ({ ...g, y: kes(g.y) }));
+
+// 2. Birikim: kısa kampanyada saatlik (etiket saatin sonu: "15.12 11:00" o saate kadar gelen), uzunda günlük.
+// Seri sıfırdan başlar: ilk yatırım saatinin başı ya da ilk günden önceki gün.
+const saatlik = o.saatlik.length > 0;
+const sonraki = (gun: string) => new Date(Date.parse(`${gun}T12:00:00Z`) + 86_400_000).toISOString().slice(0, 10);
+const onceki = (gun: string) => new Date(Date.parse(`${gun}T12:00:00Z`) - 86_400_000).toISOString().slice(0, 10);
+const saatEtiketi = (gun: string, saat: number) => (saat === 24 ? `${kisaGun(sonraki(gun))} 00:00` : `${kisaGun(gun)} ${String(saat).padStart(2, '0')}:00`);
+const adimlar = saatlik
+  ? [
+      { x: saatEtiketi(o.saatlik[0].saat.slice(0, 10), Number(o.saatlik[0].saat.slice(11))), tutar: 0 },
+      ...o.saatlik.map((s) => ({ x: saatEtiketi(s.saat.slice(0, 10), Number(s.saat.slice(11)) + 1), tutar: s.tutar })),
+    ]
+  : [{ x: kisaGun(onceki(o.gunluk[0].tarih)), tutar: 0 }, ...o.gunluk.map((g) => ({ x: kisaGun(g.tarih), tutar: g.tutar }))];
+let birikim = 0;
+const birikimNoktalari = adimlar.map((a) => {
+  birikim += a.tutar;
+  return { x: a.x, y: kes(pay(birikim)) };
+});
+const ilkGun = pay(o.gunluk[0].tutar);
+const ilkSaat = saatlik ? pay(o.saatlik[0].tutar) : null;
+const yarisi = birikimNoktalari.find((p) => p.y >= 50);
+
+// 3. Tutar dilimleri: yatırım sayısındaki ve fondaki pay.
 const dilimAdi = (alt: number, ust: number | null) =>
-  ust === null ? `${alt / 1000} bin ve üstü` : alt === 0 ? `${ust / 1000} bin altı` : `${alt / 1000}–${ust / 1000} bin`;
+  ust === null ? `${alt / 1000} bin TL ve üstü` : alt === 0 ? `${ust / 1000} bin TL altı` : `${alt / 1000}–${ust / 1000} bin TL`;
 const dilimler = o.dilimler.filter((d) => d.yatirim > 0);
 const bes = o.dilimler.filter((d) => d.ust !== null && d.ust <= 5_000);
 const besYatirim = bes.reduce((s, d) => s + d.yatirimPay, 0);
@@ -58,7 +68,6 @@ const ust = o.dilimler[o.dilimler.length - 1];
 
 const kat = Math.floor(o.ortalama / o.ortanca);
 const uretildi = formatDate(new Date(o.uretildi), true);
-const hhiYer = Math.min(100, o.hhi / 100);
 ---
 
 <section class="bolum yd" aria-labelledby="yatirimci-dagilimi">
@@ -66,78 +75,52 @@ const hhiYer = Math.min(100, o.hhi / 100);
     <h2 class="bolum-baslik" id="yatirimci-dagilimi">Parayı kim koydu</h2>
   </div>
 
-  <span class={etiketSinif}>{etiket}</span>
   <p class="yd-ozet">
+    <span class={etiketSinif}>{etiket}</span>
     Fonun <b>{ekliBelirtme(o.enBuyukPay)}</b> en büyük tek yatırım sağladı{o.enBuyukKurumsal && ' (kurumsal yatırımcı)'}.
-    Toplamın yarısı en büyük <b>{formatNumber(o.yarisiniGetiren)} yatırımla</b> geldi.
+    Toplamın yarısı en büyük <b>{formatNumber(o.yarisiniGetiren)} yatırımla</b> geldi. Yoğunlaşma endeksi (HHI) {formatNumber(o.hhi)}.
   </p>
 
-  <div class="yd-yigin" role="img" aria-label={yigin.map((d) => `${d.ad} ${yuzdeBicim(d.pay)}`).join(', ')}>
-    {yigin.map((d) => <span class={d.sinif} style={`width:${d.pay.toFixed(3)}%`}>{d.pay >= 8 ? yuzdeBicim(d.pay) : ''}</span>)}
-  </div>
-  <div class="yd-lejant">
-    {yigin.map((d) => <span><i class={d.sinif} />{d.ad} {yuzdeBicim(d.pay)}</span>)}
-  </div>
+  <div class="yd-grafikler">
+    <Graf
+      form="rangering"
+      tittel="En büyük yatırımlar fonun ne kadarını getirdi"
+      under={`${formatNumber(n)} yatırım büyükten küçüğe sıralandı; fondaki pay, yüzde`}
+      kilde={kaynak}
+      enhet="%"
+      desimaler={2}
+      valg={{ sorter: false, fremhev: [gruplar[0].x] }}
+      serier={[{ navn: 'Fondaki pay', punkter: gruplar }]}
+    />
 
-  <div class="yd-olcek" aria-hidden="true">
-    <b style={`left:${hhiYer}%`}></b>
-    <small class="yd-hhi" style={`left:${hhiYer}%`}>HHI {formatNumber(o.hhi)}</small>
-    <small style="left:5%">dağınık</small><small style="left:14%">orta</small><small style="left:59%">yüksek</small>
-  </div>
+    <Graf
+      form="linje"
+      tittel="Para ne zaman geldi"
+      under={saatlik ? 'Fonun birikimli yüzdesi, saat saat' : 'Fonun birikimli yüzdesi, gün gün'}
+      kilde={kaynak}
+      enhet="%"
+      desimaler={2}
+      serier={[{ navn: 'Birikim', punkter: birikimNoktalari }]}
+    />
+    <p class="yd-metin">
+      {ilkSaat !== null && <>İlk saatte fonun {yuzdeEkli(ilkSaat)}, </>}ilk gün {yuzdeEkli(ilkGun)} geldi.
+      {yarisi && <>Toplamın yarısı {yarisi.x} itibarıyla toplanmıştı.</>}
+    </p>
 
-  <h3 class="yd-ara">Para ne zaman geldi</h3>
-  <svg viewBox="0 0 640 190" width="100%" role="img" aria-label={`Günlük yatırım ve birikim; en büyük gün ${gunMetni(enBuyukGun.tarih)}, fonun ${yuzdeBicim(pay(enBuyukGun.tutar))}`}>
-    {[0, 50, 100].map((p) => {
-      const yy = G.alt - (p / 100) * yuk;
-      return (
-        <g>
-          <line x1={G.sol} x2={G.sag} y1={yy} y2={yy} stroke="#dcd9cf" />
-          <text x={G.sag + 6} y={yy + 4} font-size="11" fill="#5d645f">%{p}</text>
-        </g>
-      );
-    })}
-    {o.gunluk.map((g, i) => {
-      const h = (g.tutar / o.toplam) * yuk;
-      const x = G.sol + adim * i + adim * 0.06;
-      return (
-        <g>
-          {g.tutar > 0 && <rect x={x.toFixed(1)} y={(G.alt - h).toFixed(1)} width={(adim * 0.88).toFixed(1)} height={h.toFixed(1)} fill="#b9b6ac" />}
-          {(i % etiketAraligi === 0 || i === o.gunluk.length - 1) && (
-            <text x={(G.sol + adim * (i + 0.5)).toFixed(1)} y="176" font-size="11" fill="#5d645f" text-anchor="middle">{kisaGun(g.tarih)}</text>
-          )}
-        </g>
-      );
-    })}
-    <polyline points={noktalar.join(' ')} fill="none" stroke="#141a17" stroke-width="2" />
-  </svg>
-  <p class="yd-metin">
-    {formatNumber(o.gunluk.length)} günlük kayıtta en büyük gün {gunMetni(enBuyukGun.tarih)}: fonun {yuzdeEkli(pay(enBuyukGun.tutar))} o gün geldi.
-  </p>
-  <div class="yd-lejant">
-    <span><i class="y3" />o gün gelen</span><span><i class="yd-cizgi" />toplamın birikimi</span>
-  </div>
-
-  <h3 class="yd-ara">Yatırım sayısı ve para nerede</h3>
-  <p class="yd-metin">
-    Yatırımların {yuzdeEkli(besYatirim)} 5 bin TL’nin altında; bu yatırımlar fonun {ekliBelirtme(besTutar)} oluşturuyor.
-    {ust.yatirim > 0 && <>250 bin TL ve üstündeki {formatNumber(ust.yatirim)} yatırım fonun {ekliBelirtme(ust.tutarPay)} getirdi.</>}
-  </p>
-  <div class="yd-makas">
-    {
-      dilimler.map((d) => (
-        <>
-          <span class="yd-d">{dilimAdi(d.alt, d.ust)}</span>
-          <span class="yd-c">
-            <i class="y3" style={`width:${d.yatirimPay.toFixed(3)}%`} title={`yatırımların ${yuzdeBicim(d.yatirimPay)}`} />
-            <i class="y1" style={`width:${d.tutarPay.toFixed(3)}%`} title={`fonun ${yuzdeBicim(d.tutarPay)}`} />
-          </span>
-          <span class="yd-s">{yuzdeBicim(d.yatirimPay)} · {yuzdeBicim(d.tutarPay)}</span>
-        </>
-      ))
-    }
-  </div>
-  <div class="yd-lejant">
-    <span><i class="y3" />yatırımların yüzdesi</span><span><i class="y1" />fonun yüzdesi</span>
+    <Graf
+      form="manual"
+      tittel="Yatırımlar küçük, para büyük yatırımlarda"
+      under="Tutar dilimine göre yatırım sayısındaki ve fondaki pay, yüzde"
+      kilde={kaynak}
+      enhet="%"
+      desimaler={2}
+      valg={{ gruppenavn: ['Yatırımların payı', 'Fonun payı'], sorter: false }}
+      serier={[{ navn: 'Pay', punkter: dilimler.map((d) => ({ x: dilimAdi(d.alt, d.ust), y: kes(d.yatirimPay), y2: kes(d.tutarPay) })) }]}
+    />
+    <p class="yd-metin">
+      Yatırımların {yuzdeEkli(besYatirim)} 5 bin TL’nin altında; bu yatırımlar fonun {ekliBelirtme(besTutar)} oluşturuyor.
+      {ust.yatirim > 0 && <>250 bin TL ve üstündeki {formatNumber(ust.yatirim)} yatırım fonun {ekliBelirtme(ust.tutarPay)} getirdi.</>}
+    </p>
   </div>
 
   <div class="yd-kutu">
@@ -148,19 +131,6 @@ const hhiYer = Math.min(100, o.hhi / 100);
       <small>YATIRIM · YATIRIMCI</small><strong>{formatNumber(n)}{o.platformYatirimci !== null && ` · ${formatNumber(o.platformYatirimci)}`}</strong>
       {o.platformYatirimci !== null && o.platformYatirimci < n ? 'bazı yatırımcılar birden çok kez yatırdı' : 'listedeki yatırım sayısı'}
     </div>
-    {
-      o.gunluk.length >= 4 ? (
-        <div>
-          <small>İLK 2 GÜN · SON 2 GÜN</small>
-          <strong>{yuzdeBicim(ilk2)} · {yuzdeBicim(son2)}</strong>fonun turun başında ve sonunda gelen kısmı
-        </div>
-      ) : (
-        <div>
-          <small>İLK GÜN</small>
-          <strong>{yuzdeBicim(pay(o.gunluk[0].tutar))}</strong>fonun ilk gün gelen kısmı
-        </div>
-      )
-    }
     <div>
       <small>KURUMSAL</small><strong>{yuzdeBicim(o.kurumsalPay)}</strong>adı açık fon ve şirketlerin payı
     </div>
@@ -178,130 +148,29 @@ const hhiYer = Math.min(100, o.hhi / 100);
 
 <style>
   .yd-ozet {
-    margin: 12px 0 4px;
+    margin: 12px 0 20px;
+    max-width: 68ch;
     font-size: 1.05rem;
   }
-  .yd-ara {
-    margin: 28px 0 4px;
-    font-size: 0.75rem;
-    font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--gri);
+  .yd-ozet .etiket {
+    margin-right: 6px;
+    vertical-align: 2px;
+  }
+  .yd-grafikler {
+    display: grid;
+    gap: 8px;
+    max-width: 640px;
   }
   .yd-metin {
-    margin: 4px 0;
+    margin: -16px 0 28px;
     max-width: 68ch;
-  }
-  .yd-yigin {
-    display: flex;
-    height: 34px;
-    margin: 12px 0 6px;
-    border: 1px solid var(--murekkep);
-  }
-  .yd-yigin span {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-    font-size: 0.75rem;
-    font-weight: 600;
-    white-space: nowrap;
-  }
-  .y1 {
-    background: var(--murekkep);
-    color: var(--kagit);
-  }
-  .y2 {
-    background: var(--gri);
-    color: var(--kagit);
-  }
-  .y3 {
-    background: #b9b6ac;
-  }
-  .y4 {
-    background: var(--beyaz);
-  }
-  .yd-lejant {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px 16px;
-    font-size: 0.8rem;
     color: var(--gri);
-  }
-  .yd-lejant i {
-    display: inline-block;
-    width: 10px;
-    height: 10px;
-    margin-right: 5px;
-    border: 1px solid var(--murekkep);
-    vertical-align: -1px;
-  }
-  .yd-lejant i.y3 {
-    border-color: #b9b6ac;
-  }
-  .yd-lejant i.yd-cizgi {
-    height: 0;
-    border: none;
-    border-top: 2px solid var(--murekkep);
-    vertical-align: 3px;
-  }
-  .yd-olcek {
-    position: relative;
-    height: 10px;
-    margin: 36px 0 30px;
-    background: linear-gradient(90deg, #ebe8df 0 10%, #d6d2c6 10% 18%, #b9b6ac 18% 100%);
-  }
-  .yd-olcek b {
-    position: absolute;
-    top: -7px;
-    width: 3px;
-    height: 24px;
-    margin-left: -1px;
-    background: var(--murekkep);
-  }
-  .yd-olcek small {
-    position: absolute;
-    top: 16px;
-    transform: translateX(-50%);
-    font-size: 0.7rem;
-    color: var(--gri);
-    white-space: nowrap;
-  }
-  .yd-olcek .yd-hhi {
-    top: -24px;
-    transform: none;
-    font-weight: 600;
-    color: var(--murekkep);
-  }
-  .yd-makas {
-    display: grid;
-    grid-template-columns: max-content minmax(0, 1fr) max-content;
-    gap: 6px 12px;
-    align-items: center;
-    margin: 12px 0 8px;
-    font-size: 0.85rem;
-  }
-  .yd-d {
-    color: var(--gri);
-    text-align: right;
-  }
-  .yd-s {
-    color: var(--gri);
-  }
-  .yd-c i {
-    display: block;
-    height: 8px;
-    min-width: 1px;
-  }
-  .yd-c i + i {
-    margin-top: 2px;
   }
   .yd-kutu {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
     gap: 1px;
-    margin: 24px 0 8px;
+    margin: 8px 0;
     border: 1px solid var(--cizgi);
     background: var(--cizgi);
   }

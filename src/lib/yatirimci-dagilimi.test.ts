@@ -35,6 +35,19 @@ test('boş günler 0 ile doldurulur, ay sonu geçilir', () => {
   ]);
 });
 
+test('saatlik seri: boş saatler 0, gece yarısı geçilir; saatsiz kayıt seriye girmez', () => {
+  const o = ozetle([{ gun: '2026-01-01', saat: 22, tutar: 600, kurumsal: false }, { gun: '2026-01-02', saat: 1, tutar: 400, kurumsal: false }, y('2026-01-02', 5)], { ...kimlik, platformToplami: 1005 });
+  assert.deepEqual(
+    o.saatlik.map((s) => [s.saat, s.tutar]),
+    [['2026-01-01T22', 600], ['2026-01-01T23', 0], ['2026-01-02T00', 0], ['2026-01-02T01', 400]],
+  );
+});
+
+test('saatlik seri uzun kampanyada tutulmaz', () => {
+  const o = ozetle([{ gun: '2026-01-01', saat: 10, tutar: 500, kurumsal: false }, { gun: '2026-01-20', saat: 10, tutar: 500, kurumsal: false }], kimlik);
+  assert.deepEqual(o.saatlik, []);
+});
+
 test('dilimler, ortanca, kurumsal pay', () => {
   const o = ozetle([y('2026-01-01', 500), y('2026-01-01', 2_000, true), y('2026-01-01', 300_000)], { ...kimlik, platformToplami: 302_500 });
   assert.deepEqual(

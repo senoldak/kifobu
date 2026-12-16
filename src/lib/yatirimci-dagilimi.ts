@@ -8,6 +8,8 @@
 export interface Yatirim {
   /** Europe/Istanbul takvim günü, YYYY-AA-GG. */
   gun: string;
+  /** Europe/Istanbul saati, 0–23; platform saat vermezse yok. */
+  saat?: number;
   /** TL, tam. */
   tutar: number;
   kurumsal: boolean;
@@ -51,7 +53,12 @@ export interface YatirimciOzeti {
   kurumsalPay: number;
   /** İlk ve son yatırım günü arası, boş günler 0 ile. */
   gunluk: Array<{ tarih: string; tutar: number }>;
+  /** Kısa seride (en çok SAATLIK_GUN gün) saatlik tutar, YYYY-AA-GGTSS; boş saatler 0 ile. Uzun seride boş. */
+  saatlik: Array<{ saat: string; tutar: number }>;
 }
+
+/** Saatlik seri bu kadar güne kadar tutulur; daha uzun kampanyada grafik günlük çizilir. */
+export const SAATLIK_GUN = 7;
 
 /** Kurumsal yatırımcı: açık adında fon ya da şirket ibaresi geçen kayıt. */
 export const kurumsalMi = (ad: string) => /GSYF|\bFON(U)?\b|\bFonu\b|PORTFÖY|A\.Ş|\bAŞ\b|\bLtd\b/iu.test(ad);
@@ -74,6 +81,11 @@ function gunEkle(gun: string, n: number): string {
   const t = new Date(`${gun}T12:00:00Z`);
   t.setUTCDate(t.getUTCDate() + n);
   return t.toISOString().slice(0, 10);
+}
+
+function saatEkle(k: string): string {
+  const s = Number(k.slice(11)) + 1;
+  return s < 24 ? `${k.slice(0, 11)}${String(s).padStart(2, '0')}` : `${gunEkle(k.slice(0, 10), 1)}T00`;
 }
 
 export function ozetle(
@@ -106,6 +118,18 @@ export function ozetle(
   const gunluk: YatirimciOzeti['gunluk'] = [];
   for (let g = gunler[0]; g <= gunler[gunler.length - 1]; g = gunEkle(g, 1)) gunluk.push({ tarih: g, tutar: gunTutar.get(g) ?? 0 });
 
+  const saatTutar = new Map<string, number>();
+  for (const y of liste) if (y.saat !== undefined) {
+    const k = `${y.gun}T${String(y.saat).padStart(2, '0')}`;
+    saatTutar.set(k, (saatTutar.get(k) ?? 0) + y.tutar);
+  }
+  const saatlik: YatirimciOzeti['saatlik'] = [];
+  if (gunluk.length <= SAATLIK_GUN && saatTutar.size) {
+    const saatler = [...saatTutar.keys()].sort();
+    const son = saatler[saatler.length - 1];
+    for (let k = saatler[0]; k <= son; k = saatEkle(k)) saatlik.push({ saat: k, tutar: saatTutar.get(k) ?? 0 });
+  }
+
   let uyari: string | null = null;
   if (kimlik.platformToplami === null) uyari = 'platform toplamı okunamadı';
   else if (Math.abs(toplam - kimlik.platformToplami) > kimlik.platformToplami * FARK_SINIRI)
@@ -131,6 +155,7 @@ export function ozetle(
     ortanca,
     kurumsalPay: pay(liste.filter((y) => y.kurumsal).reduce((s, y) => s + y.tutar, 0)),
     gunluk,
+    saatlik,
   };
 }
 

@@ -34,10 +34,15 @@ export function sayfaOku(html: string): { campaignId: number | null; platformTop
 /** Yatırım ucunun bir HTML parçası: tarih "GG.AA.YYYY SS:DD", tutar "₺ 1.000". Ad yalnız kurumsal bayrağına dönüşür. */
 export function yatirimOku(parca: string): Yatirim {
   const metin = (sinif: string) => parca.match(new RegExp(`class="${sinif}"[^>]*>([^<]*)<`))?.[1].trim() ?? '';
-  const tarih = metin('inv-date').match(/^(\d{2})\.(\d{2})\.(\d{4})/);
+  const tarih = metin('inv-date').match(/^(\d{2})\.(\d{2})\.(\d{4})(?:\s+(\d{2}):\d{2})?/);
   const tutar = sayi(metin('inv-amount'));
   if (!tarih || tutar === null) throw new Error('yatırım kaydı okunamadı (biçim değişmiş olabilir)');
-  return { gun: `${tarih[3]}-${tarih[2]}-${tarih[1]}`, tutar, kurumsal: kurumsalMi(metin('inv-title')) };
+  return {
+    gun: `${tarih[3]}-${tarih[2]}-${tarih[1]}`,
+    ...(tarih[4] !== undefined && { saat: Number(tarih[4]) }),
+    tutar,
+    kurumsal: kurumsalMi(metin('inv-title')),
+  };
 }
 
 const bekle = (ms: number) => new Promise((r) => setTimeout(r, ms));
