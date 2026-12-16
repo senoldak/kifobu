@@ -5,12 +5,23 @@
 import Graf from './graf/Graf.astro';
 import { paraTam, yuzdeBicim, yuzdeEkli } from '../lib/arsiv/bicim.ts';
 import { formatDate, formatNumber } from '../lib/site';
-import { yogunluk, type YatirimciOzeti } from '../lib/yatirimci-dagilimi';
+import { hedefYolu, platformKarsilastirma, yogunluk, type Olcu, type YatirimciOzeti } from '../lib/yatirimci-dagilimi';
+import { degerleme as turDegerlemesi, type GecmisKampanya } from '../lib/kampanya-gecmis';
 
 interface Props {
   o: YatirimciOzeti;
+  /** Bütün özetler: platform karşılaştırması ve önceki turların süreleri için. */
+  ozetler: YatirimciOzeti[];
+  /** Kampanya kaydındaki fonlama sonrası değerleme (hedef ÷ pay arz oranı). */
+  degerleme: number | null;
+  /** Kampanya kaydındaki hedef: özet hedefi okuyamadıysa kullanılır. */
+  hedef: number;
+  /** Aynı girişimin bu platformdaki önceki turları (eskiden yeniye). */
+  turlar: GecmisKampanya[];
+  girisimUrl: string | null;
 }
-const { o } = Astro.props;
+const { ozetler, degerleme, turlar, girisimUrl } = Astro.props;
+const o: YatirimciOzeti = { ...Astro.props.o, hedef: Astro.props.o.hedef ?? Astro.props.hedef };
 
 /** "%4,75'i" → "%4,75'ini" (belirtme hâli). */
 const ekliBelirtme = (n: number) => {
@@ -68,6 +79,50 @@ const ust = o.dilimler[o.dilimler.length - 1];
 
 const kat = Math.floor(o.ortalama / o.ortanca);
 const uretildi = formatDate(new Date(o.uretildi), true);
+// Platform sayfasından gelen bağlam: hedefe kalan yol ve ön talep.
+const yol = hedefYolu(o);
+const onTalep = o.onTalep ?? null;
+
+// En sık tutarlar.
+const sik = o.sikTutarlar ?? [];
+
+// Gün × saat ısı ızgarası: 14 güne kadar satır başına gün, daha uzunda haftanın günü.
+const GUN_ADLARI = ['Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi', 'Pazar'];
+const izgara = o.gunSaatAdet ?? [];
+const haftalik = izgara.length > 14;
+const saatEtiketleri = Array.from({ length: 24 }, (_, i) => `${String(i).padStart(2, '0')}:00`);
+const isiSatirlari = haftalik
+  ? GUN_ADLARI.map((ad, gi) => ({
+      navn: ad,
+      adet: izgara
+        .filter((g) => (new Date(`${g.tarih}T12:00:00Z`).getUTCDay() + 6) % 7 === gi)
+        .reduce((t, g) => t.map((v, i) => v + g.adet[i]), Array<number>(24).fill(0)),
+    }))
+  : izgara.map((g) => ({ navn: kisaGun(g.tarih), adet: g.adet }));
+
+// Saat farkını okunur süreye çevirir: 0 → "ilk saatte", 47 → "48 saat içinde".
+const sureMetni = (h: number | null | undefined) => (h === null || h === undefined ? '—' : h === 0 ? 'ilk saatte' : `${formatNumber(h + 1)} saat içinde`);
+const ay = (t: string) => new Date(`${t}T12:00:00Z`).toLocaleDateString('tr-TR', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+const gunSayisi = (a: string, b: string | null) => (b ? Math.round((Date.parse(b) - Date.parse(a)) / 86_400_000) + 1 : null);
+
+// Önceki tur(lar): kendi özetleri varsa yarıya ve hedefe ulaşma süresi de karşılaştırılır.
+const kodu = (u: string | null) => u?.match(/\/kampanya\/([A-Za-z0-9]+)/)?.[1];
+const turOzeti = (t: GecmisKampanya) => ozetler.find((x) => x.platform === o.platform && x.kampanyaKodu === kodu(t.url) && !x.uyari);
+const sonTur = turlar[turlar.length - 1];
+const sonTurDegeri = sonTur ? turDegerlemesi(sonTur) : null;
+const baslangic = o.gunluk[0].tarih;
+
+// Platform karşılaştırması.
+const karsilastirma = platformKarsilastirma(o, ozetler);
+const OLCU_ADI: Record<Olcu, string> = {
+  ortanca: 'Ortanca yatırım',
+  ilkGunPay: 'İlk gün gelen pay',
+  enBuyukPay: 'En büyük yatırımın payı',
+  hhi: 'Yoğunlaşma endeksi (HHI)',
+  yariyaSaat: 'Toplamın yarısına ulaşma',
+};
+const olcuBicim = (olcu: Olcu, v: number) =>
+  olcu === 'ortanca' ? paraTam(v) : olcu === 'hhi' ? formatNumber(Math.round(v)) : olcu === 'yariyaSaat' ? sureMetni(v) : yuzdeBicim(v);
 ---
 
 <section class="bolum yd" aria-labelledby="yatirimci-dagilimi">
@@ -107,6 +162,20 @@ const uretildi = formatDate(new Date(o.uretildi), true);
       {yarisi && <>Toplamın yarısı {yarisi.x} itibarıyla toplanmıştı.</>}
     </p>
 
+    {
+      isiSatirlari.length > 0 && (
+        <Graf
+          form="varmekart"
+          tittel="Yatırımlar hangi saatte geldi"
+          under={haftalik ? 'Yatırım adedi, haftanın günü ve saat (İstanbul saati)' : 'Yatırım adedi, gün ve saat (İstanbul saati)'}
+          kilde={kaynak}
+          enhet=""
+          desimaler={0}
+          serier={isiSatirlari.map((r) => ({ navn: r.navn, punkter: r.adet.map((y, i) => ({ x: saatEtiketleri[i], y })) }))}
+        />
+      )
+    }
+
     <Fragment>
       {
         [
@@ -132,6 +201,35 @@ const uretildi = formatDate(new Date(o.uretildi), true);
     </p>
   </div>
 
+  {
+    sik.length > 0 && (
+      <div class="yd-blok">
+        <h3 class="yd-alt">En sık yatırılan tutarlar</h3>
+        <div class="tablo-kap">
+          <table class="veri-tablo">
+            <thead>
+              <tr>
+                <th scope="col">Tutar</th>
+                <th scope="col" class="sayi">Yatırım</th>
+                <th scope="col" class="sayi">Yatırımların yüzdesi</th>
+              </tr>
+            </thead>
+            <tbody>
+              {sik.map((t) => (
+                <tr>
+                  <th scope="row">{paraTam(t.tutar)}</th>
+                  <td class="sayi">{formatNumber(t.adet)}</td>
+                  <td class="sayi">{yuzdeBicim(kes((t.adet / n) * 100))}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        {o.enKucuk !== undefined && <p class="yd-metin yd-metin--sonra">Listedeki en küçük yatırım {paraTam(o.enKucuk)}.</p>}
+      </div>
+    )
+  }
+
   <div class="yd-kutu">
     <div>
       <small>ORTANCA YATIRIM</small><strong>{paraTam(o.ortanca)}</strong>ortalama {paraTam(o.ortalama)}{kat >= 2 && `; ortalama yaklaşık ${kat} kat yüksek`}
@@ -139,11 +237,133 @@ const uretildi = formatDate(new Date(o.uretildi), true);
     <div>
       <small>YATIRIM · YATIRIMCI</small><strong>{formatNumber(n)}{o.platformYatirimci !== null && ` · ${formatNumber(o.platformYatirimci)}`}</strong>
       {o.platformYatirimci !== null && o.platformYatirimci < n ? 'bazı yatırımcılar birden çok kez yatırdı' : 'listedeki yatırım sayısı'}
+      {o.platformNitelikli != null && <>; platforma göre {formatNumber(o.platformNitelikli)} nitelikli yatırımcı</>}
     </div>
     <div>
       <small>KURUMSAL</small><strong>{yuzdeBicim(o.kurumsalPay)}</strong>adı açık fon ve şirketlerin payı
     </div>
+    {
+      onTalep && (
+        <div>
+          <small>ÖN TALEBİN KARŞILIĞI</small>
+          <strong>{yuzdeBicim(kes((o.toplam / onTalep.tutar) * 100))}</strong>
+          ön talepte {formatNumber(onTalep.kisi)} yatırımcı {paraTam(onTalep.tutar)} bildirmişti
+          {o.platformYatirimci !== null && <>; yatırımcı sayısı bunun {yuzdeEkli(kes((o.platformYatirimci / onTalep.kisi) * 100))}</>}
+        </div>
+      )
+    }
+    {
+      yol && (
+        <div>
+          <small>HEDEF İÇİN GÜNDE</small>
+          <strong>{paraTam(Math.ceil(yol.gerekenGunluk))}</strong>
+          kalan {paraTam(yol.kalan)}, {formatNumber(yol.kalanGun)} gün; şimdiye kadar günde ortalama {paraTam(Math.round(yol.gelenGunluk))} geldi
+        </div>
+      )
+    }
   </div>
+
+  {
+    sonTur && (
+      <div class="yd-blok">
+        <h3 class="yd-alt">Önceki turla</h3>
+        {sonTurDegeri !== null && degerleme !== null && (
+          <p class="yd-metin yd-metin--once">
+            Fonlama sonrası değerleme {ay(sonTur.baslangic)} turunda {paraTam(Math.round(sonTurDegeri))}, bu turda {paraTam(degerleme)}: {(degerleme / sonTurDegeri).toLocaleString('tr-TR', { maximumFractionDigits: 2 })} kat.
+          </p>
+        )}
+        <div class="tablo-kap">
+          <table class="veri-tablo">
+            <thead>
+              <tr>
+                <th scope="col" />
+                {turlar.map((t) => <th scope="col" class="sayi">{ay(t.baslangic)}</th>)}
+                <th scope="col" class="sayi">Bu tur{o.durum === 'suruyor' && ' (sürüyor)'}</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Hedef</th>
+                {turlar.map((t) => <td class="sayi">{paraTam(t.hedef)}</td>)}
+                <td class="sayi">{o.hedef ? paraTam(o.hedef) : '—'}</td>
+              </tr>
+              <tr>
+                <th scope="row">Toplanan</th>
+                {turlar.map((t) => <td class="sayi">{paraTam(t.alinan)}</td>)}
+                <td class="sayi">{paraTam(o.toplam)}</td>
+              </tr>
+              <tr>
+                <th scope="row">Fonlama sonrası değerleme</th>
+                {turlar.map((t) => <td class="sayi">{turDegerlemesi(t) === null ? '—' : paraTam(Math.round(turDegerlemesi(t)!))}</td>)}
+                <td class="sayi">{degerleme ? paraTam(degerleme) : '—'}</td>
+              </tr>
+              <tr>
+                <th scope="row">Yatırımcı</th>
+                {turlar.map((t) => <td class="sayi">{t.yatirimci === null ? '—' : formatNumber(t.yatirimci)}</td>)}
+                <td class="sayi">{o.platformYatirimci === null ? '—' : formatNumber(o.platformYatirimci)}</td>
+              </tr>
+              <tr>
+                <th scope="row">Süre</th>
+                {turlar.map((t) => <td class="sayi">{gunSayisi(t.baslangic, t.bitis) === null ? '—' : `${formatNumber(gunSayisi(t.baslangic, t.bitis)!)} gün`}</td>)}
+                <td class="sayi">{o.bitis ? `${formatNumber(gunSayisi(baslangic, o.bitis)!)} gün${o.durum === 'suruyor' ? ' (planlanan)' : ''}` : '—'}</td>
+              </tr>
+              <tr>
+                <th scope="row">Toplamın yarısına ulaşma</th>
+                {turlar.map((t) => <td class="sayi">{sureMetni(turOzeti(t)?.yariyaSaat)}</td>)}
+                <td class="sayi">{sureMetni(o.yariyaSaat)}</td>
+              </tr>
+              <tr>
+                <th scope="row">Hedefe ulaşma</th>
+                {turlar.map((t) => <td class="sayi">{sureMetni(turOzeti(t)?.hedefeSaat)}</td>)}
+                <td class="sayi">{o.hedefeSaat === null || o.hedefeSaat === undefined ? (o.durum === 'suruyor' ? 'henüz değil' : '—') : sureMetni(o.hedefeSaat)}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="yd-metin yd-metin--sonra">
+          Önceki turların rakamları kifobu’nun kapanmış kampanya kayıtlarından; değerleme hedefin ilan edilen pay arz oranına bölümüdür. Ulaşma süreleri
+          ilk yatırımın saatinden sayılır ve yalnız yatırım listesi toplanmış turlar için verilir.
+          {girisimUrl && <> <a href={girisimUrl}>Girişimin bütün turları</a>.</>}
+        </p>
+      </div>
+    )
+  }
+
+  {
+    karsilastirma.length > 0 && (
+      <div class="yd-blok">
+        <h3 class="yd-alt">Platformdaki öteki kampanyalarla</h3>
+        <div class="tablo-kap">
+          <table class="veri-tablo">
+            <thead>
+              <tr>
+                <th scope="col" />
+                <th scope="col" class="sayi">Bu kampanya</th>
+                <th scope="col" class="sayi">Ötekilerin ortancası</th>
+                <th scope="col" class="sayi">En düşük – en yüksek</th>
+              </tr>
+            </thead>
+            <tbody>
+              {karsilastirma.map((k) => (
+                <tr>
+                  <th scope="row">{OLCU_ADI[k.olcu]}</th>
+                  <td class="sayi">{olcuBicim(k.olcu, k.bu)}</td>
+                  <td class="sayi">{olcuBicim(k.olcu, k.ortanca)}</td>
+                  <td class="sayi">
+                    {olcuBicim(k.olcu, k.enAz)} – {olcuBicim(k.olcu, k.enCok)}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="yd-metin yd-metin--sonra">
+          Karşılaştırma, yatırım listesi toplanmış {formatNumber(karsilastirma[0].n)} kapanmış {o.platform} kampanyasıyla yapıldı; her ölçüde
+          o ölçüsü hesaplanabilen kampanyalar sayıldı.
+        </p>
+      </div>
+    )
+  }
 
   <p class="dizin-not">
     Nasıl okunur: HHI, her yatırımın fondaki yüzde payının karesinin toplamıdır (0–10.000). ABD Adalet Bakanlığı ve Federal
@@ -174,6 +394,25 @@ const uretildi = formatDate(new Date(o.uretildi), true);
     margin: -16px 0 28px;
     max-width: 68ch;
     color: var(--gri);
+  }
+  .yd-blok {
+    max-width: 640px;
+    margin: 28px 0;
+    padding-top: 12px;
+    border-top: 3px solid var(--marka-sari);
+  }
+  .yd-alt {
+    margin: 0 0 10px;
+    font-size: 1.12rem;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  .yd-metin--sonra {
+    margin: 8px 0 0;
+    font-size: 0.9rem;
+  }
+  .yd-metin--once {
+    margin: 0 0 10px;
   }
   .yd-kutu {
     display: grid;

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { degerleme, gecmisGirisimler, gerceklesme, kampanyaCapasi, ortalamaYatirim, type GecmisKampanya } from './kampanya-gecmis.ts';
+import { degerleme, gecmisGirisimler, oncekiTurlar, gerceklesme, kampanyaCapasi, ortalamaYatirim, type GecmisKampanya } from './kampanya-gecmis.ts';
 import veri from '../data/kampanya-gecmis.json' with { type: 'json' };
 
 const k = (o: Partial<GecmisKampanya>): GecmisKampanya => ({
@@ -55,4 +55,16 @@ test('her sekundery şirketi bir girişim sayfasına bağlı, girişim sayfalar�
   for (const kod of Object.keys(sek.sirketler)) assert.ok(bagli.includes(kod), `${kod} bağlı değil`);
   assert.equal(new Set(bagli).size, bagli.length, 'bir kod iki girişime bağlı');
   for (const s of Object.keys(es)) assert.ok(sluglar.has(s), `${s} girişim sayfası yok`);
+});
+
+test('oncekiTurlar: aynı platformda adı ya da anahtarı eşleşen, daha önce başlamış başka adresteki kampanyalar', () => {
+  const liste = [
+    k({ anahtar: 'ALFA', ad: 'ALFA', platform: 'fonbulucu', baslangic: '2025-11-04', url: 'https://x.test/kampanya/ESKI01' }),
+    k({ anahtar: 'ALFA', ad: 'ALFA', platform: 'fonbulucu', baslangic: '2023-05-01', url: 'https://x.test/kampanya/ESKI00' }),
+    k({ anahtar: 'ALFA', ad: 'ALFA', platform: 'fongogo', baslangic: '2024-01-01' }),
+    k({ anahtar: 'BETA', ad: 'BETA', platform: 'fonbulucu', baslangic: '2024-01-01' }),
+    k({ anahtar: 'ALFA', ad: 'ALFA', platform: 'fonbulucu', baslangic: '2026-12-15', url: 'https://x.test/kampanya/YENI01/' }),
+  ];
+  const t = oncekiTurlar({ ad: 'Alfa', platform: 'fonbulucu', url: 'https://x.test/kampanya/YENI01', baslangic: '2026-12-15' }, liste);
+  assert.deepEqual(t.map((x) => x.url), ['https://x.test/kampanya/ESKI00', 'https://x.test/kampanya/ESKI01']);
 });

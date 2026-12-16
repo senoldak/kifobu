@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { kurumsalMi, ozetBul, ozetle, yogunluk, type Yatirim } from './yatirimci-dagilimi.ts';
+import { hedefYolu, KARSILASTIRMA_ESIGI, kurumsalMi, ozetBul, ozetle, platformKarsilastirma, yogunluk, type Yatirim } from './yatirimci-dagilimi.ts';
 
 // Uydurma kayıtlar: gerçek ad, maskeli ad ya da gerçek kampanya kaydı yok.
 const kimlik = { kampanyaKodu: 'TEST01', platform: 'fonbulucu', campaignId: 1, durum: 'suruyor' as const, platformToplami: 1000, platformYatirimci: 3 };
@@ -48,6 +48,27 @@ test('saatlik seri uzun kampanyada tutulmaz', () => {
   assert.deepEqual(o.saatlik, []);
 });
 
+test('sık tutarlar, en küçük yatırım, gün × saat ızgarası', () => {
+  const z = (gun: string, saat: number, tutar: number): Yatirim => ({ gun, saat, tutar, kurumsal: false });
+  const o = ozetle([z('2026-01-01', 10, 500), z('2026-01-01', 10, 500), z('2026-01-01', 23, 2_000), z('2026-01-02', 0, 2_000), z('2026-01-02', 9, 100)], { ...kimlik, platformToplami: 5_100 });
+  assert.deepEqual(o.sikTutarlar, [{ tutar: 2_000, adet: 2 }, { tutar: 500, adet: 2 }, { tutar: 100, adet: 1 }]);
+  assert.equal(o.enKucuk, 100);
+  assert.deepEqual(o.gunSaatAdet!.map((g) => [g.tarih, g.adet[0], g.adet[9], g.adet[10], g.adet[23], g.adet.length]), [
+    ['2026-01-01', 0, 0, 2, 1, 24],
+    ['2026-01-02', 1, 1, 0, 0, 24],
+  ]);
+});
+
+test('yarıya ve hedefe ulaşma saati: ilk yatırımın saatinden; ulaşılmazsa ya da saat eksikse null', () => {
+  const z = (gun: string, saat: number, tutar: number): Yatirim => ({ gun, saat, tutar, kurumsal: false });
+  const liste = [z('2026-01-01', 22, 300), z('2026-01-02', 1, 300), z('2026-01-02', 5, 400)];
+  const o = ozetle(liste, { ...kimlik, hedef: 900 });
+  assert.equal(o.yariyaSaat, 3);
+  assert.equal(o.hedefeSaat, 7);
+  assert.equal(ozetle(liste, { ...kimlik, hedef: 5_000 }).hedefeSaat, null);
+  assert.equal(ozetle([...liste, y('2026-01-02', 1)], { ...kimlik, hedef: 900 }).yariyaSaat, null);
+});
+
 test('dilimler, ortanca, kurumsal pay', () => {
   const o = ozetle([y('2026-01-01', 500), y('2026-01-01', 2_000, true), y('2026-01-01', 300_000)], { ...kimlik, platformToplami: 302_500 });
   assert.deepEqual(
@@ -91,4 +112,25 @@ test('ozetBul kampanya koduyla eşler, uyarılı özeti vermez', () => {
 test('özet adsızdır: hiçbir alanda harf+*** kalıbı yok', () => {
   const o = ozetle([y('2026-01-01', 1000, true)], kimlik);
   assert.doesNotMatch(JSON.stringify(o), /\p{L}\*{2,}/u);
+});
+
+test('hedefYolu: kalan tutar kalan günlere, gelen geçen günlere bölünür; hedefi aşan ya da biten kampanyada yok', () => {
+  const o = ozetle([y('2026-12-15', 600), y('2026-12-16', 300)], { ...kimlik, platformToplami: 900, hedef: 3_900, bitis: '2026-12-26' }, '2026-12-16T21:00:00Z');
+  // Özet İstanbul'da 17 Aralık 00:00: kalan 10 gün (17–26), geçen 3 gün (15–17).
+  assert.deepEqual(hedefYolu(o), { kalan: 3_000, kalanGun: 10, gerekenGunluk: 300, gelenGunluk: 300, gecenGun: 3 });
+  assert.equal(hedefYolu({ ...o, hedef: 900 }), null);
+  assert.equal(hedefYolu({ ...o, durum: 'bitti' }), null);
+  assert.equal(hedefYolu({ ...o, bitis: null }), null);
+});
+
+test('platformKarsilastirma: yalnız aynı platformun kapanmış, uyarısız özetleri; eşiğin altında boş', () => {
+  const ozet = (kod: string, tutarlar: number[], durum: 'bitti' | 'suruyor' = 'bitti', platform = 'fonbulucu') =>
+    ozetle(tutarlar.map((t) => y('2026-01-01', t)), { ...kimlik, kampanyaKodu: kod, durum, platform, platformToplami: tutarlar.reduce((a, b) => a + b, 0) });
+  const bu = ozet('BU0001', [100, 100, 800], 'suruyor');
+  const otekiler = Array.from({ length: KARSILASTIRMA_ESIGI }, (_, i) => ozet(`OT000${i}`, [100 * (i + 1), 100]));
+  assert.deepEqual(platformKarsilastirma(bu, otekiler.slice(1)), []);
+  const g = [...otekiler, ozet('SR0001', [5], 'suruyor'), ozet('PL0001', [5], 'bitti', 'baska'), { ...ozet('UY0001', [5]), uyari: 'x' }];
+  const o = platformKarsilastirma(bu, g).find((k) => k.olcu === 'ortanca')!;
+  // Ötekilerin ortancaları: 100, 150, 200, 250, 300.
+  assert.deepEqual(o, { olcu: 'ortanca', bu: 100, ortanca: 200, enAz: 100, enCok: 300, altinda: 0, n: 5 });
 });

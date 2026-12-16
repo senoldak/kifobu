@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { sayfaOku, takipKodlari, yatirimOku } from './yatirimci-dagilimi.ts';
+import { baglantiYollari, gecmisKodlari, sayfaOku, takipKodlari, yatirimOku, yenidenDenenir } from './yatirimci-dagilimi.ts';
 
 // Uydurma HTML: platformun biçimini taklit eder, gerçek kayıt içermez.
 const sayfa = `<script>var x = { campaignId: 1234 };</script>
@@ -16,10 +16,24 @@ const sayfa = `<script>var x = { campaignId: 1234 };</script>
 </ul>
 <p><b>73 Yatırımcı Pay Aldı.</b></p>
 <span class="topic">Kampanya Durumu:</span> <span class="detail">Fonlamaya Sunuldu</span>
-<span class="topic">Kampanya Kodu:</span> <span class="detail">TEST01</span>`;
+<span class="topic">Kampanya Kodu:</span> <span class="detail">TEST01</span>
+<span class="topic">Kampanya Kapanış Tarihi:</span> <span class="detail">4.2.2027</span>
+<div><b>3</b> Nitelikli Yatırımcı</div>
+<p>"Örnek" kampanyası için 120 yatırımcı toplam 3.400.000TL ön talep bildirmiştir.</p>`;
 
 test('sayfaOku: kimlik, alınan yatırım, yatırımcı sayısı, durum', () => {
-  assert.deepEqual(sayfaOku(sayfa), { campaignId: 1234, platformToplami: 1_052_175, platformYatirimci: 73, bitti: false });
+  assert.deepEqual(sayfaOku(sayfa), {
+    campaignId: 1234,
+    platformToplami: 1_052_175,
+    platformYatirimci: 73,
+    platformNitelikli: 3,
+    hedef: 2_000_000,
+    bitis: '2027-02-04',
+    onTalep: { kisi: 120, tutar: 3_400_000 },
+    bitti: false,
+  });
+  const yalin = sayfaOku(sayfa.replace(/<span class="topic">Kampanya Kapanış[\s\S]*$/, ''));
+  assert.deepEqual([yalin.platformNitelikli, yalin.bitis, yalin.onTalep], [null, null, null]);
   assert.equal(sayfaOku(sayfa.replace('Fonlamaya Sunuldu', 'Başarılı')).bitti, true);
 });
 
@@ -53,4 +67,22 @@ test('takipKodlari: aktif fonbulucu kampanyaları ve sürmekte olan özetler; ya
     ],
   };
   assert.deepEqual(takipKodlari(takip, { ES0001: 'suruyor', BT0001: 'bitti', AB12CD: 'suruyor', 'kotu kod': 'suruyor' }), ['AB12CD', 'ES0001']);
+});
+
+test('baglantiYollari: proxyler sırayla, doğrudan bağlantı en sonda; geçersiz girdi atılır', () => {
+  assert.deepEqual(baglantiYollari(undefined), [null]);
+  assert.deepEqual(baglantiYollari(' http://a.test:8080 , ,ftp://x, https://u:p@b.test:3128 '), ['http://a.test:8080', 'https://u:p@b.test:3128', null]);
+  assert.ok(yenidenDenenir(429) && yenidenDenenir(403) && yenidenDenenir(502));
+  assert.ok(!yenidenDenenir(404));
+});
+
+test('gecmisKodlari: verilen günden sonra başlamış fonbulucu kampanyaları, adres parçası atılır', () => {
+  const l = [
+    { platform: 'fonbulucu', url: 'https://invest.fonbulucu.com/kampanya/TPXZRU', baslangic: '2025-11-04' },
+    { platform: 'fonbulucu', url: 'https://invest.fonbulucu.com/kampanya/VJ71VD#satis', baslangic: '2025-05-20' },
+    { platform: 'fonbulucu', url: 'https://invest.fonbulucu.com/kampanya/ESKI01', baslangic: '2024-12-31' },
+    { platform: 'fongogo', url: 'https://x.test/kampanya/BASKA1', baslangic: '2025-06-01' },
+    { platform: 'fonbulucu', url: null, baslangic: '2025-06-01' },
+  ];
+  assert.deepEqual(gecmisKodlari(l, '2025-01-01'), ['TPXZRU', 'VJ71VD']);
 });

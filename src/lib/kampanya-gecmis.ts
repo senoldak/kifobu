@@ -60,3 +60,21 @@ export function gecmisGirisimler(kampanyalar: GecmisKampanya[]): GecmisGirisim[]
 
 /** Kampanyanın girişim sayfasındaki çapası (tur bölümü). */
 export const kampanyaCapasi = (k: Pick<GecmisKampanya, 'tur'>) => (k.tur ? `#tur-${k.tur}` : '');
+
+/**
+ * Aynı girişimin aynı platformdaki önceki turları (eskiden yeniye): anahtarı ya da adı kampanya adıyla eşleşen,
+ * kampanyadan önce başlamış ve başka adresteki kayıtlar.
+ */
+export function oncekiTurlar(kampanya: { ad: string; platform: string; url?: string; baslangic: string }, liste: GecmisKampanya[]): GecmisKampanya[] {
+  const ad = slugTr(kampanya.ad);
+  const adres = (u: string | null | undefined) => (u ?? '').toLowerCase().replace(/[?#].*$/, '').replace(/\/+$/, '');
+  return liste
+    .filter(
+      (k) =>
+        slugTr(k.platform) === slugTr(kampanya.platform) &&
+        (slugTr(k.anahtar) === ad || slugTr(k.ad) === ad) &&
+        k.baslangic < kampanya.baslangic &&
+        adres(k.url) !== adres(kampanya.url),
+    )
+    .sort((a, b) => (a.baslangic < b.baslangic ? -1 : 1));
+}

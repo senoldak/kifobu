@@ -7,6 +7,8 @@ import HaberSatiri from '../../components/HaberSatiri.astro';
 import Yol from '../../components/Yol.astro';
 import YatirimciDagilimi from '../../components/YatirimciDagilimi.astro';
 import { ozetBul, type YatirimciOzeti } from '../../lib/yatirimci-dagilimi';
+import { gecmisGirisimler, oncekiTurlar, type GecmisKampanya } from '../../lib/kampanya-gecmis';
+import gecmisVeri from '../../data/kampanya-gecmis.json';
 import { dizinVerisi, platformUrl } from '../../lib/dizin';
 import { girisimEslesir, type Kampanya } from '../../lib/kampanya';
 import { gunUrl } from '../../lib/gunler';
@@ -31,6 +33,9 @@ interface Props {
 const { k, haberler } = Astro.props;
 const ozetler = Object.values(import.meta.glob<YatirimciOzeti>('../../data/yatirimci-dagilimi/*/*.json', { eager: true, import: 'default' }));
 const dagilim = ozetBul(k.url, ozetler);
+const gecmisler = gecmisVeri.kampanyalar as GecmisKampanya[];
+const turlar = oncekiTurlar({ ad: k.ad, platform: k.platform, url: k.url, baslangic: dagilim?.gunluk[0]?.tarih ?? k.ilkTarih }, gecmisler);
+const girisim = turlar.length ? gecmisGirisimler(gecmisler).find((g) => g.kampanyalar.includes(turlar[turlar.length - 1])) : undefined;
 const yol = `/kampanya/${k.slug}/`;
 const gun = (t: string) => formatDate(new Date(`${t}T12:00:00+03:00`));
 const aciklama = `${k.ad} kitle fonlama kampanyası (${k.platform}): ${gun(k.sonTarih)} kaydına göre ${paraTam(k.son.alinan)} toplandı, hedef ${paraTam(k.hedef)}, gerçekleşme ${yuzdeBicim(k.son.yuzde)}. Günlük seyir.`;
@@ -159,7 +164,7 @@ const jsonLd = sayfaLd({
       </p>
     </section>
 
-    {dagilim && <YatirimciDagilimi o={dagilim} />}
+    {dagilim && <YatirimciDagilimi o={dagilim} ozetler={ozetler} degerleme={k.degerleme} hedef={k.hedef} turlar={turlar} girisimUrl={girisim ? `/girisim/${girisim.slug}/` : null} />}
 
     {
       haberler.length > 0 && (
