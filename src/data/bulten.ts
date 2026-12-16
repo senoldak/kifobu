@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-16T09:01:23.220Z
+ * Son güncelleme: 2026-12-16T11:01:22.966Z
  */
 export interface Girisim {
   ad: string;
@@ -46,10 +46,10 @@ export const BULTEN = {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
         "bugun": 0,
-        "alinan": 9325606,
-        "kalan": 10674394,
+        "alinan": 9436106,
+        "kalan": 10563894,
         "degerleme": 5000000000,
-        "yuzde": 46.62,
+        "yuzde": 47.18,
         "durum": "Aktif",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
@@ -78,11 +78,11 @@ export const BULTEN = {
     {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
-        "bugun": 10000,
-        "alinan": 348500,
-        "kalan": 7651500,
+        "bugun": 15000,
+        "alinan": 353500,
+        "kalan": 7646500,
         "degerleme": 200000000,
-        "yuzde": 4.35,
+        "yuzde": 4.41,
         "durum": "Aktif",
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5"
     },
@@ -110,12 +110,12 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 22000,
-    toplam: 13737666,
+    bugun: 27000,
+    toplam: 13853166,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 9325606,
+        "toplam": 9436106,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
@@ -129,7 +129,7 @@ export const BULTEN = {
     },
     {
         "ad": "fonventure",
-        "toplam": 348500,
+        "toplam": 353500,
         "girisim": 1,
         "renk": "#4f46e5",
         "url": "https://fonventure.com"
