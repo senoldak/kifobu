@@ -69,6 +69,13 @@ jobs:
         run: |
           if [ "$MOD" = "kapanis" ]; then npm run kesif -- --mod kapanis; else npm run kesif -- --mod canli; fi
 
+      # Kampanya sayfalarındaki "Parayı kim koydu" bölümü: günde bir kez, kapanışta. Hata kapanışı durdurmaz; özet
+      # platform toplamıyla tutmazsa yazılır ama bölüm yayımlanmaz (src/lib/yatirimci-dagilimi.ts).
+      - name: Yatırımcı dağılımı
+        if: steps.dur.outputs.durdu != '1' && github.event.inputs.mod == 'kapanis'
+        continue-on-error: true
+        run: npm run yatirimci -- --takip
+
       - name: Bülten Botunu Çalıştır
         id: bot
         if: github.event.inputs.mod != 'meta-kontrol' && steps.dur.outputs.durdu != '1'

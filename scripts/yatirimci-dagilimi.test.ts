@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { sayfaOku, yatirimOku } from './yatirimci-dagilimi.ts';
+import { sayfaOku, takipKodlari, yatirimOku } from './yatirimci-dagilimi.ts';
 
 // Uydurma HTML: platformun biçimini taklit eder, gerçek kayıt içermez.
 const sayfa = `<script>var x = { campaignId: 1234 };</script>
@@ -41,4 +41,16 @@ test('yatirimOku: gün, saat, tutar, kurumsal bayrağı; ad dönmez', () => {
 
 test('yatirimOku: biçim bozuksa hata verir, yarım özet yazılmaz', () => {
   assert.throws(() => yatirimOku('<div class="inv-title">X</div>'), /okunamadı/);
+});
+
+test('takipKodlari: aktif fonbulucu kampanyaları ve sürmekte olan özetler; yakında, öteki platform ve biten özet girmez', () => {
+  const takip = {
+    kampanyalar: [
+      { platform: 'fonbulucu', url: 'https://invest.fonbulucu.com/kampanya/AB12CD', durum: 'aktif' },
+      { platform: 'fonbulucu', url: 'https://invest.fonbulucu.com/kampanya/YK0001', durum: 'yakinda' },
+      { platform: 'fonbulucu', url: 'https://invest.fonbulucu.com/', durum: 'aktif' },
+      { platform: 'fongogo', url: 'https://www.fongogo.com/kampanya/ZZ9999', durum: 'aktif' },
+    ],
+  };
+  assert.deepEqual(takipKodlari(takip, { ES0001: 'suruyor', BT0001: 'bitti', AB12CD: 'suruyor', 'kotu kod': 'suruyor' }), ['AB12CD', 'ES0001']);
 });

@@ -84,6 +84,23 @@ test('kampanyalar kayıtlardan birleşir; son kayıt künyeyi verir; aynı ad fa
   assert.ok(girisimEslesir(oylio, 'Oylio'));
 });
 
+test('kampanyalar: aynı adres ad değişse de, aynı ad adres değişse de tek kampanyadır; ad son kayıttan', () => {
+  const U = 'https://ornek.test/kampanya/AB12';
+  const kps = kampanyalar([
+    kayit('2026-12-15', 1, [{ ad: 'ALFA II - ŞİMDİ DAHA YÜKSEĞE', url: U, bugun: null, alinan: 70, yuzde: 70 }]),
+    kayit('2026-12-16', 2, [{ ad: 'ALFA', url: `${U}/`, bugun: null, alinan: 90, yuzde: 90 }]),
+    kayit('2026-12-14', 0, [{ ad: 'Beta', url: 'https://ornek.test/projeler/beta-eski' }]),
+    kayit('2026-12-17', 3, [{ ad: 'BETA', url: 'https://ornek.test/projeler/beta-yeni' }, { ad: 'Gama', url: 'https://ornek.test/projeler/gama' }]),
+  ]);
+  assert.deepEqual(kps.map((k) => k.slug).sort(), ['alfa', 'beta', 'gama']);
+  const alfa = kps.find((k) => k.slug === 'alfa')!;
+  assert.equal(alfa.ad, 'ALFA');
+  assert.deepEqual(alfa.gunler.map((g) => g.alinan), [70, 90]);
+  // Bülten yeni seri sanıp girişi boş bıraktıysa bir önceki bültene göre fark; serinin ilk günü boş kalır.
+  assert.deepEqual(alfa.gunler.map((g) => g.bugun), [null, 20]);
+  assert.equal(kps.find((k) => k.slug === 'beta')!.url, 'https://ornek.test/projeler/beta-yeni');
+});
+
 test('bülten günleri: sayı, İstanbul günü, indeks kuralı', () => {
   assert.equal(bultenSayisi('2022-08-10'), 1);
   assert.equal(bultenSayisi('2026-10-15'), 1528);

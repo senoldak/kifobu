@@ -3,6 +3,7 @@
 // kayıtlarda olan değerler gösterilir. Saf TypeScript: birim testiyle sınanır.
 import type { ArsivGirisim, ArsivKaydi } from './arsiv/tipler.ts';
 import { slugTr } from './konular.ts';
+import { urlAnahtari } from './kampanya-takip.ts';
 
 export interface KampanyaGunu {
   tarih: string;
@@ -30,21 +31,59 @@ export interface Kampanya {
   gunler: KampanyaGunu[];
 }
 
-const anahtar = (ad: string, platform: string) => `${slugTr(platform)}|${slugTr(ad)}`;
+const adAnahtari = (ad: string, platform: string) => `ad:${slugTr(platform)}|${slugTr(ad)}`;
+const adresAnahtari = (url: string | undefined) => {
+  if (!url) return null;
+  try {
+    return `url:${urlAnahtari(url)}`;
+  } catch {
+    return null;
+  }
+};
 
-/** Kayıtlardan kampanya listesi; aynı adlı iki kampanya farklı platformdaysa adrese platform eklenir. */
+/**
+ * Kayıtlardan kampanya listesi. Aynı platformda aynı adı ya da aynı kampanya adresini taşıyan kayıtlar tek kampanyadır:
+ * ad bir gün yanlış girse de (AIRCAR, 15 Aralık 2026: sayfa başlığı) adres aynıysa, adres değişse de (GOVİTO) ad aynıysa
+ * seri bölünmez. Ad ve adres son kayıttan gelir. Aynı adlı iki kampanya farklı platformdaysa adrese platform eklenir.
+ */
 export function kampanyalar(kayitlar: ArsivKaydi[]): Kampanya[] {
   const sirali = [...kayitlar].sort((a, b) => (a.tarih < b.tarih ? -1 : a.tarih > b.tarih ? 1 : 0));
+  // Birleşim kümesi: her kayıt ad ve adres anahtarlarını aynı kümeye bağlar.
+  const ata = new Map<string, string>();
+  const kok = (a: string): string => {
+    let k = a;
+    while (ata.has(k) && ata.get(k) !== k) k = ata.get(k)!;
+    ata.set(a, k);
+    return k;
+  };
+  const bagla = (a: string, b: string) => {
+    if (!ata.has(a)) ata.set(a, a);
+    if (!ata.has(b)) ata.set(b, b);
+    const ka = kok(a), kb = kok(b);
+    if (ka !== kb) ata.set(kb, ka);
+  };
+  for (const k of sirali)
+    for (const g of k.girisimler) {
+      const a = adAnahtari(g.ad, g.platform);
+      bagla(a, adresAnahtari(g.url) ?? a);
+    }
+
   const harita = new Map<string, Kampanya>();
   for (const k of sirali) {
     for (const g of k.girisimler) {
-      const a = anahtar(g.ad, g.platform);
+      const a = kok(adAnahtari(g.ad, g.platform));
       let kp = harita.get(a);
       if (!kp) {
-        kp = { slug: slugTr(g.ad), ad: g.ad, platform: g.platform, url: g.url, hedef: g.hedef, degerleme: g.degerleme, ilkTarih: k.tarih, sonTarih: k.tarih, son: g, gunler: [] };
+        kp = { slug: '', ad: g.ad, platform: g.platform, url: g.url, hedef: g.hedef, degerleme: g.degerleme, ilkTarih: k.tarih, sonTarih: k.tarih, son: g, gunler: [] };
         harita.set(a, kp);
       }
-      kp.gunler.push({ tarih: k.tarih, sayi: k.sayi, bugun: g.bugun, alinan: g.alinan, yuzde: g.yuzde, durum: g.durum, veriAlinamadi: g.veriAlinamadi, birikmis: g.birikmis });
+      // Bülten günlük girişi yazmadıysa (kampanya o gün başka adla göründü, seri yeni sanıldı) ve bir önceki bültende
+      // geçerli kayıt varsa giriş, notun tanımıyla hesaplanır: toplamın bir önceki 18:00 kaydına göre farkı.
+      const once = kp.gunler.at(-1);
+      const bugun =
+        g.bugun === null && !g.veriAlinamadi && once && once.sayi === k.sayi - 1 && !once.veriAlinamadi ? g.alinan - once.alinan : g.bugun;
+      kp.gunler.push({ tarih: k.tarih, sayi: k.sayi, bugun, alinan: g.alinan, yuzde: g.yuzde, durum: g.durum, veriAlinamadi: g.veriAlinamadi, birikmis: g.birikmis });
+      kp.ad = g.ad;
       kp.sonTarih = k.tarih;
       kp.son = g;
       kp.hedef = g.hedef;
@@ -52,6 +91,7 @@ export function kampanyalar(kayitlar: ArsivKaydi[]): Kampanya[] {
       if (g.url) kp.url = g.url;
     }
   }
+  for (const kp of harita.values()) kp.slug = slugTr(kp.ad);
   const liste = [...harita.values()];
   const sayac = new Map<string, number>();
   for (const kp of liste) sayac.set(kp.slug, (sayac.get(kp.slug) ?? 0) + 1);

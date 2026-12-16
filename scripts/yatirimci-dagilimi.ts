@@ -6,6 +6,7 @@
  * Tasarım: docs/superpowers/specs/2026-10-20-yatirimci-dagilimi-design.md.
  *
  * Kullanım: npm run yatirimci -- 2PJ82S [BASKA1 ...] [--yenile]
+ *          npm run yatirimci -- --takip   (18:00 kapanışı: takipteki aktif fonbulucu kampanyaları ve sürmekte olan özetler)
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -17,6 +18,23 @@ const KOK = 'https://invest.fonbulucu.com';
 const DIZIN = fileURLToPath(new URL('../src/data/yatirimci-dagilimi/fonbulucu/', import.meta.url));
 const BEKLE_MS = 800;
 const SAYFA_SINIRI = 200; // 20.000 yatırım; aşılırsa yarım özet yazılmaz.
+
+const TAKIP = fileURLToPath(new URL('../src/data/kampanya-takip.json', import.meta.url));
+const KOD = /^[A-Z0-9]{4,10}$/;
+
+/**
+ * Kapanışta toplanacak kodlar: takipte aktif görünen fonbulucu kampanyaları ile özeti "sürüyor" olanlar
+ * (kampanya takipten düşse de son hâli çekilip dondurulsun diye). Sıralı, tekrarsız.
+ */
+export function takipKodlari(takip: { kampanyalar: Array<{ platform: string; url: string; durum: string }> }, ozetDurumlari: Record<string, string>): string[] {
+  const kodlar = new Set<string>();
+  for (const k of takip.kampanyalar) {
+    const kod = k.url.match(/\/kampanya\/([A-Za-z0-9]+)(?=[/?#]|$)/)?.[1];
+    if (k.platform === 'fonbulucu' && k.durum === 'aktif' && kod && KOD.test(kod)) kodlar.add(kod);
+  }
+  for (const [kod, durum] of Object.entries(ozetDurumlari)) if (durum === 'suruyor' && KOD.test(kod)) kodlar.add(kod);
+  return [...kodlar].sort();
+}
 
 const sayi = (s: string | undefined) => (s ? Number(s.replace(/\D/g, '')) : null);
 
@@ -81,12 +99,22 @@ async function topla(kod: string): Promise<YatirimciOzeti> {
 
 async function main() {
   const yenile = process.argv.includes('--yenile');
-  const kodlar = process.argv.slice(2).filter((a) => !a.startsWith('--'));
-  if (!kodlar.length || kodlar.some((k) => !/^[A-Z0-9]{4,10}$/.test(k))) {
-    console.error('Kullanım: npm run yatirimci -- <KAMPANYA_KODU> [...] [--yenile]');
+  fs.mkdirSync(DIZIN, { recursive: true });
+  const kodlar = process.argv.includes('--takip')
+    ? takipKodlari(
+        JSON.parse(fs.readFileSync(TAKIP, 'utf8')),
+        Object.fromEntries(
+          fs
+            .readdirSync(DIZIN)
+            .filter((f) => f.endsWith('.json'))
+            .map((f) => [f.slice(0, -5), JSON.parse(fs.readFileSync(path.join(DIZIN, f), 'utf8')).durum]),
+        ),
+      )
+    : process.argv.slice(2).filter((a) => !a.startsWith('--'));
+  if (!process.argv.includes('--takip') && (!kodlar.length || kodlar.some((k) => !KOD.test(k)))) {
+    console.error('Kullanım: npm run yatirimci -- <KAMPANYA_KODU> [...] [--yenile] | --takip');
     process.exit(2);
   }
-  fs.mkdirSync(DIZIN, { recursive: true });
   let hata = 0;
   for (const kod of kodlar) {
     const dosya = path.join(DIZIN, `${kod}.json`);
@@ -99,9 +127,15 @@ async function main() {
       fs.writeFileSync(dosya, JSON.stringify(o, null, 1) + '\n');
       console.log(`${kod}: ${o.yatirimSayisi} yatırım, ₺${o.toplam}, HHI ${o.hhi}${o.uyari ? ` — UYARI: ${o.uyari} (bölüm yayımlanmaz)` : ''}`);
     } catch (e) {
-      hata++;
-      console.error(`${kod}: ${(e as Error).message}`);
+      const m = (e as Error).message;
+      // Yeni açılmış kampanyada liste boş olabilir: hata değil, özet yazılmaz.
+      if (m.endsWith('yatırım yok')) console.log(`${kod}: henüz yatırım yok, atlandı`);
+      else {
+        hata++;
+        console.error(`${kod}: ${m}`);
+      }
     }
+    await bekle(BEKLE_MS);
   }
   process.exit(hata ? 1 : 0);
 }
