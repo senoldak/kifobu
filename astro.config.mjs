@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { haritadanCikanListe } from './src/lib/harita-liste.mjs';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -98,6 +99,8 @@ export default defineConfig({
         // Arama sayfası noindex (sonuçlar tarayıcıda üretilir); arama dizini (JSON) sayfa değildir.
         if (p.startsWith('/arama') || p.endsWith('.json')) return false;
         if (p.startsWith('/kategori/') || p.startsWith('/404')) return false;
+        // Liste sayfalaması haritaya girmez (src/lib/harita-liste.mjs).
+        if (haritadanCikanListe(p)) return false;
         const m = p.match(/^\/haber\/([^/]+)\/?$/);
         if (m && !haberBilgi.get(m[1])?.indeks) return false;
         const b = p.match(/^\/([^/]+)\/(?:\d+\/?)?$/)?.[1];
