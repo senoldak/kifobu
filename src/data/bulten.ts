@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-16T15:02:30.485Z
+ * Son güncelleme: 2026-12-17T07:02:30.018Z
  */
 export interface Girisim {
   ad: string;
@@ -39,57 +39,57 @@ export interface Yakinda {
 }
 
 export const BULTEN = {
-  tarih: '16 Aralık 2026',
-  sayi: 1590,
+  tarih: '17 Aralık 2026',
+  sayi: 1591,
   girisimler: [
     {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
-        "bugun": 0,
-        "alinan": 9845607,
-        "kalan": 10154393,
+        "bugun": 911900,
+        "alinan": 10757507,
+        "kalan": 9242493,
         "degerleme": 5000000000,
-        "yuzde": 49.22,
+        "yuzde": 53.78,
         "durum": "Aktif",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 0,
-        "alinan": 1319750,
-        "kalan": 3680250,
+        "bugun": 2100,
+        "alinan": 1321850,
+        "kalan": 3678150,
         "degerleme": 50000000,
-        "yuzde": 26.39,
-        "durum": "son 29 gün",
+        "yuzde": 26.43,
+        "durum": "son 28 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 6000,
-        "alinan": 2409710,
-        "kalan": 9590290,
+        "bugun": 950,
+        "alinan": 2410660,
+        "kalan": 9589340,
         "degerleme": 100000000,
         "yuzde": 20.08,
-        "durum": "son 50 gün",
+        "durum": "son 49 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
     {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
-        "bugun": 15000,
-        "alinan": 353500,
-        "kalan": 7646500,
+        "bugun": 5200,
+        "alinan": 358700,
+        "kalan": 7641300,
         "degerleme": 200000000,
-        "yuzde": 4.41,
+        "yuzde": 4.48,
         "durum": "Aktif",
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5"
     },
     {
         "ad": "ECOHUB",
         "platform": "trinkfon",
-        "bugun": 6000,
+        "bugun": 0,
         "alinan": 327600,
         "kalan": 23672400,
         "degerleme": 0,
@@ -110,26 +110,26 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 27000,
-    toplam: 14262667,
+    bugun: 920150,
+    toplam: 15182817,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 9845607,
+        "toplam": 10757507,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
     },
     {
         "ad": "fonangels",
-        "toplam": 3729460,
+        "toplam": 3732510,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
     },
     {
         "ad": "fonventure",
-        "toplam": 353500,
+        "toplam": 358700,
         "girisim": 1,
         "renk": "#4f46e5",
         "url": "https://fonventure.com"
@@ -172,8 +172,7 @@ export const BULTEN = {
   mkk: {
     "platform": 18,
     "sirket": 181,
-    "yatirimci": 47423,
-    "fon": "₺1,62 Milyar",
-    "bayat": true
+    "yatirimci": 47425,
+    "fon": "₺1,62 Milyar"
 },
 };
