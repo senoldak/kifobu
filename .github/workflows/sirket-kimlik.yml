@@ -29,7 +29,10 @@ jobs:
           node-version-file: .node-version
 
       - name: GLEIF'ten tazele
-        run: node --experimental-strip-types scripts/sirket-kimlik.ts
+        env:
+          VERI_BETIKLER: ${{ runner.temp }}/veri-betikler.txt
+          VERI_HATALAR: ${{ runner.temp }}/veri-hatalar
+        run: bash scripts/veri-calistir.sh sirket-kimlik node --experimental-strip-types scripts/sirket-kimlik.ts
 
       - name: Commit
         run: |
@@ -44,3 +47,16 @@ jobs:
             sleep $((i * 5))
           done
           exit 1
+
+      # Veri adımlarının sonucu Redaksjon alarm grubuna (mecmua-saat POST /motor/kifobu/veri); düzelince "Düzeldi".
+      # Adımlar scripts/veri-calistir.sh ile çalışır; ad ve hata çıktısı burada okunur. İşi düşürmez.
+      - name: Veri durumunu saate bildir
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        timeout-minutes: 2
+        env:
+          MOTOR_URL: ${{ vars.MOTOR_URL }}
+          MOTOR_ANAHTARI: ${{ secrets.MOTOR_ANAHTARI }}
+          VERI_BETIKLER: ${{ runner.temp }}/veri-betikler.txt
+          VERI_HATALAR: ${{ runner.temp }}/veri-hatalar
+        run: node scripts/veri-durumu-bildir.mjs kifobu

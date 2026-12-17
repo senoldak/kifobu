@@ -74,7 +74,9 @@ jobs:
           ONCEKI_TUR: ${{ steps.onceki.outputs.sonuc }}
           MOTOR_URL: ${{ vars.MOTOR_URL }}
           MOTOR_ANAHTARI: ${{ secrets.MOTOR_ANAHTARI }}
-        run: node .mecmua/sekundery/topla.mjs
+          VERI_BETIKLER: ${{ runner.temp }}/veri-betikler.txt
+          VERI_HATALAR: ${{ runner.temp }}/veri-hatalar
+        run: bash scripts/veri-calistir.sh sekundery-topla node .mecmua/sekundery/topla.mjs
 
       # İTO aylık enflasyonu, kurlar ve altın (TCMB EVDS). Toplama başarısız olsa da çalışır; kendi hatası toplamayı bozmaz.
       - name: EVDS (İTO, USD/TRY, EUR/TRY, altın)
@@ -83,7 +85,9 @@ jobs:
         continue-on-error: true
         env:
           EVDS_ANAHTARI: ${{ secrets.EVDS_ANAHTARI }}
-        run: node scripts/sekundery/evds.mjs
+          VERI_BETIKLER: ${{ runner.temp }}/veri-betikler.txt
+          VERI_HATALAR: ${{ runner.temp }}/veri-hatalar
+        run: bash scripts/veri-calistir.sh sekundery-evds node scripts/sekundery/evds.mjs
 
       - name: Commit
         if: always() && (steps.tara.outputs.yazildi == '1' || steps.evds.outputs.evdsDosyalar != '')
@@ -131,6 +135,30 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           SEKUNDERY_TG_HEDEF: ${{ secrets.SEKUNDERY_TG_HEDEF }}
         run: node scripts/sekundery/kart-gonder.mjs
+
+      # Veri adımlarının sonucu Redaksjon alarm grubuna (mecmua-saat POST /motor/kifobu/veri); düzelince "Düzeldi".
+      # Adımlar scripts/veri-calistir.sh ile çalışır; ad ve hata çıktısı burada okunur. İşi düşürmez.
+      - name: Veri durumunu saate bildir
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        timeout-minutes: 2
+        env:
+          MOTOR_URL: ${{ vars.MOTOR_URL }}
+          MOTOR_ANAHTARI: ${{ secrets.MOTOR_ANAHTARI }}
+          VERI_BETIKLER: ${{ runner.temp }}/veri-betikler.txt
+          VERI_HATALAR: ${{ runner.temp }}/veri-hatalar
+          TARA: ${{ steps.tara.outcome }}
+          IKINCI_HATA: ${{ steps.tara.outputs.ikinciHata }}
+        run: |
+          # İkinci kaynak: toplayıcı başarıyla bitse de oturumu düşmüş olabilir (ikinciHata=1); ayrı adım olarak sayılır.
+          if [ "$TARA" = "success" ]; then
+            echo sekundery-ikinci >> "$VERI_BETIKLER"
+            if [ "$IKINCI_HATA" = "1" ]; then
+              mkdir -p "$VERI_HATALAR"
+              echo "İkinci kaynağın verisi alınamadı; ILAN_CEREZ yenilenmeli olabilir." > "$VERI_HATALAR/sekundery-ikinci.err"
+            fi
+          fi
+          node scripts/veri-durumu-bildir.mjs kifobu
 
       # İkinci kaynağın oturumu düştüyse iş en sonda kırmızı olur (GitHub sahibine bildirir); öteki adımlar etkilenmez.
       - name: İkinci oturum
