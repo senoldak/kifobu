@@ -33,8 +33,8 @@
    "degerleme": 200000000,
    "baslangic": "2026-12-09",
    "bitis": "2027-02-06",
-   "toplanan": 358700,
-   "yatirimci": 23,
+   "toplanan": 378700,
+   "yatirimci": 26,
    "nitelikli": 8,
    "fonlandi": null,
    "onTalep": 4747500,
@@ -182,7 +182,7 @@
     "hedef",
     "degerleme"
    ],
-   "kayipTur": 5
+   "kayipTur": 6
   },
   {
    "ad": "NEUROX",
@@ -194,8 +194,8 @@
    "degerleme": 100000000,
    "baslangic": "2026-12-07",
    "bitis": "2027-02-04",
-   "toplanan": 2410660,
-   "yatirimci": 127,
+   "toplanan": 2413660,
+   "yatirimci": 129,
    "nitelikli": 1,
    "fonlandi": null,
    "onTalep": 9554660,
@@ -240,9 +240,9 @@
    "degerleme": 5000000000,
    "baslangic": "2026-12-15",
    "bitis": "2027-01-14",
-   "toplanan": 10757507,
-   "yatirimci": 756,
-   "nitelikli": 7,
+   "toplanan": 11962229,
+   "yatirimci": 813,
+   "nitelikli": 10,
    "fonlandi": null,
    "onTalep": null,
    "onTalepKisi": null,
@@ -250,6 +250,30 @@
    "sonGorulme": "2026-12-17",
    "bittiGorulme": null,
    "eksik": [],
+   "kayipTur": 0
+  },
+  {
+   "ad": "FLEXVISION",
+   "platform": "trinkfon",
+   "url": "https://kfs.trinkfon.com/projeler/flexvision/kampanya/",
+   "durum": "yakinda",
+   "hedef": 13000000,
+   "arzOrani": null,
+   "degerleme": null,
+   "baslangic": "2026-12-21",
+   "bitis": "2027-02-19",
+   "toplanan": 0,
+   "yatirimci": 0,
+   "nitelikli": 0,
+   "fonlandi": null,
+   "onTalep": null,
+   "onTalepKisi": null,
+   "ilkGorulme": "2026-12-17",
+   "sonGorulme": "2026-12-17",
+   "bittiGorulme": null,
+   "eksik": [
+    "degerleme"
+   ],
    "kayipTur": 0
   }
  ],

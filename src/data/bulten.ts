@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-17T13:01:26.398Z
+ * Son güncelleme: 2026-12-17T15:03:36.450Z
  */
 export interface Girisim {
   ad: string;
@@ -45,11 +45,11 @@ export const BULTEN = {
     {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
-        "bugun": 2078122,
-        "alinan": 11923729,
-        "kalan": 8076271,
+        "bugun": 2116622,
+        "alinan": 11962229,
+        "kalan": 8037771,
         "degerleme": 5000000000,
-        "yuzde": 59.61,
+        "yuzde": 59.81,
         "durum": "Aktif",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
@@ -78,11 +78,11 @@ export const BULTEN = {
     {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
-        "bugun": 20200,
-        "alinan": 373700,
-        "kalan": 7626300,
+        "bugun": 25200,
+        "alinan": 378700,
+        "kalan": 7621300,
         "degerleme": 200000000,
-        "yuzde": 4.67,
+        "yuzde": 4.73,
         "durum": "Aktif",
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5"
     },
@@ -110,12 +110,12 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 2104372,
-    toplam: 16367039,
+    bugun: 2147872,
+    toplam: 16410539,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 11923729,
+        "toplam": 11962229,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
@@ -129,7 +129,7 @@ export const BULTEN = {
     },
     {
         "ad": "fonventure",
-        "toplam": 373700,
+        "toplam": 378700,
         "girisim": 1,
         "renk": "#4f46e5",
         "url": "https://fonventure.com"
@@ -167,6 +167,13 @@ export const BULTEN = {
         "platform": "fonbulucu",
         "url": "https://invest.fonbulucu.com/#yakinda-yeni-nesil-tarim",
         "renk": "#e5243e"
+    },
+    {
+        "ad": "FLEXVISION",
+        "platform": "trinkfon",
+        "url": "https://kfs.trinkfon.com/projeler/flexvision/kampanya/",
+        "hedef": 13000000,
+        "renk": "#7c3aed"
     }
 ] as Yakinda[],
   mkk: {
