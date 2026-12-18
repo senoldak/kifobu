@@ -11,8 +11,8 @@
    "degerleme": 50000000,
    "baslangic": "2026-11-16",
    "bitis": "2027-01-14",
-   "toplanan": 1321850,
-   "yatirimci": 153,
+   "toplanan": 1321950,
+   "yatirimci": 154,
    "nitelikli": 22,
    "fonlandi": null,
    "onTalep": 4087000,
@@ -33,8 +33,8 @@
    "degerleme": 200000000,
    "baslangic": "2026-12-09",
    "bitis": "2027-02-06",
-   "toplanan": 378700,
-   "yatirimci": 26,
+   "toplanan": 383700,
+   "yatirimci": 27,
    "nitelikli": 8,
    "fonlandi": null,
    "onTalep": 4747500,
@@ -131,7 +131,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-23",
-   "sonGorulme": "2026-12-17",
+   "sonGorulme": "2026-12-18",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
@@ -182,7 +182,7 @@
     "hedef",
     "degerleme"
    ],
-   "kayipTur": 7
+   "kayipTur": 8
   },
   {
    "ad": "NEUROX",
@@ -194,8 +194,8 @@
    "degerleme": 100000000,
    "baslangic": "2026-12-07",
    "bitis": "2027-02-04",
-   "toplanan": 2413660,
-   "yatirimci": 129,
+   "toplanan": 2417760,
+   "yatirimci": 134,
    "nitelikli": 1,
    "fonlandi": null,
    "onTalep": 9554660,
@@ -223,7 +223,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-12-08",
-   "sonGorulme": "2026-12-17",
+   "sonGorulme": "2026-12-18",
    "bittiGorulme": null,
    "eksik": [
     "degerleme"
@@ -240,9 +240,9 @@
    "degerleme": 5000000000,
    "baslangic": "2026-12-15",
    "bitis": "2027-01-14",
-   "toplanan": 12275229,
-   "yatirimci": 832,
-   "nitelikli": 10,
+   "toplanan": 13596589,
+   "yatirimci": 939,
+   "nitelikli": 15,
    "fonlandi": null,
    "onTalep": null,
    "onTalepKisi": null,
@@ -269,7 +269,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-12-17",
-   "sonGorulme": "2026-12-17",
+   "sonGorulme": "2026-12-18",
    "bittiGorulme": null,
    "eksik": [
     "degerleme"
