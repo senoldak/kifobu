@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-18T09:01:27.763Z
+ * Son güncelleme: 2026-12-18T11:01:30.570Z
  */
 export interface Girisim {
   ad: string;
@@ -45,11 +45,11 @@ export const BULTEN = {
     {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
-        "bugun": 875010,
-        "alinan": 12837239,
-        "kalan": 7162761,
+        "bugun": 1024760,
+        "alinan": 12986989,
+        "kalan": 7013011,
         "degerleme": 5000000000,
-        "yuzde": 64.18,
+        "yuzde": 64.93,
         "durum": "Aktif",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
@@ -67,11 +67,11 @@ export const BULTEN = {
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 3100,
-        "alinan": 2416760,
-        "kalan": 9583240,
+        "bugun": 4100,
+        "alinan": 2417760,
+        "kalan": 9582240,
         "degerleme": 100000000,
-        "yuzde": 20.13,
+        "yuzde": 20.14,
         "durum": "son 48 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
@@ -110,19 +110,19 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 883210,
-    toplam: 17293749,
+    bugun: 1033960,
+    toplam: 17444499,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 12837239,
+        "toplam": 12986989,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
     },
     {
         "ad": "fonangels",
-        "toplam": 3738710,
+        "toplam": 3739710,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
