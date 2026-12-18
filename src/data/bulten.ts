@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-18T07:04:40.670Z
+ * Son güncelleme: 2026-12-18T09:01:27.763Z
  */
 export interface Girisim {
   ad: string;
@@ -45,20 +45,20 @@ export const BULTEN = {
     {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
-        "bugun": 313000,
-        "alinan": 12275229,
-        "kalan": 7724771,
+        "bugun": 875010,
+        "alinan": 12837239,
+        "kalan": 7162761,
         "degerleme": 5000000000,
-        "yuzde": 61.37,
+        "yuzde": 64.18,
         "durum": "Aktif",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 0,
-        "alinan": 1321850,
-        "kalan": 3678150,
+        "bugun": 100,
+        "alinan": 1321950,
+        "kalan": 3678050,
         "degerleme": 50000000,
         "yuzde": 26.43,
         "durum": "son 27 gün",
@@ -67,22 +67,22 @@ export const BULTEN = {
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 0,
-        "alinan": 2413660,
-        "kalan": 9586340,
+        "bugun": 3100,
+        "alinan": 2416760,
+        "kalan": 9583240,
         "degerleme": 100000000,
-        "yuzde": 20.11,
+        "yuzde": 20.13,
         "durum": "son 48 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
     {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
-        "bugun": 0,
-        "alinan": 378700,
-        "kalan": 7621300,
+        "bugun": 5000,
+        "alinan": 383700,
+        "kalan": 7616300,
         "degerleme": 200000000,
-        "yuzde": 4.73,
+        "yuzde": 4.79,
         "durum": "Aktif",
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5"
     },
@@ -110,26 +110,26 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 313000,
-    toplam: 16723539,
+    bugun: 883210,
+    toplam: 17293749,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 12275229,
+        "toplam": 12837239,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
     },
     {
         "ad": "fonangels",
-        "toplam": 3735510,
+        "toplam": 3738710,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
     },
     {
         "ad": "fonventure",
-        "toplam": 378700,
+        "toplam": 383700,
         "girisim": 1,
         "renk": "#4f46e5",
         "url": "https://fonventure.com"
