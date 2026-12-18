@@ -6,6 +6,7 @@ import {
   arsiveTasi,
   bultenListesi,
   yedekToplanan,
+  bultenDurumu,
   alarmSuz,
   type Olay,
   type KampanyaDetay,
@@ -435,9 +436,38 @@ const bul = (k: TakipKaydi[], el: ElListesi = bosEl) => bultenListesi(takip(k), 
 test('bultenListesi: aktif ve bitti kayıtlar girer, bitti olanda SONA ERDİ ve tamamlandi true', () => {
   const r = bul([kayit(), kayit({ ad: 'BETA', url: U2, durum: 'bitti', bittiGorulme: GUN, fonlandi: true })]);
   assert.equal(r.aktif.length, 2);
-  assert.deepEqual(r.aktif[0], { ad: 'ALFA', platform: P, url: U1, hedefFon: 5000000, degerleme: 50000000, sonToplanan: 100000 });
+  assert.deepEqual(r.aktif[0], { ad: 'ALFA', platform: P, url: U1, hedefFon: 5000000, degerleme: 50000000, sonToplanan: 100000, bitis: '2026-12-01' });
   assert.equal(r.aktif[1].sabitDurum, 'SONA ERDİ');
   assert.equal(r.aktif[1].tamamlandi, true);
+});
+
+test('bultenListesi: bitişi bilinmeyen aktif kayıtta bitis alanı yazılmaz; el.duzelt bitişi ezer', () => {
+  assert.equal('bitis' in bul([kayit({ bitis: null })]).aktif[0], false);
+  const el: ElListesi = { ekle: [], cikar: [], duzelt: { [U1]: { bitis: '2026-12-20' } } };
+  assert.equal(bul([kayit()], el).aktif[0].bitis, '2026-12-20');
+});
+
+// ---- bultenDurumu ----
+
+const sayfa = (d: Partial<{ bitti: boolean; sonGun: boolean; kalanGun: number | null }> = {}) =>
+  ({ bitti: false, sonGun: false, kalanGun: null, ...d });
+
+test('bultenDurumu: sayfanın söylediği kayıtlı bitişten önce gelir', () => {
+  assert.equal(bultenDurumu(sayfa({ bitti: true }), '2027-01-14', '2026-12-18'), 'SONA ERDİ');
+  assert.equal(bultenDurumu(sayfa({ sonGun: true }), '2027-01-14', '2026-12-18'), 'SON GÜN');
+  assert.equal(bultenDurumu(sayfa({ kalanGun: 5 }), '2027-01-14', '2026-12-18'), 'son 5 gün');
+});
+
+test('bultenDurumu: sayfa kalan günü vermezse kayıtlı bitişten sayar (Türkiye günü)', () => {
+  // fonangels sayfası 14 Ocak bitişli VISITEXTRA için 18 Aralık'ta "27 gün" diyor; yedek aynı sayıyı vermeli.
+  assert.equal(bultenDurumu(sayfa(), '2027-01-14', '2026-12-18'), 'son 27 gün');
+  assert.equal(bultenDurumu(sayfa(), '2026-12-19', '2026-12-18'), 'son 1 gün');
+  assert.equal(bultenDurumu(sayfa(), '2026-12-18', '2026-12-18'), 'SON GÜN');
+});
+
+test('bultenDurumu: bitiş yoksa ya da geçmişse Aktif kalır (bitişe sayfa ve takip kuralı karar verir)', () => {
+  assert.equal(bultenDurumu(sayfa(), undefined, '2026-12-18'), 'Aktif');
+  assert.equal(bultenDurumu(sayfa(), '2026-12-17', '2026-12-18'), 'Aktif');
 });
 
 test('bultenListesi: hedefi null olan kayıt girmez, degerleme null 0 olur', () => {

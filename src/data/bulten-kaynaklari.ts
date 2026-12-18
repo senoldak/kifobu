@@ -20,6 +20,8 @@ export interface KampanyaKaynagi {
   tamamlandi?: boolean;
   /** Takip dosyasında en son okunan toplanan tutar; sayfa okunamayınca referansın da yoksa yedek olarak kullanılır. */
   sonToplanan?: number;
+  /** Takip dosyasındaki bitiş tarihi ("YYYY-MM-DD"); sayfa kalan günü vermezse bülten kalan günü bundan sayar. */
+  bitis?: string;
 }
 
 export interface PlatformAyar {

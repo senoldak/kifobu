@@ -31,7 +31,7 @@ import { sonKaydiBul, kaydiYaz } from '../src/lib/arsiv/dosya.ts';
 import { yayinDurduMu } from './bot/standart.mjs';
 import { fetchHtml, rastgeleBekle, detayGetir } from './kampanya-kesfi/getir.ts';
 import { OKUYUCULAR } from './kampanya-kesfi/platformlar/index.ts';
-import { bultenListesi, yedekToplanan } from '../src/lib/kampanya-takip.ts';
+import { bultenDurumu, bultenListesi, yedekToplanan } from '../src/lib/kampanya-takip.ts';
 import type { TakipDosyasi } from '../src/lib/kampanya-takip.ts';
 import type { GecmisKampanya } from '../src/lib/kampanya-gecmis.ts';
 
@@ -131,11 +131,12 @@ async function main() {
 
   // Kampanyalar ve ayarlar
   const { PLATFORM_AYARLARI, EL_LISTESI } = await import('../src/data/bulten-kaynaklari.ts');
+  const bugunIso = trBugunIso();
   const takipYolu = path.join(rootDir, 'src', 'data', 'kampanya-takip.json');
   const takip: TakipDosyasi = JSON.parse(fs.readFileSync(takipYolu, 'utf8'));
   // Arşive taşınmış biten kampanyalar bitişten sonra bir hafta daha "SONA ERDİ" olarak bültende kalır.
   const gecmis: { kampanyalar: GecmisKampanya[] } = JSON.parse(fs.readFileSync(path.join(rootDir, 'src', 'data', 'kampanya-gecmis.json'), 'utf8'));
-  const { aktif: AKTIF_KAMPANYALAR, yakinda: YAKINDA_LISTESI } = bultenListesi(takip, EL_LISTESI, { arsiv: gecmis.kampanyalar, gun: trBugunIso() });
+  const { aktif: AKTIF_KAMPANYALAR, yakinda: YAKINDA_LISTESI } = bultenListesi(takip, EL_LISTESI, { arsiv: gecmis.kampanyalar, gun: bugunIso });
 
   const girisimlerSonuc: any[] = [];
   const bugunkuToplamlar: Record<string, number> = {};
@@ -144,7 +145,8 @@ async function main() {
   for (const k of AKTIF_KAMPANYALAR) {
     console.log(`- Taranıyor: ${k.ad} (${k.platform})...`);
     let toplanan = 0;
-    let durum = k.sabitDurum || 'Aktif';
+    // Sayfa okunamazsa da kalan gün takipteki bitişten sayılır.
+    let durum = k.sabitDurum || bultenDurumu({ bitti: false, sonGun: false, kalanGun: null }, k.bitis, bugunIso);
     let tarandiHata = false;
 
     try {
@@ -155,7 +157,7 @@ async function main() {
       if (detay.toplanan === null) throw new Error(`${k.platform}: toplanan tutar sayfada bulunamadı`);
       toplanan = detay.toplanan;
       if (!k.sabitDurum) {
-        durum = detay.bitti ? 'SONA ERDİ' : detay.sonGun ? 'SON GÜN' : detay.kalanGun !== null ? `son ${detay.kalanGun} gün` : 'Aktif';
+        durum = bultenDurumu(detay, k.bitis, bugunIso);
       }
     } catch (err: any) {
       console.warn(`  ! Hata (${k.ad}):`, err.message);

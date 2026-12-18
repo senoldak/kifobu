@@ -617,6 +617,25 @@ export function yedekToplanan(referansDegeri: number | undefined, sonToplanan: n
   return referansDegeri ?? sonToplanan ?? null;
 }
 
+/**
+ * Bülten satırının durumu. Önce kampanya sayfasının söylediği geçer; sayfa kalan günü vermezse
+ * (fonbulucu, fonventure gibi okuyucular hiç vermez) takip dosyasındaki bitişten Türkiye gününe göre sayılır.
+ * Bitişi geçmiş kampanyayı burada bitmiş saymayız: o kararı sayfa ve takipteki tarih kuralı verir.
+ */
+export function bultenDurumu(
+  sayfa: { bitti: boolean; sonGun: boolean; kalanGun: number | null },
+  bitis: string | undefined,
+  gun: string,
+): string {
+  if (sayfa.bitti) return 'SONA ERDİ';
+  if (sayfa.sonGun) return 'SON GÜN';
+  if (sayfa.kalanGun !== null) return `son ${sayfa.kalanGun} gün`;
+  if (!bitis) return 'Aktif';
+  const kalan = Math.round((Date.parse(`${bitis}T00:00:00Z`) - Date.parse(`${gun}T00:00:00Z`)) / 86_400_000);
+  if (!Number.isFinite(kalan) || kalan < 0) return 'Aktif';
+  return kalan === 0 ? 'SON GÜN' : `son ${kalan} gün`;
+}
+
 /** Bültenin "yakında" satırı; ön talep rakamları yalnız bilinenler için bulunur (null/0 yazılmaz). */
 export interface YakindaKaynagi {
   ad: string;
@@ -653,7 +672,7 @@ export function bultenListesi(
   }
 
   // Takip kayıtları ve el.ekle girdileri tek biçimde birleştirilir; el girdisi ilkGorulme'de sona düşer.
-  interface Aday { ad: string; platform: string; url: string; durum: TakipDurumu; hedef: number | null; degerleme: number | null; toplanan: number | null; fonlandi: boolean | null; onTalep: number | null; onTalepKisi: number | null; ilk: string; an: string; }
+  interface Aday { ad: string; platform: string; url: string; durum: TakipDurumu; hedef: number | null; degerleme: number | null; toplanan: number | null; fonlandi: boolean | null; onTalep: number | null; onTalepKisi: number | null; bitis: string | null; ilk: string; an: string; }
   const adaylar = new Map<string, Aday>();
   const takipAnahtarlari = new Set<string>();
   for (const k of takip.kampanyalar) {
@@ -662,7 +681,7 @@ export function bultenListesi(
     // Platformdan kalkmış ön talep kartı (ör. canlı kampanyaya dönüşen) bültende kalmaz. Aktif kayıt kalır:
     // onu liste okuyucusunun bir aksaması da düşürebilir, bitişi detay sayfası ve tarih kuralı belirler.
     if (k.durum === 'yakinda' && k.kayipTur >= KAYIP_ESIGI) continue;
-    adaylar.set(an, { ad: k.ad, platform: k.platform, url: k.url, durum: k.durum, hedef: k.hedef, degerleme: k.degerleme, toplanan: k.toplanan, fonlandi: k.fonlandi, onTalep: k.onTalep ?? null, onTalepKisi: k.onTalepKisi ?? null, ilk: k.ilkGorulme, an });
+    adaylar.set(an, { ad: k.ad, platform: k.platform, url: k.url, durum: k.durum, hedef: k.hedef, degerleme: k.degerleme, toplanan: k.toplanan, fonlandi: k.fonlandi, onTalep: k.onTalep ?? null, onTalepKisi: k.onTalepKisi ?? null, bitis: k.bitis, ilk: k.ilkGorulme, an });
     takipAnahtarlari.add(an);
   }
   for (const e of el.ekle) {
@@ -671,7 +690,7 @@ export function bultenListesi(
     if (an === null || cikar.has(an) || takipAnahtarlari.has(an)) continue;
     const elAnahtari = `${an}|${slugTr(e.ad)}`;
     if (adaylar.has(elAnahtari)) continue;
-    adaylar.set(elAnahtari, { ad: e.ad, platform: e.platform, url: e.url, durum: e.bolum, hedef: e.hedef ?? null, degerleme: e.degerleme ?? null, toplanan: null, fonlandi: null, onTalep: null, onTalepKisi: null, ilk: '￿', an });
+    adaylar.set(elAnahtari, { ad: e.ad, platform: e.platform, url: e.url, durum: e.bolum, hedef: e.hedef ?? null, degerleme: e.degerleme ?? null, toplanan: null, fonlandi: null, onTalep: null, onTalepKisi: null, bitis: null, ilk: '￿', an });
   }
   // Arşive taşınmış biten kampanyalar: takipte ya da el listesinde aynı adres yoksa bir hafta daha görünür.
   if (sonaErenler) {
@@ -682,7 +701,7 @@ export function bultenListesi(
       if (sonaErenler.gun > gunEkle(g.bitis, SONA_EREN_GUN)) continue;
       gorulen.add(an);
       const degerleme = g.payArz && g.payArz > 0 ? Math.round(g.hedef / g.payArz) : null;
-      adaylar.set(`${an}|arsiv`, { ad: g.ad, platform: g.platform, url: g.url!, durum: 'bitti', hedef: g.hedef, degerleme, toplanan: g.alinan, fonlandi: g.durum === 'fonlandi', onTalep: null, onTalepKisi: null, ilk: g.bitis, an });
+      adaylar.set(`${an}|arsiv`, { ad: g.ad, platform: g.platform, url: g.url!, durum: 'bitti', hedef: g.hedef, degerleme, toplanan: g.alinan, fonlandi: g.durum === 'fonlandi', onTalep: null, onTalepKisi: null, bitis: g.bitis, ilk: g.bitis, an });
     }
   }
 
@@ -696,6 +715,7 @@ export function bultenListesi(
     const durum = d.durum ?? a.durum;
     const hedef = d.hedef !== undefined ? d.hedef : a.hedef;
     const degerleme = d.degerleme !== undefined ? d.degerleme : a.degerleme;
+    const bitis = d.bitis !== undefined ? d.bitis : a.bitis;
     if (durum === 'yakinda') {
       const y: YakindaKaynagi & { ilk: string } = { ad, platform, url, ilk: a.ilk };
       if (hedef) y.hedef = hedef;
@@ -712,6 +732,8 @@ export function bultenListesi(
       kayit.sabitDurum = 'SONA ERDİ';
       // Yalnız gerçekten fonlanan kampanya "FONLANDI" sayılır; sona erip hedefe varmayan sayılmaz.
       kayit.tamamlandi = a.fonlandi === true || (a.fonlandi === null && a.toplanan !== null && hedef !== null && a.toplanan >= hedef);
+    } else if (bitis) {
+      kayit.bitis = bitis;
     }
     aktif.push(kayit);
   }
