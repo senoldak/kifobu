@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-17T15:03:36.450Z
+ * Son güncelleme: 2026-12-18T07:04:40.670Z
  */
 export interface Girisim {
   ad: string;
@@ -39,46 +39,46 @@ export interface Yakinda {
 }
 
 export const BULTEN = {
-  tarih: '17 Aralık 2026',
-  sayi: 1591,
+  tarih: '18 Aralık 2026',
+  sayi: 1592,
   girisimler: [
     {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
-        "bugun": 2116622,
-        "alinan": 11962229,
-        "kalan": 8037771,
+        "bugun": 313000,
+        "alinan": 12275229,
+        "kalan": 7724771,
         "degerleme": 5000000000,
-        "yuzde": 59.81,
+        "yuzde": 61.37,
         "durum": "Aktif",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 2100,
+        "bugun": 0,
         "alinan": 1321850,
         "kalan": 3678150,
         "degerleme": 50000000,
         "yuzde": 26.43,
-        "durum": "son 28 gün",
+        "durum": "son 27 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 3950,
+        "bugun": 0,
         "alinan": 2413660,
         "kalan": 9586340,
         "degerleme": 100000000,
         "yuzde": 20.11,
-        "durum": "son 49 gün",
+        "durum": "son 48 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
     {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
-        "bugun": 25200,
+        "bugun": 0,
         "alinan": 378700,
         "kalan": 7621300,
         "degerleme": 200000000,
@@ -110,12 +110,12 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 2147872,
-    toplam: 16410539,
+    bugun: 313000,
+    toplam: 16723539,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 11962229,
+        "toplam": 12275229,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
@@ -179,7 +179,7 @@ export const BULTEN = {
   mkk: {
     "platform": 18,
     "sirket": 181,
-    "yatirimci": 47425,
+    "yatirimci": 47424,
     "fon": "₺1,62 Milyar"
 },
 };
