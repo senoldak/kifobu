@@ -190,7 +190,8 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
   // Yer yetmezse en düşük öncelikten başlayarak eksiltilir: önce biten kampanyalar (sondan), sonra yakında kutuları
   // (en az bir satır kalır, sığmayanların yerine "+N kampanya" kutusu), sonra ikiden fazla şerit, en son kalan
   // şeritler ("+N ön talep daha" satırı). Açık kampanyalar hiçbir zaman düşmez; yakındakiler bitenlerden önce gelir.
-  interface Aday { biten: number; serit: number; kutuSatir: number }
+  // Son çare: kutu satırı tam iken son kutu "+N kampanya" kutusuna döner, gizli şeritler de orada sayılır (ayrı satır açılmaz).
+  interface Aday { biten: number; serit: number; kutuSatir: number; kirp?: boolean }
   const adaylar: Aday[] = [];
   const aday: Aday = { biten: bitenler.length, serit: seritler.length, kutuSatir: kutuSatirTam };
   adaylar.push({ ...aday });
@@ -198,11 +199,13 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
   while (aday.kutuSatir > 1) { aday.kutuSatir--; adaylar.push({ ...aday }); }
   if (aday.serit > 2) { aday.serit = 2; adaylar.push({ ...aday }); }
   while (aday.serit > 0) { aday.serit--; adaylar.push({ ...aday }); }
+  if (seritler.length && aday.kutuSatir === kutuSatirTam && kutuSatirTam > 0) adaylar.push({ ...aday, kirp: true });
+  const kirpik = (a: Aday) => a.kutuSatir < kutuSatirTam || a.kirp === true;
 
   const olc = (a: Aday) => {
     const nGirisim = aciklar.length + a.biten;
     // Hiç şerit kalmazsa ve "+N" kutusu zaten varsa, gizlenen şeritler o kutuda sayılır (ayrı satır açılmaz).
-    const tasma = a.serit < seritler.length && !(a.serit === 0 && a.kutuSatir < kutuSatirTam);
+    const tasma = a.serit < seritler.length && !(a.serit === 0 && kirpik(a));
     const bolumSayisi = a.kutuSatir ? 4 : 3;
     const sabitH =
       bolumSayisi * baslikH + a.serit * O.seritH + (tasma ? tasmaSatirH : 0) + sayacH + O.cubukH + O.platKartH +
@@ -227,7 +230,7 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
   const gosterilenSerit = seritler.slice(0, secilen.serit);
   const gizliSerit = seritler.length - secilen.serit;
   const kutuSatir = secilen.kutuSatir;
-  const kutuKirpik = kutuSatir < kutuSatirTam;
+  const kutuKirpik = kirpik(secilen);
   const gosterilenKutu = kutuKirpik ? kutular.slice(0, kutuSatir * kutuSutun - 1) : kutular;
   const gizliKutu = nKutu - gosterilenKutu.length;
   const seritKutuda = gizliSerit > 0 && secilen.serit === 0 && kutuKirpik; // şerit sayısı "+N" kutusuna katılır

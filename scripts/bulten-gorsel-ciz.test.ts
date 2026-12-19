@@ -268,6 +268,29 @@ test('taşma: ikiden fazla şerit sığmazsa kalanlar "+N ön talep daha" satır
   assert.equal(ozellik(s, 'gizlenen'), tasma);
 });
 
+test('taşma: altı açık kart + tek kutu satırı + şerit sığmazsa şerit ayrı satır açmaz, "+N kampanya" kutusunda sayılır', () => {
+  // 19 Aralık 2026 18:00 bülteni: "+1 ön talep daha" satırı boşluk ölçeğini 0,679'a indirip MKK payını bozuyordu.
+  const acik = Array.from({ length: 6 }, (_, i) => ({ ...uc, ad: `ACIK ${i + 1}`, durum: `son ${i + 5} gün`, kalan: 1_000_000, yuzde: 20 }));
+  const yakinda = [ornekSerit(0), ...Array.from({ length: 4 }, (_, i) => ornekKutu(i))];
+  for (const mod of ['post', 'story'] as const) {
+    const s = bultenSvgCiz(mod, { ...BULTEN, girisimler: acik, yakinda });
+    for (const a of acik) assert.match(s, new RegExp(`kart:${a.ad};`), `${mod} ${a.ad}`);
+    assert.ok(ozellik(s, 'aralik-olcek') >= ARALIK_EN_AZ_OLCEK, mod);
+    assert.ok(ozellik(s, 'mkk-alt') + 24 <= ozellik(s, 'alt-ust'), mod);
+    const tasma = s.match(/data-serit-tasma="(\d+)"/);
+    const arti = Number(s.match(/data-yakinda-arti="(\d+)"/)?.[1] ?? 0);
+    const serit = [...s.matchAll(/data-on-talep=/g)].length;
+    const kutu = [...s.matchAll(/data-yakinda="/g)].length;
+    // Hiçbir kampanya kaybolmaz: çizilen şerit + kutu + "+N" sayısı hepsini kapsar.
+    assert.equal(serit + kutu + arti + Number(tasma?.[1] ?? 0), 5, mod);
+    if (mod === 'post') {
+      // Post'ta ayrı taşma satırı sığmaz: şerit ve son kutu "+2 kampanya" kutusunda sayılır.
+      assert.equal(tasma, null, 'post: şerit gizlenince ayrı satır açılmaz');
+      assert.equal(arti, 2, 'post: "+2 kampanya"');
+    }
+  }
+});
+
 test('yakında önceliği: beş kart (üç biten) + şerit + uzun adlı beş kutu — kutuların hepsi çizilir, "+N kampanya" yok', () => {
   // 2 Aralık 2026 18:00 bülteni: "ŞİMDİ DAHA YÜKSEĞE!" kutuları iki satıra bölüyor, kutular bitenlerden önce kesiliyordu.
   const bes = [
