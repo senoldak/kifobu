@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T08:29:35.327Z",
+ "guncelleme": "2026-12-19T08:31:14.699Z",
  "kaynak": "Merkezi Kayıt Kuruluşu (MKK), Kitle Fonlaması Sistemi istatistikleri",
  "notlar": [
   "Yatırımcı sayıları kayıtlı girişim şirketlerindeki yatırımcılardır.",
@@ -8,12 +8,12 @@
   "nitelik: kaynak 25 Eylül 2026 haftasından beri nitelikli yatırımcıyı ayırmıyor (nitelikli 0, hepsi diğer). Bu tarihten sonraki nitelik verisi kullanılmaz."
  ],
  "ulke_dagilimi": {
-  "TÜRKİYE": 46408,
-  "DİĞER": 829
+  "TÜRKİYE": 46405,
+  "DİĞER": 831
  },
  "il_dagilimi": {
   "ADANA": {
-   "yatirimci": 849,
+   "yatirimci": 850,
    "enlem": 37.186,
    "boylam": 35.519
   },
@@ -43,12 +43,12 @@
    "boylam": 35.802
   },
   "ANKARA": {
-   "yatirimci": 5449,
+   "yatirimci": 5448,
    "enlem": 39.717,
    "boylam": 32.658
   },
   "ANTALYA": {
-   "yatirimci": 1355,
+   "yatirimci": 1356,
    "enlem": 36.76,
    "boylam": 30.126
   },
@@ -58,7 +58,7 @@
    "boylam": 42.698
   },
   "ARTVİN": {
-   "yatirimci": 57,
+   "yatirimci": 56,
    "enlem": 41.142,
    "boylam": 41.864
   },
@@ -148,7 +148,7 @@
    "boylam": 31.243
   },
   "EDİRNE": {
-   "yatirimci": 194,
+   "yatirimci": 195,
    "enlem": 40.953,
    "boylam": 26.501
   },
@@ -168,7 +168,7 @@
    "boylam": 41.406
   },
   "ESKİŞEHİR": {
-   "yatirimci": 896,
+   "yatirimci": 895,
    "enlem": 39.575,
    "boylam": 31.069
   },
@@ -193,7 +193,7 @@
    "boylam": 43.976
   },
   "HATAY": {
-   "yatirimci": 483,
+   "yatirimci": 482,
    "enlem": 36.404,
    "boylam": 36.25
   },
@@ -203,12 +203,12 @@
    "boylam": 43.966
   },
   "ISPARTA": {
-   "yatirimci": 299,
+   "yatirimci": 298,
    "enlem": 37.885,
    "boylam": 30.931
   },
   "İSTANBUL": {
-   "yatirimci": 15254,
+   "yatirimci": 15255,
    "enlem": 41.17,
    "boylam": 28.617
   },
@@ -218,7 +218,7 @@
    "boylam": 27.269
   },
   "KAHRAMANMARAŞ": {
-   "yatirimci": 271,
+   "yatirimci": 270,
    "enlem": 37.872,
    "boylam": 37.012
   },
@@ -233,7 +233,7 @@
    "boylam": 33.183
   },
   "KARS": {
-   "yatirimci": 48,
+   "yatirimci": 47,
    "enlem": 40.475,
    "boylam": 43.135
   },
@@ -253,7 +253,7 @@
    "boylam": 37.032
   },
   "KIRIKKALE": {
-   "yatirimci": 81,
+   "yatirimci": 80,
    "enlem": 39.814,
    "boylam": 33.676
   },
@@ -303,7 +303,7 @@
    "boylam": 33.745
   },
   "MUĞLA": {
-   "yatirimci": 570,
+   "yatirimci": 571,
    "enlem": 37.102,
    "boylam": 28.453
   },
@@ -318,12 +318,12 @@
    "boylam": 34.684
   },
   "NİĞDE": {
-   "yatirimci": 122,
+   "yatirimci": 123,
    "enlem": 37.993,
    "boylam": 34.721
   },
   "ORDU": {
-   "yatirimci": 194,
+   "yatirimci": 195,
    "enlem": 40.804,
    "boylam": 37.706
   },
@@ -333,7 +333,7 @@
    "boylam": 36.279
   },
   "RİZE": {
-   "yatirimci": 135,
+   "yatirimci": 134,
    "enlem": 40.903,
    "boylam": 40.781
   },
@@ -348,7 +348,7 @@
    "boylam": 35.885
   },
   "ŞANLIURFA": {
-   "yatirimci": 306,
+   "yatirimci": 307,
    "enlem": 37.184,
    "boylam": 39.209
   },
@@ -358,12 +358,12 @@
    "boylam": 42.047
   },
   "SİNOP": {
-   "yatirimci": 72,
+   "yatirimci": 73,
    "enlem": 41.606,
    "boylam": 34.883
   },
   "ŞIRNAK": {
-   "yatirimci": 97,
+   "yatirimci": 96,
    "enlem": 37.493,
    "boylam": 42.765
   },
@@ -373,7 +373,7 @@
    "boylam": 37.543
   },
   "TEKİRDAĞ": {
-   "yatirimci": 449,
+   "yatirimci": 448,
    "enlem": 41.039,
    "boylam": 27.234
   },
@@ -388,7 +388,7 @@
    "boylam": 39.812
   },
   "TUNCELİ": {
-   "yatirimci": 34,
+   "yatirimci": 33,
    "enlem": 39.13,
    "boylam": 39.399
   },
@@ -398,7 +398,7 @@
    "boylam": 29.299
   },
   "VAN": {
-   "yatirimci": 199,
+   "yatirimci": 198,
    "enlem": 38.497,
    "boylam": 43.589
   },
@@ -408,7 +408,7 @@
    "boylam": 29.093
   },
   "YOZGAT": {
-   "yatirimci": 89,
+   "yatirimci": 90,
    "enlem": 39.625,
    "boylam": 35.258
   },
@@ -418,7 +418,7 @@
    "boylam": 31.903
   }
  },
- "il_dagilimi_tarihi": "2026-12-11",
+ "il_dagilimi_tarihi": "2026-12-18",
  "kirilimlar": {
   "genel": {
    "kisilik": {
@@ -771,6 +771,13 @@
       "gercek_kisi": 46802,
       "yatirim_ortakligi": 2,
       "tuzel_kisi": 396,
+      "diger": 5
+     },
+     "2026-12-18": {
+      "fon": 30,
+      "gercek_kisi": 46986,
+      "yatirim_ortakligi": 2,
+      "tuzel_kisi": 402,
       "diger": 5
      }
     },
@@ -1321,6 +1328,10 @@
      "2026-12-11": {
       "diger": 47235,
       "nitelikli": 0
+     },
+     "2026-12-18": {
+      "diger": 47425,
+      "nitelikli": 0
      }
     },
     "aylik": {
@@ -1722,6 +1733,10 @@
      },
      "2026-12-11": {
       "yerli": 47022,
+      "yabanci": 213
+     },
+     "2026-12-18": {
+      "yerli": 47212,
       "yabanci": 213
      }
     },
@@ -2375,6 +2390,15 @@
       "31-40": 18581,
       "21-30": 8676,
       "0-20": 100
+     },
+     "2026-12-18": {
+      "71+": 99,
+      "61-70": 908,
+      "51-60": 4523,
+      "41-50": 14009,
+      "31-40": 18629,
+      "21-30": 8713,
+      "0-20": 105
      }
     },
     "aylik": {
@@ -3022,6 +3046,10 @@
      "2026-12-11": {
       "kadin": 6100,
       "erkek": 40702
+     },
+     "2026-12-18": {
+      "kadin": 6152,
+      "erkek": 40834
      }
     },
     "aylik": {
@@ -3576,6 +3604,13 @@
       "yatirim_ortakligi": 2,
       "tuzel_kisi": 394,
       "diger": 4
+     },
+     "2026-12-18": {
+      "fon": 30,
+      "gercek_kisi": 46152,
+      "yatirim_ortakligi": 2,
+      "tuzel_kisi": 400,
+      "diger": 4
      }
     },
     "aylik": {
@@ -4125,6 +4160,10 @@
      "2026-12-11": {
       "diger": 46405,
       "nitelikli": 0
+     },
+     "2026-12-18": {
+      "diger": 46588,
+      "nitelikli": 0
      }
     },
     "aylik": {
@@ -4526,6 +4565,10 @@
      },
      "2026-12-11": {
       "yerli": 46202,
+      "yabanci": 203
+     },
+     "2026-12-18": {
+      "yerli": 46385,
       "yabanci": 203
      }
     },
@@ -5179,6 +5222,15 @@
       "31-40": 18226,
       "21-30": 8582,
       "0-20": 100
+     },
+     "2026-12-18": {
+      "71+": 97,
+      "61-70": 899,
+      "51-60": 4431,
+      "41-50": 13731,
+      "31-40": 18271,
+      "21-30": 8618,
+      "0-20": 105
      }
     },
     "aylik": {
@@ -5826,6 +5878,10 @@
      "2026-12-11": {
       "kadin": 5998,
       "erkek": 39977
+     },
+     "2026-12-18": {
+      "kadin": 6050,
+      "erkek": 40102
      }
     },
     "aylik": {
@@ -6280,6 +6336,11 @@
       "gercek_kisi": 827,
       "tuzel_kisi": 2,
       "diger": 1
+     },
+     "2026-12-18": {
+      "gercek_kisi": 834,
+      "tuzel_kisi": 2,
+      "diger": 1
      }
     },
     "aylik": {
@@ -6731,6 +6792,10 @@
      "2026-12-11": {
       "diger": 830,
       "nitelikli": 0
+     },
+     "2026-12-18": {
+      "diger": 837,
+      "nitelikli": 0
      }
     },
     "aylik": {
@@ -7132,6 +7197,10 @@
      },
      "2026-12-11": {
       "yerli": 820,
+      "yabanci": 10
+     },
+     "2026-12-18": {
+      "yerli": 827,
       "yabanci": 10
      }
     },
@@ -7735,6 +7804,14 @@
       "41-50": 276,
       "31-40": 355,
       "21-30": 94
+     },
+     "2026-12-18": {
+      "71+": 2,
+      "61-70": 9,
+      "51-60": 92,
+      "41-50": 278,
+      "31-40": 358,
+      "21-30": 95
      }
     },
     "aylik": {
@@ -8382,6 +8459,10 @@
      "2026-12-11": {
       "kadin": 102,
       "erkek": 725
+     },
+     "2026-12-18": {
+      "kadin": 102,
+      "erkek": 732
      }
     },
     "aylik": {
