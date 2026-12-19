@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-18T15:03:41.565Z
+ * Son güncelleme: 2026-12-19T07:02:41.774Z
  */
 export interface Girisim {
   ad: string;
@@ -39,46 +39,46 @@ export interface Yakinda {
 }
 
 export const BULTEN = {
-  tarih: '18 Aralık 2026',
-  sayi: 1592,
+  tarih: '19 Aralık 2026',
+  sayi: 1593,
   girisimler: [
     {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
-        "bugun": 1634360,
-        "alinan": 13596589,
-        "kalan": 6403411,
+        "bugun": 286000,
+        "alinan": 13882589,
+        "kalan": 6117411,
         "degerleme": 5000000000,
-        "yuzde": 67.98,
+        "yuzde": 69.41,
         "durum": "Aktif",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 100,
+        "bugun": 0,
         "alinan": 1321950,
         "kalan": 3678050,
         "degerleme": 50000000,
         "yuzde": 26.43,
-        "durum": "son 27 gün",
+        "durum": "son 26 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 4100,
-        "alinan": 2417760,
-        "kalan": 9582240,
+        "bugun": 7500,
+        "alinan": 2425260,
+        "kalan": 9574740,
         "degerleme": 100000000,
-        "yuzde": 20.14,
-        "durum": "son 48 gün",
+        "yuzde": 20.21,
+        "durum": "son 47 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
     {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
-        "bugun": 5000,
+        "bugun": 0,
         "alinan": 383700,
         "kalan": 7616300,
         "degerleme": 200000000,
@@ -110,19 +110,19 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 1643560,
-    toplam: 18054099,
+    bugun: 293500,
+    toplam: 18347599,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 13596589,
+        "toplam": 13882589,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
     },
     {
         "ad": "fonangels",
-        "toplam": 3739710,
+        "toplam": 3747210,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
