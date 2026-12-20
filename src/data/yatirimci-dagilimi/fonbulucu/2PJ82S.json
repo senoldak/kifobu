@@ -3,8 +3,8 @@
  "platform": "fonbulucu",
  "campaignId": 8975,
  "durum": "suruyor",
- "platformToplami": 14729789,
- "platformYatirimci": 1046,
+ "platformToplami": 14732789,
+ "platformYatirimci": 1047,
  "platformNitelikli": 18,
  "hedef": 20000000,
  "bitis": "2027-01-14",
@@ -12,15 +12,15 @@
   "kisi": 1838,
   "tutar": 24710500
  },
- "uretildi": "2026-12-20T15:03:52.659Z",
- "yatirimSayisi": 1093,
- "toplam": 14729789,
+ "uretildi": "2026-12-20T15:33:11.589Z",
+ "yatirimSayisi": 1094,
+ "toplam": 14732789,
  "uyari": null,
  "hhi": 48,
- "enBuyukPay": 3.394482,
+ "enBuyukPay": 3.393791,
  "enBuyukKurumsal": false,
- "ilk10Pay": 15.919441,
- "ilk50Pay": 35.301931,
+ "ilk10Pay": 15.916199,
+ "ilk50Pay": 35.294743,
  "yarisiniGetiren": 116,
  "dilimler": [
   {
@@ -33,40 +33,40 @@
   {
    "alt": 1000,
    "ust": 5000,
-   "yatirim": 325,
-   "yatirimPay": 29.734675,
-   "tutarPay": 5.939576
+   "yatirim": 326,
+   "yatirimPay": 29.798903,
+   "tutarPay": 5.958729
   },
   {
    "alt": 5000,
    "ust": 10000,
    "yatirim": 235,
-   "yatirimPay": 21.500457,
-   "tutarPay": 8.260132
+   "yatirimPay": 21.480804,
+   "tutarPay": 8.25845
   },
   {
    "alt": 10000,
    "ust": 50000,
    "yatirim": 471,
-   "yatirimPay": 43.092406,
-   "tutarPay": 46.424983
+   "yatirimPay": 43.053016,
+   "tutarPay": 46.415529
   },
   {
    "alt": 50000,
    "ust": 250000,
    "yatirim": 57,
-   "yatirimPay": 5.215005,
-   "tutarPay": 28.852416
+   "yatirimPay": 5.210238,
+   "tutarPay": 28.846541
   },
   {
    "alt": 250000,
    "ust": null,
    "yatirim": 5,
-   "yatirimPay": 0.457457,
-   "tutarPay": 10.522893
+   "yatirimPay": 0.457038,
+   "tutarPay": 10.520751
   }
  ],
- "ortalama": 13476,
+ "ortalama": 13467,
  "ortanca": 6000,
  "kurumsalPay": 0,
  "gunluk": [
@@ -92,7 +92,7 @@
   },
   {
    "tarih": "2026-12-20",
-   "tutar": 70000
+   "tutar": 73000
   }
  ],
  "saatlik": [
@@ -599,6 +599,18 @@
   {
    "saat": "2026-12-20T15",
    "tutar": 10000
+  },
+  {
+   "saat": "2026-12-20T16",
+   "tutar": 0
+  },
+  {
+   "saat": "2026-12-20T17",
+   "tutar": 0
+  },
+  {
+   "saat": "2026-12-20T18",
+   "tutar": 3000
   }
  ],
  "enKucuk": 2500,
@@ -617,7 +629,7 @@
   },
   {
    "tutar": 3000,
-   "adet": 86
+   "adet": 87
   },
   {
    "tutar": 20000,
@@ -791,7 +803,7 @@
     1,
     0,
     0,
-    0,
+    1,
     0,
     0,
     0,

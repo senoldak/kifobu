@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-20T15:05:20.429Z
+ * Son güncelleme: 2026-12-20T15:33:41.531Z
  */
 export interface Girisim {
   ad: string;
@@ -45,18 +45,18 @@ export const BULTEN = {
     {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
-        "bugun": 425500,
-        "alinan": 14729789,
-        "kalan": 5270211,
+        "bugun": 3000,
+        "alinan": 14732789,
+        "kalan": 5267211,
         "degerleme": 5000000000,
-        "yuzde": 73.64,
+        "yuzde": 73.66,
         "durum": "son 25 gün",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 5000,
+        "bugun": 0,
         "alinan": 1326950,
         "kalan": 3673050,
         "degerleme": 50000000,
@@ -67,7 +67,7 @@ export const BULTEN = {
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 5000,
+        "bugun": 0,
         "alinan": 2430260,
         "kalan": 9569740,
         "degerleme": 100000000,
@@ -78,7 +78,7 @@ export const BULTEN = {
     {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
-        "bugun": 50000,
+        "bugun": 0,
         "alinan": 463700,
         "kalan": 7536300,
         "degerleme": 200000000,
@@ -89,11 +89,11 @@ export const BULTEN = {
     {
         "ad": "ECOHUB",
         "platform": "trinkfon",
-        "bugun": 0,
-        "alinan": 327600,
-        "kalan": 23672400,
+        "bugun": 120000,
+        "alinan": 447600,
+        "kalan": 23552400,
         "degerleme": 0,
-        "yuzde": 1.36,
+        "yuzde": 1.86,
         "durum": "son 47 gün",
         "url": "https://kfs.trinkfon.com/projeler/ecohub/kampanya/"
     },
@@ -110,12 +110,12 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 485500,
-    toplam: 19284799,
+    bugun: 123000,
+    toplam: 19407799,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 14729789,
+        "toplam": 14732789,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
@@ -136,7 +136,7 @@ export const BULTEN = {
     },
     {
         "ad": "trinkfon",
-        "toplam": 334100,
+        "toplam": 454100,
         "girisim": 2,
         "renk": "#7c3aed",
         "url": "https://kfs.trinkfon.com"

@@ -35,12 +35,12 @@
       "ad": "AIRCAR",
       "platform": "fonbulucu",
       "url": "https://invest.fonbulucu.com/kampanya/2PJ82S",
-      "bugun": 425500,
-      "alinan": 14729789,
-      "kalan": 5270211,
+      "bugun": 428500,
+      "alinan": 14732789,
+      "kalan": 5267211,
       "hedef": 20000000,
       "degerleme": 5000000000,
-      "yuzde": 73.65,
+      "yuzde": 73.66,
       "durum": "son 25 gün",
       "veriAlinamadi": false,
       "birikmis": false
@@ -63,28 +63,28 @@
       "ad": "GOVITO",
       "platform": "trinkfon",
       "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/",
-      "bugun": null,
+      "bugun": 0,
       "alinan": 6500,
       "kalan": 2493500,
       "hedef": 2500000,
       "degerleme": 71389000,
       "yuzde": 0.26,
       "durum": "son 36 gün",
-      "veriAlinamadi": true,
+      "veriAlinamadi": false,
       "birikmis": false
     },
     {
       "ad": "ECOHUB",
       "platform": "trinkfon",
       "url": "https://kfs.trinkfon.com/projeler/ecohub/kampanya/",
-      "bugun": null,
-      "alinan": 327600,
-      "kalan": 23672400,
+      "bugun": 120000,
+      "alinan": 447600,
+      "kalan": 23552400,
       "hedef": 24000000,
       "degerleme": 0,
-      "yuzde": 1.37,
+      "yuzde": 1.87,
       "durum": "son 47 gün",
-      "veriAlinamadi": true,
+      "veriAlinamadi": false,
       "birikmis": false
     }
   ],
@@ -100,8 +100,8 @@
       "anahtar": "fonbulucu",
       "ad": "fonbulucu",
       "renk": "#e5243e",
-      "bugun": 425500,
-      "toplam": 14729789
+      "bugun": 428500,
+      "toplam": 14732789
     },
     {
       "anahtar": "fonventure",
@@ -114,8 +114,8 @@
       "anahtar": "trinkfon",
       "ad": "trinkfon",
       "renk": "#7c3aed",
-      "bugun": 0,
-      "toplam": 334100
+      "bugun": 120000,
+      "toplam": 454100
     }
   ]
 }
