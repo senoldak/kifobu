@@ -3,25 +3,25 @@
  "platform": "fonbulucu",
  "campaignId": 8975,
  "durum": "suruyor",
- "platformToplami": 14306789,
- "platformYatirimci": 1009,
- "platformNitelikli": 17,
+ "platformToplami": 14729789,
+ "platformYatirimci": 1046,
+ "platformNitelikli": 18,
  "hedef": 20000000,
  "bitis": "2027-01-14",
  "onTalep": {
   "kisi": 1838,
   "tutar": 24710500
  },
- "uretildi": "2026-12-19T15:03:19.801Z",
- "yatirimSayisi": 1054,
- "toplam": 14306789,
+ "uretildi": "2026-12-20T15:03:52.659Z",
+ "yatirimSayisi": 1093,
+ "toplam": 14729789,
  "uyari": null,
- "hhi": 51,
- "enBuyukPay": 3.494844,
+ "hhi": 48,
+ "enBuyukPay": 3.394482,
  "enBuyukKurumsal": false,
- "ilk10Pay": 16.390121,
- "ilk50Pay": 36.345682,
- "yarisiniGetiren": 108,
+ "ilk10Pay": 15.919441,
+ "ilk50Pay": 35.301931,
+ "yarisiniGetiren": 116,
  "dilimler": [
   {
    "alt": 0,
@@ -33,41 +33,41 @@
   {
    "alt": 1000,
    "ust": 5000,
-   "yatirim": 318,
-   "yatirimPay": 30.170778,
-   "tutarPay": 5.989373
+   "yatirim": 325,
+   "yatirimPay": 29.734675,
+   "tutarPay": 5.939576
   },
   {
    "alt": 5000,
    "ust": 10000,
-   "yatirim": 226,
-   "yatirimPay": 21.442125,
-   "tutarPay": 8.168849
+   "yatirim": 235,
+   "yatirimPay": 21.500457,
+   "tutarPay": 8.260132
   },
   {
    "alt": 10000,
    "ust": 50000,
-   "yatirim": 449,
-   "yatirimPay": 42.59962,
-   "tutarPay": 45.651767
+   "yatirim": 471,
+   "yatirimPay": 43.092406,
+   "tutarPay": 46.424983
   },
   {
    "alt": 50000,
    "ust": 250000,
-   "yatirim": 56,
-   "yatirimPay": 5.313093,
-   "tutarPay": 29.355993
+   "yatirim": 57,
+   "yatirimPay": 5.215005,
+   "tutarPay": 28.852416
   },
   {
    "alt": 250000,
    "ust": null,
    "yatirim": 5,
-   "yatirimPay": 0.474383,
-   "tutarPay": 10.834017
+   "yatirimPay": 0.457457,
+   "tutarPay": 10.522893
   }
  ],
- "ortalama": 13574,
- "ortanca": 5650,
+ "ortalama": 13476,
+ "ortanca": 6000,
  "kurumsalPay": 0,
  "gunluk": [
   {
@@ -88,7 +88,11 @@
   },
   {
    "tarih": "2026-12-19",
-   "tutar": 666700
+   "tutar": 1019700
+  },
+  {
+   "tarih": "2026-12-20",
+   "tutar": 70000
   }
  ],
  "saatlik": [
@@ -510,30 +514,114 @@
   },
   {
    "saat": "2026-12-19T18",
-   "tutar": 2500
+   "tutar": 52000
+  },
+  {
+   "saat": "2026-12-19T19",
+   "tutar": 35500
+  },
+  {
+   "saat": "2026-12-19T20",
+   "tutar": 32500
+  },
+  {
+   "saat": "2026-12-19T21",
+   "tutar": 40000
+  },
+  {
+   "saat": "2026-12-19T22",
+   "tutar": 175500
+  },
+  {
+   "saat": "2026-12-19T23",
+   "tutar": 20000
+  },
+  {
+   "saat": "2026-12-20T00",
+   "tutar": 0
+  },
+  {
+   "saat": "2026-12-20T01",
+   "tutar": 5000
+  },
+  {
+   "saat": "2026-12-20T02",
+   "tutar": 0
+  },
+  {
+   "saat": "2026-12-20T03",
+   "tutar": 25000
+  },
+  {
+   "saat": "2026-12-20T04",
+   "tutar": 0
+  },
+  {
+   "saat": "2026-12-20T05",
+   "tutar": 0
+  },
+  {
+   "saat": "2026-12-20T06",
+   "tutar": 0
+  },
+  {
+   "saat": "2026-12-20T07",
+   "tutar": 0
+  },
+  {
+   "saat": "2026-12-20T08",
+   "tutar": 0
+  },
+  {
+   "saat": "2026-12-20T09",
+   "tutar": 0
+  },
+  {
+   "saat": "2026-12-20T10",
+   "tutar": 0
+  },
+  {
+   "saat": "2026-12-20T11",
+   "tutar": 0
+  },
+  {
+   "saat": "2026-12-20T12",
+   "tutar": 0
+  },
+  {
+   "saat": "2026-12-20T13",
+   "tutar": 30000
+  },
+  {
+   "saat": "2026-12-20T14",
+   "tutar": 0
+  },
+  {
+   "saat": "2026-12-20T15",
+   "tutar": 10000
   }
  ],
  "enKucuk": 2500,
  "sikTutarlar": [
   {
    "tutar": 10000,
-   "adet": 239
-  },
-  {
-   "tutar": 2500,
-   "adet": 208
+   "adet": 252
   },
   {
    "tutar": 5000,
-   "adet": 206
+   "adet": 214
+  },
+  {
+   "tutar": 2500,
+   "adet": 214
   },
   {
    "tutar": 3000,
-   "adet": 85
+   "adet": 86
   },
   {
    "tutar": 20000,
-   "adet": 62
+   "adet": 66
   }
  ],
  "gunSaatAdet": [
@@ -674,7 +762,36 @@
     8,
     4,
     4,
+    8,
+    4,
+    3,
+    4,
+    13,
+    4
+   ]
+  },
+  {
+   "tarih": "2026-12-20",
+   "adet": [
+    0,
     1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -683,6 +800,6 @@
    ]
   }
  ],
- "yariyaSaat": 6,
+ "yariyaSaat": 9,
  "hedefeSaat": null
 }
