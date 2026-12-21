@@ -1,5 +1,5 @@
 {
- "sonKesif": "2026-12-20",
+ "sonKesif": "2026-12-21",
  "kampanyalar": [
   {
    "ad": "VISITEXTRA",
@@ -18,7 +18,7 @@
    "onTalep": 4087000,
    "onTalepKisi": 255,
    "ilkGorulme": "2026-11-17",
-   "sonGorulme": "2026-12-20",
+   "sonGorulme": "2026-12-21",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
@@ -40,7 +40,7 @@
    "onTalep": 4747500,
    "onTalepKisi": 152,
    "ilkGorulme": "2026-11-18",
-   "sonGorulme": "2026-12-20",
+   "sonGorulme": "2026-12-21",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
@@ -62,7 +62,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-18",
-   "sonGorulme": "2026-12-20",
+   "sonGorulme": "2026-12-21",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0,
@@ -85,7 +85,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-18",
-   "sonGorulme": "2026-12-20",
+   "sonGorulme": "2026-12-21",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0,
@@ -108,7 +108,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-18",
-   "sonGorulme": "2026-12-20",
+   "sonGorulme": "2026-12-21",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0,
@@ -131,7 +131,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-23",
-   "sonGorulme": "2026-12-20",
+   "sonGorulme": "2026-12-21",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
@@ -153,7 +153,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-30",
-   "sonGorulme": "2026-12-20",
+   "sonGorulme": "2026-12-21",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0,
@@ -182,7 +182,7 @@
     "hedef",
     "degerleme"
    ],
-   "kayipTur": 13
+   "kayipTur": 14
   },
   {
    "ad": "NEUROX",
@@ -194,14 +194,14 @@
    "degerleme": 100000000,
    "baslangic": "2026-12-07",
    "bitis": "2027-02-04",
-   "toplanan": 2430260,
-   "yatirimci": 138,
+   "toplanan": 2432510,
+   "yatirimci": 139,
    "nitelikli": 1,
    "fonlandi": null,
    "onTalep": 9554660,
    "onTalepKisi": 254,
    "ilkGorulme": "2026-12-06",
-   "sonGorulme": "2026-12-20",
+   "sonGorulme": "2026-12-21",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
@@ -223,7 +223,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-12-08",
-   "sonGorulme": "2026-12-20",
+   "sonGorulme": "2026-12-21",
    "bittiGorulme": null,
    "eksik": [
     "degerleme"
@@ -240,14 +240,14 @@
    "degerleme": 5000000000,
    "baslangic": "2026-12-15",
    "bitis": "2027-01-14",
-   "toplanan": 14732789,
-   "yatirimci": 1047,
+   "toplanan": 15743074,
+   "yatirimci": 1088,
    "nitelikli": 18,
    "fonlandi": null,
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-12-12",
-   "sonGorulme": "2026-12-20",
+   "sonGorulme": "2026-12-21",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
@@ -256,7 +256,7 @@
    "ad": "FLEXVISION",
    "platform": "trinkfon",
    "url": "https://kfs.trinkfon.com/projeler/flexvision/kampanya/",
-   "durum": "yakinda",
+   "durum": "aktif",
    "hedef": 13000000,
    "arzOrani": null,
    "degerleme": null,
@@ -269,7 +269,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-12-17",
-   "sonGorulme": "2026-12-20",
+   "sonGorulme": "2026-12-21",
    "bittiGorulme": null,
    "eksik": [
     "degerleme"
@@ -278,7 +278,7 @@
   }
  ],
  "alarmlar": {
-  "startupburada:okuyucu-bozuk": "2026-12-18",
+  "startupburada:okuyucu-bozuk": "2026-12-21",
   "fonangels:bilinmeyen-kart:acilacak": "2026-12-05",
   "fonbulucu:okuyucu-bozuk": "2026-12-08",
   "fonventure:okuyucu-bozuk": "2026-12-09",
