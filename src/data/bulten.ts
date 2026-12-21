@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-21T11:01:46.374Z
+ * Son güncelleme: 2026-12-21T13:01:30.549Z
  */
 export interface Girisim {
   ad: string;
@@ -45,31 +45,31 @@ export const BULTEN = {
     {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
-        "bugun": 1087786,
-        "alinan": 15820575,
-        "kalan": 4179425,
+        "bugun": 1103786,
+        "alinan": 15836575,
+        "kalan": 4163425,
         "degerleme": 5000000000,
-        "yuzde": 79.1,
+        "yuzde": 79.18,
         "durum": "son 24 gün",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 0,
-        "alinan": 1326950,
-        "kalan": 3673050,
+        "bugun": 250,
+        "alinan": 1327200,
+        "kalan": 3672800,
         "degerleme": 50000000,
-        "yuzde": 26.53,
+        "yuzde": 26.54,
         "durum": "son 24 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 6250,
-        "alinan": 2436510,
-        "kalan": 9563490,
+        "bugun": 6450,
+        "alinan": 2436710,
+        "kalan": 9563290,
         "degerleme": 100000000,
         "yuzde": 20.3,
         "durum": "son 45 gün",
@@ -89,11 +89,11 @@ export const BULTEN = {
     {
         "ad": "ECOHUB",
         "platform": "trinkfon",
-        "bugun": 0,
-        "alinan": 447600,
-        "kalan": 23552400,
+        "bugun": 6000,
+        "alinan": 453600,
+        "kalan": 23546400,
         "degerleme": 0,
-        "yuzde": 1.86,
+        "yuzde": 1.89,
         "durum": "son 46 gün",
         "url": "https://kfs.trinkfon.com/projeler/ecohub/kampanya/"
     },
@@ -121,19 +121,19 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 1104036,
-    toplam: 20511835,
+    bugun: 1126486,
+    toplam: 20534285,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 15820575,
+        "toplam": 15836575,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
     },
     {
         "ad": "fonangels",
-        "toplam": 3763460,
+        "toplam": 3763910,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
@@ -147,7 +147,7 @@ export const BULTEN = {
     },
     {
         "ad": "trinkfon",
-        "toplam": 454100,
+        "toplam": 460100,
         "girisim": 3,
         "renk": "#7c3aed",
         "url": "https://kfs.trinkfon.com"
