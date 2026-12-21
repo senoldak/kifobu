@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-21T13:01:30.549Z
+ * Son güncelleme: 2026-12-21T15:04:06.028Z
  */
 export interface Girisim {
   ad: string;
@@ -45,11 +45,11 @@ export const BULTEN = {
     {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
-        "bugun": 1103786,
-        "alinan": 15836575,
-        "kalan": 4163425,
+        "bugun": 1116786,
+        "alinan": 15849575,
+        "kalan": 4150425,
         "degerleme": 5000000000,
-        "yuzde": 79.18,
+        "yuzde": 79.24,
         "durum": "son 24 gün",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
@@ -67,11 +67,11 @@ export const BULTEN = {
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 6450,
-        "alinan": 2436710,
-        "kalan": 9563290,
+        "bugun": 26450,
+        "alinan": 2456710,
+        "kalan": 9543290,
         "degerleme": 100000000,
-        "yuzde": 20.3,
+        "yuzde": 20.47,
         "durum": "son 45 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
@@ -112,28 +112,28 @@ export const BULTEN = {
         "ad": "FLEXVISION",
         "platform": "trinkfon",
         "bugun": 0,
-        "alinan": 0,
-        "kalan": 13000000,
+        "alinan": 5000,
+        "kalan": 12995000,
         "degerleme": 0,
-        "yuzde": 0,
+        "yuzde": 0.03,
         "durum": "son 60 gün",
         "url": "https://kfs.trinkfon.com/projeler/flexvision/kampanya/"
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 1126486,
-    toplam: 20534285,
+    bugun: 1159486,
+    toplam: 20572285,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 15836575,
+        "toplam": 15849575,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
     },
     {
         "ad": "fonangels",
-        "toplam": 3763910,
+        "toplam": 3783910,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
@@ -147,7 +147,7 @@ export const BULTEN = {
     },
     {
         "ad": "trinkfon",
-        "toplam": 460100,
+        "toplam": 465100,
         "girisim": 3,
         "renk": "#7c3aed",
         "url": "https://kfs.trinkfon.com"

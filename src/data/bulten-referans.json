@@ -1,13 +1,14 @@
 {
-  "tarih": "20 Aralık 2026",
-  "sayi": 1594,
+  "tarih": "21 Aralık 2026",
+  "sayi": 1595,
   "girisimler": {
-    "VISITEXTRA": 1326950,
-    "NEUROX": 2430260,
-    "AIRCAR": 14732789,
-    "QUAD ROBOTICS": 463700,
+    "VISITEXTRA": 1327200,
+    "NEUROX": 2456710,
+    "AIRCAR": 15849575,
+    "QUAD ROBOTICS": 473700,
     "GOVITO": 6500,
-    "ECOHUB": 447600
+    "ECOHUB": 453600,
+    "FLEXVISION": 5000
   },
   "mkk": {
     "platform": 18,
