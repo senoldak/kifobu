@@ -18,9 +18,9 @@ haberDegeri: 65
 uretim: yapay-zeka
 ---
 
-Suprema, yüksek sıcaklıklı süperiletken bant üretimi için 25 milyon avro tohum yatırım aldı. Vsquared ve Balderton liderliğinde gerçekleşen tura Logos, 201, Tech4Planet, CDP Venture Capital, 2100, United Ventures, Connect Ventures, Vento ve Entropy Industrial katıldı. ENEA bünyesinden çıkan girişim, aldığı fonla üretim kapasitesini artırmayı hedefliyor.
+Suprema, yüksek sıcaklıklı süper iletken bant üretimi için 25 milyon avro tohum yatırım aldı. Vsquared ve Balderton liderliğinde gerçekleşen tura Logos, 201, Tech4Planet, CDP Venture Capital, 2100, United Ventures, Connect Ventures, Vento ve Entropy Industrial katıldı. ENEA bünyesinden çıkan girişim, aldığı fonla üretim kapasitesini artırmayı hedefliyor.
 
-Süperiletken bantlar, kritik sıcaklıkların altına soğutulduğunda elektrik akımını neredeyse dirençsiz taşıyabiliyor. Bu özellik nükleer füzyon reaktörleri, elektrik şebekeleri ve yapay zekâ veri merkezlerinde kullanılıyor. Küresel üretim kapasitesi yıllık yaklaşık 10.000 kilometre seviyesinde kalırken, talebin bu miktarı aştığı belirtiliyor.
+Süper iletken bantlar, kritik sıcaklıkların altına soğutulduğunda elektrik akımını neredeyse dirençsiz taşıyabiliyor. Bu özellik nükleer füzyon reaktörleri, elektrik şebekeleri ve yapay zekâ veri merkezlerinde kullanılıyor. Küresel üretim kapasitesi yıllık yaklaşık 10.000 kilometre seviyesinde kalırken, talebin bu miktarı aştığı belirtiliyor.
 
 Özellikle kompakt reaktörler geliştiren füzyon şirketleri ve kısıtlı alanlarda daha fazla güç iletimi arayan veri merkezleri, bu materyale olan ihtiyacı artırıyor. Üretimin büyük bölümü Asya'da yoğunlaşmış durumda. Suprema, Avrupa'da üretim yetkinliği oluşturarak bu açığı kapatmayı planlıyor. Şirket, üretim sürecinde darbeli lazer biriktirme yöntemini kullanıyor. Bu teknik, süper iletken katmanın nanometre ölçeğinde hassas işlenmesini sağlıyor.
 
