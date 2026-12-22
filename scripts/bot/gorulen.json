@@ -5005,7 +5005,11 @@
     "177a61e83d1588df": "2026-12-22T03:20:55.216Z",
     "196a6f7c167301c6": "2026-12-22T03:20:55.216Z",
     "61434e1e85080e1a": "2026-12-22T03:20:55.216Z",
-    "97f78a51a55e512a": "2026-12-22T03:20:55.216Z"
+    "97f78a51a55e512a": "2026-12-22T03:20:55.216Z",
+    "35957ecd175bd6e2": "2026-12-22T05:20:56.519Z",
+    "9acbf19d9ec968de": "2026-12-22T05:20:56.519Z",
+    "12feeeff774beb7e": "2026-12-22T05:20:56.519Z",
+    "869266b7d6eab68d": "2026-12-22T05:20:56.519Z"
   },
   "hatalar": {
     "4456634fade3e52e": {
@@ -8868,7 +8872,8 @@
     "1742afc73980d900|ddf1c5b4eccaa81e": "2026-12-22T03:20:55.216Z",
     "196a6f7c167301c6|86f565e3385d6404": "2026-12-22T03:20:55.216Z",
     "1742afc73980d900|57ecb2b51fbe9c34": "2026-12-22T03:20:55.216Z",
-    "031439b5be8aded1|196a6f7c167301c6": "2026-12-22T03:20:55.216Z"
+    "031439b5be8aded1|196a6f7c167301c6": "2026-12-22T03:20:55.216Z",
+    "869266b7d6eab68d|a69d8a64066754c0": "2026-12-22T05:20:56.519Z"
   },
   "ayni": {
     "81634571e343f84b|9ecb219a63bfb1bd": "2026-11-22T07:20:56.677Z",
@@ -9233,132 +9238,6 @@
     "08351817ac9a1cf9|dbd8c01d841ef06a": "2026-12-22T03:20:55.216Z"
   },
   "puan": {
-    "84ef343dfc286ba7": {
-      "puan": 45,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-18T03:20:57.372Z"
-    },
-    "d6f19836d6a4b2a2": {
-      "puan": 20,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-18T03:20:57.372Z"
-    },
-    "1e433d5f22d2b84b": {
-      "puan": 55,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-18T03:20:57.372Z"
-    },
-    "3e8417b234c1e5a6": {
-      "puan": 0,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-18T03:20:57.372Z"
-    },
-    "1846c26d642aa479": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-18T03:20:57.372Z"
-    },
-    "06521eb5eb7752bb": {
-      "puan": 31,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-18T03:20:57.372Z"
-    },
-    "fd356c13f2dc25f7": {
-      "puan": 38,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-18T03:20:57.372Z"
-    },
-    "1d19dcd3dff94cf3": {
-      "puan": 27,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-18T03:20:57.372Z"
-    },
-    "4213cc897653d3d9": {
-      "puan": 51,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-18T03:20:57.372Z"
-    },
-    "bb7a25aa062aadb1": {
-      "puan": 2,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-18T03:20:57.372Z"
-    },
-    "fc2a8cef6e5c8cb2": {
-      "puan": 14,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-18T03:20:57.372Z"
-    },
-    "e083f4bdbc0e37cb": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-18T03:20:57.372Z"
-    },
-    "e2cabf418ba68d8e": {
-      "puan": 19,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-18T03:20:57.372Z"
-    },
-    "aaade8fcc6eb5ca2": {
-      "puan": 62,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-18T03:20:57.372Z"
-    },
-    "92e4234cdcd73cf5": {
-      "puan": 38,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-18T03:20:57.372Z"
-    },
-    "7fbe8a1e1ee1ad05": {
-      "puan": 48,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-18T03:20:57.372Z"
-    },
-    "909b6af2493c128e+db5267ad04f70858": {
-      "puan": 42,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-18T03:20:57.372Z"
-    },
-    "2ee0cfd160b29ea8+c438aaf2229e5162": {
-      "puan": 0,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-18T03:20:57.372Z"
-    },
     "bb5596d8d69303dc": {
       "puan": 59,
       "olcek": 100,
@@ -12109,6 +11988,34 @@
       "surum": 2,
       "kaynak": "karar",
       "zaman": "2026-12-22T03:20:55.216Z"
+    },
+    "12feeeff774beb7e": {
+      "puan": 61,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-22T05:20:56.519Z"
+    },
+    "869266b7d6eab68d": {
+      "puan": 58,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-22T05:20:56.519Z"
+    },
+    "9acbf19d9ec968de": {
+      "puan": 69,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-22T05:20:56.519Z"
+    },
+    "35957ecd175bd6e2": {
+      "puan": 30,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-22T05:20:56.519Z"
     }
   },
   "kimlik": "hmac-v1",
@@ -32739,6 +32646,26 @@
     "196a6f7c167301c6": {
       "zaman": "2026-12-21T21:22:03.000Z",
       "kod": "k30b7cb"
+    },
+    "12feeeff774beb7e": {
+      "zaman": "2026-12-22T04:32:41.000Z",
+      "kod": "kce4975"
+    },
+    "869266b7d6eab68d": {
+      "zaman": "2026-12-22T04:30:22.000Z",
+      "kod": "kce4975"
+    },
+    "2533af3f674c1853": {
+      "zaman": "2026-12-19T23:41:54.000Z",
+      "kod": "kce4975"
+    },
+    "9acbf19d9ec968de": {
+      "zaman": "2026-12-22T04:02:09.000Z",
+      "kod": "ka602e0"
+    },
+    "35957ecd175bd6e2": {
+      "zaman": "2026-12-22T03:31:31.000Z",
+      "kod": "k4fd80e"
     }
   }
 }
