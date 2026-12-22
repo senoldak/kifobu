@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-22T13:01:39.943Z
+ * Son güncelleme: 2026-12-22T15:06:07.584Z
  */
 export interface Girisim {
   ad: string;
@@ -45,11 +45,11 @@ export const BULTEN = {
     {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
-        "bugun": 62500,
-        "alinan": 15912075,
-        "kalan": 4087925,
+        "bugun": 67500,
+        "alinan": 15917075,
+        "kalan": 4082925,
         "degerleme": 5000000000,
-        "yuzde": 79.56,
+        "yuzde": 79.58,
         "durum": "son 23 gün",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
@@ -78,11 +78,11 @@ export const BULTEN = {
     {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
-        "bugun": 40000,
-        "alinan": 513700,
-        "kalan": 7486300,
+        "bugun": 50000,
+        "alinan": 523700,
+        "kalan": 7476300,
         "degerleme": 200000000,
-        "yuzde": 6.42,
+        "yuzde": 6.54,
         "durum": "son 46 gün",
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5"
     },
@@ -111,11 +111,11 @@ export const BULTEN = {
     {
         "ad": "FLEXVISION",
         "platform": "trinkfon",
-        "bugun": 30000,
-        "alinan": 35000,
-        "kalan": 12965000,
+        "bugun": 0,
+        "alinan": 5000,
+        "kalan": 12995000,
         "degerleme": 0,
-        "yuzde": 0.26,
+        "yuzde": 0.03,
         "durum": "son 59 gün",
         "url": "https://kfs.trinkfon.com/projeler/flexvision/kampanya/"
     },
@@ -123,8 +123,8 @@ export const BULTEN = {
         "ad": "RUZBI",
         "platform": "trinkfon",
         "bugun": 0,
-        "alinan": 2400,
-        "kalan": 27997600,
+        "alinan": 0,
+        "kalan": 28000000,
         "degerleme": 0,
         "yuzde": 0,
         "durum": "son 60 gün",
@@ -132,12 +132,12 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 132500,
-    toplam: 20707185,
+    bugun: 117500,
+    toplam: 20689785,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 15912075,
+        "toplam": 15917075,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
@@ -151,14 +151,14 @@ export const BULTEN = {
     },
     {
         "ad": "fonventure",
-        "toplam": 513700,
+        "toplam": 523700,
         "girisim": 1,
         "renk": "#4f46e5",
         "url": "https://fonventure.com"
     },
     {
         "ad": "trinkfon",
-        "toplam": 497500,
+        "toplam": 465100,
         "girisim": 4,
         "renk": "#7c3aed",
         "url": "https://kfs.trinkfon.com"

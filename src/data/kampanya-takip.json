@@ -33,8 +33,8 @@
    "degerleme": 200000000,
    "baslangic": "2026-12-09",
    "bitis": "2027-02-06",
-   "toplanan": 493700,
-   "yatirimci": 33,
+   "toplanan": 523700,
+   "yatirimci": 36,
    "nitelikli": 9,
    "fonlandi": null,
    "onTalep": 4747500,
@@ -182,7 +182,7 @@
     "hedef",
     "degerleme"
    ],
-   "kayipTur": 16
+   "kayipTur": 17
   },
   {
    "ad": "NEUROX",
@@ -240,8 +240,8 @@
    "degerleme": 5000000000,
    "baslangic": "2026-12-15",
    "bitis": "2027-01-14",
-   "toplanan": 15907075,
-   "yatirimci": 1103,
+   "toplanan": 15917075,
+   "yatirimci": 1106,
    "nitelikli": 18,
    "fonlandi": null,
    "onTalep": null,
@@ -309,7 +309,7 @@
   "fonventure:bilinmeyen-kart:Kampanyada": "2026-12-10",
   "fonventure:kayboldu:fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5": "2026-12-10",
   "fonbulucu:olasi-cift:invest.fonbulucu.com/kampanya/2pj82s": "2026-12-12",
-  "trinkfon:okuyucu-bozuk": "2026-12-20",
+  "trinkfon:okuyucu-bozuk": "2026-12-22",
   "fonbulucu:kayboldu:invest.fonbulucu.com/on-talep/aircar-on-talep-topluyor-42": "2026-12-15"
  }
 }
