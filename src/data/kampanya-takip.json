@@ -282,8 +282,8 @@
    "url": "https://kfs.trinkfon.com/projeler/ruzbi/kampanya/",
    "durum": "aktif",
    "hedef": 28000000,
-   "arzOrani": null,
-   "degerleme": null,
+   "arzOrani": 0.1228,
+   "degerleme": 228000000,
    "baslangic": "2026-12-22",
    "bitis": "2027-02-20",
    "toplanan": 0,
@@ -295,9 +295,7 @@
    "ilkGorulme": "2026-12-22",
    "sonGorulme": "2026-12-22",
    "bittiGorulme": null,
-   "eksik": [
-    "degerleme"
-   ],
+   "eksik": [],
    "kayipTur": 0
   }
  ],

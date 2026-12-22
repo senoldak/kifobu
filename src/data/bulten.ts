@@ -92,7 +92,7 @@ export const BULTEN = {
         "bugun": 0,
         "alinan": 453600,
         "kalan": 23546400,
-        "degerleme": 0,
+        "degerleme": 174000000,
         "yuzde": 1.89,
         "durum": "son 45 gün",
         "url": "https://kfs.trinkfon.com/projeler/ecohub/kampanya/"
@@ -114,7 +114,7 @@ export const BULTEN = {
         "bugun": 0,
         "alinan": 5000,
         "kalan": 12995000,
-        "degerleme": 0,
+        "degerleme": 138000000,
         "yuzde": 0.03,
         "durum": "son 59 gün",
         "url": "https://kfs.trinkfon.com/projeler/flexvision/kampanya/"
@@ -125,7 +125,7 @@ export const BULTEN = {
         "bugun": 0,
         "alinan": 0,
         "kalan": 28000000,
-        "degerleme": 0,
+        "degerleme": 228000000,
         "yuzde": 0,
         "durum": "son 60 gün",
         "url": "https://kfs.trinkfon.com/projeler/ruzbi/kampanya/"
