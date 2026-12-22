@@ -137,6 +137,22 @@ test('detay: Fonlama sekmesinden değerleme ve arz oranı (GoVito)', () => {
   assert.equal(yalniz.arzOrani, null);
 });
 
+// Fonlama sekmesinin sabit şablonu yok: RUZBI aynı bilgiyi GoVito'dan başka etiketlerle yazar (2026-12-23).
+test('detay: "Yatırım öncesi / sonrası değerleme" yazımı (RUZBI)', () => {
+  const ana = oku('trinkfon-ruzbi.html');
+  const sekme = oku('trinkfon-ruzbi-fonlama.html');
+  const d = trinkfon.detay(`${ana}\n${sekme}`);
+  assert.equal(d.hedef, 28000000);
+  assert.equal(d.degerleme, 228000000); // yatırım sonrası, ek fon hariç; öncesi (200 mn) ya da ek fonlu (233,6 mn) değil
+  assert.equal(d.arzOrani, 0.1228); // ek fonlu %14,38 değil
+  // Sonrası değer yazmıyorsa öncesi + hedef
+  assert.equal(trinkfon.detay(ana).degerleme, 228000000);
+  // Etiketler yoksa uydurulmaz
+  const etiketsiz = trinkfon.detay(`${ana}\n${sekme}`.replace(/değerleme|DEĞERLEME/gi, 'X').replace(/Arz Oranı|sunulan pay oranı/g, 'X'));
+  assert.equal(etiketsiz.degerleme, null);
+  assert.equal(etiketsiz.arzOrani, null);
+});
+
 test('ekSayfalar: kampanya adresinden Fonlama sekmesi', () => {
   assert.deepEqual(trinkfon.ekSayfalar!('https://kfs.trinkfon.com/projeler/govito-tek-tikla-guvenilir-vip-transfer/kampanya/'), [
     'https://kfs.trinkfon.com/projeler/govito-tek-tikla-guvenilir-vip-transfer/kampanya/fonlama/',

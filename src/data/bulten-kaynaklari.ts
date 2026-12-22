@@ -67,5 +67,10 @@ export const EL_LISTESI: ElListesi = {
     'https://invest.fonbulucu.com/#yakinda-yeni-nesil-tarim': { ad: 'AGROBRAIN' }, // 2 Aralık, sahibinin bildirimi
     // Sayfa başlığı "AIRCAR II - ŞİMDİ DAHA YÜKSEĞE"; slogan girişim adı değil (15 Aralık, sahibinin bildirimi).
     'https://invest.fonbulucu.com/kampanya/2PJ82S': { ad: 'AIRCAR' },
+    // trinkfon: değerleme açık sayfalarda yok; arz oranı yalnız giriş isteyen "Pay Satış" sekmesinde (23 Aralık'ta okundu).
+    // ECOHUB: (250.000 mevcut + 40.000 yeni pay) × 600 TL; arz %13,79 ile tutuyor.
+    'https://kfs.trinkfon.com/projeler/ecohub/kampanya/': { degerleme: 174_000_000 },
+    // FLEXVISION: 13 mn hedef ÷ %9,42 arz ≈ 138 mn (yuvarlak; bilgi formu bağlantısı sayfada boş).
+    'https://kfs.trinkfon.com/projeler/flexvision/kampanya/': { degerleme: 138_000_000 },
   },
 };

@@ -33,14 +33,34 @@ function durumAlanlari(html: string): string {
   return metne(`${dugme} ${kart}`);
 }
 
-/** "Fonlama" sekmesindeki değerleme tablosu (ekSayfalar ile gelir). Değerleme = yatırım sonrası değer; sayfa yalnız
- *  öncesini yazıyorsa öncesi + hedef. Arz oranı, ortaklık tablosundaki kitle fonlaması yatırımcılarının payıdır. */
+const TL_TUTAR = '(\\d[\\d.,]*)\\s*(?:TL|₺)';
+// Platformun sabit şablonu yok, her girişim kendi etiketini yazar: ilk desen GoVito, sonraki RUZBI.
+const SONRASI = [
+  new RegExp(`Yatırım sonrası \\(post-money\\) şirket değeri\\s*${TL_TUTAR}`, 'i'),
+  new RegExp(`Yatırım öncesi / sonrası değerleme\\s*\\d[\\d.,]*\\s*(?:TL|₺)\\s*\\(Fonlama sonrası:\\s*${TL_TUTAR}`, 'i'),
+];
+const ONCESI = [
+  new RegExp(`Yatırım öncesi \\(pre-money\\) şirket değeri\\s*${TL_TUTAR}`, 'i'),
+  new RegExp(`Yatırım öncesi(?: / sonrası)? değerleme\\s*${TL_TUTAR}`, 'i'),
+];
+const ARZ = [/Kitle Fonlaması Yatırımcıları\s+[^%]{0,80}?(%\s?[\d.,]+)/, /Yatırımcılara sunulan pay oranı\s*(%\s?[\d.,]+)/, /Arz Oranı:\s*(%\s?[\d.,]+)/];
+
+/** Desenleri sırayla dener, ilk eşleşen değeri döner; hiçbiri yoksa null. */
+function ilkAlan(t: string, desenler: RegExp[]): string | null {
+  for (const desen of desenler) {
+    const deger = alan(t, desen);
+    if (deger) return deger;
+  }
+  return null;
+}
+
+/** Değerleme ve arz oranı (çoğunlukla ekSayfalar ile gelen "Fonlama" sekmesinde). Değerleme = yatırım sonrası değer,
+ *  ek fon hariç; sayfa yalnız öncesini yazıyorsa öncesi + hedef. */
 function fonlama(t: string, hedef: number | null): { degerleme: number | null; arzOrani: number | null } {
-  const sonrasi = tutar(alan(t, /Yatırım sonrası \(post-money\) şirket değeri\s*(\d[\d.,]*)\s*(?:TL|₺)/i));
-  const oncesi = tutar(alan(t, /Yatırım öncesi \(pre-money\) şirket değeri\s*(\d[\d.,]*)\s*(?:TL|₺)/i));
+  const sonrasi = tutar(ilkAlan(t, SONRASI));
+  const oncesi = tutar(ilkAlan(t, ONCESI));
   const degerleme = sonrasi ?? (oncesi !== null && hedef !== null ? oncesi + hedef : null);
-  const arzOrani = oran(alan(t, /Kitle Fonlaması Yatırımcıları\s+[^%]{0,80}?(%\s?[\d.,]+)/));
-  return { degerleme, arzOrani };
+  return { degerleme, arzOrani: oran(ilkAlan(t, ARZ)) };
 }
 
 /** Ön talep ve biten sayfa "Kampanya Başlangıç/Bitiş" yazar; aktif sayfanın durum kartı yalnız "Başlangıç … Bitiş".
