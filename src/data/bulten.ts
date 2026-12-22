@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-22T11:01:30.323Z
+ * Son güncelleme: 2026-12-22T13:01:39.943Z
  */
 export interface Girisim {
   ad: string;
@@ -45,11 +45,11 @@ export const BULTEN = {
     {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
-        "bugun": 60000,
-        "alinan": 15909575,
-        "kalan": 4090425,
+        "bugun": 62500,
+        "alinan": 15912075,
+        "kalan": 4087925,
         "degerleme": 5000000000,
-        "yuzde": 79.54,
+        "yuzde": 79.56,
         "durum": "son 23 gün",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
@@ -123,8 +123,8 @@ export const BULTEN = {
         "ad": "RUZBI",
         "platform": "trinkfon",
         "bugun": 0,
-        "alinan": 0,
-        "kalan": 28000000,
+        "alinan": 2400,
+        "kalan": 27997600,
         "degerleme": 0,
         "yuzde": 0,
         "durum": "son 60 gün",
@@ -132,12 +132,12 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 130000,
-    toplam: 20702285,
+    bugun: 132500,
+    toplam: 20707185,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 15909575,
+        "toplam": 15912075,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
@@ -158,7 +158,7 @@ export const BULTEN = {
     },
     {
         "ad": "trinkfon",
-        "toplam": 495100,
+        "toplam": 497500,
         "girisim": 4,
         "renk": "#7c3aed",
         "url": "https://kfs.trinkfon.com"
