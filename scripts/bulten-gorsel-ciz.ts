@@ -106,6 +106,13 @@ export const OLCU = {
   },
 } as const;
 
+// Sık ölçü: açık kampanyalar (7–8 kart) yukarıdaki ölçülerle hiçbir adaya sığmazsa kullanılır. Yalnız kutuların iç payı
+// daralır; yazı boyutu ve boşluk ritmi aynı kalır.
+const OLCU_SIK = {
+  post: { kartMin: 66, kutuH: 58, platKartH: 80, mkkH: 44 },
+  story: { kartMin: 94, kutuH: 68, platKartH: 104, mkkH: 58 },
+} as const;
+
 // Yazı boyutları: her biçimde ad (girişim/platform adı, yüzde, öne çıkan tutar), etiket ve değer için tek boyut.
 // *Satir = iki/üç satırlı kutularda taban çizgileri arası mesafe.
 const TIPO = {
@@ -134,7 +141,7 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
   const paddingX = 56;
   const icGenislik = w - paddingX * 2; // 968 px
   const A = ARALIK[mod];
-  const O = OLCU[mod];
+  let O: Record<keyof (typeof OLCU)['post'], number> = OLCU[mod];
   const T = TIPO[mod];
   const buyuk = (boyut: number) => boyut * BUYUK_HARF;
   const inis = (boyut: number) => boyut * ALT_UZANTI;
@@ -219,11 +226,13 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
     return { nGirisim, sabitH, boslukH, toplam: (kartH: number, olcek: number) => sabitH + nGirisim * kartH + boslukH * olcek };
   };
 
-  // İlk sığan aday seçilir (kart en kısa, boşluk 0,75 iken). Hiçbiri sığmazsa son aday (yalnız açık kampanyalar
-  // + bir kutu satırı) ve gerekirse 0,75'in altına inen boşluk ölçeği: bu, gündelik düzende beklenmeyen bir uç durumdur.
-  let secilen = adaylar[adaylar.length - 1];
-  for (const a of adaylar) {
-    if (olc(a).toplam(O.kartMin, ARALIK_EN_AZ_OLCEK) <= butce) { secilen = a; break; }
+  // İlk sığan aday seçilir (kart en kısa, boşluk 0,75 iken). Hiçbiri sığmazsa adaylar sık ölçüyle yeniden denenir.
+  // O da yetmezse (dokuz ve üstü açık kampanya) son aday ve 0,75'in altına inen boşluk ölçeği kalır.
+  const siganAday = () => adaylar.find((a) => olc(a).toplam(O.kartMin, ARALIK_EN_AZ_OLCEK) <= butce);
+  let secilen = siganAday();
+  if (!secilen) {
+    O = { ...O, ...OLCU_SIK[mod] };
+    secilen = siganAday() ?? adaylar[adaylar.length - 1];
   }
   const { nGirisim, sabitH, boslukH, toplam } = olc(secilen);
   const girisimler = [...aciklar, ...bitenler.slice(0, secilen.biten)];
@@ -346,7 +355,8 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
   const cubukW = icGenislik - 44;
 
   // Kart içi: iki satır ve aradaki ilerleme çubuğu dikeyde ortalanır; artan yerin %30'u üst ve alt paya,
-  // %20'şer çubuğun iki yanına gider. kartMin'de bile satırlar çubuğa 8 px'ten, kenara 13 px'ten yakın olmaz.
+  // %20'şer çubuğun iki yanına gider. Normal kartMin'de satırlar çubuğa 8 px'ten, kenara 13 px'ten yakın olmaz
+  // (sık ölçüde post için yaklaşık 5 ve 7 px).
   const satirUst = buyuk(T.ad);
   const satirAlt = Math.max(inis(T.ad), inis(T.etiket));
   const kartSabit = satirUst + satirAlt + O.ilerlemeH + satirUst + satirAlt;

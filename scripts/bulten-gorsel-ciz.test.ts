@@ -291,6 +291,28 @@ test('taşma: altı açık kart + tek kutu satırı + şerit sığmazsa şerit a
   }
 });
 
+for (const mod of ['post', 'story'] as const) {
+  test(`kalabalık gün ${mod}: 7–8 açık kampanya hepsi çizilir, boşluk ölçeği ve MKK payı korunur`, () => {
+    // 22 Aralık 2026 18:00 bülteni: sekiz açık kart hiçbir adaya sığmıyor, boşluklar 0,75'in çok altına iniyordu.
+    for (const n of [7, 8]) for (const biten of [0, 2]) for (const m of [0, 1]) for (const k of [0, 4, 7]) {
+      const acik = Array.from({ length: n }, (_, i) => ({ ...uc, ad: `ACIK ${i + 1}`, durum: `son ${i + 5} gün`, kalan: 1_000_000, yuzde: 20 }));
+      const bitenler = Array.from({ length: biten }, (_, i) => ({ ...uc, ad: `BITEN ${i + 1}`, durum: 'SONA ERDİ', kalan: null, yuzde: 101 }));
+      const s = bultenSvgCiz(mod, {
+        ...BULTEN,
+        girisimler: [...acik, ...bitenler],
+        yakinda: [...Array.from({ length: m }, (_, i) => ornekSerit(i)), ...Array.from({ length: k }, (_, i) => ornekKutu(i))],
+      });
+      const durum = `${mod} n=${n} biten=${biten} m=${m} k=${k}`;
+      for (const a of acik) assert.match(s, new RegExp(`kart:${a.ad};`), `${durum} ${a.ad}`);
+      if (k) assert.match(s, /data-yakinda="/, `${durum}: en az bir kutu`);
+      assert.ok(ozellik(s, 'aralik-olcek') >= ARALIK_EN_AZ_OLCEK, `${durum}: ölçek ${ozellik(s, 'aralik-olcek')}`);
+      assert.ok(ozellik(s, 'mkk-alt') + 24 <= ozellik(s, 'alt-ust') + 0.05, `${durum}: ${ozellik(s, 'mkk-alt')}`);
+      const bloklar = bloklariOku(s);
+      for (let i = 1; i < bloklar.length; i++) assert.ok(bloklar[i].y - (bloklar[i - 1].y + bloklar[i - 1].h) >= 8 - 0.05, `${durum}: ${bloklar[i].ad}`);
+    }
+  });
+}
+
 test('yakında önceliği: beş kart (üç biten) + şerit + uzun adlı beş kutu — kutuların hepsi çizilir, "+N kampanya" yok', () => {
   // 2 Aralık 2026 18:00 bülteni: "ŞİMDİ DAHA YÜKSEĞE!" kutuları iki satıra bölüyor, kutular bitenlerden önce kesiliyordu.
   const bes = [
