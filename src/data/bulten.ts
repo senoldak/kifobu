@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-22T09:01:37.566Z
+ * Son güncelleme: 2026-12-22T11:01:30.323Z
  */
 export interface Girisim {
   ad: string;
@@ -78,11 +78,11 @@ export const BULTEN = {
     {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
-        "bugun": 20000,
-        "alinan": 493700,
-        "kalan": 7506300,
+        "bugun": 40000,
+        "alinan": 513700,
+        "kalan": 7486300,
         "degerleme": 200000000,
-        "yuzde": 6.17,
+        "yuzde": 6.42,
         "durum": "son 46 gün",
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5"
     },
@@ -111,11 +111,11 @@ export const BULTEN = {
     {
         "ad": "FLEXVISION",
         "platform": "trinkfon",
-        "bugun": 25000,
-        "alinan": 30000,
-        "kalan": 12970000,
+        "bugun": 30000,
+        "alinan": 35000,
+        "kalan": 12965000,
         "degerleme": 0,
-        "yuzde": 0.23,
+        "yuzde": 0.26,
         "durum": "son 59 gün",
         "url": "https://kfs.trinkfon.com/projeler/flexvision/kampanya/"
     },
@@ -132,8 +132,8 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 105000,
-    toplam: 20677285,
+    bugun: 130000,
+    toplam: 20702285,
     liste: [
     {
         "ad": "fonbulucu",
@@ -151,14 +151,14 @@ export const BULTEN = {
     },
     {
         "ad": "fonventure",
-        "toplam": 493700,
+        "toplam": 513700,
         "girisim": 1,
         "renk": "#4f46e5",
         "url": "https://fonventure.com"
     },
     {
         "ad": "trinkfon",
-        "toplam": 490100,
+        "toplam": 495100,
         "girisim": 4,
         "renk": "#7c3aed",
         "url": "https://kfs.trinkfon.com"
