@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-23T13:01:42.706Z
+ * Son güncelleme: 2026-12-23T15:06:30.852Z
  */
 export interface Girisim {
   ad: string;
@@ -45,11 +45,11 @@ export const BULTEN = {
     {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
-        "bugun": 27500,
-        "alinan": 15944575,
-        "kalan": 4055425,
+        "bugun": 127500,
+        "alinan": 16044575,
+        "kalan": 3955425,
         "degerleme": 5000000000,
-        "yuzde": 79.72,
+        "yuzde": 80.22,
         "durum": "son 22 gün",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
@@ -111,33 +111,33 @@ export const BULTEN = {
     {
         "ad": "FLEXVISION",
         "platform": "trinkfon",
-        "bugun": 30000,
-        "alinan": 35000,
-        "kalan": 12965000,
+        "bugun": 0,
+        "alinan": 5000,
+        "kalan": 12995000,
         "degerleme": 138000000,
-        "yuzde": 0.26,
+        "yuzde": 0.03,
         "durum": "son 58 gün",
         "url": "https://kfs.trinkfon.com/projeler/flexvision/kampanya/"
     },
     {
         "ad": "RUZBI",
         "platform": "trinkfon",
-        "bugun": 9600,
-        "alinan": 9600,
-        "kalan": 27990400,
+        "bugun": 0,
+        "alinan": 0,
+        "kalan": 28000000,
         "degerleme": 228000000,
-        "yuzde": 0.03,
+        "yuzde": 0,
         "durum": "son 58 gün",
         "url": "https://kfs.trinkfon.com/projeler/ruzbi/kampanya/"
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 77100,
-    toplam: 20766885,
+    bugun: 137500,
+    toplam: 20827285,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 15944575,
+        "toplam": 16044575,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
@@ -158,7 +158,7 @@ export const BULTEN = {
     },
     {
         "ad": "trinkfon",
-        "toplam": 504700,
+        "toplam": 465100,
         "girisim": 4,
         "renk": "#7c3aed",
         "url": "https://kfs.trinkfon.com"

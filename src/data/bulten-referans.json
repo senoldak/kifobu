@@ -1,11 +1,11 @@
 {
-  "tarih": "22 Aralık 2026",
-  "sayi": 1596,
+  "tarih": "23 Aralık 2026",
+  "sayi": 1597,
   "girisimler": {
     "VISITEXTRA": 1327200,
     "NEUROX": 2456710,
-    "AIRCAR": 15917075,
-    "QUAD ROBOTICS": 523700,
+    "AIRCAR": 16044575,
+    "QUAD ROBOTICS": 533700,
     "GOVITO": 6500,
     "ECOHUB": 453600,
     "FLEXVISION": 5000,
@@ -14,7 +14,7 @@
   "mkk": {
     "platform": 18,
     "sirket": 181,
-    "yatirimci": 47424,
+    "yatirimci": 47425,
     "fon": "₺1,62 Milyar"
   }
 }
