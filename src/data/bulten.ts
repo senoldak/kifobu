@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-23T07:02:45.726Z
+ * Son güncelleme: 2026-12-23T09:01:43.078Z
  */
 export interface Girisim {
   ad: string;
@@ -122,18 +122,18 @@ export const BULTEN = {
     {
         "ad": "RUZBI",
         "platform": "trinkfon",
-        "bugun": 6400,
-        "alinan": 6400,
-        "kalan": 27993600,
+        "bugun": 9600,
+        "alinan": 9600,
+        "kalan": 27990400,
         "degerleme": 228000000,
-        "yuzde": 0.02,
+        "yuzde": 0.03,
         "durum": "son 58 gün",
         "url": "https://kfs.trinkfon.com/projeler/ruzbi/kampanya/"
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 51400,
-    toplam: 20741185,
+    bugun: 54600,
+    toplam: 20744385,
     liste: [
     {
         "ad": "fonbulucu",
@@ -158,7 +158,7 @@ export const BULTEN = {
     },
     {
         "ad": "trinkfon",
-        "toplam": 501500,
+        "toplam": 504700,
         "girisim": 4,
         "renk": "#7c3aed",
         "url": "https://kfs.trinkfon.com"
