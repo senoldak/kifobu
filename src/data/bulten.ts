@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-22T15:06:07.584Z
+ * Son güncelleme: 2026-12-23T07:02:45.726Z
  */
 export interface Girisim {
   ad: string;
@@ -39,18 +39,18 @@ export interface Yakinda {
 }
 
 export const BULTEN = {
-  tarih: '22 Aralık 2026',
-  sayi: 1596,
+  tarih: '23 Aralık 2026',
+  sayi: 1597,
   girisimler: [
     {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
-        "bugun": 67500,
-        "alinan": 15917075,
-        "kalan": 4082925,
+        "bugun": 5000,
+        "alinan": 15922075,
+        "kalan": 4077925,
         "degerleme": 5000000000,
-        "yuzde": 79.58,
-        "durum": "son 23 gün",
+        "yuzde": 79.61,
+        "durum": "son 22 gün",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
     {
@@ -61,7 +61,7 @@ export const BULTEN = {
         "kalan": 3672800,
         "degerleme": 50000000,
         "yuzde": 26.54,
-        "durum": "son 23 gün",
+        "durum": "son 22 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
@@ -72,18 +72,18 @@ export const BULTEN = {
         "kalan": 9543290,
         "degerleme": 100000000,
         "yuzde": 20.47,
-        "durum": "son 44 gün",
+        "durum": "son 43 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
     {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
-        "bugun": 50000,
-        "alinan": 523700,
-        "kalan": 7476300,
+        "bugun": 10000,
+        "alinan": 533700,
+        "kalan": 7466300,
         "degerleme": 200000000,
-        "yuzde": 6.54,
-        "durum": "son 46 gün",
+        "yuzde": 6.67,
+        "durum": "son 45 gün",
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5"
     },
     {
@@ -94,7 +94,7 @@ export const BULTEN = {
         "kalan": 23546400,
         "degerleme": 174000000,
         "yuzde": 1.89,
-        "durum": "son 45 gün",
+        "durum": "son 44 gün",
         "url": "https://kfs.trinkfon.com/projeler/ecohub/kampanya/"
     },
     {
@@ -105,39 +105,39 @@ export const BULTEN = {
         "kalan": 2493500,
         "degerleme": 71389000,
         "yuzde": 0.26,
-        "durum": "son 34 gün",
+        "durum": "son 33 gün",
         "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/"
     },
     {
         "ad": "FLEXVISION",
         "platform": "trinkfon",
-        "bugun": 0,
-        "alinan": 5000,
-        "kalan": 12995000,
+        "bugun": 30000,
+        "alinan": 35000,
+        "kalan": 12965000,
         "degerleme": 138000000,
-        "yuzde": 0.03,
-        "durum": "son 59 gün",
+        "yuzde": 0.26,
+        "durum": "son 58 gün",
         "url": "https://kfs.trinkfon.com/projeler/flexvision/kampanya/"
     },
     {
         "ad": "RUZBI",
         "platform": "trinkfon",
-        "bugun": 0,
-        "alinan": 0,
-        "kalan": 28000000,
+        "bugun": 6400,
+        "alinan": 6400,
+        "kalan": 27993600,
         "degerleme": 228000000,
-        "yuzde": 0,
-        "durum": "son 60 gün",
+        "yuzde": 0.02,
+        "durum": "son 58 gün",
         "url": "https://kfs.trinkfon.com/projeler/ruzbi/kampanya/"
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 117500,
-    toplam: 20689785,
+    bugun: 51400,
+    toplam: 20741185,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 15917075,
+        "toplam": 15922075,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
@@ -151,14 +151,14 @@ export const BULTEN = {
     },
     {
         "ad": "fonventure",
-        "toplam": 523700,
+        "toplam": 533700,
         "girisim": 1,
         "renk": "#4f46e5",
         "url": "https://fonventure.com"
     },
     {
         "ad": "trinkfon",
-        "toplam": 465100,
+        "toplam": 501500,
         "girisim": 4,
         "renk": "#7c3aed",
         "url": "https://kfs.trinkfon.com"
@@ -194,8 +194,7 @@ export const BULTEN = {
   mkk: {
     "platform": 18,
     "sirket": 181,
-    "yatirimci": 47424,
-    "fon": "₺1,62 Milyar",
-    "bayat": true
+    "yatirimci": 47425,
+    "fon": "₺1,62 Milyar"
 },
 };
