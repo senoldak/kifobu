@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-24T07:03:00.614Z
+ * Son güncelleme: 2026-12-24T09:01:34.339Z
  */
 export interface Girisim {
   ad: string;
@@ -89,13 +89,24 @@ export const BULTEN = {
     {
         "ad": "ECOHUB",
         "platform": "trinkfon",
-        "bugun": 0,
-        "alinan": 453600,
-        "kalan": 23546400,
+        "bugun": 402000,
+        "alinan": 855600,
+        "kalan": 23144400,
         "degerleme": 174000000,
-        "yuzde": 1.89,
+        "yuzde": 3.56,
         "durum": "son 43 gün",
         "url": "https://kfs.trinkfon.com/projeler/ecohub/kampanya/"
+    },
+    {
+        "ad": "FLEXVISION",
+        "platform": "trinkfon",
+        "bugun": 35000,
+        "alinan": 40000,
+        "kalan": 12960000,
+        "degerleme": 138000000,
+        "yuzde": 0.3,
+        "durum": "son 57 gün",
+        "url": "https://kfs.trinkfon.com/projeler/flexvision/kampanya/"
     },
     {
         "ad": "GOVITO",
@@ -107,17 +118,6 @@ export const BULTEN = {
         "yuzde": 0.26,
         "durum": "son 32 gün",
         "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/"
-    },
-    {
-        "ad": "FLEXVISION",
-        "platform": "trinkfon",
-        "bugun": 30000,
-        "alinan": 35000,
-        "kalan": 12965000,
-        "degerleme": 138000000,
-        "yuzde": 0.26,
-        "durum": "son 57 gün",
-        "url": "https://kfs.trinkfon.com/projeler/flexvision/kampanya/"
     },
     {
         "ad": "RUZBI",
@@ -132,8 +132,8 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 135600,
-    toplam: 20962885,
+    bugun: 542600,
+    toplam: 21369885,
     liste: [
     {
         "ad": "fonbulucu",
@@ -150,18 +150,18 @@ export const BULTEN = {
         "url": "https://fonangels.com"
     },
     {
+        "ad": "trinkfon",
+        "toplam": 911700,
+        "girisim": 4,
+        "renk": "#7c3aed",
+        "url": "https://kfs.trinkfon.com"
+    },
+    {
         "ad": "fonventure",
         "toplam": 593700,
         "girisim": 1,
         "renk": "#4f46e5",
         "url": "https://fonventure.com"
-    },
-    {
-        "ad": "trinkfon",
-        "toplam": 504700,
-        "girisim": 4,
-        "renk": "#7c3aed",
-        "url": "https://kfs.trinkfon.com"
     }
 ] as Platform[],
   },
