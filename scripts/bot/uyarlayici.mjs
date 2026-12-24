@@ -6,7 +6,7 @@
 // Sonuc = { kimlik, durum: 'yazildi' | 'elendi' | 'bekliyor', gerekce?, hata?, slug?, havuzda? }
 // Sonucu olmayan aday bekliyor kalır (puanlanamadı, denetim tamamlanamadı, süre ya da Gemini payı doldu).
 import { KAYNAKLAR, anahtarlar, baslikTemiz, benzer, konuIcindeMi, tamMetin } from './kaynaklar.mjs';
-import { MIN_DEGER, onbellekliPuanla, taslakYaz, derlemeYaz, derlemeUzat, derlemeHedefi } from './yazar.mjs';
+import { esikBul, onbellekliPuanla, taslakYaz, derlemeYaz, derlemeUzat, derlemeHedefi } from './yazar.mjs';
 import { HAFIZA_SAAT, hafizaKur, kayitKur, tekrarBul } from './tekrar.mjs';
 import { ayniOlayMi, ciftleriKur, onbellekliEsle, ozelAdlar, uygula } from './esleme.mjs';
 import { gommeliEsle } from './esleme-gomme.mjs';
@@ -306,7 +306,7 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
       }
     }
 
-    // c) Kapsam ve haber değeri: her olaya 0–100 puan (0 kapsam dışı). MIN_DEGER altı yazılmaz.
+    // c) Kapsam ve haber değeri: her olaya 0–100 puan (0 kapsam dışı). Puanın kaynağına göre eşik (esikBul: Decisions 52, Flash 55) altı yazılmaz.
     //    Sıralama: puan, sonra yerli kaynak, sonra yeniden eskiye. Gemini hatası olayları yazara göndermez (emin değilse yayımlama):
     //    olaylar görülmedi kalır, sonraki turda yeniden puanlanır.
     const puan = new Map();
@@ -323,9 +323,10 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
       const eleme = sonuc !== null;
       if (eleme) sonuc.forEach((p, n) => puan.set(sira[n], p));
       if (eleme) {
-        const disari = sira.filter((g) => puan.get(g) < MIN_DEGER);
+        const esik = (g) => esikBul(durum.puan[grupAnahtar(g)]?.kaynak);
+        const disari = sira.filter((g) => puan.get(g) < esik(g));
         for (const g of disari) {
-          const gerekce = puan.get(g) === 0 ? 'kapsam dışı' : `düşük haber değeri (${puan.get(g)}, eşik ${MIN_DEGER})`;
+          const gerekce = puan.get(g) === 0 ? 'kapsam dışı' : `düşük haber değeri (${puan.get(g)}, eşik ${esik(g)})`;
           log(`${gerekce}: ${g.uyeler[0].baslik}`);
           ele(g, gerekce);
         }
@@ -333,7 +334,7 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
         // Puanı gelmeyen olay (model atladı) bu tur yazılmaz, görülmedi kalır ve sonraki turda yeniden sorulur.
         const puansiz = sira.filter((g) => puan.get(g) === undefined).length;
         if (puansiz) console.warn(`Ön eleme: ${puansiz} olay puansız kaldı, sonraki tura bırakıldı.`);
-        sira = sira.filter((g) => puan.get(g) >= MIN_DEGER);
+        sira = sira.filter((g) => puan.get(g) >= esik(g));
       } else {
         puan.clear();
         sira = [];

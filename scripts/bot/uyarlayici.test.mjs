@@ -289,6 +289,21 @@ test('isle: kapsam dışı (0) ve düşük değer (< MIN_DEGER) elendi; puanlana
   assert.equal(yazilan.length, 1);
 });
 
+test('isle: eşik puanın kaynağına göre: Decisions 52 geçer, 51 düşer; Flash 54 düşer', async () => {
+  for (const [kaynak, p, durumu] of [['karar', 52, 'yazildi'], ['karar', 51, 'elendi'], ['flash', 54, 'elendi']]) {
+    const { u } = kur({
+      bag: {
+        onbellekliPuanla: async (basliklar, anahtarlar, kayit) => {
+          for (const k of anahtarlar) kayit[k] = { puan: p, kaynak };
+          return basliklar.map(() => p);
+        },
+      },
+    });
+    const a = oge(K1, 'a1', BASLIK);
+    assert.equal(sonucu(await u.isle([aday(a)]), a).durum, durumu, `${kaynak} ${p}`);
+  }
+});
+
 test('isle: puanlama hatası: hiçbir şey yazılmaz, hiçbir olay işaretlenmez, Sonuc yok', async () => {
   const { u, yazilan, cagri, durum } = kur({ bag: { onbellekliPuanla: async () => { throw new Error('kota'); } } });
   const a = oge(K1, 'a1', BASLIK);

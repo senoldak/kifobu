@@ -14,8 +14,8 @@ test('onbellekliPuanla: karar açık → Flash çağrılmaz', async () => {
   const karar = async (a) => ((girdi = a), [70, 10]);
   const p = await onbellekliPuanla(['Birinci', 'İkinci'], ['x', 'y'], kayit, { kall: flashYok, karar, env: ACIK, zaman: 't1' });
   assert.deepEqual(p, [70, 10]);
-  assert.deepEqual(kayit.x, { puan: 70, olcek: 100, surum: 2, kaynak: 'karar', zaman: 't1' });
-  assert.deepEqual(kayit.y, { puan: 10, olcek: 100, surum: 2, kaynak: 'karar', zaman: 't1' });
+  assert.deepEqual(kayit.x, { puan: 70, olcek: 100, surum: 3, kaynak: 'karar', zaman: 't1' });
+  assert.deepEqual(kayit.y, { puan: 10, olcek: 100, surum: 3, kaynak: 'karar', zaman: 't1' });
   assert.equal(girdi.amac, 'yazar/puan');
   assert.equal(girdi.bantlar, BANTLAR);
   assert.equal(girdi.yonerge, PUAN_YONERGESI);
@@ -35,7 +35,7 @@ test("onbellekliPuanla: başarısız parça Flash'a", async () => {
   assert.deepEqual(p, [70, 33]);
   assert.ok(flashPrompt.includes('0. İkinci') && !flashPrompt.includes('Birinci'));
   assert.equal(kayit.x.kaynak, 'karar');
-  assert.deepEqual(kayit.y, { puan: 33, olcek: 100, surum: 2, kaynak: 'flash', zaman: 't1' });
+  assert.deepEqual(kayit.y, { puan: 33, olcek: 100, surum: 3, kaynak: 'flash', zaman: 't1' });
 });
 
 test('onbellekliPuanla: null cevap puansız kalır', async () => {
@@ -67,7 +67,7 @@ test('onbellekliPuanla: GEMINI_KARAR=0 → bugünkü yol', async () => {
 });
 
 test('onbellekliPuanla: surum 1 kaydı yeniden sorulur', async () => {
-  const kayit = { x: { puan: 95, olcek: 100, zaman: 't0' }, y: { puan: 50, olcek: 100, surum: 2, kaynak: 'flash', zaman: 't0' } };
+  const kayit = { x: { puan: 95, olcek: 100, zaman: 't0' }, y: { puan: 50, olcek: 100, surum: 3, kaynak: 'flash', zaman: 't0' } };
   let metinler;
   const p = await onbellekliPuanla(['Eski', 'Güncel'], ['x', 'y'], kayit, {
     karar: async (a) => ((metinler = a.metinler), [40]),
@@ -77,11 +77,11 @@ test('onbellekliPuanla: surum 1 kaydı yeniden sorulur', async () => {
   });
   assert.deepEqual(metinler, ['Eski']);
   assert.deepEqual(p, [40, 50]);
-  assert.equal(kayit.x.surum, 2);
+  assert.equal(kayit.x.surum, 3);
 });
 
 test('BANTLAR ve PUAN_SURUMU brifteki değerlerde', () => {
-  assert.equal(PUAN_SURUMU, 2);
+  assert.equal(PUAN_SURUMU, 3);
   assert.deepEqual(BANTLAR.map((b) => b.temsil), [0, 17, 45, 62, 80, 95]);
   assert.ok(!PUAN_YONERGESI.includes('Başlıklar:') && PUAN_YONERGESI.includes('Kararsızsan düşük'));
 });

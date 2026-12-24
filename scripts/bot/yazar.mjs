@@ -183,6 +183,11 @@ ${taslak.body}`,
 // kapsam dünya girişim ekosistemine açıldıktan sonra dünyadaki sıradan turlar 50–69 alıp eleniyor, günlük yazı 0–2'ye düşmüştü.
 // 2026-10-22 sahibinin kararıyla 55'e indi: Gemini kotası boştaydı, elenenlerin çoğu tam 55 alan 20–40 milyon dolarlık turlardı.
 export const MIN_DEGER = 55;
+// 24 Aralık 2026: gemini-decision-2 puanı için eşik 52. Aynı 1.145 soruda Decision 1'in 55'te geçirdiği haber sayısını korur;
+// Flash puanı (GEMINI_KARAR=0 ya da yedek yol) için MIN_DEGER kalır.
+export const MIN_DEGER_KARAR = 52;
+// kaynak: önbellek kaydındaki 'karar' | 'flash'; kaynağı olmayan puan MIN_DEGER kullanır.
+export const esikBul = (kaynak) => (kaynak === 'karar' ? MIN_DEGER_KARAR : MIN_DEGER);
 export const OLCEK = 100;
 const ELEME_SEMASI = {
   type: 'object',
@@ -229,7 +234,7 @@ ${basliklar.map((b, i) => `${i}. ${b}`).join('\n')}`,
 
 // Decisions API ile puanlama (Gemini 'score' sorusu): model sayı üretmez, bantlara olasılık verir; puan = round(Σ p × temsil).
 // Etiketler aşağıdaki bugünkü istemin bant tanımlarının kısa hâli; temsil değerleri bant ortasına yakın seçildi.
-// Eşik (MIN_DEGER) değişmez; bantlar yalnız sayıyı üretme biçimini değiştirir.
+// Bu puanların eşiği MIN_DEGER_KARAR'dır.
 export const BANTLAR = [
   { etiket: 'Kapsam dışı', temsil: 0 },
   { etiket: 'Okura neredeyse hiçbir şey söylemiyor', temsil: 17 },
@@ -253,11 +258,11 @@ Kapsamda ama zayıf = içeriksiz ortaklık duyurusu, PR/tanıtım kokan haber, s
 Okura neredeyse hiçbir şey söylemiyor = kapsamda ama okura neredeyse hiçbir şey söylemeyen haber.
 Kararsızsan düşük düzeyi seç: kifobu az ama konusunda haber yayımlar. Aynı önemdeki haberlerde Türkiye ile ilgili olana daha yüksek düzeyi ver.`;
 
-export const PUAN_SURUMU = 2;
+export const PUAN_SURUMU = 3; // 3: gemini-decision-2 puanları (24 Aralık 2026)
 export const PUAN_SORUSU = (baslik) => `Haber başlığı: ${soruMetni(baslik)}\nBu haberin kifobu okuru için haber değeri hangi düzeyde?`;
 
 /**
- * Önbellekli puanlama: önceki turlarda puanlanmış olay (kayit[anahtar] = { puan, olcek: 100, surum: 2, kaynak, zaman }) yeniden sorulmaz.
+ * Önbellekli puanlama: önceki turlarda puanlanmış olay (kayit[anahtar] = { puan, olcek: 100, surum: PUAN_SURUMU, kaynak, zaman }) yeniden sorulmaz.
  * Eski 0–5 ölçekli (olcek yok) ve eski sürümlü (surum yok ya da farklı) kayıtlar yok sayılır, yeniden puanlanır.
  * Önce Decisions API (karar; GEMINI_API_KEY varsa ve GEMINI_KARAR=0 değilse), cevap alınamayan başlıklar Flash-Lite'a (kall) gider;
  * karar'ın "cevapsız" (null) dediği başlık puansız kalır, Flash'a sorulmaz.

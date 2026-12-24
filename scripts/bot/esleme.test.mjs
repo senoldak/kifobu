@@ -75,7 +75,7 @@ test('onbellekliEsle: bilinen "aynı" çift tekrar sorulmaz, yeni evet kaydedili
 });
 
 test('onbellekliPuanla: kayıtlı puan yeniden sorulmaz', async () => {
-  const kayit = { x: { puan: 95, olcek: 100, surum: 2, kaynak: 'flash', zaman: 't0' } };
+  const kayit = { x: { puan: 95, olcek: 100, surum: 3, kaynak: 'flash', zaman: 't0' } };
   let sorulan;
   const p = await onbellekliPuanla(['Eski olay QQ1', 'Yeni olay QQ2'], ['x', 'y'], kayit, {
     zaman: 't1',
@@ -84,14 +84,14 @@ test('onbellekliPuanla: kayıtlı puan yeniden sorulmaz', async () => {
   });
   assert.deepEqual(p, [95, 20]);
   assert.ok(sorulan.includes('0. Yeni olay QQ2') && !sorulan.includes('QQ1'));
-  assert.deepEqual(kayit.y, { puan: 20, olcek: 100, surum: 2, kaynak: 'flash', zaman: 't1' });
+  assert.deepEqual(kayit.y, { puan: 20, olcek: 100, surum: 3, kaynak: 'flash', zaman: 't1' });
 });
 
 test('onbellekliPuanla: eski 0–5 ölçekli kayıt yok sayılır, yeniden puanlanır', async () => {
   const kayit = { x: { puan: 4, zaman: 't0' } };
   const p = await onbellekliPuanla(['Eski ölçekli olay'], ['x'], kayit, { zaman: 't1', env: {}, kall: async () => ({ puanlar: [{ nr: 0, puan: 75 }] }) });
   assert.deepEqual(p, [75]);
-  assert.deepEqual(kayit.x, { puan: 75, olcek: 100, surum: 2, kaynak: 'flash', zaman: 't1' });
+  assert.deepEqual(kayit.x, { puan: 75, olcek: 100, surum: 3, kaynak: 'flash', zaman: 't1' });
 });
 
 // Katman 4: aynı olay eşlemesi evet/hayır denetimidir; ana model düşerse yedek Gemma olur.

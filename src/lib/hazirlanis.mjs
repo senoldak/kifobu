@@ -9,8 +9,6 @@ import { diziZinciriMi } from './yazi-turu.ts';
 export { DIZI_NOTU } from './yapay-zeka-notu.ts';
 
 export const SAHIP = 'Şenol Dak';
-// Botun haber değeri eşiği (scripts/bot/yazar.mjs MIN_DEGER ile aynı; değişirse ikisi birlikte değişir).
-export const HABER_DEGERI_ESIGI = 55;
 
 export const AJANLAR = {
   nil: { ad: 'Nil', rol: 'İzci', yz: true, u: { sac: 'uzun', sacRenk: '#3b2a1f', ten: '#f2cfb0', ust: '#141a17', ustGolge: '#0c100e' } },
@@ -84,8 +82,8 @@ export function adimlar(h) {
   }
   if (!botHaberi(h)) return null;
   const deger = degerVar(h)
-    ? `Daha önce yazılıp yazılmadığına baktı; haber değerini 100 üzerinden ${h.haberDegeri} buldu. ${HABER_DEGERI_ESIGI}’in altındaki haberler yazılmaz.`
-    : `Daha önce yazılıp yazılmadığına baktı ve haber değerini puanladı. ${HABER_DEGERI_ESIGI}’in altındaki haberler yazılmaz.`;
+    ? `Daha önce yazılıp yazılmadığına baktı; haber değerini 100 üzerinden ${h.haberDegeri} buldu. Düşük puanlı haberler yazılmaz.`
+    : 'Daha önce yazılıp yazılmadığına baktı ve haber değerini puanladı. Düşük puanlı haberler yazılmaz.';
   if (derlemeMi(h)) {
     return [
       adim('nil', bulma(h, 'Haberleri')),
