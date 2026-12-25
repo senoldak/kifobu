@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-25T09:28:59.045Z",
+ "guncellendi": "2026-12-25T11:21:56.826Z",
  "gunler": {
   "2026-11-02": {
    "tur": 6,
@@ -823,13 +823,14 @@
    "bekleyen": 0
   },
   "2026-12-25": {
-   "tur": 6,
-   "bulunan": 1120,
-   "degerlendirilen": 28,
+   "tur": 7,
+   "bulunan": 1297,
+   "degerlendirilen": 35,
    "elenen": {
-    "dusuk-haber-degeri": 24,
+    "dusuk-haber-degeri": 29,
     "zaten-yazildi": 2,
-    "denetim-durdu": 2
+    "denetim-durdu": 3,
+    "diger": 1
    },
    "yazilan": 0,
    "yayimlanan": 0,
