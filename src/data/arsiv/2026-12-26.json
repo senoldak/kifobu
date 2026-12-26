@@ -1,0 +1,149 @@
+{
+  "tarih": "2026-12-26",
+  "sayi": 1600,
+  "baslangic": false,
+  "girisimler": [
+    {
+      "ad": "VISITEXTRA",
+      "platform": "fonangels",
+      "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803",
+      "bugun": 500,
+      "alinan": 1327700,
+      "kalan": 3672300,
+      "hedef": 5000000,
+      "degerleme": 50000000,
+      "yuzde": 26.55,
+      "durum": "son 19 gün",
+      "veriAlinamadi": false,
+      "birikmis": false
+    },
+    {
+      "ad": "NEUROX",
+      "platform": "fonangels",
+      "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982",
+      "bugun": 0,
+      "alinan": 2458150,
+      "kalan": 9541850,
+      "hedef": 12000000,
+      "degerleme": 100000000,
+      "yuzde": 20.48,
+      "durum": "son 40 gün",
+      "veriAlinamadi": false,
+      "birikmis": false
+    },
+    {
+      "ad": "AIRCAR",
+      "platform": "fonbulucu",
+      "url": "https://invest.fonbulucu.com/kampanya/2PJ82S",
+      "bugun": 166600,
+      "alinan": 16935930,
+      "kalan": 3064070,
+      "hedef": 20000000,
+      "degerleme": 5000000000,
+      "yuzde": 84.68,
+      "durum": "son 19 gün",
+      "veriAlinamadi": false,
+      "birikmis": false
+    },
+    {
+      "ad": "QUAD ROBOTICS",
+      "platform": "fonventure",
+      "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5",
+      "bugun": 0,
+      "alinan": 611700,
+      "kalan": 7388300,
+      "hedef": 8000000,
+      "degerleme": 200000000,
+      "yuzde": 7.65,
+      "durum": "son 42 gün",
+      "veriAlinamadi": false,
+      "birikmis": false
+    },
+    {
+      "ad": "GOVITO",
+      "platform": "trinkfon",
+      "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/",
+      "bugun": 0,
+      "alinan": 6500,
+      "kalan": 2493500,
+      "hedef": 2500000,
+      "degerleme": 71389000,
+      "yuzde": 0.26,
+      "durum": "son 30 gün",
+      "veriAlinamadi": false,
+      "birikmis": false
+    },
+    {
+      "ad": "ECOHUB",
+      "platform": "trinkfon",
+      "url": "https://kfs.trinkfon.com/projeler/ecohub/kampanya/",
+      "bugun": 0,
+      "alinan": 855600,
+      "kalan": 23144400,
+      "hedef": 24000000,
+      "degerleme": 174000000,
+      "yuzde": 3.57,
+      "durum": "son 41 gün",
+      "veriAlinamadi": false,
+      "birikmis": false
+    },
+    {
+      "ad": "FLEXVISION",
+      "platform": "trinkfon",
+      "url": "https://kfs.trinkfon.com/projeler/flexvision/kampanya/",
+      "bugun": 0,
+      "alinan": 45000,
+      "kalan": 12955000,
+      "hedef": 13000000,
+      "degerleme": 138000000,
+      "yuzde": 0.35,
+      "durum": "son 55 gün",
+      "veriAlinamadi": false,
+      "birikmis": false
+    },
+    {
+      "ad": "RUZBI",
+      "platform": "trinkfon",
+      "url": "https://kfs.trinkfon.com/projeler/ruzbi/kampanya/",
+      "bugun": 0,
+      "alinan": 9600,
+      "kalan": 27990400,
+      "hedef": 28000000,
+      "degerleme": 228000000,
+      "yuzde": 0.03,
+      "durum": "son 55 gün",
+      "veriAlinamadi": false,
+      "birikmis": false
+    }
+  ],
+  "platformlar": [
+    {
+      "anahtar": "fonangels",
+      "ad": "fonangels",
+      "renk": "#f47b3d",
+      "bugun": 500,
+      "toplam": 3785850
+    },
+    {
+      "anahtar": "fonbulucu",
+      "ad": "fonbulucu",
+      "renk": "#e5243e",
+      "bugun": 166600,
+      "toplam": 16935930
+    },
+    {
+      "anahtar": "fonventure",
+      "ad": "fonventure",
+      "renk": "#4f46e5",
+      "bugun": 0,
+      "toplam": 611700
+    },
+    {
+      "anahtar": "trinkfon",
+      "ad": "trinkfon",
+      "renk": "#7c3aed",
+      "bugun": 0,
+      "toplam": 916700
+    }
+  ]
+}

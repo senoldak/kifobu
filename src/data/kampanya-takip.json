@@ -182,7 +182,7 @@
     "hedef",
     "degerleme"
    ],
-   "kayipTur": 24
+   "kayipTur": 25
   },
   {
    "ad": "NEUROX",
@@ -240,8 +240,8 @@
    "degerleme": 5000000000,
    "baslangic": "2026-12-15",
    "bitis": "2027-01-14",
-   "toplanan": 16923430,
-   "yatirimci": 1141,
+   "toplanan": 16935930,
+   "yatirimci": 1143,
    "nitelikli": 18,
    "fonlandi": null,
    "onTalep": null,
