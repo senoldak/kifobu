@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-26T13:01:32.277Z
+ * Son güncelleme: 2026-12-27T07:03:00.158Z
  */
 export interface Girisim {
   ad: string;
@@ -39,29 +39,29 @@ export interface Yakinda {
 }
 
 export const BULTEN = {
-  tarih: '26 Aralık 2026',
-  sayi: 1600,
+  tarih: '27 Aralık 2026',
+  sayi: 1601,
   girisimler: [
     {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
-        "bugun": 166600,
-        "alinan": 16935930,
-        "kalan": 3064070,
+        "bugun": 11000,
+        "alinan": 16946930,
+        "kalan": 3053070,
         "degerleme": 5000000000,
-        "yuzde": 84.67,
-        "durum": "son 19 gün",
+        "yuzde": 84.73,
+        "durum": "son 18 gün",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 500,
+        "bugun": 0,
         "alinan": 1327700,
         "kalan": 3672300,
         "degerleme": 50000000,
         "yuzde": 26.55,
-        "durum": "son 19 gün",
+        "durum": "son 18 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
@@ -72,7 +72,7 @@ export const BULTEN = {
         "kalan": 9541850,
         "degerleme": 100000000,
         "yuzde": 20.48,
-        "durum": "son 40 gün",
+        "durum": "son 39 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
     {
@@ -83,7 +83,7 @@ export const BULTEN = {
         "kalan": 7388300,
         "degerleme": 200000000,
         "yuzde": 7.64,
-        "durum": "son 42 gün",
+        "durum": "son 41 gün",
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5"
     },
     {
@@ -94,7 +94,7 @@ export const BULTEN = {
         "kalan": 23144400,
         "degerleme": 174000000,
         "yuzde": 3.56,
-        "durum": "son 41 gün",
+        "durum": "son 40 gün",
         "url": "https://kfs.trinkfon.com/projeler/ecohub/kampanya/"
     },
     {
@@ -105,7 +105,7 @@ export const BULTEN = {
         "kalan": 12955000,
         "degerleme": 138000000,
         "yuzde": 0.34,
-        "durum": "son 55 gün",
+        "durum": "son 54 gün",
         "url": "https://kfs.trinkfon.com/projeler/flexvision/kampanya/"
     },
     {
@@ -116,7 +116,7 @@ export const BULTEN = {
         "kalan": 2493500,
         "degerleme": 71389000,
         "yuzde": 0.26,
-        "durum": "son 30 gün",
+        "durum": "son 29 gün",
         "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/"
     },
     {
@@ -127,17 +127,17 @@ export const BULTEN = {
         "kalan": 27990400,
         "degerleme": 228000000,
         "yuzde": 0.03,
-        "durum": "son 55 gün",
+        "durum": "son 54 gün",
         "url": "https://kfs.trinkfon.com/projeler/ruzbi/kampanya/"
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 167100,
-    toplam: 22250180,
+    bugun: 11000,
+    toplam: 22261180,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 16935930,
+        "toplam": 16946930,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
