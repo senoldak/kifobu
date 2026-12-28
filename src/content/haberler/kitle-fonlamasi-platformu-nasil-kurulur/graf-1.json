@@ -1,0 +1,31 @@
+{
+ "tittel": "Platform kuruluşu için aranan asgari sermaye 2026'da Tebliğ'deki tutarın katı oldu",
+ "under": "Kuruluş ve listeye alınma için asgari sermaye",
+ "enhet": "Kuruluş ve listeye alınma için asgari sermaye",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Sermaye Piyasası Kurulu"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Asgari sermaye",
+   "punkter": [
+    {
+     "x": "2021",
+     "y": 1000000
+    },
+    {
+     "x": "2026",
+     "y": 15000000
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "2026"
+  ]
+ }
+}

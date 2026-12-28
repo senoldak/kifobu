@@ -1,0 +1,50 @@
+{
+ "tittel": "Listedeki platformların çoğu 2023 ve 2024'te listeye alındı",
+ "under": "Bugün listede olan platformlar, listeye alınma yılına göre sayı",
+ "enhet": "Bugün listede olan platformlar, listeye alınma yılına göre sayı",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Sermaye Piyasası Kurulu"
+ },
+ "form": "bidrag",
+ "serier": [
+  {
+   "navn": "Listeye alınan",
+   "punkter": [
+    {
+     "x": "2021",
+     "y": 4
+    },
+    {
+     "x": "2022",
+     "y": 2
+    },
+    {
+     "x": "2023",
+     "y": 5
+    },
+    {
+     "x": "2024",
+     "y": 5
+    },
+    {
+     "x": "2025",
+     "y": 2
+    },
+    {
+     "x": "2026",
+     "y": 0
+    }
+   ]
+  },
+  {
+   "navn": "Toplam",
+   "punkter": [
+    {
+     "x": "Toplam",
+     "y": 18
+    }
+   ]
+  }
+ ]
+}
