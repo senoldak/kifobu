@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-27T15:04:14.136Z
+ * Son güncelleme: 2026-12-28T07:02:46.169Z
  */
 export interface Girisim {
   ad: string;
@@ -39,51 +39,51 @@ export interface Yakinda {
 }
 
 export const BULTEN = {
-  tarih: '27 Aralık 2026',
-  sayi: 1601,
+  tarih: '28 Aralık 2026',
+  sayi: 1602,
   girisimler: [
     {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
-        "bugun": 71000,
-        "alinan": 17006930,
-        "kalan": 2993070,
+        "bugun": 166200,
+        "alinan": 17173130,
+        "kalan": 2826870,
         "degerleme": 5000000000,
-        "yuzde": 85.03,
-        "durum": "son 18 gün",
+        "yuzde": 85.86,
+        "durum": "son 17 gün",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
     {
         "ad": "VISITEXTRA",
         "platform": "fonangels",
-        "bugun": 0,
-        "alinan": 1327700,
-        "kalan": 3672300,
+        "bugun": 1500,
+        "alinan": 1329200,
+        "kalan": 3670800,
         "degerleme": 50000000,
-        "yuzde": 26.55,
-        "durum": "son 18 gün",
+        "yuzde": 26.58,
+        "durum": "son 17 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/visitextra?pid=1803"
     },
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 0,
-        "alinan": 2458150,
-        "kalan": 9541850,
+        "bugun": 1500,
+        "alinan": 2459650,
+        "kalan": 9540350,
         "degerleme": 100000000,
-        "yuzde": 20.48,
-        "durum": "son 39 gün",
+        "yuzde": 20.49,
+        "durum": "son 38 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
     {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
-        "bugun": 0,
-        "alinan": 611700,
-        "kalan": 7388300,
+        "bugun": 66500,
+        "alinan": 678200,
+        "kalan": 7321800,
         "degerleme": 200000000,
-        "yuzde": 7.64,
-        "durum": "son 41 gün",
+        "yuzde": 8.47,
+        "durum": "son 40 gün",
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5"
     },
     {
@@ -94,7 +94,7 @@ export const BULTEN = {
         "kalan": 23144400,
         "degerleme": 174000000,
         "yuzde": 3.56,
-        "durum": "son 40 gün",
+        "durum": "son 39 gün",
         "url": "https://kfs.trinkfon.com/projeler/ecohub/kampanya/"
     },
     {
@@ -105,7 +105,7 @@ export const BULTEN = {
         "kalan": 12955000,
         "degerleme": 138000000,
         "yuzde": 0.34,
-        "durum": "son 54 gün",
+        "durum": "son 53 gün",
         "url": "https://kfs.trinkfon.com/projeler/flexvision/kampanya/"
     },
     {
@@ -116,7 +116,7 @@ export const BULTEN = {
         "kalan": 2493500,
         "degerleme": 71389000,
         "yuzde": 0.26,
-        "durum": "son 29 gün",
+        "durum": "son 28 gün",
         "url": "https://kfs.trinkfon.com/projeler/govito-guvenilir-vip-transfer/kampanya/"
     },
     {
@@ -127,24 +127,24 @@ export const BULTEN = {
         "kalan": 27990400,
         "degerleme": 228000000,
         "yuzde": 0.03,
-        "durum": "son 54 gün",
+        "durum": "son 53 gün",
         "url": "https://kfs.trinkfon.com/projeler/ruzbi/kampanya/"
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 71000,
-    toplam: 22321180,
+    bugun: 235700,
+    toplam: 22556880,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 17006930,
+        "toplam": 17173130,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
     },
     {
         "ad": "fonangels",
-        "toplam": 3785850,
+        "toplam": 3788850,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
@@ -158,7 +158,7 @@ export const BULTEN = {
     },
     {
         "ad": "fonventure",
-        "toplam": 611700,
+        "toplam": 678200,
         "girisim": 1,
         "renk": "#4f46e5",
         "url": "https://fonventure.com"
