@@ -1,0 +1,31 @@
+{
+ "tittel": "Tohum çıkınca SPK listesi bir platform eksiliyor",
+ "under": "Platform sayısı, SPK listesi ve Kurul Bülteni kararı",
+ "enhet": "Platform sayısı, SPK listesi ve Kurul Bülteni kararı",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SPK"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Platform sayısı",
+   "punkter": [
+    {
+     "x": "Listede kalan",
+     "y": 17
+    },
+    {
+     "x": "Çıkan: Tohum",
+     "y": 1
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "Çıkan: Tohum"
+  ]
+ }
+}
