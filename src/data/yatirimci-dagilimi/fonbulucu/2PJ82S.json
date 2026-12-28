@@ -3,8 +3,8 @@
  "platform": "fonbulucu",
  "campaignId": 8975,
  "durum": "suruyor",
- "platformToplami": 17006930,
- "platformYatirimci": 1144,
+ "platformToplami": 17345630,
+ "platformYatirimci": 1152,
  "platformNitelikli": 18,
  "hedef": 20000000,
  "bitis": "2027-01-14",
@@ -12,16 +12,16 @@
   "kisi": 1838,
   "tutar": 24710500
  },
- "uretildi": "2026-12-27T15:03:34.213Z",
- "yatirimSayisi": 1269,
- "toplam": 17006930,
+ "uretildi": "2026-12-28T15:04:00.872Z",
+ "yatirimSayisi": 1313,
+ "toplam": 17345630,
  "uyari": null,
- "hhi": 44,
- "enBuyukPay": 2.939978,
+ "hhi": 42,
+ "enBuyukPay": 2.88257,
  "enBuyukKurumsal": false,
- "ilk10Pay": 15.687723,
- "ilk50Pay": 34.561793,
- "yarisiniGetiren": 124,
+ "ilk10Pay": 15.381396,
+ "ilk50Pay": 33.886921,
+ "yarisiniGetiren": 130,
  "dilimler": [
   {
    "alt": 0,
@@ -33,40 +33,40 @@
   {
    "alt": 1000,
    "ust": 5000,
-   "yatirim": 404,
-   "yatirimPay": 31.836091,
-   "tutarPay": 6.578924
+   "yatirim": 424,
+   "yatirimPay": 32.29246,
+   "tutarPay": 6.869586
   },
   {
    "alt": 5000,
    "ust": 10000,
-   "yatirim": 283,
-   "yatirimPay": 22.301024,
-   "tutarPay": 8.609755
+   "yatirim": 295,
+   "yatirimPay": 22.467631,
+   "tutarPay": 8.80484
   },
   {
    "alt": 10000,
    "ust": 50000,
-   "yatirim": 513,
-   "yatirimPay": 40.425532,
-   "tutarPay": 44.663569
+   "yatirim": 525,
+   "yatirimPay": 39.984768,
+   "tutarPay": 44.961768
   },
   {
    "alt": 50000,
    "ust": 250000,
    "yatirim": 62,
-   "yatirimPay": 4.885737,
-   "tutarPay": 28.046802
+   "yatirimPay": 4.722011,
+   "tutarPay": 27.499145
   },
   {
    "alt": 250000,
    "ust": null,
    "yatirim": 7,
-   "yatirimPay": 0.551615,
-   "tutarPay": 12.100949
+   "yatirimPay": 0.53313,
+   "tutarPay": 11.86466
   }
  ],
- "ortalama": 13402,
+ "ortalama": 13211,
  "ortanca": 5000,
  "kurumsalPay": 0,
  "gunluk": [
@@ -120,7 +120,11 @@
   },
   {
    "tarih": "2026-12-27",
-   "tutar": 63000
+   "tutar": 98000
+  },
+  {
+   "tarih": "2026-12-28",
+   "tutar": 303700
   }
  ],
  "saatlik": [],
@@ -128,15 +132,15 @@
  "sikTutarlar": [
   {
    "tutar": 10000,
-   "adet": 273
+   "adet": 278
   },
   {
    "tutar": 5000,
-   "adet": 257
+   "adet": 268
   },
   {
    "tutar": 2500,
-   "adet": 252
+   "adet": 257
   },
   {
    "tutar": 3000,
@@ -144,7 +148,7 @@
   },
   {
    "tutar": 20000,
-   "adet": 72
+   "adet": 75
   }
  ],
  "gunSaatAdet": [
@@ -518,6 +522,35 @@
     1,
     0,
     0,
+    2,
+    0,
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "tarih": "2026-12-28",
+   "adet": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    11,
+    5,
+    2,
+    4,
+    5,
+    4,
+    2,
+    2,
+    3,
+    2,
+    0,
     0,
     0,
     0,
@@ -526,6 +559,6 @@
    ]
   }
  ],
- "yariyaSaat": 24,
+ "yariyaSaat": 25,
  "hedefeSaat": null
 }
