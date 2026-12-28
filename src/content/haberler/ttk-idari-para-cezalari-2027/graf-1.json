@@ -1,0 +1,47 @@
+{
+ "tittel": "En yüksek idari para cezası hamiline yazılı pay bildiriminde",
+ "under": "Yükümlülüğe göre idari para cezası, TL",
+ "enhet": "Yükümlülüğe göre idari para cezası, TL",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Ticaret Bakanlığı"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "2027",
+   "punkter": [
+    {
+     "x": "Tescil isteminde gecikme",
+     "y": 28370
+    },
+    {
+     "x": "Gerçeğe aykırı beyan",
+     "y": 56811
+    },
+    {
+     "x": "Ticaret unvanı ihlali",
+     "y": 56811
+    },
+    {
+     "x": "Defter ve belge",
+     "y": 113764
+    },
+    {
+     "x": "Finansal tablo",
+     "y": 113764
+    },
+    {
+     "x": "Hamiline yazılı pay bildirimi",
+     "y": 222169
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Hamiline yazılı pay bildirimi"
+  ]
+ }
+}

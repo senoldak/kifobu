@@ -1,0 +1,54 @@
+{
+ "tittel": "Her yükümlülükte ceza tutarı bir önceki yılın üstüne çıktı",
+ "under": "Yükümlülüğe göre idari para cezası, TL",
+ "enhet": "Yükümlülüğe göre idari para cezası, TL",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Ticaret Bakanlığı"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "2026",
+   "2027"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Her yükümlülükte ceza tutarı bir önceki yılın üstüne çıktı",
+   "punkter": [
+    {
+     "x": "Tescil isteminde gecikme",
+     "y": 22194,
+     "y2": 28370
+    },
+    {
+     "x": "Gerçeğe aykırı beyan",
+     "y": 44443,
+     "y2": 56811
+    },
+    {
+     "x": "Ticaret unvanı ihlali",
+     "y": 44443,
+     "y2": 56811
+    },
+    {
+     "x": "Defter ve belge",
+     "y": 88997,
+     "y2": 113764
+    },
+    {
+     "x": "Finansal tablo",
+     "y": 88997,
+     "y2": 113764
+    },
+    {
+     "x": "Hamiline yazılı pay bildirimi",
+     "y": 173801,
+     "y2": 222169
+    }
+   ]
+  }
+ ]
+}
