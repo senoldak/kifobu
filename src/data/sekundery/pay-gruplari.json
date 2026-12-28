@@ -544,6 +544,15 @@
   },
   "ZTECH-B": {
    "isin": "TREZNTK00016"
+  },
+  "EGRSM-B": {
+   "isin": "TREEGRS00012"
+  },
+  "EHBAT-D": {
+   "isin": "TREEHBA00038"
+  },
+  "EHBAT-B": {
+   "isin": "TREEHBA00012"
   }
  },
  "sirketler": {
