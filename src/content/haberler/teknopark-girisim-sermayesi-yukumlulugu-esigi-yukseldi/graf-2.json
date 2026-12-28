@@ -1,0 +1,31 @@
+{
+ "tittel": "Aktarım yapılmazsa istisna dışında kalan kazanç ayrılacak kaynağı aşıyor",
+ "under": "Yeni eşik tutarında teknopark istisnası olan şirket için",
+ "enhet": "Yeni eşik tutarında teknopark istisnası olan şirket için",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Resmî Gazete"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Tutar",
+   "punkter": [
+    {
+     "x": "Aktarılacak kaynak",
+     "y": 150000
+    },
+    {
+     "x": "İstisna dışı kazanç",
+     "y": 1000000
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "İstisna dışı kazanç"
+  ]
+ }
+}
