@@ -59,11 +59,11 @@ async function graph(kok, yol, alanlar, token, yontem = 'POST') {
     signal: AbortSignal.timeout(60_000),
   });
   const v = await res.json().catch(() => ({}));
-  if (!res.ok || v.error) throw new Error(`Graph ${res.status}: ${v.error?.message ?? 'bilinmeyen hata'}`);
+  if (!res.ok || v.error) throw Object.assign(new Error(`Graph ${res.status}: ${v.error?.message ?? 'bilinmeyen hata'}`), { durum: res.status });
   return v;
 }
 
-async function yayimla(kok, kullanici, token, alanlar) {
+async function yayimla(kok, kullanici, token, alanlar, { graph, bekle }) {
   const kap = await graph(kok, `${kullanici}/media`, alanlar, token);
   for (let i = 0; i < 20; i++) {
     const { status_code } = await graph(kok, kap.id, { fields: 'status_code' }, token, 'GET');
@@ -71,7 +71,31 @@ async function yayimla(kok, kullanici, token, alanlar) {
     if (status_code === 'ERROR' || status_code === 'EXPIRED') throw new Error(`Instagram medya kabı: ${status_code}`);
     await bekle(3_000);
   }
-  return (await graph(kok, `${kullanici}/media_publish`, { creation_id: kap.id }, token)).id;
+  try {
+    return (await graph(kok, `${kullanici}/media_publish`, { creation_id: kap.id }, token)).id;
+  } catch (e) {
+    // 4xx is an explicit refusal. On a timeout or 5xx the media may already be live, so it is never sent again.
+    throw Object.assign(e, { belirsiz: !(e.durum >= 400 && e.durum < 500) });
+  }
+}
+
+export const DENEME = 4;
+export const DENEME_ARASI = 45_000;
+/**
+ * Publishes one image and retries refusals. Right after a deploy Meta may fetch the image from a Cloudflare location that
+ * does not have it yet and receives the HTML 404 page ("Only photo or video can be accepted as media type"). Each attempt
+ * builds a new container with a new ?v= so a cached 404 is not reused.
+ */
+export async function yayimlaDayanikli(kok, kullanici, token, gorsel, alanlar, { graph: g = graph, bekle: b = bekle, uyar = () => {} } = {}) {
+  for (let i = 1; ; i++) {
+    try {
+      return await yayimla(kok, kullanici, token, { image_url: `${gorsel}?v=${Date.now()}-${i}`, ...alanlar }, { graph: g, bekle: b });
+    } catch (e) {
+      if (e.belirsiz || i >= DENEME) throw e;
+      uyar(i, e);
+      await b(DENEME_ARASI);
+    }
+  }
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
@@ -104,14 +128,14 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     process.exit(1);
   }
   const kok = token.startsWith('IG') ? 'https://graph.instagram.com' : 'https://graph.facebook.com';
-  const surum = `?v=${Date.now()}`;
   let hata = false;
-  for (const [ad, alanlar] of [
-    ['post', { image_url: a.post + surum, caption: metin }],
-    ['story', { image_url: a.story + surum, media_type: 'STORIES' }],
+  for (const [ad, gorsel, alanlar] of [
+    ['post', a.post, { caption: metin }],
+    ['story', a.story, { media_type: 'STORIES' }],
   ]) {
     try {
-      console.log(`[IG] ${ad} yayımlandı: ${await yayimla(kok, kullanici, token, alanlar)}`);
+      const uyar = (i, e) => console.log(`[IG] ${ad}: ${i}. deneme olmadı, yeniden denenecek: ${gizle(e.message)}`);
+      console.log(`[IG] ${ad} yayımlandı: ${await yayimlaDayanikli(kok, kullanici, token, gorsel, alanlar, { uyar })}`);
     } catch (e) {
       hata = true;
       console.error(`[IG] ${ad} gönderilemedi: ${gizle(e.message)}`);
