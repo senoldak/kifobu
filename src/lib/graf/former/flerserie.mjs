@@ -2,8 +2,8 @@
 // hizalar, renk sırasını verir. Bir seride olmayan x o seride boş (null) olur; hiçbir değer düşmez.
 import { tom } from '../felles.mjs';
 
-export const FARGER = ['g-f-su', 'g-f-kontur', 'g-f-gul', 'g-f-rod', 'g-f-su2', 'g-f-bar'];
-const NOKKEL = ['g-n-su', 'g-n-kontur', 'g-n-gul', 'g-n-rod', 'g-n-su2', 'g-n-bar'];
+export const FARGER = ['g-f-su', 'g-f-kontur', 'g-f-gul', 'g-f-su2', 'g-f-bar', 'g-f-rod'];
+const NOKKEL = ['g-n-su', 'g-n-kontur', 'g-n-gul', 'g-n-su2', 'g-n-bar', 'g-n-rod'];
 
 /** @param {import('../sema.mjs').Serie[]} serier */
 export function hizala(serier) {

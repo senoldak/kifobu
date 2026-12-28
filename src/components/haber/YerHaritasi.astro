@@ -15,8 +15,8 @@ const solda = h.cx > h.genislik * 0.75;
 <figure class="yh-harita">
   <svg viewBox={`0 0 ${h.genislik} ${h.yukseklik}`} role="img" aria-label={`Türkiye haritasında ${il}`}>
     <path d={h.yol} class="kara" />
-    <circle cx={h.cx} cy={h.cy} r="16" class="halka" />
-    <circle cx={h.cx} cy={h.cy} r="6" class="nokta" />
+    <circle cx={h.cx} cy={h.cy} r="16" class="halka" data-ipucu={`${il}\nGirişimin merkezi`} />
+    <circle cx={h.cx} cy={h.cy} r="6" class="nokta" data-ipucu={`${il}\nGirişimin merkezi`} />
     <text x={solda ? h.cx - 14 : h.cx + 14} y={h.cy - 14} class="ad" text-anchor={solda ? 'end' : 'start'}>{il}</text>
   </svg>
   <figcaption><b>{il}</b> · girişimin merkezi</figcaption>

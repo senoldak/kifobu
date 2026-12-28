@@ -116,7 +116,7 @@ const cetvel = (p: P) => {
               <line x1="14" x2={c.W - 14} y1="46" y2="46" class="c-cizgi" />
               <text x="14" y="62" class="c-sifir">0</text>
               {c.yerlesik.map((m) => (
-                <g class={m.sinif}>
+                <g class={m.sinif} data-ipucu={`${m.ad}\n${yaz(m.d, p)}`}>
                   <polyline points={m.sira === 'ust' ? `${m.px},40 ${m.px},36 ${m.lx},32` : `${m.px},52 ${m.px},56 ${m.lx},60`} class="c-cubuk" fill="none" />
                   <circle cx={m.px} cy="46" r="6.5" class="c-nokta" />
                   <text x={m.lx} y={m.sira === 'ust' ? 14 : 78} text-anchor="middle" class="c-etiket">{m.ad}</text>

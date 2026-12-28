@@ -1,7 +1,7 @@
 // Halka: tek seri, x = ad, y = pay. En büyük valg.maks (5) dilim + "Andre". Orta metin toplamı, dokununca dilimin payını yazar.
 import { ekle, esc, pay, kortEnhet, kortNavn, r2, tall, tekst, tom } from '../felles.mjs';
 
-const RENK = ['g-f-su', 'g-f-kontur', 'g-f-rod', 'g-f-gul', 'g-f-su2', 'g-f-bar'];
+const RENK = ['g-f-su', 'g-f-kontur', 'g-f-rod', 'g-f-rk4', 'g-f-su2', 'g-f-bar'];
 
 /** @param {import('../sema.mjs').GrafData} d @param {{ bred?: boolean }} [o] @returns {import('../sema.mjs').Tegning} */
 export function tegn(d, o = {}) {

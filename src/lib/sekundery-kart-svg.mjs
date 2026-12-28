@@ -74,12 +74,12 @@ function izgaraCiz(seri, y0, y1, { tekYon = false } = {}) {
     const x = SOL + (i % cols) * (tw + gap), y = y0 + Math.floor(i / cols) * (th + gap);
     const t = Math.min(1, Math.abs(r.deger) / ref);
     const taban = tekYon ? R.yesil : r.deger > 0 ? R.a : r.deger < 0 ? R.e : R.g;
-    p.push(`<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${tw.toFixed(1)}" height="${th.toFixed(1)}" fill="${taban}${hex2(0.1 + t * 0.85)}"/>`);
+    p.push(`<g data-ipucu="${kacis(`${r.kod}\n${r.yazi}\nSıra: ${i + 1} / ${N}`)}"><rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${tw.toFixed(1)}" height="${th.toFixed(1)}" fill="${taban}${hex2(0.1 + t * 0.85)}"/>`);
     const koyu = !tekYon && t > 0.55;
     // uzun kod ya da değer kareden taşmasın: sığmayan satır kendi genişliğine göre küçültülür
     const sigdir = (s) => Math.min(fs, (fs * (tw - 20)) / Math.max(1, genislik(s, { boyut: fs, agirlik: 800 })));
     p.push(metin(r.kod, x + 12, y + th * 0.42, { boyut: sigdir(r.kod), agirlik: 800, renk: koyu ? '#ffffff' : R.m }));
-    p.push(metin(r.yazi, x + 12, y + th * 0.42 + fs * 1.35, { boyut: sigdir(r.yazi), agirlik: 800, renk: koyu ? '#ffffff' : renkOf(r.deger, tekYon) }));
+    p.push(metin(r.yazi, x + 12, y + th * 0.42 + fs * 1.35, { boyut: sigdir(r.yazi), agirlik: 800, renk: koyu ? '#ffffff' : renkOf(r.deger, tekYon) }), '</g>');
   });
   return p.join('');
 }
@@ -103,8 +103,8 @@ export function kartSvg(k, tarih) {
     y = 384;
   }
   if (k.cubuk) {
-    p.push(`<rect x="${SOL}" y="${y + 10}" width="${SAG - SOL}" height="40" fill="${R.asim}"/>`);
-    p.push(`<rect x="${SOL}" y="${y + 10}" width="${((SAG - SOL) * k.cubuk.oran).toFixed(1)}" height="40" fill="${R.yesil}"/>`);
+    p.push(`<g data-ipucu="${kacis(`${k.cubuk.sol}\n${k.cubuk.sag}`)}"><rect x="${SOL}" y="${y + 10}" width="${SAG - SOL}" height="40" fill="${R.asim}"/>`);
+    p.push(`<rect x="${SOL}" y="${y + 10}" width="${((SAG - SOL) * k.cubuk.oran).toFixed(1)}" height="40" fill="${R.yesil}"/></g>`);
     p.push(metin(k.cubuk.sol, SOL, y + 92, { boyut: 28, agirlik: 700 }));
     p.push(metin(k.cubuk.sag, SAG, y + 92, { boyut: 28, agirlik: 700, hiza: 'end' }));
     y += 116;
@@ -113,9 +113,10 @@ export function kartSvg(k, tarih) {
   if (k.bilgiler?.length) {
     k.bilgiler.forEach((b, i) => {
       const yy = y + 70 + i * 84;
+      p.push(`<g data-ipucu="${kacis(`${b.ad}\n${b.deger}`)}"><rect x="${SOL}" y="${yy - 44}" width="${SAG - SOL}" height="72" fill="transparent"/>`);
       p.push(metin(b.ad, SOL, yy, { boyut: 30, agirlik: 600, renk: R.g2 }));
       p.push(metin(b.deger, SAG, yy, { boyut: 36, agirlik: 800, hiza: 'end' }));
-      p.push(`<rect x="${SOL}" y="${yy + 28}" width="${SAG - SOL}" height="1" fill="#e6e3da"/>`);
+      p.push(`<rect x="${SOL}" y="${yy + 28}" width="${SAG - SOL}" height="1" fill="#e6e3da"/></g>`);
     });
   }
   if (k.seri?.length) p.push(izgaraCiz(k.seri, y + 40, alt + 20, { tekYon: k.tekYon }));

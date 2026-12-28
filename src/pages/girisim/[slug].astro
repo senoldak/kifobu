@@ -285,7 +285,7 @@ const jsonLd = sayfaLd({ site: Astro.site!, yol, ad: `${g.ad} kitle fonlama kamp
                 <span class="gs-rozet">{k.platform}</span>
                 <span class="gs-rozet">{sonuc(k)}</span>
                 <div class="gs-tablo">
-                  <table>
+                  <table data-sirasiz>
                     <caption class="sr-only">{g.ad} {k.tur ? `${k.tur}. tur` : 'yatırım turu'} künyesi</caption>
                     <thead><tr><th scope="col">Kalem</th><th scope="col" class="r">Değer</th></tr></thead>
                     <tbody>
