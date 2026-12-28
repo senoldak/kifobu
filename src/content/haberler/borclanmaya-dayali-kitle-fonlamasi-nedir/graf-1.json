@@ -1,0 +1,38 @@
+{
+ "tittel": "Vadeden önceki son dönemde ödenebilecek pay en çok üç ila dört yıl vadede",
+ "under": "Vade dilimine göre geri ödeme yükümlülüğünün azami payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Sermaye Piyasası Kurulu (SPK)"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Azami pay",
+   "punkter": [
+    {
+     "x": "Bir ila iki yıl",
+     "y": 15
+    },
+    {
+     "x": "İki ila üç yıl",
+     "y": 25
+    },
+    {
+     "x": "Üç ila dört yıl",
+     "y": 30
+    },
+    {
+     "x": "Dört ila beş yıl",
+     "y": 25
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Üç ila dört yıl"
+  ]
+ }
+}

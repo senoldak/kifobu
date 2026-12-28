@@ -1,0 +1,32 @@
+{
+ "tittel": "Borç modelinde bir projeye yatırım sınırı her yıl yükseldi",
+ "under": "Nitelikli yatırımcı olmayan gerçek kişi, bir projeye azami yatırım, TL",
+ "enhet": "Nitelikli yatırımcı olmayan gerçek kişi, bir projeye azami yatırım, TL",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Sermaye Piyasası Kurulu (SPK)"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Azami yatırım",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 100000
+    },
+    {
+     "x": "2025",
+     "y": 150000
+    },
+    {
+     "x": "2026",
+     "y": 200000
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "trapp": true
+ }
+}

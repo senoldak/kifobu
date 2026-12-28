@@ -1,0 +1,31 @@
+{
+ "tittel": "SPK listesinde borçlanmaya dayalı faaliyet türüyle kayıtlı platform yok",
+ "under": "SPK listesindeki platformlar, faaliyet türüne göre sayı",
+ "enhet": "SPK listesindeki platformlar, faaliyet türüne göre sayı",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Sermaye Piyasası Kurulu (SPK)"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Platform sayısı",
+   "punkter": [
+    {
+     "x": "Paya dayalı",
+     "y": 18
+    },
+    {
+     "x": "Borçlanmaya dayalı",
+     "y": 0
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Borçlanmaya dayalı"
+  ]
+ }
+}
