@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-28T07:02:46.169Z
+ * Son güncelleme: 2026-12-28T09:01:40.290Z
  */
 export interface Girisim {
   ad: string;
@@ -45,11 +45,11 @@ export const BULTEN = {
     {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
-        "bugun": 166200,
-        "alinan": 17173130,
-        "kalan": 2826870,
+        "bugun": 201700,
+        "alinan": 17208630,
+        "kalan": 2791370,
         "degerleme": 5000000000,
-        "yuzde": 85.86,
+        "yuzde": 86.04,
         "durum": "son 17 gün",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
@@ -67,22 +67,22 @@ export const BULTEN = {
     {
         "ad": "NEUROX",
         "platform": "fonangels",
-        "bugun": 1500,
-        "alinan": 2459650,
-        "kalan": 9540350,
+        "bugun": 2000,
+        "alinan": 2460150,
+        "kalan": 9539850,
         "degerleme": 100000000,
-        "yuzde": 20.49,
+        "yuzde": 20.5,
         "durum": "son 38 gün",
         "url": "https://fonangels.com/kampanyalar/projehakkinda/neurox?pid=1982"
     },
     {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
-        "bugun": 66500,
-        "alinan": 678200,
-        "kalan": 7321800,
+        "bugun": 70000,
+        "alinan": 681700,
+        "kalan": 7318300,
         "degerleme": 200000000,
-        "yuzde": 8.47,
+        "yuzde": 8.52,
         "durum": "son 40 gün",
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5"
     },
@@ -132,19 +132,19 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 235700,
-    toplam: 22556880,
+    bugun: 275200,
+    toplam: 22596380,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 17173130,
+        "toplam": 17208630,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
     },
     {
         "ad": "fonangels",
-        "toplam": 3788850,
+        "toplam": 3789350,
         "girisim": 2,
         "renk": "#f47b3d",
         "url": "https://fonangels.com"
@@ -158,7 +158,7 @@ export const BULTEN = {
     },
     {
         "ad": "fonventure",
-        "toplam": 678200,
+        "toplam": 681700,
         "girisim": 1,
         "renk": "#4f46e5",
         "url": "https://fonventure.com"
