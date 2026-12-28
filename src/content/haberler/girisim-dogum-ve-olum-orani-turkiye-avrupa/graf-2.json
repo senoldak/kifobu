@@ -1,0 +1,64 @@
+{
+ "tittel": "Listedeki ülkelerden yalnız Danimarka’da ölüm oranı doğum oranını geçti",
+ "under": "Faal girişimlere oran, yüzde, 2023",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "Eurostat"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Ölüm oranı",
+   "Doğum oranı"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Listedeki ülkelerden yalnız Danimarka’da ölüm oranı doğum oranını geçti",
+   "punkter": [
+    {
+     "x": "Türkiye",
+     "y": 12.37,
+     "y2": 15.45
+    },
+    {
+     "x": "AB ortalaması",
+     "y": 8.07,
+     "y2": 10.5
+    },
+    {
+     "x": "Litvanya",
+     "y": 12.6,
+     "y2": 19.63
+    },
+    {
+     "x": "Portekiz",
+     "y": 12.58,
+     "y2": 16.82
+    },
+    {
+     "x": "Malta",
+     "y": 11.23,
+     "y2": 17.13
+    },
+    {
+     "x": "Fransa",
+     "y": 10.38,
+     "y2": 14.13
+    },
+    {
+     "x": "Almanya",
+     "y": 7.91,
+     "y2": 8.43
+    },
+    {
+     "x": "Danimarka",
+     "y": 8.37,
+     "y2": 7.26
+    }
+   ]
+  }
+ ]
+}

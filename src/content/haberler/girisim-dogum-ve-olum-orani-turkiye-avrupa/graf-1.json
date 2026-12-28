@@ -1,0 +1,162 @@
+{
+ "tittel": "Türkiye girişim doğum oranında AB ortalamasının üstünde",
+ "under": "Doğan girişimlerin faal girişimlere oranı, yüzde, 2023",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "Eurostat"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Doğum oranı",
+   "punkter": [
+    {
+     "x": "Belçika",
+     "y": 8.23
+    },
+    {
+     "x": "Bulgaristan",
+     "y": 10.72
+    },
+    {
+     "x": "Çekya",
+     "y": 9.08
+    },
+    {
+     "x": "Danimarka",
+     "y": 7.26
+    },
+    {
+     "x": "Almanya",
+     "y": 8.43
+    },
+    {
+     "x": "Estonya",
+     "y": 14.26
+    },
+    {
+     "x": "İrlanda",
+     "y": 11.85
+    },
+    {
+     "x": "Yunanistan",
+     "y": 8.45
+    },
+    {
+     "x": "İspanya",
+     "y": 9.11
+    },
+    {
+     "x": "Fransa",
+     "y": 14.13
+    },
+    {
+     "x": "Hırvatistan",
+     "y": 12.51
+    },
+    {
+     "x": "İtalya",
+     "y": 7.78
+    },
+    {
+     "x": "Kıbrıs",
+     "y": 9.67
+    },
+    {
+     "x": "Letonya",
+     "y": 12.89
+    },
+    {
+     "x": "Litvanya",
+     "y": 19.63
+    },
+    {
+     "x": "Lüksemburg",
+     "y": 8.95
+    },
+    {
+     "x": "Macaristan",
+     "y": 9.43
+    },
+    {
+     "x": "Malta",
+     "y": 17.13
+    },
+    {
+     "x": "Hollanda",
+     "y": 9.41
+    },
+    {
+     "x": "Avusturya",
+     "y": 6.23
+    },
+    {
+     "x": "Polonya",
+     "y": 11.46
+    },
+    {
+     "x": "Portekiz",
+     "y": 16.82
+    },
+    {
+     "x": "Romanya",
+     "y": 12.38
+    },
+    {
+     "x": "Slovenya",
+     "y": 10.46
+    },
+    {
+     "x": "Slovakya",
+     "y": 11.74
+    },
+    {
+     "x": "Finlandiya",
+     "y": 9
+    },
+    {
+     "x": "İsveç",
+     "y": 8.69
+    },
+    {
+     "x": "İzlanda",
+     "y": 11.21
+    },
+    {
+     "x": "Norveç",
+     "y": 11.84
+    },
+    {
+     "x": "Kuzey Makedonya",
+     "y": 9.28
+    },
+    {
+     "x": "Arnavutluk",
+     "y": 10.61
+    },
+    {
+     "x": "Sırbistan",
+     "y": 12.49
+    },
+    {
+     "x": "Türkiye",
+     "y": 15.45
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Türkiye"
+  ]
+ },
+ "merknader": [
+  {
+   "type": "mal",
+   "y": 10.5,
+   "tekst": "AB ortalaması: %10,50"
+  }
+ ]
+}
