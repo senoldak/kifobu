@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-29T09:03:45.161Z
+ * Son güncelleme: 2026-12-29T11:01:38.024Z
  */
 export interface Girisim {
   ad: string;
@@ -45,11 +45,11 @@ export const BULTEN = {
     {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
-        "bugun": 281000,
-        "alinan": 17626630,
-        "kalan": 2373370,
+        "bugun": 315500,
+        "alinan": 17661130,
+        "kalan": 2338870,
         "degerleme": 5000000000,
-        "yuzde": 88.13,
+        "yuzde": 88.3,
         "durum": "son 16 gün",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
@@ -78,24 +78,35 @@ export const BULTEN = {
     {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
-        "bugun": 0,
-        "alinan": 735700,
-        "kalan": 7264300,
+        "bugun": 4000,
+        "alinan": 739700,
+        "kalan": 7260300,
         "degerleme": 200000000,
-        "yuzde": 9.19,
+        "yuzde": 9.24,
         "durum": "son 39 gün",
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5"
     },
     {
         "ad": "ECOHUB",
         "platform": "trinkfon",
-        "bugun": 0,
-        "alinan": 1125600,
-        "kalan": 22874400,
+        "bugun": 177600,
+        "alinan": 1303200,
+        "kalan": 22696800,
         "degerleme": 174000000,
-        "yuzde": 4.69,
+        "yuzde": 5.43,
         "durum": "son 38 gün",
         "url": "https://kfs.trinkfon.com/projeler/ecohub/kampanya/"
+    },
+    {
+        "ad": "FLEXVISION",
+        "platform": "trinkfon",
+        "bugun": 160000,
+        "alinan": 205000,
+        "kalan": 12795000,
+        "degerleme": 138000000,
+        "yuzde": 1.57,
+        "durum": "son 52 gün",
+        "url": "https://kfs.trinkfon.com/projeler/flexvision/kampanya/"
     },
     {
         "ad": "RUZBI",
@@ -107,17 +118,6 @@ export const BULTEN = {
         "yuzde": 0.78,
         "durum": "son 52 gün",
         "url": "https://kfs.trinkfon.com/projeler/ruzbi/kampanya/"
-    },
-    {
-        "ad": "FLEXVISION",
-        "platform": "trinkfon",
-        "bugun": 0,
-        "alinan": 45000,
-        "kalan": 12955000,
-        "degerleme": 138000000,
-        "yuzde": 0.34,
-        "durum": "son 52 gün",
-        "url": "https://kfs.trinkfon.com/projeler/flexvision/kampanya/"
     },
     {
         "ad": "GOVITO",
@@ -132,12 +132,12 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 1281000,
-    toplam: 24547180,
+    bugun: 1657100,
+    toplam: 24923280,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 17626630,
+        "toplam": 17661130,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
@@ -151,14 +151,14 @@ export const BULTEN = {
     },
     {
         "ad": "trinkfon",
-        "toplam": 1395500,
+        "toplam": 1733100,
         "girisim": 4,
         "renk": "#7c3aed",
         "url": "https://kfs.trinkfon.com"
     },
     {
         "ad": "fonventure",
-        "toplam": 735700,
+        "toplam": 739700,
         "girisim": 1,
         "renk": "#4f46e5",
         "url": "https://fonventure.com"
