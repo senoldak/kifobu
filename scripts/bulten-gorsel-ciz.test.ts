@@ -1,23 +1,43 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { BULTEN } from '../src/data/bulten.ts';
+import { BULTEN as CANLI } from '../src/data/bulten.ts';
 import { ARALIK, ARALIK_EN_AZ_OLCEK, OLCU, bultenSvgCiz } from './bulten-gorsel-ciz.ts';
 
 const oznitelik = (svg: string, ad: string) => Number(svg.match(new RegExp(`data-${ad}="([0-9.]+)"`))?.[1]);
 
+// Sabit örnek: bot src/data/bulten.ts'i her gün yeniden yazar, düzen testleri o günün verisiyle kırılmasın.
+const BULTEN: typeof CANLI = {
+  tarih: '18 Kasım 2026',
+  sayi: 1562,
+  girisimler: [
+    { ad: 'ORNEK A', platform: 'fonbulucu', bugun: 257325, alinan: 18493604, kalan: 1506396, degerleme: 5000000000, yuzde: 92.46, durum: 'son 15 gün', url: 'https://a.example' },
+    { ad: 'ORNEK B', platform: 'fonangels', bugun: 0, alinan: 3460150, kalan: 8539850, degerleme: 100000000, yuzde: 28.83, durum: 'son 36 gün', url: 'https://b.example' },
+    { ad: 'ORNEK C', platform: 'trinkfon', bugun: 0, alinan: 5135900, kalan: null, degerleme: 50000000, yuzde: 102.71, durum: 'SONA ERDİ', url: 'https://c.example' },
+  ],
+  platformlar: { bugun: 257325, toplam: 27889354, liste: [
+    { ad: 'fonbulucu', toplam: 18493604, girisim: 1, renk: '#e5243e' },
+    { ad: 'fonangels', toplam: 3460150, girisim: 1, renk: '#f47b3d' },
+    { ad: 'trinkfon', toplam: 5135900, girisim: 1, renk: '#7c3aed' },
+    { ad: 'fonventure', toplam: 799700, girisim: 1, renk: '#4f46e5' },
+  ] },
+  yakinda: [{ ad: 'TWINUP', platform: 'fonbulucu', renk: '#e5243e' }, { ad: 'DEXCOOK', platform: 'fonbulucu', renk: '#e5243e' }],
+  mkk: { platform: 17, sirket: 181, yatirimci: 47416, fon: '₺1,62 Milyar' },
+};
+
 for (const mod of ['post', 'story'] as const) {
   test(`18:00 bülteni ${mod}: ayçiçeği resmi yerine tohum işareti`, () => {
-    const s = bultenSvgCiz(mod);
+    const s = bultenSvgCiz(mod, BULTEN);
     assert.doesNotMatch(s, /<image/);
     assert.match(s, /fill="#e8b40c"/);
   });
 
   test(`18:00 bülteni ${mod}: tarih ve sayı eski yazımla ("18 Ekim 2026 / 1531")`, () => {
-    assert.match(bultenSvgCiz(mod), new RegExp(`data-tarih="${BULTEN.tarih} / ${BULTEN.sayi}"`));
+    assert.match(bultenSvgCiz(mod, BULTEN), new RegExp(`data-tarih="${BULTEN.tarih} / ${BULTEN.sayi}"`));
   });
 
-  test(`18:00 bülteni ${mod}: MKK kutusu ile alt bant arasında en az bir satır boşluk`, () => {
-    const s = bultenSvgCiz(mod);
+  // Tek canlı veri denetimi: o günün gerçek bülteni taşarsa GitHub'da görünsün, yerelde push'u durdurmasın.
+  test(`18:00 bülteni ${mod}: MKK kutusu ile alt bant arasında en az bir satır boşluk`, { skip: !process.env.CI && "günün verisi; yalnız CI'da" }, () => {
+    const s = bultenSvgCiz(mod, CANLI);
     assert.ok(oznitelik(s, 'mkk-alt') + 24 <= oznitelik(s, 'alt-ust'), `${oznitelik(s, 'mkk-alt')} / ${oznitelik(s, 'alt-ust')}`);
   });
 }

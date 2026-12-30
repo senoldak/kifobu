@@ -1,2 +1,4 @@
 # Kaydedilmiş platform sayfaları ham içeriktir: Windows'ta (core.autocrlf) CRLF'ye çevrilirse testlerdeki birebir eşleşmeler bozulur.
 scripts/kampanya-kesfi/platformlar/__ornekler__/** -text
+# Kabuk betiği: CRLF ile Git Bash çalıştıramaz.
+.githooks/pre-push text eol=lf

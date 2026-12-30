@@ -20,7 +20,7 @@
     "yatirimci": "node --experimental-strip-types scripts/yatirimci-dagilimi.ts",
     "kesif": "node --experimental-strip-types scripts/kampanya-kesfi/calistir.ts",
     "tip": "astro check && tsc --noEmit -p .",
-    "test": "node --experimental-strip-types --test \"src/lib/**/*.test.ts\" \"src/lib/*.test.mjs\" \"src/lib/graf/**/*.test.mjs\" \"worker/*.test.mjs\" \"src/kapak/*.test.ts\" \"scripts/bot/*.test.mjs\" \"scripts/*.test.mjs\" \"scripts/*.test.ts\" \"scripts/kampanya-kesfi/**/*.test.ts\""
+    "test": "node --experimental-strip-types --test \"{scripts,src,worker}/**/*.test.{mjs,ts}\""
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.20",
