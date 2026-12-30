@@ -1,5 +1,5 @@
 {
- "sonKesif": "2026-12-29",
+ "sonKesif": "2026-12-30",
  "kampanyalar": [
   {
    "ad": "VISITEXTRA",
@@ -18,7 +18,7 @@
    "onTalep": 4087000,
    "onTalepKisi": 255,
    "ilkGorulme": "2026-11-17",
-   "sonGorulme": "2026-12-29",
+   "sonGorulme": "2026-12-30",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
@@ -33,14 +33,14 @@
    "degerleme": 200000000,
    "baslangic": "2026-12-09",
    "bitis": "2027-02-06",
-   "toplanan": 739700,
-   "yatirimci": 50,
+   "toplanan": 789700,
+   "yatirimci": 51,
    "nitelikli": 11,
    "fonlandi": null,
    "onTalep": 4747500,
    "onTalepKisi": 152,
    "ilkGorulme": "2026-11-18",
-   "sonGorulme": "2026-12-29",
+   "sonGorulme": "2026-12-30",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
@@ -62,7 +62,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-18",
-   "sonGorulme": "2026-12-29",
+   "sonGorulme": "2026-12-30",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0,
@@ -85,7 +85,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-18",
-   "sonGorulme": "2026-12-29",
+   "sonGorulme": "2026-12-30",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0,
@@ -108,7 +108,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-18",
-   "sonGorulme": "2026-12-29",
+   "sonGorulme": "2026-12-30",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0,
@@ -131,7 +131,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-23",
-   "sonGorulme": "2026-12-29",
+   "sonGorulme": "2026-12-30",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
@@ -153,7 +153,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-11-30",
-   "sonGorulme": "2026-12-29",
+   "sonGorulme": "2026-12-30",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0,
@@ -182,7 +182,7 @@
     "hedef",
     "degerleme"
    ],
-   "kayipTur": 31
+   "kayipTur": 32
   },
   {
    "ad": "NEUROX",
@@ -201,7 +201,7 @@
    "onTalep": 9554660,
    "onTalepKisi": 254,
    "ilkGorulme": "2026-12-06",
-   "sonGorulme": "2026-12-29",
+   "sonGorulme": "2026-12-30",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
@@ -223,7 +223,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-12-08",
-   "sonGorulme": "2026-12-29",
+   "sonGorulme": "2026-12-30",
    "bittiGorulme": null,
    "eksik": [
     "degerleme"
@@ -240,14 +240,14 @@
    "degerleme": 5000000000,
    "baslangic": "2026-12-15",
    "bitis": "2027-01-14",
-   "toplanan": 18236279,
-   "yatirimci": 1181,
+   "toplanan": 18458279,
+   "yatirimci": 1198,
    "nitelikli": 18,
    "fonlandi": null,
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-12-12",
-   "sonGorulme": "2026-12-29",
+   "sonGorulme": "2026-12-30",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
@@ -269,7 +269,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-12-17",
-   "sonGorulme": "2026-12-29",
+   "sonGorulme": "2026-12-30",
    "bittiGorulme": null,
    "eksik": [
     "degerleme"
@@ -293,7 +293,7 @@
    "onTalep": null,
    "onTalepKisi": null,
    "ilkGorulme": "2026-12-22",
-   "sonGorulme": "2026-12-29",
+   "sonGorulme": "2026-12-30",
    "bittiGorulme": null,
    "eksik": [],
    "kayipTur": 0
