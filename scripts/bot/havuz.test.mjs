@@ -202,3 +202,11 @@ test('enSikKategori: en çok haberi olan kategori, eşitlikte ilk haberinki', as
   assert.equal(enSikKategori([olay('a', 'mevzuat'), olay('b', 'yatirimlar'), olay('c', 'yatirimlar')]), 'yatirimlar');
   assert.equal(enSikKategori([olay('a', 'mevzuat'), olay('b', 'yatirimlar')]), 'mevzuat');
 });
+
+test('havuzuIsle: kota ve geçici kesintide olaylar havuzda kalır, ayar alarmı verilmez', async () => {
+  for (const bayrak of ['kota', 'gecici']) {
+    const r = await havuzuIsle([olay('a'), olay('b')], bagimlilik({ yaz: async () => { throw Object.assign(new Error('503'), { [bayrak]: true }); } }));
+    assert.equal(r.havuz.length, 2, bayrak);
+    assert.equal(r.ayarHatasi, undefined);
+  }
+});

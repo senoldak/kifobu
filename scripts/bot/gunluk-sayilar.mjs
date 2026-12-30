@@ -72,7 +72,8 @@ export function sayan(uyarlayici) {
       ...uyarlayici,
       adaylar: async (...a) => {
         const liste = await uyarlayici.adaylar(...a);
-        bulunan += liste.length;
+        // Akışta üç gün duran aday her turda yeniden sayılmasın: uyarlayıcı biliyorsa yalnız ilk kez görülenler.
+        bulunan += uyarlayici.yeniAday?.() ?? liste.length;
         return liste;
       },
       isle: async (...a) => {

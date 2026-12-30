@@ -127,13 +127,15 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
     const hafiza = hafizaKur(yazilmis, simdi.valueOf());
     // Başlık ve spot birlikte: aynı olay farklı başlıklarla yazılabiliyor.
     const yazilmisAnahtar = yazilmis.flatMap((h) => [anahtarlar(h.title), anahtarlar(`${h.title} ${h.description}`)]);
-    const bilinenGirisimler = new Set(yazilmis.map((h) => adNorm(h.girisim)).filter(Boolean));
+    // Yalnız tutarı yazılmış haberler: kampanyanın açılış haberi, topladığı tutarın haberini engellemesin.
+    const bilinenGirisimler = new Set(yazilmis.filter((h) => h.toplanan > 0).map((h) => adNorm(h.girisim)).filter(Boolean));
     hazir = { yazilmis, hafiza, yazilmisAnahtar, bilinenGirisimler };
     return hazir;
   }
 
   const yazildiMi = (g, { yazilmisAnahtar }) => g.uyeler.some((u) => yazilmisAnahtar.some((k) => benzer(k, u.anahtar)));
 
+  let yeniAday = 0; // bu turda ilk kez görülen aday (yayın odası sayacı)
   async function adaylar({ simdi: s = simdi, log = console.log } = {}) {
     const cikti = [];
     for (const k of B.KAYNAKLAR) {
@@ -150,6 +152,7 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
         .filter((o) => s - o.tarih <= A.yasGun * GUN_MS)
         .filter((o) => !k.suz || konuIcindeMi(o));
       // Zaman olarak yayın tarihi (gelecekteyse şimdi): ilk turda akışta günlerdir duran adaylar bugüne yığılmasın.
+      yeniAday += taze.filter((o) => !durum.taranan[o.id]).length;
       for (const o of taze) durum.taranan[o.id] ??= { zaman: new Date(Math.min(o.tarih, s)).toISOString(), kod: k.kod, ...(k.yerli && { yerli: true }) };
       for (const o of taze) if (o.icerik) icerikler.set(o.id, o.icerik);
       for (const o of taze) if (o.description) aciklamalar.set(o.id, o.description);
@@ -366,6 +369,7 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
         ele(g, `zaten yazıldı (bu çalışmada, son ${HAFIZA_SAAT} saat)`);
         continue;
       }
+      let yayinSlug = null; // dosya yazıldıysa sonraki bir hata haberi yeniden denetmez (çift yayın olmasın)
       try {
         // Her siteden bir haber (en uzun metinli), en fazla 3 kaynak.
         const secilen = [];
@@ -380,6 +384,9 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
         // 250–400 kelimelik haber için kaynakta yeterli olgu olmalı; kısa özetten uzun haber yazılmaz (uydurma riski).
         const kaynakKelime = kaynaklar.reduce((n, k) => n + k.metin.split(/\s+/).filter(Boolean).length, 0);
         if (kaynaklar.length < A.teyit || kaynakKelime < KAYNAK_EN_AZ_KELIME) {
+          // Haber sayfası açılamadığı için kısa kaldıysa haber elenmez: 3 denemelik hata yoluna gider.
+          const okunamayan = secilen.slice(0, 3).find((u) => u.sayfaHatasi);
+          if (okunamayan) throw new Error(`haber sayfası okunamadı: ${okunamayan.sayfaHatasi}`);
           const gerekce = kaynaklar.length < A.teyit ? 'kaynak metinleri okunamadı' : `kaynak metni kısa: ${kaynakKelime} kelime`;
           ozet.atlanan.push(`${ad} (${gerekce})`);
           ele(g, gerekce);
@@ -477,9 +484,10 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
           log(`  girişim kaydı eklenemedi: ${adresiSil(e.message)}`);
         }
         const slug = await B.haberYaz(rot, { ...haber, category: t.category, date: istanbulIso(simdi), draft: false, haberDegeri: puan.get(g), kaynakIzi: kaynakIzi(secilen.slice(0, 3).map((u) => ({ ad: u.kaynak.ad, url: u.link }))), why_matters: haber.why_matters ?? t.why_matters, key_points: haber.key_points ?? t.key_points });
+        yayinSlug = slug;
         delete durum.hatalar[hataId];
         await kapi.yazildi(slug, ik.gerekce);
-        if (girisimNorm) bilinenGirisimler.add(girisimNorm);
+        if (girisimNorm && t.toplanan > 0) bilinenGirisimler.add(girisimNorm);
         hafiza.push(kayitKur({ title: haber.title, description: haber.description, girisim: kunye.girisim, slug }));
         yazilmisAnahtar.push(anahtarlar(haber.title), anahtarlar(`${haber.title} ${haber.description}`), ...g.uyeler.map((u) => u.anahtar));
         yazilanSayi++;
@@ -494,6 +502,18 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
           ozet.hata.push(mesaj);
           ayarHatasi = e;
           break;
+        }
+        if (yayinSlug) {
+          yazildi(g, yayinSlug);
+          continue;
+        }
+        g.uyeler.forEach((u) => delete durum.gorulen[u.id]); // grupBitti işaretini geri al: haber yazılamadı
+        // Kota ve geçici Gemini kesintisi haberin suçu değil: deneme sayılmaz (motorda tur.mjs aynı kuralı uygular).
+        if (e.kota || e.gecici) {
+          ozet.hata.push(`${ad}: ${mesaj}`);
+          g.uyeler.forEach((u) => koy({ kimlik: kim(u), durum: 'bekliyor', hata: new Error(temiz(mesaj)), sayilmaz: true }));
+          if (e.kota) break;
+          continue;
         }
         // Habere özgü hata: 3 denemeden sonra görüldü sayılır (her turda Gemini harcamasın).
         const hh = (durum.hatalar[hataId] ??= { sayi: 0 });
@@ -531,7 +551,7 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
               if (!t) nedenKoy(grup, 'derleme yazılamadı');
               return t;
             } catch (e) {
-              if (!e.ayar) nedenKoy(grup, `derleme hatası: ${e.message}`);
+              if (!e.ayar && !e.kota && !e.gecici) nedenKoy(grup, `derleme hatası: ${e.message}`);
               throw e;
             }
           },
@@ -542,7 +562,7 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
             try {
               sonuc = await B.denetle(t, kaynak, { enAz: derlemeEnAz(grup.length), hedef: `${alt}-${ust}`, uzat: (tas, kelime) => B.derlemeUzat(tas, grup, kelime) });
             } catch (e) {
-              if (!e.ayar) nedenKoy(grup, `derleme hatası: ${e.message}`);
+              if (!e.ayar && !e.kota && !e.gecici) nedenKoy(grup, `derleme hatası: ${e.message}`);
               throw e;
             }
             // Denetim tamamlanmadıysa derleme yayımlanmaz ve olaylar havuzda kalır (havuz.mjs belirsiz bayrağına bakar).
@@ -621,7 +641,7 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
     return sonuclar;
   }
 
-  return { adaylar, isle, kuru, ozet, simdi };
+  return { adaylar, isle, kuru, ozet, simdi, yeniAday: () => yeniAday };
 }
 
 /**

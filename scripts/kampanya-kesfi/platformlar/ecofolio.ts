@@ -82,7 +82,7 @@ function detay(html: string): KampanyaDetay {
     kalanGun,
     sonGun,
     bitti,
-    fonlandi: bitti ? hedef !== null && toplanan !== null && toplanan >= hedef : null,
+    fonlandi: bitti && hedef !== null && toplanan !== null ? toplanan >= hedef : null,
   };
 }
 

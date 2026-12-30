@@ -58,3 +58,9 @@ test('gunlukYaz: dosya yoksa kurulur, İstanbul gününe yazılır', async () =>
   await assert.rejects(gunlukYaz(dosya, { tur: 1 }));
   assert.equal(istanbulGunu(new Date('2026-11-02T20:59:00Z')), '2026-11-02');
 });
+
+test('sayan: uyarlayıcı ilk kez görülenleri veriyorsa tekrar gelen adaylar sayılmaz', async () => {
+  const s = sayan({ adaylar: async () => [1, 2, 3], isle: async () => [], yeniAday: () => 1 });
+  await s.uyarlayici.adaylar();
+  assert.equal(s.sayilar().bulunan, 1);
+});

@@ -176,6 +176,11 @@ export async function havuzuIsle(havuz, { simdi, mukerrer, yaz, denetle, kaydet,
         ayarHatasi = e;
         break;
       }
+      if (e.kota || e.gecici) {
+        kalan.push(...grup); // kota ya da geçici Gemini kesintisi: sonraki turda yeniden denenir
+        log(`havuz: derleme (${grup.length} haber) BEKLİYOR (${e.message})`);
+        break;
+      }
       log(`havuz: derleme hatası: ${e.message}`);
     }
   }

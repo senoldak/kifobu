@@ -243,7 +243,7 @@ export async function sonHaberler(rot, gun = 10, simdi = Date.now()) {
 
 // Girişim adını karşılaştırma için sadeleştirir ("Getir A.Ş." ~ "getir").
 export const adNorm = (s = '') =>
-  slugify(String(s).replace(/\b(a\.?ş\.?|inc\.?|ltd\.?|teknoloji|technologies)\b/gi, '')).replace(/-/g, '');
+  slugify(String(s).replace(/(?<![\p{L}\p{N}])(a\.?ş|inc|ltd|teknoloji|technologies)(?![\p{L}\p{N}])\.?/giu, '')).replace(/-/g, '');
 
 // Haberi src/content/haberler/<slug>/index.md olarak yazar, slug'ı döner.
 export async function haberYaz(rot, h) {

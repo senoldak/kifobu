@@ -262,7 +262,7 @@ test("isle: yazılan başlık hafızadaki haberle aynı olayı anlatıyorsa elen
 test("isle: bilinen girişim (aynı yatırım zaten yazıldı) elendi", async () => {
   const { u, yazilan } = kur({
     bag: {
-      sonHaberler: async () => [{ slug: 'eski', tarih: SIMDI.valueOf() - 5 * GUN, category: 'yatirimlar', title: 'Baska bir baslik', description: 'ozet', girisim: 'Orionlab' }],
+      sonHaberler: async () => [{ slug: 'eski', tarih: SIMDI.valueOf() - 5 * GUN, category: 'yatirimlar', title: 'Baska bir baslik', description: 'ozet', girisim: 'Orionlab', toplanan: 1000 }],
       taslakYaz: async () => taslak({ girisim: 'Orionlab', toplanan: 1000 }),
     },
   });
@@ -697,4 +697,34 @@ test('adaylar: suz işaretli genel akışta konu dışı haber aday olmaz, taran
   const cikti = await u.adaylar({ log: () => {} });
   assert.deepEqual(cikti.map((a) => a.baslik), ['Ankaralı girişim Örnekco, tohum turunda 2 milyon dolar yatırım aldı']);
   assert.equal(Object.keys(durum.taranan).length, 1);
+});
+
+test('isle: kampanyanın açılış haberi (tutarsız) topladığı tutarın haberini engellemez', async () => {
+  const { u, yazilan } = kur({
+    bag: {
+      sonHaberler: async () => [{ slug: 'eski', tarih: SIMDI.valueOf() - 5 * GUN, category: 'yatirimlar', title: 'Baska bir baslik', description: 'ozet', girisim: 'Orionlab' }],
+      taslakYaz: async () => taslak({ girisim: 'Orionlab', toplanan: 1000 }),
+    },
+  });
+  await u.isle([aday(oge(K1, 'a1', BASLIK))]);
+  assert.equal(yazilan.length, 1);
+});
+
+test('isle: geçici Gemini kesintisi deneme sayılmaz', async () => {
+  const durum = bosDurum();
+  const { u } = kur({ durum, bag: { taslakYaz: async () => { throw Object.assign(new Error('çok fazla deneme'), { gecici: true }); } } });
+  const a = oge(K1, 'a1', BASLIK);
+  const s = sonucu(await u.isle([aday(a)]), a);
+  assert.equal(s.durum, 'bekliyor');
+  assert.equal(s.sayilmaz, true);
+  assert.deepEqual(durum.hatalar, {});
+});
+
+test('isle: haber sayfası açılamadığı için kısa kalan metin elenmez, yeniden denenir', async () => {
+  const durum = bosDurum();
+  const { u } = kur({ durum, bag: { tamMetin: async (o) => { o.sayfaHatasi = '503'; return 'ozet'; } } });
+  const a = oge(K1, 'a1', BASLIK);
+  const s = sonucu(await u.isle([aday(a)]), a);
+  assert.equal(s.durum, 'bekliyor');
+  assert.equal(durum.gorulen[a.id], undefined);
 });

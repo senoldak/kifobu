@@ -49,6 +49,7 @@ function genelGovde(html) {
 /** Haberin tam metni (düz metin). Akışta yoksa haber sayfasından okunur; olmazsa özet. */
 export async function tamMetin(oge) {
   const k = oge.kaynak;
+  delete oge.sayfaHatasi;
   const akistan = htmlMetin(oge.icerik || '');
   // Akıştaki metin kısa bir özetse (250–400 kelimelik haber için yetmez) sayfanın tamamı okunur.
   if (akistan.length > 1500) return akistan;
@@ -57,6 +58,7 @@ export async function tamMetin(oge) {
     const govde = k.sayfa ? paragraflar(html, k.sayfa, k.bitis) : genelGovde(html);
     if (govde.length > Math.max(300, akistan.length)) return govde;
   } catch (e) {
+    oge.sayfaHatasi = adresiSil(e.message); // çağıran, metin kısa kalırsa haberi elemeyip yeniden dener
     console.warn(`  ${k.kod} sayfası okunamadı (${adresiSil(e.message)}); özet kullanılıyor`);
   }
   return akistan || htmlMetin(oge.description);

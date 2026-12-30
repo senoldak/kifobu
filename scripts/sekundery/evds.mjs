@@ -66,6 +66,14 @@ export function usdSatirlari(kalemler, seri = USD) {
   return out;
 }
 
+/** Yeni veri eskide olan bir tarihi taşımıyorsa hata: EVDS'in boş ya da eksik yanıtı kayıtlı seriyi silmesin. */
+export function eksilmeDenetle(ad, eski, yeni) {
+  const tarihler = (v) => (v?.satirlar ? v.satirlar.map((s) => `${s.yil}-${s.ay}`) : Object.keys(v?.kurlar ?? {}));
+  const var_ = new Set(tarihler(yeni));
+  const eksik = tarihler(eski).filter((t) => !var_.has(t));
+  if (eksik.length || !var_.size) throw new Error(`${ad}: yeni veride ${eksik.length || 'bütün'} tarih eksik (${eksik[0] ?? 'boş seri'}); dosya yazılmadı`);
+}
+
 async function calistir() {
   const anahtar = anahtarBul();
   if (!anahtar) {
@@ -88,7 +96,9 @@ async function calistir() {
   const usdYeni = { kaynak: { ad: 'TCMB ABD doları döviz satış kuru (gösterge)', url: 'https://evds3.tcmb.gov.tr/', seri: USD }, kurlar: usdSatirlari(kur, USD) };
   const eurYeni = { kaynak: { ad: 'TCMB avro döviz satış kuru (gösterge)', url: 'https://evds3.tcmb.gov.tr/', seri: EUR }, kurlar: usdSatirlari(kur, EUR) };
   const altinYeni = { kaynak: { ad: 'Borsa İstanbul altın kapanış fiyatı, TL/gram (TL/kg ÷ 1.000)', url: 'https://evds3.tcmb.gov.tr/', seri: ALTIN }, kurlar: Object.fromEntries(Object.entries(usdSatirlari(altin, ALTIN)).map(([t, v]) => [t, Math.round(v / 10) / 100])) };
-  for (const [yol, veri] of [[ITO_DOSYA, itoYeni], [USD_DOSYA, usdYeni], [EUR_DOSYA, eurYeni], [ALTIN_DOSYA, altinYeni]]) {
+  const dosyalar = [[ITO_DOSYA, itoYeni], [USD_DOSYA, usdYeni], [EUR_DOSYA, eurYeni], [ALTIN_DOSYA, altinYeni]];
+  for (const [yol, veri] of dosyalar) eksilmeDenetle(yol, existsSync(yol) ? JSON.parse(readFileSync(yol, 'utf8')) : null, veri);
+  for (const [yol, veri] of dosyalar) {
     const metin = `${JSON.stringify(veri, null, 0)}\n`;
     if (!existsSync(yol) || readFileSync(yol, 'utf8') !== metin) { writeFileSync(yol, metin); yazilan.push(yol); }
   }
