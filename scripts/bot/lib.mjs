@@ -314,10 +314,14 @@ export async function haberYaz(rot, h) {
   return slug;
 }
 
+// Yalnız dosya yoksa yedek döner. Bozuk dosyada hata verir: boş durumla başlayıp sağlam kaydın üstüne yazılmasın.
 export async function jsonOku(dosya, yedek) {
+  let metin;
   try {
-    return JSON.parse(await readFile(dosya, 'utf8'));
-  } catch {
-    return yedek;
+    metin = await readFile(dosya, 'utf8');
+  } catch (e) {
+    if (e.code === 'ENOENT') return yedek;
+    throw e;
   }
+  return JSON.parse(metin);
 }

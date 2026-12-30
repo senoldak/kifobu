@@ -115,6 +115,8 @@ export interface TakipDosyasi {
   sonKesif: string | null;
   kampanyalar: TakipKaydi[];
   alarmlar: Record<string, string>;
+  /** Gönderilemeyen Telegram bildirimleri; sonraki keşif turu önce bunları gönderir. */
+  bekleyenBildirimler?: string[];
 }
 
 export type OlayTuru =
@@ -610,11 +612,13 @@ ${k.url}`,
 }
 
 /**
- * Sayfa okunamayınca bültene yazılacak tutar: dünkü referans, yoksa takip dosyasındaki son okunan; ikisi de yoksa null.
+ * Sayfa okunamayınca bültene yazılacak tutar: dünkü referans ile takip dosyasındaki son okunanın büyüğü (toplanan tutar
+ * gün içinde artar; dünkü kapanışa dönmek sitedeki rakamı geriletirdi); ikisi de yoksa null.
  * Null dönerse satır bültene alınmaz (uydurma ₺0 yazılmaz).
  */
 export function yedekToplanan(referansDegeri: number | undefined, sonToplanan: number | undefined): number | null {
-  return referansDegeri ?? sonToplanan ?? null;
+  const bilinen = [referansDegeri, sonToplanan].filter((t) => t !== undefined);
+  return bilinen.length ? Math.max(...bilinen) : null;
 }
 
 /**

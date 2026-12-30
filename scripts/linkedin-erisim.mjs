@@ -14,6 +14,7 @@ export async function linkedinErisim(env, fetchFn = fetch) {
       method: 'POST',
       headers: { 'content-type': 'application/x-www-form-urlencoded' },
       body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: yenileme, client_id: LINKEDIN_CLIENT_ID, client_secret: sir }),
+      signal: AbortSignal.timeout(20_000),
     });
     const j = await res.json().catch(() => ({}));
     if (!res.ok || !j.access_token) throw new Error(`${j.error ?? res.status} ${j.error_description ?? ''}`.trim());

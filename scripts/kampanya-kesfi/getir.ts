@@ -66,7 +66,9 @@ async function fetchWithCurl(url: string): Promise<string> {
   const curlCmd = process.platform === 'win32' ? 'curl.exe' : 'curl';
   const { stdout } = await execFileAsync(curlCmd, [
     '-s',
+    '-f', // HTTP hata sayfası kampanya sayfası sanılmasın
     '-L',
+    '--max-redirs', '5',
     '--proto', '=http,https',
     '--proto-redir', '=http,https',
     '--max-time', '20',
@@ -79,6 +81,50 @@ async function fetchWithCurl(url: string): Promise<string> {
   return stdout;
 }
 
+/**
+ * Adresi ikili olarak indirir: yönlendirmeleri güvenli adreslerle, en çok 5 kez izler. Metin, bütün parçalar birleşince
+ * çözülür (parça parça çözmek sınıra denk gelen Türkçe harfi bozar).
+ */
+export function indir(
+  url: string,
+  { accept, azamiBayt, sureMs, kalanYonlendirme = 5, getir = https.get }: { accept?: string; azamiBayt: number; sureMs: number; kalanYonlendirme?: number; getir?: typeof https.get },
+): Promise<Buffer> {
+  if (!isSafeUrl(url)) return Promise.reject(new Error(`Güvensiz veya geçersiz URL: ${url}`));
+  return new Promise((resolve, reject) => {
+    const req = getir(url, { headers: accept ? { ...DEFAULT_HEADERS, Accept: accept } : DEFAULT_HEADERS }, (res) => {
+      const kod = res.statusCode ?? 0;
+      if (kod >= 300 && kod < 400 && res.headers.location) {
+        res.resume();
+        if (kalanYonlendirme <= 0) return reject(new Error(`Çok fazla yönlendirme (${url})`));
+        indir(new URL(res.headers.location, url).toString(), { accept, azamiBayt, sureMs, kalanYonlendirme: kalanYonlendirme - 1, getir }).then(resolve, reject);
+        return;
+      }
+      if (kod < 200 || kod >= 400) {
+        res.resume();
+        return reject(new Error(`HTTP ${kod} (${url})`));
+      }
+      const parcalar: Buffer[] = [];
+      let boy = 0;
+      res.on('data', (p: Buffer) => {
+        boy += p.length;
+        if (boy > azamiBayt) {
+          req.destroy();
+          reject(new Error(`Yanıt çok büyük (${url})`));
+          return;
+        }
+        parcalar.push(p);
+      });
+      res.on('error', reject);
+      res.on('end', () => resolve(Buffer.concat(parcalar)));
+    });
+    req.on('error', reject);
+    req.setTimeout(sureMs, () => {
+      req.destroy();
+      reject(new Error(`Zaman aşımı (${url})`));
+    });
+  });
+}
+
 /** Güvenli fetch: Node HTTPS -> Hata olursa Retry -> Curl fallback */
 export async function fetchHtml(url: string, retrySayisi = 2): Promise<string> {
   if (!isSafeUrl(url)) {
@@ -86,31 +132,7 @@ export async function fetchHtml(url: string, retrySayisi = 2): Promise<string> {
   }
   for (let deneme = 1; deneme <= retrySayisi; deneme++) {
     try {
-      return await new Promise((resolve, reject) => {
-        const req = https.get(url, { headers: DEFAULT_HEADERS }, (res) => {
-          if (res.statusCode && res.statusCode >= 300 && res.statusCode < 400 && res.headers.location) {
-            const nextUrl = new URL(res.headers.location, url).toString();
-            if (!isSafeUrl(nextUrl)) {
-              reject(new Error(`Güvensiz yönlendirme URL'si: ${nextUrl}`));
-              return;
-            }
-            fetchHtml(nextUrl, retrySayisi).then(resolve).catch(reject);
-            return;
-          }
-          if (res.statusCode && (res.statusCode < 200 || res.statusCode >= 400)) {
-            reject(new Error(`HTTP ${res.statusCode} (${url})`));
-            return;
-          }
-          let data = '';
-          res.on('data', (chunk) => (data += chunk));
-          res.on('end', () => resolve(data));
-        });
-        req.on('error', reject);
-        req.setTimeout(12000, () => {
-          req.destroy();
-          reject(new Error(`Zaman aşımı (${url})`));
-        });
-      });
+      return (await indir(url, { azamiBayt: 10 * 1024 * 1024, sureMs: 12000 })).toString('utf8');
     } catch (err: any) {
       if (deneme < retrySayisi) {
         console.warn(`  ! Geçici bağlantı hatası (${url}): ${err.message}. Yeniden deneniyor (${deneme}/${retrySayisi})...`);
@@ -126,45 +148,6 @@ export async function fetchHtml(url: string, retrySayisi = 2): Promise<string> {
     }
   }
   throw new Error(`Sayfa çekilemedi (${url})`);
-}
-
-const PDF_AZAMI_BAYT = 20 * 1024 * 1024;
-
-/** PDF'i ikili olarak indirir (yönlendirmeleri güvenli adreslerle izler, en çok 20 MB). */
-function pdfIndir(url: string, kalanYonlendirme = 3): Promise<Buffer> {
-  if (!isSafeUrl(url)) return Promise.reject(new Error(`Güvensiz veya geçersiz URL: ${url}`));
-  return new Promise((resolve, reject) => {
-    const req = https.get(url, { headers: { ...DEFAULT_HEADERS, Accept: 'application/pdf,*/*;q=0.8' } }, (res) => {
-      const kod = res.statusCode ?? 0;
-      if (kod >= 300 && kod < 400 && res.headers.location) {
-        res.resume();
-        if (kalanYonlendirme <= 0) return reject(new Error(`Çok fazla yönlendirme (${url})`));
-        pdfIndir(new URL(res.headers.location, url).toString(), kalanYonlendirme - 1).then(resolve, reject);
-        return;
-      }
-      if (kod < 200 || kod >= 400) {
-        res.resume();
-        return reject(new Error(`HTTP ${kod} (${url})`));
-      }
-      const parcalar: Buffer[] = [];
-      let boy = 0;
-      res.on('data', (p: Buffer) => {
-        boy += p.length;
-        if (boy > PDF_AZAMI_BAYT) {
-          req.destroy();
-          reject(new Error(`PDF çok büyük (${url})`));
-          return;
-        }
-        parcalar.push(p);
-      });
-      res.on('end', () => resolve(Buffer.concat(parcalar)));
-    });
-    req.on('error', reject);
-    req.setTimeout(30000, () => {
-      req.destroy();
-      reject(new Error(`Zaman aşımı (${url})`));
-    });
-  });
 }
 
 /**
@@ -191,7 +174,7 @@ export async function pdfMetneCevir(pdf: Buffer, komut = 'pdftotext'): Promise<s
 
 /** PDF adresini indirip metne çevirir. */
 export async function pdfMetni(url: string): Promise<string> {
-  return pdfMetneCevir(await pdfIndir(url));
+  return pdfMetneCevir(await indir(url, { accept: 'application/pdf,*/*;q=0.8', azamiBayt: 20 * 1024 * 1024, sureMs: 30000 }));
 }
 
 const PDF_MI = (url: string) => {

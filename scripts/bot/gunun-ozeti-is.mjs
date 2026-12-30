@@ -109,6 +109,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   } else {
     const dur = await yayinDurduMu({ url: env.MOTOR_URL, anahtar: env.MOTOR_ANAHTARI, site: SITE });
     console.log(`Acil durdurma: ${dur.durdu ? 'açık' : 'kapalı'} (${dur.neden})`);
+    if (dur.ulasilamadi) process.exitCode = 1; // saate ulaşılamadı: iş kırmızı biter, sahibin durdurmasında yeşil kalır
     const r = dur.durdu ? null : await ozetYaz();
     // bildir: o günün dosyası varsa (bu çalışmada ya da önce yazıldı) kuyruğa yeniden bildirilir; kuyruk çift satır açmaz.
     const bildir = !dur.durdu && (await varMi(path.join(KOK, 'src/data/gunun-ozeti', `${istanbulGunu(new Date())}.json`)));

@@ -38,6 +38,13 @@ export function takipKodlari(takip: { kampanyalar: Array<{ platform: string; url
   return [...kodlar].sort();
 }
 
+const YENIDEN_GUN = 14;
+/** Biten kampanyanın özeti dondurulur; toplamı platformla tutmayan (uyarılı) özet bitişten sonra iki hafta daha yeniden çekilir. */
+export function dondurulmus(o: { durum: string; uyari: string | null; bitis?: string | null }, simdi = Date.now()): boolean {
+  if (o.durum !== 'bitti') return false;
+  return !(o.uyari && o.bitis && simdi - Date.parse(o.bitis) < YENIDEN_GUN * 86_400_000);
+}
+
 const GECMIS = fileURLToPath(new URL('../src/data/kampanya-gecmis.json', import.meta.url));
 
 /** Kapanmış kampanya kayıtlarından, verilen günden sonra başlamış fonbulucu kampanyalarının kodları. */
@@ -152,7 +159,7 @@ async function main() {
           fs
             .readdirSync(DIZIN)
             .filter((f) => f.endsWith('.json'))
-            .map((f) => [f.slice(0, -5), JSON.parse(fs.readFileSync(path.join(DIZIN, f), 'utf8')).durum]),
+            .map((f) => [f.slice(0, -5), dondurulmus(JSON.parse(fs.readFileSync(path.join(DIZIN, f), 'utf8'))) ? 'bitti' : 'suruyor']),
         ),
       )
     : process.argv.slice(2).filter((a) => !a.startsWith('--'));
@@ -164,7 +171,7 @@ async function main() {
   let hata = 0;
   for (const kod of kodlar) {
     const dosya = path.join(DIZIN, `${kod}.json`);
-    if (!yenile && fs.existsSync(dosya) && JSON.parse(fs.readFileSync(dosya, 'utf8')).durum === 'bitti') {
+    if (!yenile && fs.existsSync(dosya) && dondurulmus(JSON.parse(fs.readFileSync(dosya, 'utf8')))) {
       console.log(`${kod}: bitti, dondurulmuş (yeniden çekmek için --yenile)`);
       continue;
     }

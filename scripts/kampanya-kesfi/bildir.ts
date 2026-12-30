@@ -25,3 +25,14 @@ export async function bildir(
     return false;
   }
 }
+
+/** Bildirimleri sırayla gönderir; gönderilemeyenleri sırasını koruyarak döner. */
+export async function bildirimleriGonder(
+  metinler: string[],
+  ortam: { MOTOR_URL?: string; MOTOR_ANAHTARI?: string },
+  fetchFn: typeof fetch = fetch,
+): Promise<string[]> {
+  const kalan: string[] = [];
+  for (const m of metinler) if (!(await bildir(m, ortam, fetchFn))) kalan.push(m);
+  return kalan;
+}

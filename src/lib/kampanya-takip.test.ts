@@ -660,8 +660,9 @@ test('bultenListesi: sonToplanan takip kaydındaki toplanandan dolar, null ise v
 });
 
 test('yedekToplanan: referans önce, sonra son görülen, ikisi de yoksa null (0 uydurulmaz)', () => {
-  assert.equal(yedekToplanan(100, 200), 100);
-  assert.equal(yedekToplanan(0, 200), 0);
+  assert.equal(yedekToplanan(100, 200), 200);
+  assert.equal(yedekToplanan(200, 100), 200);
+  assert.equal(yedekToplanan(0, undefined), 0);
   assert.equal(yedekToplanan(undefined, 200), 200);
   assert.equal(yedekToplanan(undefined, undefined), null);
 });

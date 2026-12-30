@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { gecmisKodlari, sayfaOku, takipKodlari, yatirimOku } from './yatirimci-dagilimi.ts';
+import { dondurulmus, gecmisKodlari, sayfaOku, takipKodlari, yatirimOku } from './yatirimci-dagilimi.ts';
 
 // Uydurma HTML: platformun biçimini taklit eder, gerçek kayıt içermez.
 const sayfa = `<script>var x = { campaignId: 1234 };</script>
@@ -78,4 +78,14 @@ test('gecmisKodlari: verilen günden sonra başlamış fonbulucu kampanyaları, 
     { platform: 'fonbulucu', url: null, baslangic: '2025-06-01' },
   ];
   assert.deepEqual(gecmisKodlari(l, '2025-01-01'), ['TPXZRU', 'VJ71VD']);
+});
+
+test('dondurulmus: uyarısız biten özet donar; uyarılı özet bitişten sonra 14 gün yeniden çekilir', () => {
+  const simdi = Date.parse('2026-12-30T12:00:00Z');
+  const o = (e: object) => ({ durum: 'bitti', uyari: null, bitis: '2026-12-25', ...e });
+  assert.equal(dondurulmus(o({}), simdi), true);
+  assert.equal(dondurulmus(o({ uyari: 'tutmuyor' }), simdi), false);
+  assert.equal(dondurulmus(o({ uyari: 'tutmuyor', bitis: '2026-12-01' }), simdi), true);
+  assert.equal(dondurulmus(o({ uyari: 'tutmuyor', bitis: null }), simdi), true);
+  assert.equal(dondurulmus(o({ durum: 'suruyor' }), simdi), false);
 });

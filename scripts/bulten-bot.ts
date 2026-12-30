@@ -27,6 +27,7 @@ if (fs.existsSync(referansPath)) {
 
 import { arsivKaydiOlustur, gunlukArtis } from '../src/lib/arsiv/kayit.ts';
 import type { TaramaSonucu } from '../src/lib/arsiv/kayit.ts';
+import { okumaAlarmlari } from '../src/lib/arsiv/okuma-alarmi.ts';
 import { sonKaydiBul, kaydiYaz } from '../src/lib/arsiv/dosya.ts';
 import { yayinDurduMu } from './bot/standart.mjs';
 import { fetchHtml, rastgeleBekle, detayGetir } from './kampanya-kesfi/getir.ts';
@@ -117,6 +118,17 @@ function getBultenSayisi(): number {
   return 1523 + Math.round((bugun - capa) / 86_400_000);
 }
 
+/** Kapanıştaki sorunları veri alarmının dosyalarına yazar (scripts/veri-durumu-bildir.mjs saate iletir); hata: null düzeldi demektir. */
+function alarmYaz(alarmlar: Array<{ ad: string; hata: string | null }>) {
+  const { VERI_BETIKLER, VERI_HATALAR } = process.env;
+  if (!VERI_BETIKLER || !VERI_HATALAR) return;
+  fs.mkdirSync(VERI_HATALAR, { recursive: true });
+  for (const { ad, hata } of alarmlar) {
+    fs.appendFileSync(VERI_BETIKLER, `${ad}\n`);
+    if (hata) fs.writeFileSync(path.join(VERI_HATALAR, `${ad}.err`), `${hata.replace(/\s+/g, ' ')}\n`);
+  }
+}
+
 async function main() {
   const isKapanis = process.argv.includes('--kapanis');
   console.log(`[BÜLTEN BOTU] Başlatıldı. Mod: ${isKapanis ? 'GÜNLÜK BÜLTEN KAPANIŞI (18:00)' : 'CANLI GÜNCELLEME (Saatlik)'}`);
@@ -125,6 +137,7 @@ async function main() {
   const dur = await yayinDurduMu({ url: process.env.MOTOR_URL, anahtar: process.env.MOTOR_ANAHTARI, site: 'kifobu' });
   if (dur.durdu) {
     console.log(`Acil durdurma açık: ${dur.neden}`);
+    if (dur.ulasilamadi) process.exitCode = 1; // saate ulaşılamadı: iş kırmızı biter, sahibin durdurmasında yeşil kalır
     return;
   }
   console.log(`Acil durdurma kontrolü: ${dur.neden}`);
@@ -144,6 +157,7 @@ async function main() {
   const girisimlerSonuc: any[] = [];
   const bugunkuToplamlar: Record<string, number> = {};
   const taramalar: TaramaSonucu[] = [];
+  const okumalar: Array<{ platform: string; hata: string | null }> = [];
 
   for (const k of AKTIF_KAMPANYALAR) {
     console.log(`- Taranıyor: ${k.ad} (${k.platform})...`);
@@ -162,7 +176,9 @@ async function main() {
       if (!k.sabitDurum) {
         durum = bultenDurumu(detay, k.bitis, bugunIso);
       }
+      okumalar.push({ platform: k.platform, hata: null });
     } catch (err: any) {
+      okumalar.push({ platform: k.platform, hata: String(err.message) });
       console.warn(`  ! Hata (${k.ad}):`, err.message);
       tarandiHata = true;
       // Hata durumunda dünkü referansı, yoksa takip dosyasındaki son değeri koru; ikisi de yoksa satır bugün bültene girmez.
@@ -326,6 +342,7 @@ export const BULTEN = {
 
   // Eğer 18:00 Kapanış moduysa, bugünkü rakamları referans olarak kaydet (yarın için)
   if (isKapanis) {
+    let arsivHatasi: string | null = null;
     // Günlük arşiv kaydı: başarısızlık referans yazımını/kapanışı engellemez
     try {
       const yol = kaydiYaz(
@@ -341,8 +358,14 @@ export const BULTEN = {
       );
       console.log(`[BÜLTEN BOTU] ✓ Arşiv kaydı yazıldı: ${yol}`);
     } catch (err: any) {
-      console.warn('[BÜLTEN BOTU] ! Arşiv kaydı yazılamadı:', err.message);
+      arsivHatasi = `Arşiv kaydı yazılamadı: ${err.message}`;
+      console.warn(`[BÜLTEN BOTU] ! ${arsivHatasi}`);
     }
+    alarmYaz([
+      ...okumaAlarmlari(okumalar),
+      { ad: 'bulten-arsiv', hata: arsivHatasi },
+      { ad: 'bulten-mkk', hata: mkk && !mkk.bayat ? null : 'MKK verisi okunamadı; bültende son bilinen değer duruyor' },
+    ]);
 
     // MKK: yalnız canlı okunan değer referansa girer; bayatsa dünkü referans korunur (yarınki yedek).
     const mkkCanli = mkk && !mkk.bayat ? { platform: mkk.platform, sirket: mkk.sirket, yatirimci: mkk.yatirimci, fon: mkk.fon } : referans.mkk;

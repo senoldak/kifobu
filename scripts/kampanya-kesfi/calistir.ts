@@ -9,7 +9,7 @@ import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { OKUYUCULAR } from './platformlar/index.ts';
 import { detayGetir, fetchHtml, rastgeleBekle } from './getir.ts';
-import { bildir } from './bildir.ts';
+import { bildirimleriGonder } from './bildir.ts';
 import { EL_LISTESI } from '../../src/data/bulten-kaynaklari.ts';
 import { sonKaydiBul } from '../../src/lib/arsiv/dosya.ts';
 import { alarmSuz, arsiveTasi, kesfiUygula, urlAnahtari } from '../../src/lib/kampanya-takip.ts';
@@ -45,6 +45,7 @@ async function main() {
   const dur = await yayinDurduMu({ url: process.env.MOTOR_URL, anahtar: process.env.MOTOR_ANAHTARI, site: 'kifobu' });
   if (dur.durdu) {
     console.log(`Yayın durduruldu, keşif yapılmadı: ${dur.neden ?? ''}`);
+    if (dur.ulasilamadi) process.exitCode = 1; // saate ulaşılamadı: iş kırmızı biter, sahibin durdurmasında yeşil kalır
     return;
   }
 
@@ -128,7 +129,9 @@ async function main() {
   }
   const arsiv = arsiveTasi({ takip: kesif.takip, arsiv: gecmisDosyasi.kampanyalar, gun, gunlukSonAlinan, el: EL_LISTESI });
   const suzulen = alarmSuz([...kesif.olaylar, ...arsiv.olaylar], arsiv.takip.alarmlar, gun);
-  const yeniTakip: TakipDosyasi = { ...arsiv.takip, alarmlar: suzulen.alarmlar };
+  const metinler = [...(takip.bekleyenBildirimler ?? []), ...suzulen.gonderilecek.map((o) => o.metin)];
+  // Bildirimler dosyaya gönderilmeden önce yazılır; giden silinir. Gönderilemeyen (ya da tur yarıda kalırsa hepsi) sonraki tura kalır.
+  const yeniTakip: TakipDosyasi = { ...arsiv.takip, alarmlar: suzulen.alarmlar, ...(metinler.length ? { bekleyenBildirimler: metinler } : {}) };
   const arsivDegisti = JSON.stringify(arsiv.yeniArsiv) !== JSON.stringify(gecmisDosyasi.kampanyalar);
 
   const olaylar: Olay[] = suzulen.gonderilecek;
@@ -144,12 +147,12 @@ async function main() {
   if (arsivDegisti) yaz(GECMIS_YOLU, { ...gecmisDosyasi, kampanyalar: arsiv.yeniArsiv });
   yaz(TAKIP_YOLU, yeniTakip);
 
-  let gonderilen = 0;
-  for (const o of olaylar) {
-    if (await bildir(o.metin, { MOTOR_URL: process.env.MOTOR_URL, MOTOR_ANAHTARI: process.env.MOTOR_ANAHTARI })) gonderilen++;
-    else console.log(`GÖNDERİLEMEDİ: [${o.tur}] ${o.metin.replace(/\n/g, ' | ')}`);
-  }
-  console.log(`Bitti: ${gonderilen}/${olaylar.length} bildirim gönderildi.`);
+  if (!metinler.length) return console.log('Bitti: gönderilecek bildirim yok.');
+  const kalan = await bildirimleriGonder(metinler, { MOTOR_URL: process.env.MOTOR_URL, MOTOR_ANAHTARI: process.env.MOTOR_ANAHTARI });
+  const { bekleyenBildirimler: _gonderilen, ...son_ } = yeniTakip;
+  yaz(TAKIP_YOLU, kalan.length ? { ...son_, bekleyenBildirimler: kalan } : son_);
+  console.log(`Bitti: ${metinler.length - kalan.length}/${metinler.length} bildirim gönderildi.`);
+  if (kalan.length) throw new Error(`${kalan.length} bildirim gönderilemedi; sonraki keşif turunda yeniden denenecek`);
 }
 
 main().catch((e) => {

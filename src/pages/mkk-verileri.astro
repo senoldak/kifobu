@@ -111,7 +111,7 @@ const grafikPaketi = {
       <header class="fg-ust">
         <div class="fg-baslik-blok">
           <h2 class="fg-baslik">Türkiye Kitle Fonlaması &amp; Girişim Sermayesi Zaman Serisi</h2>
-          <p class="fg-aciklama">13 Aylık resmi MKK bülten kayıtları; imleci grafik üzerinde gezdirerek değerleri inceleyebilirsiniz.</p>
+          <p class="fg-aciklama">{kfs.zaman_serisi.length} aylık resmi MKK bülten kayıtları; imleci grafik üzerinde gezdirerek değerleri inceleyebilirsiniz.</p>
         </div>
 
         <div class="fg-kontroller">
@@ -137,7 +137,7 @@ const grafikPaketi = {
       <!-- İnteraktif SVG ve Bilgi İpucu (Tooltip) Alanı -->
       <div class="fg-cizim-alani">
         <div class="fg-ipucu" data-ipucu hidden>
-          <div class="fg-ipucu-tarih" data-ipucu-tarih>30.09.2026</div>
+          <div class="fg-ipucu-tarih" data-ipucu-tarih>{sonKfs.tarih}</div>
           <div class="fg-ipucu-deger" data-ipucu-deger>₺1,60 Milyar</div>
           <div class="fg-ipucu-ek" data-ipucu-ek>Yıllık Değişim: %+28,00</div>
         </div>
@@ -181,7 +181,7 @@ const grafikPaketi = {
           Kaynak: <strong>Merkezi Kayıt Kuruluşu (MKK)</strong> Aylık Piyasa Bültenleri &amp; VAP Veri Tabanı.
         </div>
         <div class="fg-canli-durum">
-          <span class="mkk-guncel-nokta"></span> Resmi Kayıt: 30 Eylül 2026 Kapanışı
+          <span class="mkk-guncel-nokta"></span> Son resmi kayıt: {sonKfs.tarih}
         </div>
       </footer>
     </section>
@@ -189,7 +189,7 @@ const grafikPaketi = {
     <!-- 13 Aylık Resmi Karşılaştırmalı Tablo -->
     <section class="mkk-tablo-bolumu" aria-labelledby="tablo-baslik">
       <div class="mkk-tablo-baslik-satiri">
-        <h2 id="tablo-baslik" class="bolum-baslik">13 Aylık Resmi Zaman Serisi Veri Tablosu</h2>
+        <h2 id="tablo-baslik" class="bolum-baslik">{kfs.zaman_serisi.length} Aylık Resmi Zaman Serisi Veri Tablosu</h2>
         <span class="mkk-tablo-etiket">Tüm Rakamlar Kesinleşmiş MKK İbrazıdır</span>
       </div>
       
@@ -202,7 +202,6 @@ const grafikPaketi = {
               <th scope="col" class="sayi">KFS Yatırımcı</th>
               <th scope="col" class="sayi">GSYF Portföy (TL)</th>
               <th scope="col" class="sayi">GSYF Yatırımcı</th>
-              <th scope="col" class="sayi">Platform</th>
             </tr>
           </thead>
           <tbody>
@@ -219,7 +218,6 @@ const grafikPaketi = {
                   <td class="sayi">{formatNumber(item.yatirimci_sayisi)}</td>
                   <td class="sayi">₺{gItem.portfoy_milyar_tl} Mr</td>
                   <td class="sayi">{formatNumber(gItem.yatirimci_sayisi)}</td>
-                  <td class="sayi">18</td>
                 </tr>
               );
             })}

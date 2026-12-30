@@ -1,5 +1,5 @@
-// Bültenler (Türkiye saati): sabah 09:00, öğle 13:00, gece 23:00 (18:00'de tablolu kapanış var; akşam yalnız elle): son bültenden bu yana yayına giren
-// haberleri tek yazıda toplar ve "Günlük Bülten" kategorisine yazar. Telegram'a mecmua-saat kuyruğu gönderir (kapak + bağlantılı başlıklar); masa görseli yalnız 18:00 kapanışta.
+// Bültenler (Türkiye saati): sabah 10:00, öğle 14:00 (18:00'de tablolu kapanış var; akşam ve gece yalnız elle): son bültenden bu yana yayına giren
+// haberleri tek yazıda toplar ve "Günlük Bülten" kategorisine yazar. Yalnız sitede durur; Telegram'a günde bir kez Günün Özeti gider (gunun-ozeti.yml).
 // Kapakta saat yazmaz. Başlık ve slug tarihi taşır ("Sabah Bülteni — 15 Ekim 2026", sabah-bulteni-15-ekim-2026):
 // tarihsiz başlıklar her gün aynı olduğu için arama sonuçlarında ve listelerde birbirinden ayrılmıyordu (2026-10-15).
 // Kullanım: node scripts/bot/ozet-bulten.mjs [sabah|ogle|aksam|gece]  (verilmezse Türkiye saatinden seçilir)
@@ -131,6 +131,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const dur = await yayinDurduMu({ url: process.env.MOTOR_URL, anahtar: process.env.MOTOR_ANAHTARI, site: 'kifobu' });
   if (dur.durdu) console.log(`Acil durdurma açık: ${dur.neden}`);
   else console.log(`Acil durdurma kontrolü: ${dur.neden}`);
+  if (dur.ulasilamadi) process.exitCode = 1; // saate ulaşılamadı: iş kırmızı biter, sahibin durdurmasında yeşil kalır
   const slug = dur.durdu ? null : await calistir({ donem: process.argv[2] || undefined });
   if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `yazildi=${slug ? 1 : 0}\nslug=${slug ?? ''}\n`, { flag: 'a' });
 }

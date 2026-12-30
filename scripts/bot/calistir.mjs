@@ -47,7 +47,7 @@ if (!KURU) {
   const dur = await yayinDurduMu({ url: process.env.MOTOR_URL, anahtar: process.env.MOTOR_ANAHTARI, site: 'kifobu' });
   if (dur.durdu) {
     console.log(`Acil durdurma açık: ${dur.neden}`);
-    process.exit(0);
+    process.exit(dur.ulasilamadi ? 1 : 0); // saate ulaşılamadıysa iş kırmızı biter
   }
   console.log(`Acil durdurma kontrolü: ${dur.neden}`);
 }

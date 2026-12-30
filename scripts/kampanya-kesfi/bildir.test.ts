@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { bildir } from './bildir.ts';
+import { bildir, bildirimleriGonder } from './bildir.ts';
 
 const ORTAM = { MOTOR_URL: 'https://saat.example.com', MOTOR_ANAHTARI: 'gizli-anahtar' };
 
@@ -69,4 +69,10 @@ test('bildir: zaman aşımı sinyali verir ve zaman aşımında false döner', a
   }) as unknown as typeof fetch;
   assert.equal(await bildir('x', ORTAM, sahte), false);
   assert.ok(sinyal instanceof AbortSignal);
+});
+
+test('bildirimleriGonder: gönderilemeyenler sırasıyla döner', async () => {
+  const sonuc = [true, false, true, false];
+  const kalan = await bildirimleriGonder(['a', 'b', 'c', 'd'], { MOTOR_URL: 'https://s', MOTOR_ANAHTARI: 'k' }, (async () => ({ ok: sonuc.shift(), status: 500 })) as any);
+  assert.deepEqual(kalan, ['b', 'd']);
 });
