@@ -140,8 +140,8 @@ export default defineConfig({
   // Sözcük açıklamaları: haber başına en çok üç terim, kifobu sözlüğünden (src/lib/sozluk.mjs, src/data/sozluk.json).
   markdown: { processor: satteri({ hastPlugins: [satteriGraf(), satteriSozluk(sozluk)] }) },
   redirects: categoryRedirects,
-  // CSP (public/_headers) satır içi stile izin vermez; tüm CSS ayrı dosya olarak yüklenir.
+  // Tüm CSS ayrı dosya olarak yüklenir (önbellekte kalır).
   build: { inlineStylesheets: 'never' },
-  // Aynı nedenle (CSP script-src 'self') küçük betikler de satır içine gömülmez; hepsi /_astro/*.js olarak yüklenir.
+  // CSP script-src nedeniyle küçük betikler de satır içine gömülmez; hepsi /_astro/*.js olarak yüklenir.
   vite: { build: { assetsInlineLimit: 0 } },
 });
