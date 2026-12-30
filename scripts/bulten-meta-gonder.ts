@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { baglanamadi, gonderiKaydi } from './bulten-paylasim-kaydi.mjs';
+import { baglanamadi, belirsizBildir, gonderiKaydi } from './bulten-paylasim-kaydi.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -201,6 +201,7 @@ for (const [ad, acik, is] of isler) {
     basarisiz++;
     if (err?.belirsiz) kayit.isaretle(ad);
     console.error(`[META] ! ${ad} ${err?.belirsiz ? 'belirsiz (gönderi çıkmış olabilir, yinelenmeyecek)' : 'başarısız'}:`, gizle(err?.message || 'Bilinmeyen hata'));
+    if (err?.belirsiz) await belirsizBildir(ad);
   }
 }
 // Biri gitmediyse adım kırmızı olsun ki kayıp sessiz kalmasın.

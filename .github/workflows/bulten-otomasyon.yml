@@ -182,6 +182,9 @@ jobs:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           # Tek tek gönderiler de kaydedilir: bir kanalın yarısı düşerse yeniden denemede yalnız düşen gider.
           BULTEN_KAYIT: '1'
+          # Yanıtı kaybolan gönderi Redaksjon grubuna yazılır.
+          MOTOR_URL: ${{ vars.MOTOR_URL }}
+          MOTOR_ANAHTARI: ${{ secrets.MOTOR_ANAHTARI }}
         run: |
           GUN=$(TZ=Europe/Istanbul date +%F)
           for i in $(seq 1 30); do

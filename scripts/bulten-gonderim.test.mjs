@@ -24,7 +24,7 @@ function ortam() {
   for (const k of ['public', 'dist-bulten', 'src/data']) mkdirSync(path.join(d, k), { recursive: true });
   for (const g of ['post', 'story']) writeFileSync(path.join(d, `public/bulten-${g}.png`), g);
   writeFileSync(path.join(d, 'dist-bulten/bulten-metin.txt'), 'Bülten\n\nhttps://kifobu.com/gunluk-bulten/\n');
-  const node = (args, ek = {}) => spawnSync(process.execPath, args, { cwd: d, encoding: 'utf8', env: { ...process.env, ...SIR, LINKEDIN_REFRESH_TOKEN: '', LINKEDIN_CLIENT_SECRET: '', INSTAGRAM_TOKEN: '', TELEGRAM_CHAT_ID: '@kanal,@gizli-grup:42', LINKEDIN_ORGANIZATION_URN: 'urn:org', META_PAGE_ID: 'sayfa', INSTAGRAM_USER_ID: 'ig', BULTEN_KAYIT: '1', SAHTE_AG: path.join(d, 'ag.json'), IZ: path.join(d, 'iz.txt'), ...ek } });
+  const node = (args, ek = {}) => spawnSync(process.execPath, args, { cwd: d, encoding: 'utf8', env: { ...process.env, ...SIR, LINKEDIN_REFRESH_TOKEN: '', LINKEDIN_CLIENT_SECRET: '', INSTAGRAM_TOKEN: '', TELEGRAM_CHAT_ID: '@kanal,@gizli-grup:42', LINKEDIN_ORGANIZATION_URN: 'urn:org', META_PAGE_ID: 'sayfa', INSTAGRAM_USER_ID: 'ig', BULTEN_KAYIT: '1', MOTOR_URL: 'https://saat.example.com', MOTOR_ANAHTARI: 'MOTOR-GIZLI', SAHTE_AG: path.join(d, 'ag.json'), IZ: path.join(d, 'iz.txt'), ...ek } });
   /** Paylaşım adımı: bugün giden kanal atlanır, başarılı kanal işaretlenir (bulten-otomasyon.yml `paylas`). */
   const tur = (kanal, kurallar = [], ek) => {
     writeFileSync(path.join(d, 'ag.json'), JSON.stringify({ kurallar }));
@@ -62,6 +62,9 @@ for (const kanal of Object.keys(BETIK)) {
         const b = o.tur(kanal);
         assert.equal(b.kod, 0, b.cikti);
         assert.deepEqual(say(kanal, a, b), BIRER[kanal]);
+        const bildirim = [a, b].flatMap((t) => t.istek).filter((x) => x.includes('/motor/kifobu/bildirim'));
+        assert.equal(bildirim.length, 1, 'Redaksjon bir kez haber almalı');
+        assert.doesNotMatch(bildirim[0], /GIZLI|gizli-grup/);
       });
     }
 

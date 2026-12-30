@@ -13,7 +13,7 @@ globalThis.fetch = async (url, secenek = {}) => {
   const u = new URL(url);
   // Sitedeki görsel, bu çalışmanın ürettiği dosyadır.
   if (u.hostname === 'kifobu.com') return secenek.method === 'HEAD' ? yanit('') : new Response(readFileSync(`public${u.pathname}`));
-  const govde = secenek.body instanceof URLSearchParams || secenek.body instanceof FormData ? Object.fromEntries([...secenek.body].filter(([, v]) => typeof v === 'string')) : {};
+  const govde = secenek.body instanceof URLSearchParams || secenek.body instanceof FormData ? Object.fromEntries([...secenek.body].filter(([, v]) => typeof v === 'string')) : u.pathname.startsWith('/motor/') ? JSON.parse(secenek.body) : {};
   delete govde.access_token;
   const im = `${secenek.method ?? 'GET'} ${u.hostname}${u.pathname.replace(/\/bot[^/]+/, '')} ${JSON.stringify(govde)}`;
   const k = kurallar.find((x) => im.includes(x.yol) && (x.kez ?? Infinity) > 0);

@@ -42,6 +42,22 @@ export function gonderiKaydi(kanal, { etkin = process.env.BULTEN_KAYIT === '1', 
   };
 }
 
+/** Yanıtı kaybolan gönderi Redaksjon Telegram grubuna yazılır; bildirim düşerse iş sürer. */
+export async function belirsizBildir(ad, { MOTOR_URL, MOTOR_ANAHTARI } = process.env) {
+  if (!MOTOR_URL || !MOTOR_ANAHTARI) return;
+  try {
+    const r = await fetch(`${MOTOR_URL.replace(/\/+$/, '')}/motor/kifobu/bildirim`, {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${MOTOR_ANAHTARI}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ metin: `Bülten paylaşımı belirsiz: ${ad}. Yanıt gelmedi, gönderi çıkmış olabilir; yinelenmeyecek. Hesaba bak, yoksa elle gönder.` }),
+      signal: AbortSignal.timeout(20_000),
+    });
+    console.log(`Belirsiz gönderi bildirimi: HTTP ${r.status}`);
+  } catch {
+    console.log('Belirsiz gönderi bildirimi yollanamadı.');
+  }
+}
+
 const istanbulGunu = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Istanbul' });
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

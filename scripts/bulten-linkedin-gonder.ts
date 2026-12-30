@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { baglanamadi, gonderiKaydi } from './bulten-paylasim-kaydi.mjs';
+import { baglanamadi, belirsizBildir, gonderiKaydi } from './bulten-paylasim-kaydi.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -137,9 +137,10 @@ async function gorselYukle(): Promise<string | null> {
 const kayit = gonderiKaydi('linkedin');
 
 /** Yanıt kaybolduysa gönderi çıkmış olabilir: gitti sayılır (yeniden denemede atlanır), iş kırmızı biter. */
-function belirsizBitir(neden: string): never {
+async function belirsizBitir(neden: string): Promise<never> {
   kayit.isaretle('post');
   console.error('[LINKEDIN] Paylaşım belirsiz (gönderi çıkmış olabilir, yinelenmeyecek):', scrubSecrets(neden));
+  await belirsizBildir('LinkedIn');
   process.exit(1);
 }
 
@@ -204,10 +205,10 @@ async function paylas() {
     shareData = await shareRes.json().catch(() => ({})); // gövde okunamazsa karar durum kodunda
   } catch (err: any) {
     if (baglanamadi(err)) throw err;
-    belirsizBitir(err?.message || String(err));
+    return belirsizBitir(err?.message || String(err));
   }
 
-  if (shareRes.status >= 500) belirsizBitir(`HTTP ${shareRes.status}`);
+  if (shareRes.status >= 500) return belirsizBitir(`HTTP ${shareRes.status}`);
   if (!shareRes.ok) {
     console.error('[LINKEDIN] Paylaşım hatası:', scrubSecrets(shareData));
     process.exit(1);

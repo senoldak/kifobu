@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { baglanamadi, gonderiKaydi } from './bulten-paylasim-kaydi.mjs';
+import { baglanamadi, belirsizBildir, gonderiKaydi } from './bulten-paylasim-kaydi.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -116,6 +116,7 @@ async function telegramGonder() {
           basarisiz++;
           kayit.isaretle(sira);
           console.error(`[TELEGRAM] ! ${hedefEtiketi} belirsiz: yanıt alınamadı, ileti gitmiş olabilir; yinelenmeyecek:`, scrubSecrets(err?.message || 'Bilinmeyen hata'));
+          await belirsizBildir(`Telegram ${sira}. hedef`);
           break;
         }
         if (deneme === 3) {
