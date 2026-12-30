@@ -25,7 +25,7 @@ if (fs.existsSync(referansPath)) {
   }
 }
 
-import { arsivKaydiOlustur } from '../src/lib/arsiv/kayit.ts';
+import { arsivKaydiOlustur, gunlukArtis } from '../src/lib/arsiv/kayit.ts';
 import type { TaramaSonucu } from '../src/lib/arsiv/kayit.ts';
 import { sonKaydiBul, kaydiYaz } from '../src/lib/arsiv/dosya.ts';
 import { yayinDurduMu } from './bot/standart.mjs';
@@ -138,6 +138,9 @@ async function main() {
   const gecmis: { kampanyalar: GecmisKampanya[] } = JSON.parse(fs.readFileSync(path.join(rootDir, 'src', 'data', 'kampanya-gecmis.json'), 'utf8'));
   const { aktif: AKTIF_KAMPANYALAR, yakinda: YAKINDA_LISTESI } = bultenListesi(takip, EL_LISTESI, { arsiv: gecmis.kampanyalar, gun: bugunIso });
 
+  const arsivDizin = path.join(rootDir, 'src', 'data', 'arsiv');
+  const oncekiKayit = sonKaydiBul(arsivDizin, bugunIso);
+
   const girisimlerSonuc: any[] = [];
   const bugunkuToplamlar: Record<string, number> = {};
   const taramalar: TaramaSonucu[] = [];
@@ -173,9 +176,7 @@ async function main() {
 
     bugunkuToplamlar[k.ad] = toplanan;
 
-    // Dünkü referansa göre bugünkü artış
-    const dunkuAlinan = referans.girisimler[k.ad] ?? toplanan;
-    const bugunArtis = Math.max(0, toplanan - dunkuAlinan);
+    const bugunArtis = gunlukArtis(k.ad, toplanan, oncekiKayit, referans.girisimler);
 
     // Kalan ve Yüzde hesabı
     const kalan = k.tamamlandi || toplanan >= k.hedefFon ? null : Math.max(0, k.hedefFon - toplanan);
@@ -327,13 +328,10 @@ export const BULTEN = {
   if (isKapanis) {
     // Günlük arşiv kaydı: başarısızlık referans yazımını/kapanışı engellemez
     try {
-      const arsivDizin = path.join(rootDir, 'src', 'data', 'arsiv');
-      const tarihIso = trBugunIso();
-      const oncekiKayit = sonKaydiBul(arsivDizin, tarihIso);
       const yol = kaydiYaz(
         arsivDizin,
         arsivKaydiOlustur({
-          tarih: tarihIso,
+          tarih: bugunIso,
           sayi,
           taramalar,
           referans: referans.girisimler,

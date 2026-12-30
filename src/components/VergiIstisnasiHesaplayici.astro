@@ -13,6 +13,10 @@ const tl = (n: number) => `${n.toLocaleString('tr-TR')} TL`;
 ---
 
 <div class="vergi-hesaplayici" id="vergi-hesaplayici-koku">
+  <p class="yil-notu">
+    Tutarlar 2026 içindir: 2026'da elde edilen gelir ve 2026'da yapılan yatırım. Sonraki yılların gelir vergisi dilimleri ve asgari
+    yatırım tutarı farklı olabilir.
+  </p>
   <div class="hesap-grid">
     <div class="girdi-paneli">
       <div class="alan-grubu">
@@ -25,7 +29,7 @@ const tl = (n: number) => `${n.toLocaleString('tr-TR')} TL`;
           <span class="birim">TL</span>
         </div>
         <div class="hizli-secenekler" role="group" aria-label="Hızlı yatırım tutarları">
-          <button type="button" class="hizli-btn" data-yatirim="250980">250.980</button>
+          <button type="button" class="hizli-btn" data-yatirim={ASGARI_YATIRIM_2026}>{ASGARI_YATIRIM_2026.toLocaleString('tr-TR')}</button>
           <button type="button" class="hizli-btn secili" data-yatirim="500000">500 bin</button>
           <button type="button" class="hizli-btn" data-yatirim="1000000">1 milyon</button>
           <button type="button" class="hizli-btn" data-yatirim="3000000">3 milyon</button>
@@ -107,13 +111,13 @@ const tl = (n: number) => `${n.toLocaleString('tr-TR')} TL`;
           <div class="detay-satir"><span>Vergi (indirimden sonra)</span><span id="detay-sonra">0 TL</span></div>
         </div>
 
-        <div class="uyari-karti" id="uyari-tavan" style="display: none;">
+        <div class="uyari-karti" id="uyari-tavan" hidden>
           Oranla bulunan tutar yıllık {tl(YILLIK_AZAMI_TAVAN)} sınırını aşıyor; hesap bu sınırla yapıldı.
         </div>
-        <div class="uyari-karti" id="uyari-matrah" style="display: none;">
+        <div class="uyari-karti" id="uyari-matrah" hidden>
           İndirim beyandaki matrahtan fazla olamaz; hesap matrah kadar yapıldı.
         </div>
-        <div class="uyari-karti" id="uyari-asgari" style="display: none;">
+        <div class="uyari-karti" id="uyari-asgari" hidden>
           2026'da bir girişim şirketine yapılan yatırım en az {tl(ASGARI_YATIRIM_2026)} olmalı.
         </div>
 
@@ -150,7 +154,7 @@ const tl = (n: number) => `${n.toLocaleString('tr-TR')} TL`;
     };
     const goster = (id: string, acik: boolean) => {
       const e = document.getElementById(id);
-      if (e) e.style.display = acik ? 'block' : 'none';
+      if (e) e.hidden = !acik;
     };
     if (!yatirimInput || !gelirInput || !gelirTuru) return;
     const tlYaz = (n: number) => n.toLocaleString('tr-TR', { maximumFractionDigits: 0 }) + ' TL';
@@ -205,6 +209,16 @@ const tl = (n: number) => `${n.toLocaleString('tr-TR')} TL`;
 </script>
 
 <style>
+  .yil-notu {
+    margin: 0 0 1rem;
+    font-size: 0.875rem;
+    color: var(--murekkep-2, #3b413d);
+  }
+
+  .uyari-karti[hidden] {
+    display: none;
+  }
+
   .vergi-hesaplayici {
     background: var(--kagit, #f7f5ef);
     border: 1px solid var(--cizgi, #dcd9cf);

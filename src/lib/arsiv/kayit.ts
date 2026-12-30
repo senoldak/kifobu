@@ -23,6 +23,15 @@ export function atlananGun(oncekiTarih: string, tarih: string): number {
   return Math.max(0, Math.round((son - bas) / GUN_MS) - 1);
 }
 
+/**
+ * Bültendeki "bugün" artışı. Taban, bugünden önceki son arşiv kaydıdır; botun referansı kapanışta bugünün toplamıyla
+ * ezildiği için aynı gün ikinci çalışmada artışı sıfırlar. Kampanya o kayıtta yoksa referansa düşülür.
+ */
+export function gunlukArtis(ad: string, toplanan: number, oncekiKayit: ArsivKaydi | null, referans: Record<string, number>): number {
+  const taban = oncekiKayit?.girisimler.find((o) => o.ad === ad)?.alinan ?? referans[ad] ?? toplanan;
+  return Math.max(0, toplanan - taban);
+}
+
 export function arsivKaydiOlustur(g: {
   tarih: string;
   sayi: number;

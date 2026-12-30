@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { arsivKaydiOlustur, atlananGun } from './kayit.ts';
+import { arsivKaydiOlustur, atlananGun, gunlukArtis } from './kayit.ts';
 import type { TaramaSonucu } from './kayit.ts';
 import type { ArsivKaydi } from './tipler.ts';
 
@@ -29,6 +29,18 @@ function onceki(tarih: string, veriAlinamadi = false, alinan = 2_000_000): Arsiv
 function olustur(taramalar: TaramaSonucu[], oncekiKayit: ArsivKaydi | null, referans: Record<string, number>, tarih = '2026-10-14') {
   return arsivKaydiOlustur({ tarih, sayi: 1, taramalar, referans, oncekiKayit, platformAyarlari: AYARLAR });
 }
+
+test('gunlukArtis: aynı gün yinelenen kapanış artışı sıfırlamaz', () => {
+  const dun = onceki('2026-10-13');
+  // İlk kapanışta referans dünün, ikincisinde bugünün toplamıdır.
+  for (const ref of [2_000_000, 2_532_200]) assert.equal(gunlukArtis('OYLİO', 2_532_200, dun, { OYLİO: ref }), 532_200);
+});
+
+test('gunlukArtis: kayıtta yoksa referans, o da yoksa 0; düşüşte eksi olmaz', () => {
+  assert.equal(gunlukArtis('B', 50, onceki('2026-10-13'), { B: 20 }), 30);
+  assert.equal(gunlukArtis('B', 50, null, {}), 0);
+  assert.equal(gunlukArtis('OYLİO', 1_000_000, onceki('2026-10-13'), {}), 0);
+});
 
 test('ilk kayıt başlangıç günüdür', () => {
   const k = olustur([tarama(), tarama({ ad: 'B', toplanan: 10 })], null, {});
