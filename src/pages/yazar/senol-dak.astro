@@ -6,13 +6,14 @@ import { jsonLdMetni } from '../../lib/json-ld.mjs';
 import { SITE, YAZAR, yazarLd, yazarUrl, kisiYazariMi, categoryName, formatDate } from '../../lib/site';
 import { getNews, newsUrl, type Haber } from '../../lib/news';
 import { kunyeParcalari } from '../../lib/kunye.mjs';
+import { HAKKINDA } from '../../lib/hakkinda.mjs';
 import { aarsRutenett } from '../../lib/aktivitet.mjs';
 import yazarAktivite from '../../data/yazar-aktivite.json';
 
 const haberler: Haber[] = (await getNews()).filter((h) => kisiYazariMi(h.data));
 const sayfaUrl = yazarUrl(Astro.site!);
 const siteUrl = new URL('/', Astro.site).href;
-const aciklama = YAZAR.kunye[0];
+const aciklama = YAZAR.aciklama;
 const ROL = 'Gazeteci · öğretmen · üretken yapay zekâ sistemleri · veri analizi ve araştırma';
 const FOTO = '/yazar-foto/senol-dak.jpg';
 
@@ -123,11 +124,16 @@ const jsonLd = {
         <h1 class="fp-ad" id="fp-ad">{YAZAR.ad}</h1>
         <p class="fp-rol">{ROL}</p>
         <div class="fp-bio">
-          {
-            YAZAR.kunye.map((p, i) => (
-              <p class={i === 0 ? 'fp-ingress' : undefined}>{kunyeParcalari(p).map((x) => (x.adres ? <a href={x.adres}>{x.metin}</a> : x.metin))}</p>
-            ))
-          }
+          {HAKKINDA.bolumler.map((b, i) => (
+            <>
+              <h2>{b.baslik}</h2>
+              {b.paragraflar.map((p, j) => (
+                <p class={i === 0 && j === 0 ? 'fp-ingress' : undefined}>{kunyeParcalari(p).map((x) => (x.adres ? <a href={x.adres}>{x.metin}</a> : x.metin))}</p>
+              ))}
+            </>
+          ))}
+          <p><strong>{HAKKINDA.kapanis}</strong></p>
+          <p>{HAKKINDA.imza}</p>
         </div>
         <a class="fp-epost" href={`mailto:${YAZAR.epost}`}>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -275,6 +281,16 @@ const jsonLd = {
     font-weight: 600;
     line-height: 1.4;
     color: var(--murekkep-2);
+  }
+  .fp-bio h2 {
+    margin: 36px 0 14px;
+    font-family: var(--yazi-baslik);
+    font-weight: 700;
+    font-size: clamp(1.375rem, 2.2vw, 1.75rem);
+    line-height: 1.2;
+  }
+  .fp-bio h2:first-child {
+    margin-top: 0;
   }
   .fp-bio p {
     margin: 0 0 16px;

@@ -27,13 +27,9 @@ export const YAZAR = {
   slug: 'senol-dak',
   yol: '/yazar/senol-dak/',
   epost: 'contact@kifobu.com',
-  // Künye (sahibinin verdiği metin; dört sitede aynı kişi, aynı dört yayın). İlk paragraf kısa tutulur: açıklama olarak da kullanılır.
-  kunye: [
+  // Kısa tanıtım (sahibinin onayladığı metin): yazar sayfasının meta açıklaması ve JSON-LD. Sayfadaki uzun metin hakkinda.mjs'de.
+  aciklama:
     'Şenol Dak gazeteci ve yayıncıdır. kifobu, finfolis, jenDume ve tidsrøst haber sitelerini kurdu ve dördünün de yayın yönetmenidir. Gazetecilik çalışmaları 2022’de kifobu’nun ilk bülteniyle başladı.',
-    'Girişimcilik ve kitle fonlaması, finans piyasaları ve ekonomi, yapay zekâ, bilim ve teknoloji ile Norveç ve dünyadan güncel konular üzerine yazıyor. Çalışmaları haberlerden, analizlerden ve bir gelişmenin arka planını ve sonuçlarını anlatan açıklayıcı yazılardan oluşuyor. Kaynağa dayalı araştırmaya, veri analizine ve karmaşık konuları anlaşılır kılmaya önem veriyor.',
-    'Gazeteciliğin yanında Türkçe ve yapay zekâ öğretmenliği yapıyor, yazılım sektöründe üretken yapay zekâ sistemleri üzerinde çalışıyor. Bu teknik birikimi veri araştırmasında ve dijital gazetecilikte de kullanıyor.',
-    'Üretken yapay zekânın gazetecilikte nasıl kullanılabileceği ve teknolojinin haber araştırmasını, üretimini ve yayıncılığı nasıl değiştirdiği özellikle ilgisini çekiyor. Dört sitede de yapay zekâyla çalışan bir haber üretimi kurdu; hangi haberlerin otomatik yayımlanacağına ve yayından önce hangi denetimlerden geçeceğine kendisi karar veriyor.',
-  ],
 } as const;
 
 /**
