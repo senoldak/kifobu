@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-30T11:01:36.480Z
+ * Son güncelleme: 2026-12-30T13:01:36.011Z
  */
 export interface Girisim {
   ad: string;
@@ -45,11 +45,11 @@ export const BULTEN = {
     {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
-        "bugun": 252325,
-        "alinan": 18488604,
-        "kalan": 1511396,
+        "bugun": 257325,
+        "alinan": 18493604,
+        "kalan": 1506396,
         "degerleme": 5000000000,
-        "yuzde": 92.44,
+        "yuzde": 92.46,
         "durum": "son 15 gün",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
@@ -132,12 +132,12 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 1035925,
-    toplam: 28002554,
+    bugun: 1040925,
+    toplam: 28007554,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 18488604,
+        "toplam": 18493604,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
