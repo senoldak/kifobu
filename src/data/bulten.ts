@@ -1,7 +1,7 @@
 /**
  * Günlük kitle fonlama bülteni verisi ("Bugün" tablosu).
  * Otomatik Bot tarafından oluşturulmuştur.
- * Son güncelleme: 2026-12-30T09:01:35.256Z
+ * Son güncelleme: 2026-12-30T11:01:36.480Z
  */
 export interface Girisim {
   ad: string;
@@ -45,11 +45,11 @@ export const BULTEN = {
     {
         "ad": "AIRCAR",
         "platform": "fonbulucu",
-        "bugun": 223000,
-        "alinan": 18459279,
-        "kalan": 1540721,
+        "bugun": 252325,
+        "alinan": 18488604,
+        "kalan": 1511396,
         "degerleme": 5000000000,
-        "yuzde": 92.29,
+        "yuzde": 92.44,
         "durum": "son 15 gün",
         "url": "https://invest.fonbulucu.com/kampanya/2PJ82S"
     },
@@ -78,22 +78,22 @@ export const BULTEN = {
     {
         "ad": "ECOHUB",
         "platform": "trinkfon",
-        "bugun": 0,
-        "alinan": 2771400,
-        "kalan": 21228600,
+        "bugun": 723600,
+        "alinan": 3495000,
+        "kalan": 20505000,
         "degerleme": 174000000,
-        "yuzde": 11.54,
+        "yuzde": 14.56,
         "durum": "son 37 gün",
         "url": "https://kfs.trinkfon.com/projeler/ecohub/kampanya/"
     },
     {
         "ad": "QUAD ROBOTICS",
         "platform": "fonventure",
-        "bugun": 50000,
-        "alinan": 789700,
-        "kalan": 7210300,
+        "bugun": 60000,
+        "alinan": 799700,
+        "kalan": 7200300,
         "degerleme": 200000000,
-        "yuzde": 9.87,
+        "yuzde": 9.99,
         "durum": "son 38 gün",
         "url": "https://fonventure.com/kampanya/9eade97b-9d7a-4962-bf2a-c49f9a312ee5"
     },
@@ -132,12 +132,12 @@ export const BULTEN = {
     }
 ] as Girisim[],
   platformlar: {
-    bugun: 273000,
-    toplam: 27239629,
+    bugun: 1035925,
+    toplam: 28002554,
     liste: [
     {
         "ad": "fonbulucu",
-        "toplam": 18459279,
+        "toplam": 18488604,
         "girisim": 1,
         "renk": "#e5243e",
         "url": "https://invest.fonbulucu.com"
@@ -151,14 +151,14 @@ export const BULTEN = {
     },
     {
         "ad": "trinkfon",
-        "toplam": 3201300,
+        "toplam": 3924900,
         "girisim": 4,
         "renk": "#7c3aed",
         "url": "https://kfs.trinkfon.com"
     },
     {
         "ad": "fonventure",
-        "toplam": 789700,
+        "toplam": 799700,
         "girisim": 1,
         "renk": "#4f46e5",
         "url": "https://fonventure.com"
