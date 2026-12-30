@@ -11,12 +11,16 @@ from bs4 import BeautifulSoup
 KOK = Path(__file__).resolve().parent.parent  # .../kifobu
 HEDEF_JSON = KOK / "src" / "data" / "resmi-mkk.json"
 BASE_URL = "https://www.mkk.com.tr"
-LISTE_URL = f"{BASE_URL}/veri-hizmetleri/mkk-aylik-piyasa-bulteni"
+# Bülten listesi sayfası Aralık 2026'da erişime kapandı (403); son bültenin bağlantısı ana sayfanın üst menüsünde duruyor.
+LISTE_URL = f"{BASE_URL}/"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+
+AYLAR = {"Ocak": "Ocak", "Subat": "Şubat", "Mart": "Mart", "Nisan": "Nisan", "Mayis": "Mayıs", "Haziran": "Haziran", "Temmuz": "Temmuz",
+         "Agustos": "Ağustos", "Eylul": "Eylül", "Ekim": "Ekim", "Kasim": "Kasım", "Aralik": "Aralık"}
 
 
 def en_son_bulten_url():
-    """MKK bülten sayfasındaki en güncel PDF URL'sini ve ay/yıl etiketini döner."""
+    """MKK ana sayfasındaki en güncel bülten PDF'inin URL'sini ve ay/yıl etiketini döner."""
     req = urllib.request.Request(LISTE_URL, headers={"User-Agent": UA})
     html = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", errors="ignore")
     soup = BeautifulSoup(html, "html.parser")
@@ -25,7 +29,11 @@ def en_son_bulten_url():
         href = a["href"]
         if "Aylik-Piyasa-Bulteni" in href and href.endswith(".pdf"):
             tam_url = href if href.startswith("http") else BASE_URL + href
-            baslik = a.get_text(strip=True).replace("(yeni sekmede açılır)", "").strip()
+            # Menü bağlantısının metninde ay yok; etiket dosya adından gelir (…-Bulteni-Kasim-2026.pdf).
+            m = re.search(r"Bulteni-([A-Za-z]+)-(\d{4})", href)
+            if not m or m.group(1) not in AYLAR:
+                raise ValueError(f"Bülten ayı dosya adından okunamadı: {href}")
+            baslik = f"MKK Aylık Piyasa Bülteni - {AYLAR[m.group(1)]} {m.group(2)}"
             return tam_url, baslik
     return None, None
 

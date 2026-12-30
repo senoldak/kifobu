@@ -1,30 +1,20 @@
 {
   "kfs": {
-    "kaydilesen_sirket": 179,
+    "kaydilesen_sirket": 180,
     "platform_sayisi": 18,
     "degisim": {
       "fonlanan": {
         "aylik": "%+0,63",
-        "ucAylik": "%+2,56",
-        "yillik": "%+28,00"
+        "ucAylik": "%+1,26",
+        "yillik": "%+19,26"
       },
       "yatirimci": {
-        "aylik": "%+0,16",
-        "ucAylik": "%+0,99",
-        "yillik": "%+5,53"
+        "aylik": "%+0,15",
+        "ucAylik": "%+0,31",
+        "yillik": "%+4,34"
       }
     },
     "zaman_serisi": [
-      {
-        "tarih": "30.09.2025",
-        "fonlanan_milyar_tl": 1.25,
-        "yatirimci_sayisi": 44695
-      },
-      {
-        "tarih": "31.10.2025",
-        "fonlanan_milyar_tl": 1.25,
-        "yatirimci_sayisi": 44954
-      },
       {
         "tarih": "30.11.2025",
         "fonlanan_milyar_tl": 1.35,
@@ -79,92 +69,102 @@
         "tarih": "30.09.2026",
         "fonlanan_milyar_tl": 1.6,
         "yatirimci_sayisi": 47165
+      },
+      {
+        "tarih": "31.10.2026",
+        "fonlanan_milyar_tl": 1.6,
+        "yatirimci_sayisi": 47166
+      },
+      {
+        "tarih": "30.11.2026",
+        "fonlanan_milyar_tl": 1.61,
+        "yatirimci_sayisi": 47235
       }
     ]
   },
   "gsyf": {
     "degisim": {
       "portfoy": {
-        "aylik": "%-4,05",
-        "ucAylik": "%+3,97",
-        "yillik": "%+51,37"
+        "aylik": "%-3,23",
+        "ucAylik": "%-1,73",
+        "yillik": "%+45,30"
       },
       "yatirimci": {
-        "aylik": "%+0,24",
-        "ucAylik": "%+2,53",
-        "yillik": "%+30,81"
+        "aylik": "%-0,57",
+        "ucAylik": "%-0,72",
+        "yillik": "%+25,69"
       }
     },
     "zaman_serisi": [
       {
-        "tarih": "30.09.2025",
-        "portfoy_milyar_tl": 329,
-        "yatirimci_sayisi": 9437
-      },
-      {
-        "tarih": "31.10.2025",
-        "portfoy_milyar_tl": 341,
-        "yatirimci_sayisi": 9556
-      },
-      {
         "tarih": "30.11.2025",
         "portfoy_milyar_tl": 351,
-        "yatirimci_sayisi": 9724
+        "yatirimci_sayisi": 9730
       },
       {
         "tarih": "31.12.2025",
         "portfoy_milyar_tl": 420,
-        "yatirimci_sayisi": 10807
+        "yatirimci_sayisi": 10813
       },
       {
         "tarih": "31.01.2026",
         "portfoy_milyar_tl": 426,
-        "yatirimci_sayisi": 10951
+        "yatirimci_sayisi": 10957
       },
       {
         "tarih": "28.02.2026",
         "portfoy_milyar_tl": 431,
-        "yatirimci_sayisi": 11208
+        "yatirimci_sayisi": 11211
       },
       {
         "tarih": "31.03.2026",
         "portfoy_milyar_tl": 446,
-        "yatirimci_sayisi": 11487
+        "yatirimci_sayisi": 11493
       },
       {
         "tarih": "30.04.2026",
         "portfoy_milyar_tl": 458,
-        "yatirimci_sayisi": 11551
+        "yatirimci_sayisi": 11557
       },
       {
         "tarih": "31.05.2026",
         "portfoy_milyar_tl": 462,
-        "yatirimci_sayisi": 11649
+        "yatirimci_sayisi": 11652
       },
       {
         "tarih": "30.06.2026",
         "portfoy_milyar_tl": 479,
-        "yatirimci_sayisi": 12040
+        "yatirimci_sayisi": 12046
       },
       {
         "tarih": "31.07.2026",
         "portfoy_milyar_tl": 492,
-        "yatirimci_sayisi": 12227
+        "yatirimci_sayisi": 12231
       },
       {
         "tarih": "31.08.2026",
         "portfoy_milyar_tl": 519,
-        "yatirimci_sayisi": 12315
+        "yatirimci_sayisi": 12319
       },
       {
         "tarih": "30.09.2026",
         "portfoy_milyar_tl": 498,
-        "yatirimci_sayisi": 12345
+        "yatirimci_sayisi": 12352
+      },
+      {
+        "tarih": "31.10.2026",
+        "portfoy_milyar_tl": 527,
+        "yatirimci_sayisi": 12300
+      },
+      {
+        "tarih": "30.11.2026",
+        "portfoy_milyar_tl": 510,
+        "yatirimci_sayisi": 12230
       }
     ]
   },
   "kaynak": {
-    "bulten": "MKK Aylık Piyasa Bülteni - Eylül 2026",
-    "url": "https://www.mkk.com.tr/sites/default/files/2026-10/MKK-Aylik-Piyasa-Bulteni-Eylul-2026.pdf"
+    "bulten": "MKK Aylık Piyasa Bülteni - Kasım 2026",
+    "url": "https://www.mkk.com.tr/sites/default/files/2026-12/MKK-Aylik-Piyasa-Bulteni-Kasim-2026.pdf"
   }
 }
