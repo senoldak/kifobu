@@ -180,6 +180,8 @@ jobs:
           META_PAGE_ID: '1362769116928478'
           INSTAGRAM_USER_ID: '17841456470366778'
           META_TOKEN: ${{ secrets.META_TOKEN }}
+          # Tek tek gönderiler de kaydedilir: bir kanalın yarısı düşerse yeniden denemede yalnız düşen gider.
+          BULTEN_KAYIT: '1'
         run: |
           GUN=$(TZ=Europe/Istanbul date +%F)
           for i in $(seq 1 30); do

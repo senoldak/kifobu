@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { baglanamadi, gonderiKaydi } from './bulten-paylasim-kaydi.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -90,16 +91,22 @@ function gizle(msg: string): string {
   return m;
 }
 
-/** Graph API'ye form gövdeli POST; hata gövdesini anlaşılır mesaja çevirir. Ağ hatasında 3 kez dener. */
-async function graphPost(kok: string, yol: string, alanlar: Record<string, string>, token: string): Promise<any> {
+/** Graph API'ye form gövdeli POST; hata gövdesini anlaşılır mesaja çevirir. Ağ hatasında 3 kez dener.
+ *  yayin: istek gönderiyi görünür kılar; yanıtı kaybolursa yinelenmez, hata `belirsiz` taşır. */
+async function graphPost(kok: string, yol: string, alanlar: Record<string, string>, token: string, { yayin = false } = {}): Promise<any> {
   const govde = new URLSearchParams({ ...alanlar, access_token: token });
   for (let deneme = 1; ; deneme++) {
     try {
       const res = await fetch(`${kok}/${API_SURUMU}/${yol}`, { method: 'POST', body: govde, signal: AbortSignal.timeout(60_000) });
       const veri = (await res.json()) as any;
-      if (!res.ok || veri.error) throw new Error(`Graph ${res.status}: ${veri.error?.message ?? 'bilinmeyen hata'}`);
+      if (!res.ok || veri.error) {
+        throw Object.assign(new Error(`Graph ${res.status}: ${veri.error?.message ?? 'bilinmeyen hata'}`), { belirsiz: yayin && res.status >= 500 });
+      }
       return veri;
     } catch (err: any) {
+      if (yayin && !String(err?.message).startsWith('Graph ') && !baglanamadi(err)) {
+        throw Object.assign(new Error(`yanıt alınamadı: ${err?.message}`), { belirsiz: true });
+      }
       // Meta'nın reddettiği istek yeniden gönderilmez; yalnız ağ/zaman aşımı hatası tekrarlanır.
       if (String(err?.message).startsWith('Graph ') || deneme === 3) throw err;
       await new Promise((r) => setTimeout(r, deneme * 5_000));
@@ -126,7 +133,7 @@ async function instagramYayimla(alanlar: Record<string, string>): Promise<string
     if (status_code === 'ERROR' || status_code === 'EXPIRED') throw new Error(`Instagram medya kabı: ${status_code}`);
     await new Promise((r) => setTimeout(r, 3_000));
   }
-  const yayin = await graphPost(igKok, `${igKullanici}/media_publish`, { creation_id: kap.id }, igToken!);
+  const yayin = await graphPost(igKok, `${igKullanici}/media_publish`, { creation_id: kap.id }, igToken!, { yayin: true });
   return yayin.id;
 }
 
@@ -144,14 +151,14 @@ async function sayfaTokeniAl(): Promise<string> {
 }
 
 async function facebookPost(): Promise<string> {
-  const r = await graphPost(fbKok, `${sayfaId}/photos`, { url: postGorseli, message: facebookMetni, published: 'true' }, await sayfaTokeniAl());
+  const r = await graphPost(fbKok, `${sayfaId}/photos`, { url: postGorseli, message: facebookMetni, published: 'true' }, await sayfaTokeniAl(), { yayin: true });
   return r.post_id ?? r.id;
 }
 
 async function facebookStory(): Promise<string> {
   const token = await sayfaTokeniAl();
   const foto = await graphPost(fbKok, `${sayfaId}/photos`, { url: storyGorseli, published: 'false' }, token);
-  const r = await graphPost(fbKok, `${sayfaId}/photo_stories`, { photo_id: foto.id }, token);
+  const r = await graphPost(fbKok, `${sayfaId}/photo_stories`, { photo_id: foto.id }, token, { yayin: true });
   return r.post_id ?? r.id ?? foto.id;
 }
 
@@ -175,18 +182,25 @@ const isler: [string, boolean, () => Promise<string>][] = kontrol ? kontroller :
   ['Facebook story', facebookVar, facebookStory],
 ];
 
+const kayit = gonderiKaydi('meta');
 let basarisiz = 0;
 for (const [ad, acik, is] of isler) {
   if (!acik) {
     console.log(`[META] ${ad} atlandı (bilgiler tanımlı değil).`);
     continue;
   }
+  if (!kontrol && kayit.gitti(ad)) {
+    console.log(`[META] ${ad} bugün zaten gitti, atlandı.`);
+    continue;
+  }
   try {
     const id = await is();
+    if (!kontrol) kayit.isaretle(ad);
     console.log(`[META] ✓ ${ad} ${kontrol ? "erişilebilir" : "yayımlandı"} (${id}).`);
   } catch (err: any) {
     basarisiz++;
-    console.error(`[META] ! ${ad} başarısız:`, gizle(err?.message || 'Bilinmeyen hata'));
+    if (err?.belirsiz) kayit.isaretle(ad);
+    console.error(`[META] ! ${ad} ${err?.belirsiz ? 'belirsiz (gönderi çıkmış olabilir, yinelenmeyecek)' : 'başarısız'}:`, gizle(err?.message || 'Bilinmeyen hata'));
   }
 }
 // Biri gitmediyse adım kırmızı olsun ki kayıp sessiz kalmasın.

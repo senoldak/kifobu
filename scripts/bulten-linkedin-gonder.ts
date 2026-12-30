@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { baglanamadi, gonderiKaydi } from './bulten-paylasim-kaydi.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -133,7 +134,20 @@ async function gorselYukle(): Promise<string | null> {
   return assetUrn;
 }
 
+const kayit = gonderiKaydi('linkedin');
+
+/** Yanıt kaybolduysa gönderi çıkmış olabilir: gitti sayılır (yeniden denemede atlanır), iş kırmızı biter. */
+function belirsizBitir(neden: string): never {
+  kayit.isaretle('post');
+  console.error('[LINKEDIN] Paylaşım belirsiz (gönderi çıkmış olabilir, yinelenmeyecek):', scrubSecrets(neden));
+  process.exit(1);
+}
+
 async function paylas() {
+  if (kayit.gitti('post')) {
+    console.log('[LINKEDIN] Bugün zaten gitti, atlandı.');
+    return;
+  }
   console.log('[LINKEDIN] Bülten post görseli LinkedIn yüklemesi başlatılıyor...');
 
   const assetUrn = await gorselYukle();
@@ -174,18 +188,26 @@ async function paylas() {
     },
   };
 
-  const shareRes = await fetch(ugcUrl, {
-    method: 'POST',
-    headers: {
-      Authorization: `Bearer ${accessToken}`,
-      'Content-Type': 'application/json',
-      'X-Restli-Protocol-Version': '2.0.0',
-    },
-    body: JSON.stringify(ugcPayload),
-    signal: AbortSignal.timeout(30_000),
-  });
+  let shareRes: Response;
+  let shareData: any;
+  try {
+    shareRes = await fetch(ugcUrl, {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${accessToken}`,
+        'Content-Type': 'application/json',
+        'X-Restli-Protocol-Version': '2.0.0',
+      },
+      body: JSON.stringify(ugcPayload),
+      signal: AbortSignal.timeout(30_000),
+    });
+    shareData = await shareRes.json().catch(() => ({})); // gövde okunamazsa karar durum kodunda
+  } catch (err: any) {
+    if (baglanamadi(err)) throw err;
+    belirsizBitir(err?.message || String(err));
+  }
 
-  const shareData = (await shareRes.json()) as any;
+  if (shareRes.status >= 500) belirsizBitir(`HTTP ${shareRes.status}`);
   if (!shareRes.ok) {
     console.error('[LINKEDIN] Paylaşım hatası:', scrubSecrets(shareData));
     process.exit(1);
