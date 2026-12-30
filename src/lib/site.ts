@@ -1,3 +1,4 @@
+import { KISISEL_SAYFA } from './kunye.mjs';
 import { yuzdeKesik } from './kimlik.ts';
 import { aciklayiciMi, analizMi, diziZinciriMi, type YaziTuru } from './yazi-turu.ts';
 export const SITE = {
@@ -70,6 +71,7 @@ export function yazarLd(site: URL | string) {
     name: YAZAR.ad,
     jobTitle: YAZAR.unvan,
     url: yazarUrl(site),
+    sameAs: [KISISEL_SAYFA],
     worksFor: { '@id': `${siteUrl}#organization` },
   };
 }

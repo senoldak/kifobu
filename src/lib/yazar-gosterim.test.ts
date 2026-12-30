@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { kisiYazariMi, gorunenYazarAdi, yazarTuru, SITE, YAZAR } from './site.ts';
+import { kisiYazariMi, gorunenYazarAdi, yazarTuru, yazarLd, SITE, YAZAR } from './site.ts';
 
 test('bot haberi ve bülten: site adı', () => {
   assert.equal(kisiYazariMi({ uretim: 'yapay-zeka', category: 'yatirimlar', yaziTuru: 'haber', author: 'kifobu' }), false);
@@ -30,6 +30,10 @@ test('açıklayıcı ve referans, üretimi ne olursa olsun Şenol Dak', () => {
 
 test('köşe yazısı (author: Şenol Dak) Şenol Dak', () => {
   assert.equal(kisiYazariMi({ author: 'Şenol Dak', category: 'gundem' }), true);
+});
+
+test('yazar düğümü sahibinin kişisel sayfasını sameAs ile gösterir', () => {
+  assert.deepEqual(yazarLd('https://kifobu.com').sameAs, ['https://ferden.dev/']);
 });
 
 test('boş veri: site adı', () => {

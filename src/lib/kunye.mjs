@@ -7,21 +7,23 @@ export const YAYINLAR = {
   'tidsrøst': 'https://tidsrost.com/',
 };
 
-// Kişisel sayfa yayın değildir; YAYINLAR'a girmez (tidsrøst'te JSON-LD worksFor o listeden kurulur).
-const ADRESLER = { ...YAYINLAR, 'ferden.dev': 'https://ferden.dev/' };
+// Sahibinin kişisel sayfası (JSON-LD sameAs). Yayın değildir; YAYINLAR'a girmez (tidsrøst'te worksFor o listeden kurulur).
+export const KISISEL_SAYFA = 'https://ferden.dev/';
 
 const AD = /(kifobu|finfolis|JEN DUME|jenDume|tidsrøst|ferden\.dev)/;
 
 /**
- * Paragrafı parçalara böler: [{ metin, adres? }]; yayın adı ya da ferden.dev olan parçanın adresi dolu.
+ * Paragrafı parçalara böler: [{ metin, adres? }]; yayın adı ya da ferden.dev olan parçanın adresi dolu. kisiselAdres: ferden.dev'in sayfanın dilindeki adresi.
  * @param {string} paragraf
+ * @param {string} [kisiselAdres]
  * @returns {{ metin: string, adres?: string }[]}
  */
-export function kunyeParcalari(paragraf) {
+export function kunyeParcalari(paragraf, kisiselAdres = KISISEL_SAYFA) {
+  const adresler = { ...YAYINLAR, 'ferden.dev': kisiselAdres };
   return paragraf
     .split(AD)
     .filter((p) => p !== '')
-    .map((p) => (ADRESLER[p] ? { metin: p, adres: ADRESLER[p] } : { metin: p }));
+    .map((p) => (adresler[p] ? { metin: p, adres: adresler[p] } : { metin: p }));
 }
 
 /** Satırı bağlantılı parçalara böler: baglanti { parca, adres } metnin içindeki parçayı bağlar. */
