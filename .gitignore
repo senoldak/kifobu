@@ -64,3 +64,5 @@ AGENTS.md
 .impeccable/
 # gömme önbelleği: Actions önbelleğinde durur (.github/workflows/bot.yml)
 scripts/bot/gomme-onbellek.json
+# prebuild çıktısı (scripts/yazar-aktivite.mjs)
+src/data/yazar-aktivite.yerel.json
