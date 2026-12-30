@@ -14,7 +14,7 @@ const haberler: Haber[] = (await getNews()).filter((h) => kisiYazariMi(h.data));
 const sayfaUrl = yazarUrl(Astro.site!);
 const siteUrl = new URL('/', Astro.site).href;
 const aciklama = YAZAR.aciklama;
-const ROL = 'Gazeteci · öğretmen · üretken yapay zekâ sistemleri · veri analizi ve araştırma';
+const ROL = 'Gazeteci · Öğretmen · Üretken Yapay Zekâ Sistemleri · Veri Analizi ve Araştırma';
 const FOTO = '/yazar-foto/senol-dak.jpg';
 
 const turAdi = (h: Haber) =>
