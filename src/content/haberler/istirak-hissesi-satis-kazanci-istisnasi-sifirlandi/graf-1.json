@@ -1,0 +1,35 @@
+{
+ "tittel": "İştirak satış kazancındaki istisna iki adımda kaldırıldı",
+ "under": "İştirak hissesi ve fon katılma payı satış kazancının kurumlar vergisinden istisna edilen oranı",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Gelir İdaresi Başkanlığı, Resmî Gazete"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "İstisna oranı",
+   "punkter": [
+    {
+     "x": "27 Kasım 2024 öncesi",
+     "y": 75
+    },
+    {
+     "x": "27 Kasım 2024'ten itibaren",
+     "y": 50
+    },
+    {
+     "x": "31 Aralık 2026'dan itibaren",
+     "y": 0
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "31 Aralık 2026'dan itibaren"
+  ]
+ }
+}
