@@ -1,5 +1,5 @@
 ---
-title: "Guidewire, Hyperexponential'ı 1,7 milyar dolara satın alıyor"
+title: "Guidewire, Hyperexponential'ı 1,7 Milyar Dolara Satın Alıyor"
 description: "Sigorta teknolojileri şirketi Guidewire, yapay zekâ odaklı yazılımlar geliştiren Hyperexponential'ı 1,7 milyar dolara bünyesine katıyor."
 date: 2026-10-28T16:21:01+03:00
 category: girisimler

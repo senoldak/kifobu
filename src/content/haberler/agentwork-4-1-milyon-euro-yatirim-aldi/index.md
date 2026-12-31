@@ -1,5 +1,5 @@
 ---
-title: "Agentwork, 4,1 milyon euro yatırım aldı"
+title: "Agentwork, 4,1 Milyon Euro Yatırım Aldı"
 description: "Kopenhag merkezli yapay zekâ girişimi Agentwork, Maki.vc ve PSV Tech liderliğinde 4,1 milyon euro yatırım topladı."
 date: 2026-12-02T10:21:12+03:00
 category: yatirimlar

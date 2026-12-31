@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ içerik tespit girişimi Pangram 50 milyon dolar topladı"
+title: "Yapay Zekâ İçerik Tespit Girişimi Pangram 50 Milyon Dolar Topladı"
 description: "Yapay zekâ içerik tespit modelleri geliştiren Pangram, Andreessen Horowitz liderliğindeki Seri A yatırım turunda 50 milyon dolar finansman sağladı."
 date: 2026-12-10T16:20:49+03:00
 category: yatirimlar

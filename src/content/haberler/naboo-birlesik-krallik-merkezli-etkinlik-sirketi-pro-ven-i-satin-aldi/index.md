@@ -1,5 +1,5 @@
 ---
-title: "Naboo, Birleşik Krallık merkezli etkinlik şirketi pro-ven'i satın aldı"
+title: "Naboo, Birleşik Krallık Merkezli Etkinlik Şirketi Pro-Ven'i Satın Aldı"
 description: "Fransa merkezli girişim Naboo, Birleşik Krallık merkezli pro-ven'i bünyesine kattı. Satın alma, daha önce tamamlanan Seri B turunun ardından gerçekleşti."
 date: 2026-10-27T12:21:00+03:00
 category: girisimler

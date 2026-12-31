@@ -1,5 +1,5 @@
 ---
-title: "Avrupa sağlık teknolojileri şirketleri 2026'nın ilk yarısında milyar euroluk yatırım aldı"
+title: "Avrupa Sağlık Teknolojileri Şirketleri 2026'nın İlk Yarısında Milyar Euroluk Yatırım Aldı"
 description: "Avrupa sağlık teknolojileri ekosistemi, 2026'nın ilk yarısında biyoteknoloji ve yapay zekâ odaklı çözümlerle milyar euroluk yatırım hacmine ulaştı."
 date: 2026-11-05T16:21:04+03:00
 category: analiz

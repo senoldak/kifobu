@@ -1,5 +1,5 @@
 ---
-title: "TPG, Rise Climate II ve Global South Initiative fonları için 10,4 milyar dolar topladı"
+title: "TPG, Rise Climate II ve Global South Initiative Fonları İçin 10,4 Milyar Dolar Topladı"
 description: "TPG, TPG Rise Climate II ve Global South Initiative fonları ile bağlantılı araçlar kapsamında toplam 10,4 milyar dolar topladığını açıkladı."
 date: 2026-11-02T10:20:56+03:00
 category: yatirimlar

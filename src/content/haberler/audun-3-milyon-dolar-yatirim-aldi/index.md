@@ -1,5 +1,5 @@
 ---
-title: "Audun, 3 milyon dolar yatırım aldı"
+title: "Audun, 3 Milyon Dolar Yatırım Aldı"
 description: "Norveç merkezli yapay zekâ girişimi Audun, 3 milyon dolar yatırım aldı. Yatırım turuna Alliance VC, Y Combinator, Robinhood Ventures, Skyfall, First Degree ve Avrupa ile Amerika Birleşik Devletleri'nden melek yatırımcılar katıldı."
 date: 2026-11-26T16:20:47+03:00
 category: yatirimlar

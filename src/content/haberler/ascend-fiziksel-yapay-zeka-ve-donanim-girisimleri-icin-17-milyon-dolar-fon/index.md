@@ -1,5 +1,5 @@
 ---
-title: "Ascend, fiziksel yapay zeka ve donanım girişimleri için 17 milyon dolar fon topladı"
+title: "Ascend, Fiziksel Yapay Zeka ve Donanım Girişimleri İçin 17 Milyon Dolar Fon Topladı"
 description: "Seattle merkezli girişim sermayesi şirketi Ascend, yazılım ve donanımı birleştiren erken aşama girişimlere odaklanan 17 milyon dolarlık üçüncü fonunu kapattı."
 date: 2026-11-11T20:20:53+03:00
 category: yatirimlar

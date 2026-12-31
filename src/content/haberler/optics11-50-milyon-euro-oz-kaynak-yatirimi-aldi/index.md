@@ -1,5 +1,5 @@
 ---
-title: "Optics11, 50 milyon euro öz kaynak yatırımı aldı"
+title: "Optics11, 50 Milyon Euro Öz Kaynak Yatırımı Aldı"
 description: "Hollanda merkezli fiber optik algılama girişimi Optics11, mevcut dört yatırımcısından 50 milyon euro tutarında yeni öz kaynak yatırımı sağladı."
 date: 2026-11-09T16:20:48+03:00
 category: yatirimlar

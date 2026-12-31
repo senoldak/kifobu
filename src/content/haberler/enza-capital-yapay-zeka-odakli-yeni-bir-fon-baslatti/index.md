@@ -1,5 +1,5 @@
 ---
-title: "Enza Capital, yapay zekâ odaklı yeni bir fon başlattı"
+title: "Enza Capital, Yapay Zekâ Odaklı Yeni Bir Fon Başlattı"
 description: "Afrika'daki teknoloji girişimlerine yedi yıldır yatırım yapan Enza Capital, kıtadaki yapay zekâ projelerini desteklemek amacıyla yeni bir fon kurdu."
 date: 2026-11-02T16:21:05+03:00
 category: yatirimlar

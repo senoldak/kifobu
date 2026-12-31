@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ odaklı finans girişimi Gain 150 milyon dolar yatırım aldı"
+title: "Yapay Zekâ Odaklı Finans Girişimi Gain 150 Milyon Dolar Yatırım Aldı"
 description: "Özel piyasalar için yapay zekâ çözümleri sunan Gain, ABD pazarındaki büyümesini hızlandırmak ve veri altyapısını geliştirmek amacıyla Great Hill Partners'tan stratejik yatırım aldı."
 date: 2026-12-14T14:20:48+03:00
 category: yatirimlar

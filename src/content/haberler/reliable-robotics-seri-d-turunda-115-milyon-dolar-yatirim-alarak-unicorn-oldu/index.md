@@ -1,5 +1,5 @@
 ---
-title: "Reliable Robotics, Seri D turunda 115 milyon dolar yatırım alarak unicorn oldu"
+title: "Reliable Robotics, Seri D Turunda 115 Milyon Dolar Yatırım Alarak Unicorn Oldu"
 description: "Otonom uçuş teknolojileri geliştiren Reliable Robotics, Seri D turuna eklediği 115 milyon dolar ile toplamda 275 milyon dolarlık bir tura ulaştı ve değerlemesini 1 milyar doların üzerine taşıdı."
 date: 2026-10-21T10:20:55+03:00
 category: yatirimlar

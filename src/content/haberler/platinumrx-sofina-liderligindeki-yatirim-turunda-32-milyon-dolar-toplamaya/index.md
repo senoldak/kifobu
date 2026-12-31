@@ -1,5 +1,5 @@
 ---
-title: "PlatinumRx, Sofina liderliğindeki yatırım turunda 32 milyon dolar toplamaya hazırlanıyor"
+title: "PlatinumRx, Sofina Liderliğindeki Yatırım Turunda 32 Milyon Dolar Toplamaya Hazırlanıyor"
 description: "Hindistan merkezli çevrimiçi eczane girişimi PlatinumRx, Belçika merkezli Sofina Ventures liderliğinde 32 milyon dolarlık yeni bir yatırım turu için görüşmelerini sürdürüyor."
 date: 2026-11-12T16:20:55+03:00
 category: yatirimlar

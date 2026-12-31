@@ -1,5 +1,5 @@
 ---
-title: "Everful, Seri A turunda 48,5 milyon dolar yatırım aldı"
+title: "Everful, Seri A Turunda 48,5 Milyon Dolar Yatırım Aldı"
 description: "Küçük ölçekli perakendecileri Çinli fabrikalarla buluşturan Everful, Seri A turunda 48,5 milyon dolar yatırım elde etti."
 date: 2026-11-20T00:20:53+03:00
 category: yatirimlar

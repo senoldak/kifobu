@@ -1,5 +1,5 @@
 ---
-title: "Ortak'ta sermayenin yarısı zarar yüzünden karşılıksız kaldı, genel kurul 28 Aralık'ta"
+title: "Ortak'ta Sermayenin Yarısı Zarar Yüzünden Karşılıksız Kaldı, Genel Kurul 28 Aralık'ta"
 description: "Fonbulucu'da iki kampanyayla 13,32 milyon TL toplayan kiralama pazaryeri Ortak, 2025 yılı olağan genel kurulunu 28 Aralık 2026'da yapacak. Gündemde TTK 376/1 uyarınca iyileştirici önlemler var."
 date: 2026-12-04T16:05:00+03:00
 duzeltme: "4 Aralık 2026 16:15: Girişimin adı başlıkta ve metinde Ortak olarak düzeltildi."
@@ -19,7 +19,7 @@ Fonbulucu'da iki kampanyayla 13,32 milyon TL toplayan kiralama pazaryeri Ortak'�
 
 Toplantı saat 09:00'da şirketin Kağıthane'deki adresinde, Emniyet Evleri Mahallesi Eski Büyükdere Caddesi Sapphire No: 1/1 İç Kapı No: 1B04'te yapılacak. Çağrı, yönetim kurulunun 1 Aralık 2026 tarihli kararına dayanıyor ve Türk Ticaret Kanunu'nun (TTK) 414. maddesi ile Kitle Fonlaması Tebliği'nin 25. maddesi gereğince ilan edildi.
 
-## Gündemde TTK 376/1 var
+## Gündemde TTK 376/1 Var
 
 Gündemdeki ifade, şirketin birikmiş zararlarının sermaye ile kanuni yedek akçelerin toplamının yarısından fazlasını erittiği anlamına geliyor. Başka bir deyişle şirketin özvarlığı, ortakların koyduğu sermaye ile ayrılan yedeklerin toplamının yarısının altına inmiş durumda.
 
@@ -40,7 +40,7 @@ Toplantının altı maddelik gündemi şöyle:
 
 Ortaklar toplantıya kendileri katılabilir ya da noter onaylı vekâletnameyle temsilci gönderebilir. Vekâletname örneği çağrı metninde yer alıyor.
 
-## İki kampanya, 2.550 katılım
+## İki Kampanya, 2.550 Katılım
 
 Ortak ilk kampanyasıyla 29 Aralık 2022'de Fonbulucu'da yatırımcı karşısına çıktı. 27 Şubat 2023'e kadar açık kalan kampanya 3,9 milyon TL hedefliyordu. 1.494 yatırımcı 5.763.350 TL yatırdı, gerçekleşme %147,77 oldu. Yatırımcıların 229'u nitelikliydi. B grubu paylar 6,87 TL'den satıldı.
 

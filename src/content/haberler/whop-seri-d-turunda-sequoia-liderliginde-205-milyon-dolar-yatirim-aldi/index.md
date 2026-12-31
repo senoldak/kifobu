@@ -1,5 +1,5 @@
 ---
-title: "Whop, Seri D turunda Sequoia liderliğinde 205 milyon dolar yatırım aldı"
+title: "Whop, Seri D Turunda Sequoia Liderliğinde 205 Milyon Dolar Yatırım Aldı"
 description: "Çevrimiçi işletme platformu Whop, Sequoia liderliğinde düzenlenen Seri D turunda 5,1 milyar dolar değerlemeyle 205 milyon dolar yatırım topladı."
 date: 2026-10-22T16:21:02+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Ansa Biotechnologies, Seri C yatırım turunda 71,5 milyon dolar fon sağladı"
+title: "Ansa Biotechnologies, Seri C Yatırım Turunda 71,5 Milyon Dolar Fon Sağladı"
 description: "DNA sentezi teknolojileri geliştiren Ansa Biotechnologies, üretim kapasitesini artırmak ve karmaşık genetik dizilim taleplerini karşılamak amacıyla 71,5 milyon dolar yatırım aldı."
 date: 2026-11-18T20:20:51+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Mintneuro, sinir implantı çipleri için 5 milyon dolar yatırım aldı"
+title: "Mintneuro, Sinir İmplantı Çipleri İçin 5 Milyon Dolar Yatırım Aldı"
 description: "Imperial College London spinout'u MintNeuro, beyin-bilgisayar arayüzleri ve giyilebilir cihazlar için özel çipler geliştirmek amacıyla 5 milyon dolar yatırım topladı."
 date: 2026-10-11T23:19:01+03:00
 category: yatirimlar

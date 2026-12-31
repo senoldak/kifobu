@@ -1,5 +1,5 @@
 ---
-title: "Setara Biosciences, Seri A turunda 90 milyon dolar yatırım aldı"
+title: "Setara Biosciences, Seri A Turunda 90 Milyon Dolar Yatırım Aldı"
 description: "Setara Biosciences, genetik bozukluklar odaklı çalışmalar yürütmek üzere 90 milyon dolar tutarında Seri A yatırım turunu tamamladı."
 date: 2026-10-31T00:20:58+03:00
 category: yatirimlar

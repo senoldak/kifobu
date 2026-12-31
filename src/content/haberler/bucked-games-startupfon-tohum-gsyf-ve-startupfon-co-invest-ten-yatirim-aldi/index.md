@@ -1,5 +1,5 @@
 ---
-title: "Bucked Games, Startupfon Tohum GSYF ve Startupfon Co-Invest'ten yatırım aldı"
+title: "Bucked Games, Startupfon Tohum GSYF ve Startupfon Co-Invest'ten Yatırım Aldı"
 description: "Eğitim teknolojileri girişimi Bucked Games, Startupfon Tohum GSYF ve Startupfon Co-Invest'in katılımıyla yatırım turunu tamamladı."
 date: 2026-11-13T14:20:51+03:00
 category: yatirimlar

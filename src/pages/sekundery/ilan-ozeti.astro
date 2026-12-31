@@ -12,7 +12,7 @@ import { sonGun, defterOzetleri, enBuyukIlanlar } from '../../lib/sekundery-veri
 import { paraYaz } from '../../lib/sekundery-kur.mjs';
 import { tamUnvan } from '../../lib/sekundery-virman.mjs';
 
-const baslik = 'İlan özeti';
+const baslik = 'İlan Özeti';
 const aciklama = "Yayında olan satış ve alış ilanlarının toplu özeti: taraflara göre tutar, pay gruplarında satış ve alış oranı, tutarı en büyük ilanlar.";
 const adimlar = [{ ad: 'Anasayfa', url: '/' }, { ad: 'Sekundery', url: '/sekundery/' }, { ad: 'İlan özeti', url: '/sekundery/ilan-ozeti/' }];
 
@@ -38,7 +38,7 @@ const uzun = (t: string) => new Date(`${t}T12:00:00`).toLocaleDateString('tr-TR'
     <SekunderyMenu etkin="ozet" />
     <header class="io-bas">
       <p class="io-etiket">SEKUNDERY · İLAN ÖZETİ</p>
-      <h1>İlan özeti</h1>
+      <h1>İlan Özeti</h1>
       <p class="io-spot">Yayında olan, henüz karşılanmamış satış ve alış ilanlarının toplu görünümü. Gerçekleşen işlem değildir; bir ilanın fiyatı ve adedi gösterilmez.</p>
       {sonGun && <p class="io-tarih">Son güncelleme: <strong>{uzun(sonGun.tarih)}</strong> · {dz.length} pay grubu</p>}
       <div class="io-ara">
@@ -47,7 +47,7 @@ const uzun = (t: string) => new Date(`${t}T12:00:00`).toLocaleDateString('tr-TR'
     </header>
 
     <section class="io-bolum" aria-labelledby="io-genel">
-      <h2 id="io-genel">Bütün ilanlarda satış ve alış</h2>
+      <h2 id="io-genel">Bütün İlanlarda Satış ve Alış</h2>
       <div class="io-genel">
         <div class="io-taraf io-t-s">
           <p class="io-t-ad">Satış ilanları</p>
@@ -66,7 +66,7 @@ const uzun = (t: string) => new Date(`${t}T12:00:00`).toLocaleDateString('tr-TR'
     </section>
 
     <section class="io-bolum" aria-labelledby="io-harita">
-      <h2 id="io-harita">Pay gruplarında satış ve alış tutarı</h2>
+      <h2 id="io-harita">Pay Gruplarında Satış ve Alış Tutarı</h2>
       <p class="io-aciklama">Toplam ilan tutarına göre sıralı. Çubuğun koyu kısmı satış, açık kısmı alış ilanlarının tutardaki payıdır.</p>
       <ul class="io-karolar">
         {dz.map(({ s, o }) => (
@@ -85,7 +85,7 @@ const uzun = (t: string) => new Date(`${t}T12:00:00`).toLocaleDateString('tr-TR'
 
     {buyuk.length > 0 && (
       <section class="io-bolum" aria-labelledby="io-buyuk">
-        <h2 id="io-buyuk">Tutarı en büyük ilanlar</h2>
+        <h2 id="io-buyuk">Tutarı En Büyük İlanlar</h2>
         <p class="io-aciklama">Tek bir ilanın toplam tutarı. Fiyat ve adet verilmez; yanında o ilanın, pay grubunun aynı taraftaki ilanları içindeki payı durur.</p>
         <ol class="io-liste">
           {buyuk.map((b, i) => (

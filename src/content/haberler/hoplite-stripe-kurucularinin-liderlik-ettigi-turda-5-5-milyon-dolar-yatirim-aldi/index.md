@@ -1,5 +1,5 @@
 ---
-title: "Hoplite, Stripe kurucularının liderlik ettiği turda 5,5 milyon dolar yatırım aldı"
+title: "Hoplite, Stripe Kurucularının Liderlik Ettiği Turda 5,5 Milyon Dolar Yatırım Aldı"
 description: "Yazılım ekiplerinin bulutta birden fazla yapay zekâ kodlama asistanı çalıştırmasını sağlayan Hoplite, 5,5 milyon dolar yatırım topladı."
 date: 2026-11-21T06:21:00+03:00
 category: yatirimlar

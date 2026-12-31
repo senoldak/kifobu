@@ -1,5 +1,5 @@
 ---
-title: "Connecticut Innovations, ilk çeyrekte rekor gelir elde etti ve yatırım yaptı"
+title: "Connecticut Innovations, İlk Çeyrekte Rekor Gelir Elde Etti ve Yatırım Yaptı"
 description: "Connecticut Innovations, mali yılın ilk çeyreğinde 51,4 milyon dolarlık rekor yatırım geliri sağladı ve 25 şirket ile fona yaklaşık 15,6 milyon dolar aktardı."
 date: 2026-11-09T14:20:50+03:00
 category: yatirimlar

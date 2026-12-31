@@ -1,5 +1,5 @@
 ---
-title: "Türkiye'de sosyal medya için yeni dönem: 15 yaş altına yasak"
+title: "Türkiye'de Sosyal Medya İçin Yeni Dönem: 15 Yaş Altına Yasak"
 description: "Resmi Gazete'de yayımlanan yeni yönetmeliğe göre Türkiye'de 15 yaşından küçüklerin sosyal medya kullanması yasaklandı. 15-18 yaş arasındaki kullanıcılara ise çeşitli kısıtlamalar getirildi."
 date: 2026-10-11T00:39:23+03:00
 category: gundem

@@ -1,5 +1,5 @@
 ---
-title: "Ziina, Seri B turunda 52 milyon dolar yatırım aldı"
+title: "Ziina, Seri B Turunda 52 Milyon Dolar Yatırım Aldı"
 description: "Ziina, Seri B turunda 52 milyon dolar yatırım topladı."
 date: 2026-11-30T14:20:52+03:00
 category: yatirimlar

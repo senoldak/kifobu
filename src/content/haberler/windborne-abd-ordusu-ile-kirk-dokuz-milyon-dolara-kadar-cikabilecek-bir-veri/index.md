@@ -1,5 +1,5 @@
 ---
-title: "Windborne, ABD ordusu ile kırk dokuz milyon dolara kadar çıkabilecek bir veri sözleşmesi yaptı"
+title: "Windborne, ABD Ordusu ile Kırk Dokuz Milyon Dolara Kadar Çıkabilecek Bir Veri Sözleşmesi Yaptı"
 description: "Otonom hava balonları geliştiren Windborne, ABD ordusu ile kırk dokuz milyon dolara kadar çıkabilecek bir sözleşme imzaladı."
 date: 2026-10-12T21:54:27+03:00
 category: girisimler

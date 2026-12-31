@@ -2,7 +2,7 @@
 date: 2026-11-12T08:00:00+03:00
 yaziTuru: analiz
 uretim: yazi-isleri
-title: "AB kitle fonlamasında toplanan tutar, sağlayıcı sayısını solladı"
+title: "AB Kitle Fonlamasında Toplanan Tutar, Sağlayıcı Sayısını Solladı"
 description: "ESMA'nın iki pazar raporuna göre AB'de kitle fonlaması sağlayıcı sayısı 98'den 181'e, toplanan tutar ise en az 1 milyar euro'dan 4,25 milyar euro'ya çıktı; ABD'de ise yarıyıllık yeni teklif sayısı %23,7 geriledi."
 category: kampanyalar
 why_matters: "Lisanslı sağlayıcı sayısı ile toplanan tutarın aynı hızda büyüyüp büyümediği, kitle fonlaması pazarının gerçekte nereden beslendiğini gösteriyor."
@@ -23,7 +23,7 @@ Bu analiz tek bir sağlayıcıyı, projeyi ya da ülkeyi öne çıkarmak yerine 
 
 ![Eğim grafiği: Sağlayıcı sayısı üç ölçüde de arttı, artış hızı ölçüye göre değişti: 2023 yılı verisi: Örneklemdeki sağlayıcı: 98, Sicilde yetkili sağlayıcı: 159, Fransa'daki sağlayıcı: 30; 2024 yılı verisi: Örneklemdeki sağlayıcı: 181, Sicilde yetkili sağlayıcı: 229, Fransa'daki sağlayıcı: 50.](./graf-1.svg)
 *ESMA raporlarında sağlayıcı sayısı. Kaynak: ESMA.*
-## Sağlayıcı sayısındaki artış neyi ölçüyor?
+## Sağlayıcı Sayısındaki Artış Neyi Ölçüyor?
 
 Raporlar iki ayrı sayı veriyor. Birincisi raporun kapsadığı, yani ulusal otoritelerin veri gönderdiği ve o yıl fon toplamış sağlayıcılar. İkincisi ESMA'nın tuttuğu sicilde yetkili görünen sağlayıcılar.
 
@@ -33,7 +33,7 @@ Birinci rapor 17 ülkede 98 sağlayıcıyı kapsıyor. İkinci rapor 21 ülkede 
 
 Başka bir ipucu etkin sağlayıcıların sicildeki payı. ESMA ilk raporda aynı ülkelerden 134 sağlayıcının sicilde yetkili göründüğünü, bunların 98'inin örneklemde yer aldığını yazıyor; pay %73,1. İkinci raporda sicildeki 229 sağlayıcıdan 181'i fon toplamış; pay %79,0. Pay 5,9 puan arttı. Ama bu iki oranın tabanı aynı değil: ilki yalnız örneklemdeki ülkelerin sicilini, ikincisi tüm sicili kullanıyor. Yani 5,9 puanlık fark kaba bir işaret; tam bir ölçü değil.
 
-## Toplanan tutar ve ortalama büyüklük
+## Toplanan Tutar ve Ortalama Büyüklük
 
 İlk rapor için tutar en az 1 milyar euro, ikinci rapor için 4,25 milyar euro. İkinci rakamın birinciye oranı en çok 4,25. Yani tutar sağlayıcı sayısından hızlı arttı; ama tam oranı vermek için ilk yılın gerçek toplamını bilmek gerekirdi. Bir ipucu var: ilk rapor, bir sektöre giden 390 milyon euro'yu toplamın üçte biri olarak tanımlıyor. Bu, 1.170 milyon euro civarında bir toplama işaret ediyor; 4,25 milyar euro'nun buna oranı yaklaşık 3,6.
 
@@ -41,7 +41,7 @@ Sağlayıcı başına ortalamaya bakınca aynı yön çıkıyor. 2024 yılında 
 
 Ortalama bireysel yatırımcının tutarı da 590 euro'dan 660 euro'ya, %11,9 arttı; bireysel yatırımcıların payı %87'den %88'e geldi. Proje başına ortalamayı da ESMA yayımlıyor, ama burada kullanmadık. İkinci raporda krediye dayalı bir projenin ortalaması yaklaşık 240.000 euro; ilk raporda yaklaşık 15.000 euro. Aradaki fark 16 kat. ESMA bunu ikinci raporda şöyle ele alıyor: “a relatively high share of projects may not have completed fundraising by year-end, which may explain why the average amounts raised per project were far higher in this year’s Report than in the previous edition”. ESMA'ya göre tamamlanmamış projeler ortalamayı etkilemiş olabilir; biz de proje başına ortalamayı pazar büyümesi ölçüsü olarak kullanmadık. 
 
-## Ülke düzeyinde görünüm
+## Ülke Düzeyinde Görünüm
 
 Ülke verisi daha temiz bir karşılaştırma sunuyor, çünkü iki raporda da Fransa ve Hollanda var ve ikisi de tutarını açıkça yazıyor. Fransa'da sağlayıcı sayısı 30'dan 50'ye çıktı; bu %66,7'lik bir artış. Aynı ülkede toplanan tutar 292 milyon euro'dan 1.450 milyon euro'ya çıktı; yani 4,97 katına. Hollanda'da tutar 291 milyon euro'dan 1.000 milyon euro'ya, 3,44 katına çıktı. ESMA ikinci raporda ülke tutarlarını yuvarlak veriyor; bu yüzden ülke oranları yaklaşık değerdir.
 
@@ -51,7 +51,7 @@ Bir uyarı: Birinci raporda ESMA, “Due to data quality issues that some NCAs f
 
 ![Halter grafik: Fransa ve Hollanda'da tutar bir yılda üç ile beş kat arasında arttı: 2023 yılı verisi: Fransa: 0,29 milyar avro, Hollanda: 0,29 milyar avro; 2024 yılı verisi: Fransa: 1,45 milyar avro, Hollanda: 1,00 milyar avro.](./graf-2.svg)
 *Ülkedeki sağlayıcılar üzerinden toplanan tutar. Kaynak: ESMA.*
-## Fon türlerinin payı
+## Fon Türlerinin Payı
 
 Tutarın içinde fon türlerinin payı da değişti. ESMA üç türü ayırıyor: krediye dayalı (sağlayıcının platformunda doğrudan borç verilen), borçlanma senedine dayalı ve paya dayalı kitle fonlaması. Paya dayalı kitle fonlamasında kaynak sağlayan kişi girişimin ortağı olur; borçlanma senedine dayalı fonlamada girişim bir senet çıkarır ve parayı vadesinde geri öder.
 
@@ -63,7 +63,7 @@ Paya dayalı kitle fonlamasında girişim başarısız olursa yatırılan sermay
 
 ![Halter grafik: Krediye dayalı fonlamanın payı azaldı, öteki iki türün payı arttı: 2023 yılı verisi: Krediye dayalı: %65, Borçlanma senedine dayalı: %17, Paya dayalı: %6; 2024 yılı verisi: Krediye dayalı: %58, Borçlanma senedine dayalı: %23, Paya dayalı: %12.](./graf-3.svg)
 *Fon türlerinin toplanan tutardaki payı, yüzde. Kaynak: ESMA.*
-## Tutar kimde toplanıyor
+## Tutar Kimde Toplanıyor
 
 Tutarın dağılımı da bir ipucu. İkinci raporda en çok tutar toplanan beş ülke Fransa (1.450 milyon euro), Hollanda (1.000 milyon euro), İspanya (450 milyon euro), İtalya (290 milyon euro) ve Litvanya (280 milyon euro). Beşinin toplamı 3.470 milyon euro; AB toplamı olan 4.250 milyon euro'nun %81,6'sı. ESMA bu payı yüzde 80'in üzerinde olarak yazıyor; bizim hesabımız aynı sonuca ulaşıyor. Yalnız Fransa'nın payı %34,1.
 
@@ -73,7 +73,7 @@ Dağılım yoğun olduğu için AB toplamındaki artışın büyük bölümü bi
 
 ![Rakam kutusu: İlk beş ülke toplam tutarın beşte dördünden fazlasını topladı: Pay: İlk beş ülkenin payı: %81,6.](./graf-5.svg)
 *2024 yılında ilk beş ülkenin AB toplamındaki payı. Kaynak: ESMA.*
-## ABD'de aynı soru
+## ABD'de Aynı Soru
 
 ABD'nin Menkul Kıymetler ve Borsa Komisyonu (SEC) Regulation Crowdfunding için yarıyıllık özet istatistik yayımlıyor. Bu sayfada 2016'dan beri bütün teklifler birikimli olarak veriliyor. Birikimli sayıların farkları yarıyıllık yeni teklif sayısını veriyor: 511 teklif 2025 yılı birinci yarısında, 458 teklif ikinci yarısında, 390 teklif 2026 yılı birinci yarısında eklendi. Bir yıl arayla birinci yarıyıldan birinci yarıyıla teklif sayısı %23,7 azaldı.
 
@@ -81,7 +81,7 @@ Raporlanan toplam tutar ise 2024 yılı sonunda 1.339,2 milyon dolar, 2025 yıl�
 
 Yine de AB ile ABD'yi yan yana koymak bir fikir veriyor: AB'de sağlayıcı sayısı ve tutar yükselirken ABD'de yeni teklif sayısı yarıyıldan yarıyıla azalıyor. İki pazarın kuralları, ölçüleri ve kapsamı farklı; bu karşılaştırma bir sıralama ya da üstünlük iddiası değil.
 
-## Karşı okuma
+## Karşı Okuma
 
 Sağlayıcı sayısı ile tutar arasındaki hız farkı üç farklı açıdan okunabilir:
 
@@ -91,7 +91,7 @@ Sağlayıcı sayısı ile tutar arasındaki hız farkı üç farklı açıdan ok
 
 Üçüncü nokta ise fiyat etkisi. Tutarlar euro cinsinden ve enflasyondan arındırılmadı; bu analizde fiyat etkisi ayrıca hesaplanmadı.
 
-## Ölçümün ve örneklemin sınırları
+## Ölçümün ve Örneklemin Sınırları
 
 Veriyi okurken üç temel sınırı göz önünde bulundurmak gerekiyor:
 
@@ -101,7 +101,7 @@ Veriyi okurken üç temel sınırı göz önünde bulundurmak gerekiyor:
 
 Üçüncü olarak tanım farkı var. ESMA yalnızca yatırım ve borç verme biçimindeki kitle fonlamasını sayıyor; bağış ve ödül karşılığı kitle fonlaması kapsam dışında. Düzenleme ayrıca on iki aylık dönemde 5 milyon euro'yu aşan teklifleri dışarıda bırakıyor. Dolayısıyla bu rakamlar, AB'deki her türlü kitle fonlamasının toplamını yansıtmıyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 ESMA'nın iki pazar raporundan sağlayıcı sayısını, toplanan tutarı, ülke tutarlarını ve fon türü paylarını aldık; rapordaki milyar euro değerlerini milyon euroya çevirdik. Yüzde değişim, iki yılın değerinin farkının ilk yıla oranıdır. Etkin sağlayıcı payı, örneklemdeki sağlayıcı sayısının sicildeki sağlayıcı sayısına oranıdır; ilk rapor için ESMA'nın aynı ülkeler için verdiği 134 sayısını, ikinci rapor için tüm sicili kullandık. İlk beş ülkenin payı, beş ülkenin tutarlarının toplamının AB toplamına oranıdır. ABD verisi için SEC'in yarıyıllık birikimli istatistik tablosundaki ardışık sütunların farkını aldık. Hiçbir rakam elle girilmedi; her hesap kanıt dosyasındaki kayıtlardan yeniden üretilebiliyor.
 

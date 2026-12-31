@@ -1,5 +1,5 @@
 ---
-title: "EU Inc kurucuları Avrupa liderlerine çağrıda bulundu"
+title: "EU Inc Kurucuları Avrupa Liderlerine Çağrıda Bulundu"
 description: "EU Inc hareketinin kurucuları, Avrupa'daki girişimlerin büyümesini kolaylaştırması beklenen çerçevenin müzakereler sırasında zayıflatıldığı gerekçesiyle liderlere açık çağrı yaptı."
 date: 2026-10-17T20:20:55+03:00
 category: mevzuat

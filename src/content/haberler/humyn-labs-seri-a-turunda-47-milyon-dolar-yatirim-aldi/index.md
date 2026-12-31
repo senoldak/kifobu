@@ -1,5 +1,5 @@
 ---
-title: "Humyn Labs, Seri A turunda 47 milyon dolar yatırım aldı"
+title: "Humyn Labs, Seri A Turunda 47 Milyon Dolar Yatırım Aldı"
 description: "Hindistan merkezli Humyn Labs, robotik ve yapay zekâ şirketlerine veri sağlama girişimi için 47 milyon dolarlık Seri A finansmanına ulaştı."
 date: 2026-11-18T16:20:49+03:00
 category: yatirimlar

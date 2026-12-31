@@ -1,5 +1,5 @@
 ---
-title: "İlaç keşif girişimi Valkai Seri B turunda 1,5 milyar dolar değerlemeye ulaştı"
+title: "İlaç Keşif Girişimi Valkai Seri B Turunda 1,5 Milyar Dolar Değerlemeye Ulaştı"
 description: "Index Ventures liderliğindeki Seri B turunda değerlemesini 1,5 milyar dolara çıkaran Valkai, bugüne kadar toplam 250 milyon dolar yatırım topladı."
 date: 2026-12-10T18:20:56+03:00
 category: yatirimlar

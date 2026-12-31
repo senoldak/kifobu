@@ -1,5 +1,5 @@
 ---
-title: "Derin teknoloji girişimi IonKraft Seri A turunda 9 milyon euro topladı"
+title: "Derin Teknoloji Girişimi IonKraft Seri A Turunda 9 Milyon Euro Topladı"
 description: "RWTH Aachen Üniversitesi girişiminden IonKraft, geri dönüştürülebilir ambalaj teknolojisini ölçeklendirmek için Seri A turunda 9 milyon euro yatırım aldı."
 date: 2026-12-15T12:21:02+03:00
 category: yatirimlar

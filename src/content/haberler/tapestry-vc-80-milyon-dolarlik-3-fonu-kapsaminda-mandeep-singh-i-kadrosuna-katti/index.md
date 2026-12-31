@@ -1,5 +1,5 @@
 ---
-title: "Tapestry VC, 80 milyon dolarlık 3. fonu kapsamında Mandeep Singh'i kadrosuna kattı"
+title: "Tapestry VC, 80 Milyon Dolarlık 3. Fonu Kapsamında Mandeep Singh'i Kadrosuna Kattı"
 description: "Trouva kurucu ortağı Mandeep Singh, Tapestry VC bünyesine katıldı."
 date: 2026-11-17T12:21:05+03:00
 category: yatirimlar

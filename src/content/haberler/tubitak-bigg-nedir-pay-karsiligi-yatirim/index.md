@@ -3,7 +3,7 @@ date: 2026-12-31T08:00:00+03:00
 yaziTuru: referans
 kjede: {"runder":{"redaksiyon":1},"kontrollert":90,"hentet":0}
 uretim: yazi-isleri
-title: "TÜBİTAK BiGG nedir: fon girişime pay karşılığı ortak olur"
+title: "TÜBİTAK BiGG Nedir: Fon Girişime Pay Karşılığı Ortak Olur"
 description: "TÜBİTAK BiGG Fonu tohum öncesi aşamada %3 pay için 1,35 milyon TL yatırıyor. Bu iki rakam birlikte 45 milyon TL'lik bir şirket değerine denk geliyor."
 category: analiz
 why_matters: "Çağrı duyurusu tutarı ve payı verir, ikisinin hangi şirket değerine karşılık geldiğini ise sözleşme örneği gösterir. İki belge birlikte okununca fonun yeni çıkarılan payları hangi bedelle aldığı görülür."
@@ -16,7 +16,7 @@ key_points:
 
 TÜBİTAK BiGG Yatırım, teknoloji girişimine şirket payı karşılığında para veren bir destek programıdır. 2026'nın ikinci çağrısında TÜBİTAK BiGG Fonu, yeni kurulan şirketin %3'ünü alıyor ve şirkete 1,35 milyon TL yatırıyor. Bu tutar ve pay birlikte, yatırım sonrasında 45 milyon TL'lik bir şirket değerine karşılık geliyor. Fonun payı devam yatırımıyla en çok %5'e çıkabiliyor; ayrı bir fonun yürüttüğü tohum aşamasında ise sınır %10.
 
-## Program hangi aşamalardan oluşuyor?
+## Program Hangi Aşamalardan Oluşuyor?
 
 İlk aşama hızlandırma programıdır: girişimci iş fikrini bir uygulayıcı kuruluşa sunar, kuruluş da fikri değerlendirir. 2026'nın ilk çağrısında 104 uygulayıcı kuruluş vardı. Bu aşamada hazırlanan iş planı onaylanırsa 12 ay içinde bir çağrıya sunulabiliyor.
 
@@ -24,7 +24,7 @@ TÜBİTAK BiGG Yatırım, teknoloji girişimine şirket payı karşılığında 
 
 Üçüncü aşama, çağrı duyurusunun tanımıyla “kuruluşların büyümelerini hızlandırmak üzere yatırım yapılan aşamadır”. Burada yatırımcı BİGG+ GSYF'dir ve yatırımdan sonraki izleme süresi 36 aydır. Bu fon türünün yapısı [girişim sermayesi yatırım fonunun nasıl kurulduğunu](/haber/gsyf-nedir-portfoy-yonetim-sirketinin-kurdugu-sureli-fon/) anlatan rehberde yer alıyor.
 
-## %3 pay hangi şirket değerine karşılık geliyor?
+## %3 Pay Hangi Şirket Değerine Karşılık Geliyor?
 
 Şirket değeri, yatırılan tutarın alınan paya bölünmesiyle bulunur. TÜBİTAK'ın tohum aşaması için hazırladığı varsayımsal örnekte de yöntem aynı: %10 pay için yatırılan 10 milyon TL, 100 milyon TL'lik yatırım sonrası değer veriyor.
 
@@ -44,7 +44,7 @@ Paranın şirkete nasıl girdiği de sözleşme örneğinden okunuyor. 250.000 T
 
 Fon bu payı kurucudan devralmıyor; program sayfasında bu sınır şöyle yazılı: “Ancak fon, kuruluşun ortaklarından pay satın alarak kuruluşa ortak olamaz.”
 
-## Devam ve tohum yatırımında sınırlar ne?
+## Devam ve Tohum Yatırımında Sınırlar Ne?
 
 İlk yatırımı alan şirket, en erken birinci dönem raporuyla devam yatırımı isteyebiliyor. Üst sınır yine 1,35 milyon TL, ilk yatırımla birlikte toplam en çok 2,7 milyon TL. Fonun payı da %5'i geçemediği için en fazla 2 puan artabiliyor.
 
@@ -54,7 +54,7 @@ Devam yatırımından tek bir şirket değeri çıkarılamıyor, çünkü çağr
 
 Tablodaki 80 milyon TL de tohum aşamasının iki üst sınırının birlikte uygulandığı durumu, yani 8 milyon TL yatırım ile %10 payı gösteriyor. Tutarın paya oranı değişirse karşılık gelen şirket değeri de değişir.
 
-## Tutarlar önceki çağrılara göre nasıl değişti?
+## Tutarlar Önceki Çağrılara Göre Nasıl Değişti?
 
 2024'ün ilk çağrısında %3 payın karşılığı 900 bin TL idi; 2026'nın ikinci çağrısında pay aynı kaldı, tutar 450 bin TL arttı. Karşılık gelen şirket değeri de 30 milyon TL'den 45 milyon TL'ye çıktı ve ikisindeki artış da %50.
 
@@ -63,7 +63,7 @@ Tohum aşamasında üst sınır 2025'in ilk çağrısında 7 milyon TL, 2026'nı
 ![Eğim grafiği: Karşılık gelen şirket değeri iki aşamada da yükseldi: Eski çağrı: Tohum öncesi, 2024–2026: 30 milyon TL, Tohum üst sınırı, 2025–2026: 70 milyon TL; Yeni çağrı: Tohum öncesi, 2024–2026: 45 milyon TL, Tohum üst sınırı, 2025–2026: 80 milyon TL.](./graf-1.svg)
 *Yatırım tutarının paya bölünmesiyle bulunan şirket değeri; tohumda üst sınırlar. Kaynak: TÜBİTAK.*
 
-## Ortaklık neyi amaçlıyor, girişimciye hangi sınırları getiriyor?
+## Ortaklık Neyi Amaçlıyor, Girişimciye Hangi Sınırları Getiriyor?
 
 TÜBİTAK'a göre amaç, geri dönen paranın yeni projelere gitmesi; program sayfasında bu şöyle anlatılıyor: “Program kapsamında fonların yaptığı yatırımların geri dönmesi ile girişimcilerin araştırma, teknoloji geliştirme ve yenilik projelerine sağlanan mali desteğin ölçeklenmesi amaçlanmaktadır.” Ağustos 2025 tarihli soru-cevap belgesinde fonun süresi 12 yıl, yatırım dönemi 6 yıl olarak geçiyor.
 
@@ -75,7 +75,7 @@ Fonun sonraki turlar için de bir hakkı var. Sözleşme örneğinde iskontolu k
 
 Yönetim tarafında soru-cevap belgesi, fonun “girişimin yönetiminde aktif şekilde yer almayı” öngörmediğini söylüyor.
 
-## İş fikirlerinin ne kadarı mühre ulaşıyor?
+## İş Fikirlerinin Ne Kadarı Mühre Ulaşıyor?
 
 2026'nın ilk çağrısında Türkiye genelinde 2.844 iş fikri toplandı ve 91 mühür verildi. Mühür sayısı iş fikri sayısının %3,2'si; 2023'te bu oran %5,3'tü.
 
@@ -86,7 +86,7 @@ Arada iki basamak daha var: hızlandırıcıya 1.291 girişimci alındı, 436 i�
 
 Mühür sayısı ile yatırım sayısı aynı değil: 2025'in ikinci çağrısında 109 mühre karşılık 98 yatırım var. 2023'ten 2025'in ikinci çağrısına kadar yapılan yatırımların toplamı 536. TÜBİTAK'ın sunumu 2026'nın ilk çağrısı için yatırım sayısı vermiyor.
 
-## Rakamlar neyi ölçüyor?
+## Rakamlar Neyi Ölçüyor?
 
 Şirket değeri olarak verilen tutarlar aritmetik bir karşılıktır: yatırımın, alınan paya bölünmüş hâli. Şirketin satış fiyatını, gelirini ya da kasasındaki parayı göstermez. Tutarlar açıklandıkları yılın lirasıyladır, enflasyondan arındırılmamıştır.
 

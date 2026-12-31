@@ -1,5 +1,5 @@
 ---
-title: "Panakes Partners, 8,5 milyon euroluk yeni yatırım aracı kurdu"
+title: "Panakes Partners, 8,5 Milyon Euroluk Yeni Yatırım Aracı Kurdu"
 description: "Panakes Partners, 8,5 milyon euro tutarında finansman sağlayarak yeni bir yatırım aracı kurduğunu açıkladı."
 date: 2026-10-15T15:21:00+03:00
 category: yatirimlar

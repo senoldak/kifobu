@@ -1,5 +1,5 @@
 ---
-title: "Netflix operasyonel küçülmeyle çalışanlarının yüzde 5'ini işten çıkaracak"
+title: "Netflix Operasyonel Küçülmeyle Çalışanlarının Yüzde 5'ini İşten Çıkaracak"
 description: "Artan rekabet ve değişen piyasa koşulları nedeniyle zorlu bir dönemden geçen Netflix, personelinin yaklaşık yüzde 5'ini işten çıkarmaya hazırlanıyor."
 date: 2026-10-11T00:39:23+03:00
 category: gundem

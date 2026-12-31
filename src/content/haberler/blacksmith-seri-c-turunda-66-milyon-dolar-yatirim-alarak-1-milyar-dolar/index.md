@@ -1,5 +1,5 @@
 ---
-title: "Blacksmith, Seri C turunda 66 milyon dolar yatırım alarak 1 milyar dolar değerlemeye ulaştı"
+title: "Blacksmith, Seri C Turunda 66 Milyon Dolar Yatırım Alarak 1 Milyar Dolar Değerlemeye Ulaştı"
 description: "Yazılım test ve sürekli entegrasyon platformu Blacksmith, Sequoia Capital liderliğinde gerçekleştirilen Seri C yatırım turunda 66 milyon dolar toplayarak 1 milyar dolar değerlemeye ulaştı."
 date: 2026-10-21T20:20:58+03:00
 category: yatirimlar

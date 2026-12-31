@@ -1,5 +1,5 @@
 ---
-title: "Bites, Seri A turunda 40 milyon dolar yatırım aldı"
+title: "Bites, Seri A Turunda 40 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ tabanlı çalışan eğitimi platformu Bites, PeakSpan Capital liderliğindeki Seri A turunda 40 milyon dolar topladı."
 date: 2026-10-31T20:21:18+03:00
 category: yatirimlar

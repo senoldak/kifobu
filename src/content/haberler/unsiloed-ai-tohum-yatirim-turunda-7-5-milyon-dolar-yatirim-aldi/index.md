@@ -1,5 +1,5 @@
 ---
-title: "Unsiloed AI, tohum yatırım turunda 7,5 milyon dolar yatırım aldı"
+title: "Unsiloed AI, Tohum Yatırım Turunda 7,5 Milyon Dolar Yatırım Aldı"
 description: "Kurumsal belgelerin yapay zekâ ajanları tarafından işlenebilir hale getirilmesini hedefleyen Unsiloed AI, Felicis liderliğindeki tohum yatırım turunda 7,5 milyon dolar topladı."
 date: 2026-11-19T00:20:53+03:00
 category: yatirimlar

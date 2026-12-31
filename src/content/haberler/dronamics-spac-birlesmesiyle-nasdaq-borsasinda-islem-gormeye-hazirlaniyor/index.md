@@ -1,5 +1,5 @@
 ---
-title: "Dronamics, SPAC birleşmesiyle Nasdaq borsasında işlem görmeye hazırlanıyor"
+title: "Dronamics, SPAC Birleşmesiyle Nasdaq Borsasında İşlem Görmeye Hazırlanıyor"
 description: "Kargo dronu geliştiricisi Dronamics, GP-Act III Acquisition Corp. ile imzaladığı birleşme anlaşması sonucunda Nasdaq borsasına kote olmayı hedefliyor ve işlem sonrasında şirketin değerlemesinin 500 milyon dolar seviyesine ulaşması öngörülüyor."
 date: 2026-11-04T16:20:54+03:00
 category: girisimler

@@ -1,5 +1,5 @@
 ---
-title: "Manifest, DiRaimondo & Schroeder'u satın alarak yapay zekâ odaklı hukuk bürosu modelini genişletiyor"
+title: "Manifest, DiRaimondo & Schroeder'u Satın Alarak Yapay Zekâ Odaklı Hukuk Bürosu Modelini Genişletiyor"
 description: "Yapay zekâ hukuk girişimi Manifest, New York merkezli göçmenlik hukuku bürosu DiRaimondo & Schroeder'ı bünyesine kattı."
 date: 2026-12-03T06:20:50+03:00
 category: girisimler

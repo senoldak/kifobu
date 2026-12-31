@@ -1,5 +1,5 @@
 ---
-title: "Ardian, yarı iletken yatırım platformu için 1 milyar euro fon topladı"
+title: "Ardian, Yarı İletken Yatırım Platformu İçin 1 Milyar Euro Fon Topladı"
 description: "Ardian, yarı iletken değer zincirindeki şirketlere odaklanan yeni yatırım platformu için 1 milyar euro tutarında sermaye topladı."
 date: 2026-11-17T00:20:51+03:00
 category: yatirimlar

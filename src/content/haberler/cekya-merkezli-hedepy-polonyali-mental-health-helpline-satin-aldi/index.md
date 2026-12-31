@@ -1,5 +1,5 @@
 ---
-title: "Çekya merkezli Hedepy, Polonyalı Mental Health Helpline'ı satın aldı"
+title: "Çekya Merkezli Hedepy, Polonyalı Mental Health Helpline'ı Satın Aldı"
 description: "Çekya merkezli online terapi platformu Hedepy, Polonya merkezli kurumsal ruh sağlığı hizmet sağlayıcısı Mental Health Helpline'ı bünyesine kattı."
 date: 2026-12-14T14:20:48+03:00
 category: girisimler

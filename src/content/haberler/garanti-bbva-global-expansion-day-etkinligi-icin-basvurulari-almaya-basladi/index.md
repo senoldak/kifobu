@@ -1,5 +1,5 @@
 ---
-title: "Garanti BBVA, Global Expansion Day etkinliği için başvuruları almaya başladı"
+title: "Garanti BBVA, Global Expansion Day Etkinliği İçin Başvuruları Almaya Başladı"
 description: "Garanti BBVA, yurt dışına açılmayı hedefleyen girişimleri yatırımcılar ve ülke delegasyonlarıyla buluşturacağı Global Expansion Day etkinliğini 3 Aralık 2026’da İstanbul’da düzenleyecek."
 date: 2026-10-30T20:21:00+03:00
 category: girisimler

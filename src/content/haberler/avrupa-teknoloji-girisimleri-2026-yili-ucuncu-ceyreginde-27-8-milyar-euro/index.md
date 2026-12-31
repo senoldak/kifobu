@@ -1,5 +1,5 @@
 ---
-title: "Avrupa teknoloji girişimleri 2026 yılı üçüncü çeyreğinde 27,8 milyar euro yatırım aldı"
+title: "Avrupa Teknoloji Girişimleri 2026 Yılı Üçüncü Çeyreğinde 27,8 Milyar Euro Yatırım Aldı"
 description: "Avrupa teknoloji pazarı 2026 yılı üçüncü çeyreğinde toplam 27,8 milyar euro yatırım çekerek yükseliş trendini sürdürdü."
 date: 2026-10-21T14:20:54+03:00
 category: analiz

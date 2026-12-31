@@ -1,5 +1,5 @@
 ---
-title: "Axle, tohum turunda 9 milyon dolar yatırım aldı"
+title: "Axle, Tohum Turunda 9 Milyon Dolar Yatırım Aldı"
 description: "Yatırım bankalarının kurumsal erişim süreçlerini dijitalleştiren Axle, tohum turunda 9 milyon dolar fon topladı."
 date: 2026-11-16T22:20:53+03:00
 category: yatirimlar

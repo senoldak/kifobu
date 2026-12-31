@@ -3,7 +3,7 @@ date: 2026-12-31T08:00:00+03:00
 yaziTuru: referans
 kjede: {"runder":{"redaksiyon":1,"son-dogrulama":1},"kontrollert":89,"hentet":0}
 uretim: yazi-isleri
-title: "Nitelikli yatırımcı nedir: varlık eşiği iki adımda yükseldi"
+title: "Nitelikli Yatırımcı Nedir: Varlık Eşiği İki Adımda Yükseldi"
 description: "Gerçek kişi, 26 Ekim 2026'dan bu yana 50 milyon TL'yi aşan finansal varlıkla nitelikli yatırımcı sayılabiliyor. Kitle fonlamasında 2026 için konan 500.000 TL'lik yıllık yatırım sınırı nitelikli yatırımcı olmayan gerçek kişiler için geçerli."
 category: analiz
 why_matters: "Nitelikli yatırımcı statüsü, kitle fonlamasındaki yıllık yatırım sınırının kime uygulandığını ve girişim sermayesi yatırım fonlarının taahhüdü kimden topladığını belirliyor. Statünün eşikleri 19 Aralık 2025'te ve 26 Ekim 2026'da yükseltildi."
@@ -18,7 +18,7 @@ Sermaye Piyasası Kurulu (SPK) düzenlemelerinde nitelikli yatırımcı tanımı
 
 Statü kitle fonlamasında ve girişim sermayesi yatırım fonlarında da sonuç doğuruyor. Kitle fonlamasında 2026 için konan 500.000 TL'lik yıllık yatırım sınırı nitelikli yatırımcı olmayan gerçek kişiler içindir. Girişim sermayesi yatırım fonlarında nitelikli yatırımcılardan alınacak toplam asgari kaynak taahhüdü ise 2026'da 95 milyon TL.
 
-## Kim nitelikli yatırımcı sayılır?
+## Kim Nitelikli Yatırımcı Sayılır?
 
 Tanım iki katmanlıdır. Sermaye Piyasası Araçlarının Satışı Tebliği nitelikli yatırımcıyı, Kurulun yatırım kuruluşlarına ilişkin düzenlemelerindeki profesyonel müşteriye bağlıyor. Yatırım Kuruluşlarının Kuruluş ve Faaliyet Esasları Hakkında Tebliğ'e göre profesyonel müşteri, “kendi yatırım kararlarını verebilecek ve üstlendiği riskleri değerlendirebilecek” tecrübe, bilgi ve uzmanlığa sahip müşteridir.
 
@@ -30,7 +30,7 @@ Bir müşterinin talebiyle profesyonel müşteri sayılması için Tebliğ'deki 
 
 Nitelikli yatırımcı için çıta daha alçaktır. SPK'nın Yatırım Hizmet ve Faaliyetleri ile Yatırım Kuruluşlarına İlişkin Rehberi'ne göre bu şartlardan “sadece (b) bendindeki şartı sağlayanlar da nitelikli yatırımcı olarak kabul edilmektedir”. Kurulun ilke kararında (b) bendi finansal varlık tutarı olarak geçiyor. Bu yüzden finansal varlığı 50 milyon TL'yi aşan gerçek kişi, işlem ve deneyim şartı aranmadan nitelikli yatırımcı sayılabiliyor.
 
-## Eşikler nasıl değişti?
+## Eşikler Nasıl Değişti?
 
 Gerçek kişinin finansal varlık eşiği 19 Aralık 2025'ten önce 1 milyon TL idi; Kurul tutarı 19 Aralık 2025'te %900 artışla 10 milyon TL'ye çıkardı. 26 Ekim 2026'da ise eşik bir önceki tutara göre %400 artarak 50 milyon TL'ye yükseldi. İşlem hacmi tutarı aynı iki adımda 500 bin TL'den 5 milyon TL'ye, oradan 25 milyon TL'ye çıktı; son adımdaki artış yine %400.
 
@@ -51,13 +51,13 @@ Tüzel kişilerde profesyonel müşteri tanımındaki büyüklük ölçütleri a
 
 SPK'nın 26 Ekim 2026 tarihli duyurusu, profesyonel müşteri tutarlarının değişmesinin nitelikli yatırımcıya nasıl yansıdığını açıklıyor. Duyuruya göre Kurulun çeşitli tebliğlerinde yer alan ve “profesyonel yatırımcı düzenlemelerine atıf yoluyla düzenlenen nitelikli yatırımcı şartları da güncellenmiş bulunmaktadır”.
 
-## Eski tutarlar kimlere uygulanıyor?
+## Eski Tutarlar Kimlere Uygulanıyor?
 
 Eski tutarlarla statü kazanmış olanlar için kural da değişti. 19 Aralık 2025'te Kurul Bülteni'nde yayımlanan ilke kararı, artırılan tutarları ilk kez profesyonel müşteri ya da nitelikli yatırımcı olacak müşterilere uygularken karardan önce bu sıfatı kazanmış olanlar için “bu sıfatları devam edecektir” diyordu. Rehber'e göre kararın bu hükmü 26 Ekim 2026'dan itibaren yürürlükten kaldırıldı; güncel şartları belgelemeyen müşteriler, nitelikli yatırımcıların işlem yapabildiği araçlara sahiplerse bu araçlarda “yalnızca satış yönünde emir verebileceklerdir”.
 
 25 Kasım 2026 tarihli ilke kararı ise yeni istisnalar getirdi. Bunlardan biri, Teknoloji Geliştirme Bölgeleri Kanunu ile Araştırma, Geliştirme ve Tasarım Faaliyetlerinin Desteklenmesi Hakkında Kanun gereğince girişim sermayesi yatırım yükümlülüğü bulunan şirketlerle ilgili. Kurul Bülteni'ne göre bu şirketlere “yalnızca bu yükümlülüklerini karşılayabilmeleri amacıyla” eski tutarlar uygulanıyor: aktif toplamı 50 milyon TL, yıllık net hasılat 90 milyon TL, özsermaye 5 milyon TL, işlem hacmi 500 bin TL ve finansal varlık 1 milyon TL. Tutarların hepsi 19 Aralık 2025'ten önceki eşiklerle aynı.
 
-## Kitle fonlamasında statü neyi değiştirir?
+## Kitle Fonlamasında Statü Neyi Değiştirir?
 
 Kitle Fonlaması Tebliği'nde nitelikli yatırımcı, Kurulun “girişim sermayesi yatırım ortaklıklarına ilişkin düzenlemelerinde tanımlanan nitelikli yatırımcıları” ifade ediyor. [Girişim sermayesi yatırım ortaklıklarını düzenleyen tebliğdeki](/haber/gsyo-nedir-girisim-sermayesi-yatirim-ortakligi/) tanım, Kurulun düzenlemelerinde tanımlanan kişilerin yanında kamu kurum ve kuruluşlarını ve “bireysel katılım yatırımcısı lisansına sahip kişileri” de sayıyor.
 
@@ -72,7 +72,7 @@ Yıllık net gelirini platforma beyan eden yatırımcı için Tebliğ, beyan edi
 
 Paylarda da statü farkı var. Tebliğ'e göre “Nitelikli yatırımcılar hariç olmak üzere yatırımcılara verilecek paylar arasında imtiyaz farkı yaratılamaz.”
 
-## Girişim sermayesi yatırım fonlarında ne değişir?
+## Girişim Sermayesi Yatırım Fonlarında Ne Değişir?
 
 [Girişim sermayesi yatırım fonlarında](/haber/gsyf-nedir-portfoy-yonetim-sirketinin-kurdugu-sureli-fon/) nitelikli yatırımcılardan alınacak toplam asgari kaynak taahhüdü 2026'da 95 milyon TL. Düzenlemenin 2 Ocak 2014 tarihli ilk metninde 5 milyon TL olan tutar 2024'te 50 milyon TL, 2025'te 75 milyon TL idi; 2026'da %26,7 artan tutar ilk metindekinin 19 katı.
 
@@ -81,7 +81,7 @@ Aralık 2025 ilke kararı, gayrimenkul yatırım fonları ile girişim sermayesi
 ![Çubuk grafik: Girişim sermayesi fonlarında asgari taahhüt tutarı her adımda yükseldi: Asgari taahhüt: 2014 yılında 5.000.000, 2024 yılında 50.000.000, 2025 yılında 75.000.000, 2026 yılında 95.000.000.](./graf-3.svg)
 *Nitelikli yatırımcılardan alınacak toplam asgari kaynak taahhüdü. Kaynak: SPK.*
 
-## Rakamlar neyi ölçüyor?
+## Rakamlar Neyi Ölçüyor?
 
 Eşikler statüye giriş şartlarıdır; bir yatırımcının servetini, kaç kişinin nitelikli yatırımcı sayıldığını ya da bu kişilerin ne kadar yatırım yaptığını ölçmezler. Yüzde artışlar yalnız TL tutarındaki değişimi gösterir.
 

@@ -1,5 +1,5 @@
 ---
-title: "Runlayer kurumsal yapay zekâ yönetimi için 90 milyon dolar yatırım aldı"
+title: "Runlayer Kurumsal Yapay Zekâ Yönetimi İçin 90 Milyon Dolar Yatırım Aldı"
 description: "Kurumsal yapay zekâ altyapısı geliştiren Runlayer, Seri B turunda 90 milyon dolar fon topladı."
 date: 2026-12-10T22:20:51+03:00
 category: yatirimlar

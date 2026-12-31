@@ -1,5 +1,5 @@
 ---
-title: "Highlander Health klinik araştırma şirketi Lightship'i satın aldı"
+title: "Highlander Health Klinik Araştırma Şirketi Lightship'i Satın Aldı"
 description: "Dallas merkezli Highlander Health, klinik araştırmaları evlere taşıyan Lightship'i bünyesine kattı ve portföyü için 100 milyon doların üzerinde fon ayırdı."
 date: 2026-12-14T18:20:59+03:00
 category: girisimler

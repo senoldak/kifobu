@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ odaklı girişim Floqer ARR gelirini 1,2 milyon dolara taşıdı"
+title: "Yapay Zekâ Odaklı Girişim Floqer ARR Gelirini 1,2 Milyon Dolara Taşıdı"
 description: "Müşteri verilerini ve satış adaylarını otomatik olarak araştıran yapay zekâ girişimi Floqer, yıllık tekrarlayan gelirinde 1,2 milyon doları geride bıraktı."
 date: 2026-10-14T19:21:06+03:00
 category: girisimler

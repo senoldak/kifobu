@@ -1,5 +1,5 @@
 ---
-title: "Selinay Parlak, Travis Kalanick’in girişimi Atoms’a genel müdür oldu"
+title: "Selinay Parlak, Travis Kalanick’in Girişimi Atoms’a Genel Müdür Oldu"
 description: "Bluedot’un kurucu ortaklarından Selinay Parlak, Travis Kalanick’in girişimi Atoms’ın ABD'deki gıda operasyonlarını yönetmek üzere genel müdür olarak göreve başladı."
 date: 2026-10-13T13:20:55+03:00
 category: girisimler

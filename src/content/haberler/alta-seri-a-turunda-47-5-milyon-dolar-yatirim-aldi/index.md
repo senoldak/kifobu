@@ -1,5 +1,5 @@
 ---
-title: "Alta, Seri A turunda 47,5 milyon dolar yatırım aldı"
+title: "Alta, Seri A Turunda 47,5 Milyon Dolar Yatırım Aldı"
 description: "Airwallex kurucusu Jack Zhang tarafından hayata geçirilen blokzinciri girişimi Alta, Index Ventures liderliğinde 47,5 milyon dolar yatırım topladı."
 date: 2026-11-11T10:20:48+03:00
 category: yatirimlar

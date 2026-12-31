@@ -1,5 +1,5 @@
 ---
-title: "Ixana, yeni kablosuz iletişim teknolojisi için 16 milyon dolar özkaynak yatırımı aldı"
+title: "Ixana, Yeni Kablosuz İletişim Teknolojisi İçin 16 Milyon Dolar Özkaynak Yatırımı Aldı"
 description: "Yarı iletken girişimi Ixana, giyilebilir cihazlar için geliştirdiği kablosuz iletişim teknolojisi kapsamında 16 milyon dolar yatırım topladı."
 date: 2026-12-01T18:20:58+03:00
 category: yatirimlar

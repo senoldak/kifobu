@@ -1,5 +1,5 @@
 ---
-title: "Alice Anderson Fund, kadın kuruculu girişimler için 10 milyon dolar ek kaynak aldı"
+title: "Alice Anderson Fund, Kadın Kuruculu Girişimler İçin 10 Milyon Dolar Ek Kaynak Aldı"
 description: "Avustralya'da kadın kurucuların liderlik ettiği girişimlere yatırım yapan Alice Anderson Fund, boyutunu iki katına çıkararak 10 milyon dolar ek kaynak elde etti."
 date: 2026-10-22T06:20:55+03:00
 category: yatirimlar

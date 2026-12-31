@@ -1,5 +1,5 @@
 ---
-title: "Nvidia, son bir yılda Avrupa yapay zekâ girişimlerine 10 milyar dolar yatırım yaptı"
+title: "Nvidia, Son Bir Yılda Avrupa Yapay Zekâ Girişimlerine 10 Milyar Dolar Yatırım Yaptı"
 description: "Nvidia, Paris'te yaptığı açıklamada son bir yılda Avrupa bölgesine yaklaşık 10 milyar dolar kaynak aktardığını duyurdu."
 date: 2026-10-21T10:20:55+03:00
 category: analiz

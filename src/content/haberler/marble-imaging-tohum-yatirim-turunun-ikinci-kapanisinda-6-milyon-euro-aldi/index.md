@@ -1,5 +1,5 @@
 ---
-title: "Marble Imaging, tohum yatırım turunun ikinci kapanışında 6 milyon euro aldı"
+title: "Marble Imaging, Tohum Yatırım Turunun İkinci Kapanışında 6 Milyon Euro Aldı"
 description: "Almanya merkezli uydu görüntüleme girişimi Marble Imaging, Cherry Ventures liderliğinde gerçekleştirilen tohum yatırım turunun ikinci kapanışında 6 milyon euro topladı."
 date: 2026-11-09T08:20:47+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "CodeWall, 4 milyon dolar yatırım aldı ve teknoloji yönetimine atama yaptı"
+title: "CodeWall, 4 Milyon Dolar Yatırım Aldı ve Teknoloji Yönetimine Atama Yaptı"
 description: "Otonom saldırı güvenliği platformu CodeWall, 4 milyon dolarlık yatırım turunu tamamladı ve teknoloji stratejisini yönetmesi için Peter Spellward'ı teknoloji sorumlusu olarak atadı."
 date: 2026-11-12T22:20:53+03:00
 category: girisimler

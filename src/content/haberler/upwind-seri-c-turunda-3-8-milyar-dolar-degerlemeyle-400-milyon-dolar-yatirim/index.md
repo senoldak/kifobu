@@ -1,5 +1,5 @@
 ---
-title: "Upwind, Seri C turunda 3,8 milyar dolar değerlemeyle 400 milyon dolar yatırım aldı"
+title: "Upwind, Seri C Turunda 3,8 Milyar Dolar Değerlemeyle 400 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ tabanlı bulut güvenliği girişimi Upwind, Bessemer Venture Partners liderliğinde 400 milyon dolar yatırım topladı."
 date: 2026-10-29T06:20:59+03:00
 category: yatirimlar

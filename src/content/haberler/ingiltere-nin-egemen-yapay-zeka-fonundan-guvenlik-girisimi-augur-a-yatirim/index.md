@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'nin egemen yapay zeka fonundan güvenlik girişimi Augur'a yatırım"
+title: "İngiltere'nin Egemen Yapay Zeka Fonundan Güvenlik Girişimi Augur'a Yatırım"
 description: "İngiltere hükümetinin Sovereign AI Fund adlı risk sermayesi fonu, yapay zeka tabanlı gözetim teknolojileri geliştiren Augur'a yatırım yaptığını açıkladı."
 date: 2026-10-14T17:21:05+03:00
 category: yatirimlar

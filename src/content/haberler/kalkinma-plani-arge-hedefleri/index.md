@@ -2,7 +2,7 @@
 date: 2027-01-04T08:00:00+03:00
 yaziTuru: analiz
 uretim: yazi-isleri
-title: "2023 Ar-Ge hedeflerinin ne kadarı tuttu? Plan ve Eurostat verileri yan yana"
+title: "2023 Ar-Ge Hedeflerinin Ne Kadarı Tuttu? Plan ve Eurostat Verileri Yan Yana"
 description: "On Birinci Kalkınma Planı'ndaki 2023 Ar-Ge hedefleri, Eurostat'ın Türkiye verileriyle ne kadar örtüşüyor?"
 category: "analiz"
 why_matters: "Aynı kalkınma planındaki Ar-Ge hedeflerinden biri gerçekleşmeye çok yaklaşırken diğeri geride kalabiliyor; üstelik başlangıç yılı verileri bile kaynaklara göre farklılık gösteriyor."
@@ -22,7 +22,7 @@ Aynı planın aynı tablosunda yer alan bu iki hedefte gerçekleşme düzeyleri 
 
 Bu analizde hedef ile gerçekleşen arasındaki farkı yalnızca veriler üzerinden ortaya koyuyoruz. Planı ya da uygulayıcı kurumları değerlendirmiyor, dört temel hedefi tek bir kaynaktan gelen gerçekleşmelerle hangi tanımlara dayanarak karşılaştırdığımızı açıkça aktarıyoruz.
 
-## Plan ne hedefledi?
+## Plan Ne Hedefledi?
 
 Plan belgesinde bilim, teknoloji ve yenilik hedefleri iki ayrı tabloda yer alıyor. Birinci tablo (Bilim, Teknoloji ve Yenilik Hedefleri) üç hedef veriyor: Ar-Ge harcamasının GSYH'ye oranı için %1,8, tam zaman eşdeğer Ar-Ge personeli için 300.000 kişi ve milyon kişi başına doktora ve üstü tam zaman eşdeğer Ar-Ge personeli için 863 kişi. İkinci tablo (Ar-Ge ve Yenilik Alanındaki Hedefler) özel sektörün payına ilişkin iki hedef içeriyor: Ar-Ge harcamalarında özel sektörün payı için %67 ve Ar-Ge personeli içinde özel sektörde istihdam edilenlerin payı için %67. Girişimcilik ve KOBİ hedefleri tablosunda KOBİ'lerin Ar-Ge harcamalarındaki payı için %25 hedefi var.
 
@@ -30,7 +30,7 @@ Belge, hedef yılı sütununun plan tahmini olduğunu açıkça yazıyor. Yani 2
 
 Karşılaştırmaya dört hedefi alıyoruz. Milyon kişi başına doktora ve üstü personel hedefini (863 kişi) ve KOBİ payı hedefini (%25) karşılaştırmıyoruz, çünkü Eurostat'ın Türkiye için bu iki ölçüyü plandaki tanımla yayımladığını doğrulayamadık.
 
-## Başlangıç noktasındaki iki farklı rakam
+## Başlangıç Noktasındaki İki Farklı Rakam
 
 Hedefler bir başlangıç değeriyle birlikte veriliyor. Tablolardaki 2018 yılı sütunu, dipnota göre 2017 yılı verisini taşıyor. Planın 2017 yılı için yazdığı Ar-Ge oranı %0,96, tam zaman eşdeğer personel sayısı 153.552, özel sektörün harcama payı %56,9, personel payı %57,3.
 
@@ -38,7 +38,7 @@ Eurostat'ın bugün yayımladığı 2017 yılı değerleri bunlardan farklı. Ar
 
 Kaynaklar aynı yıl için farklı değer yayımlıyor; bu yazı gerçekleşenler için Eurostat'ı kullanıyor. Aşağıdaki karşılaştırmada hedefler planın belgesinden, gerçekleşenler Eurostat'tan geliyor.
 
-## 2019–2023: yıl yıl gerçekleşen
+## 2019–2023: Yıl Yıl Gerçekleşen
 
 Aşağıdaki tablo Türkiye'nin Ar-Ge harcamasının GSYH'ye oranını, AB ortalamasını ve tam zaman eşdeğer Ar-Ge personelini yıl yıl veriyor.
 
@@ -60,7 +60,7 @@ Cari fiyatlarla Ar-Ge harcaması 2017 yılında 36.862 milyon TL iken 2023 yıl�
 ![Küçük çoklu grafik: Türkiye'nin Ar-Ge oranı arttı, AB daha yüksek düzeyde seyretti: Türkiye: 2017 yılında %1,17, 2018 yılında %1,26, 2019 yılında %1,29, 2020 yılında %1,34, 2021 yılında %1,37, 2022 yılında %1,30, 2023 yılında %1,39, 2024 yılında %1,46; AB: 2017 yılında %2,14, 2018 yılında %2,17, 2019 yılında %2,21, 2020 yılında %2,28, 2021 yılında %2,24, 2022 yılında %2,22, 2023 yılında %2,25, 2024 yılında %2,26.](./graf-2.svg)
 *Ar-Ge harcamasının GSYH'ye oranı. Kaynak: Eurostat.*
 
-## 2023 yılı: hedef ve gerçekleşen yan yana
+## 2023 Yılı: Hedef ve Gerçekleşen Yan Yana
 
 Hedef yılında dört ölçünün hedefe oranı birbirinden çok farklı. Ar-Ge oranı %1,39 ile hedefin %77,22'sinde; hedefe 0,41 puan var. Tam zaman eşdeğer personel 290.850 ile hedefin %96,95'inde; hedefe 9.150 kişi var.
 
@@ -79,13 +79,13 @@ Hedeflerin biri bir oran, biri bir sayı, ikisi birer pay. Hedefe uzaklıkları 
 ![Pay grafiği: Ar-Ge harcamasının üçte ikisi işletme sektöründe: Sektör payı: İşletme sektörü: %65,2, Yükseköğretim: %30,0, Kamu: %4,9.](./graf-5.svg)
 *Sektörlere göre pay, son yıl. Kaynak: Eurostat.*
 
-## Plan sonrası: 2024 yılı verisi
+## Plan Sonrası: 2024 Yılı Verisi
 
 Dönem 2023 yılında bitti, ama Eurostat 2024 yılı değerlerini de yayımlamış durumda. Ar-Ge oranı %1,46; hedefle fark 0,34 puana indi. Personel sayısı 310.472 kişi; planın 300.000'lik hedefinin 10.472 kişi üzerinde. Özel sektörün personel payı %67,07, yani hedeflenen %67'nin üzerinde; harcama payı ise %64,79, bir önceki yıldan biraz düşük.
 
 Dönem dışında kaldıkları için bu değerler hedefin gerçekleşmesi olarak okunamaz; plan 2023 yılı için konmuştu. AB'nin 2024 yılı değeri %2,26; Türkiye'nin oranı bunun %64,6'sı, aradaki fark 0,8 puan. Yine de aynı veri setinin bir sonraki gözlemi olarak, 2023 yılında ölçülen farkın bir yıl sonra ne kadar değiştiğini gösteriyor: oranda 0,07 puan.
 
-## Hızı karşılaştırmak: hedefe göre gereken artış ve gerçekleşen artış
+## Hızı Karşılaştırmak: Hedefe Göre Gereken Artış ve Gerçekleşen Artış
 
 Hızı ayrıca bakmak gerekiyor: planın kendi başlangıç değeri ile hedefi arasında bir yol var. Personel sayısında plan 153.552'den 300.000'e, yani %95,4'lük bir artış öngörüyor. Eurostat'ın verisinde 2017–2023 aralığında artış %83,4. İki rakam aynı yıl aralığını kapsıyor, ama başlangıç noktaları farklı.
 
@@ -95,7 +95,7 @@ Başlangıç noktasını Eurostat'ın kendi 2017 yılı değerine çekersek de a
 
 Karşılaştırma farklı şeyler söylüyor: harcama oranında planın öngördüğü artışın yaklaşık dörtte biri görülüyor, personel sayısında planın öngördüğünün yaklaşık sekizde yedisi, özel sektör paylarında ise planın öngördüğü artışa eşit ya da daha fazla. Hepsi tek bir veri setinden, ama planın başlangıç noktası Eurostat'ın bugünkü 2017 yılı değerlerinden farklı.
 
-## Karşı okuma: sayı ile oran aynı şeyi ölçmüyor
+## Karşı Okuma: Sayı ile Oran Aynı Şeyi Ölçmüyor
 
 Personel sayısı hedefe yakınken harcama oranının uzak kalması bir çelişki olmayabilir. Personel sayısı bir sayım: kaç kişi. Harcama oranı ise bir oran: Ar-Ge harcamasının GSYH'ye bölümü. Oran hem payın hem paydanın hareketine bağlı; yani GSYH'nin ne kadar büyüdüğü de oranı etkiliyor. Sayım hedefi paydadan etkilenmiyor.
 
@@ -107,7 +107,7 @@ Hedeflerin plan içindeki yeri de okumayı etkiliyor. Ar-Ge harcamasının GSYH'
 
 Bu yazıda mesafe her hedef için kendi birimiyle yazılıyor: oran için puan, sayı için kişi, pay için puan.
 
-## Ölçümün sınırları: tanım ve revizyon
+## Ölçümün Sınırları: Tanım ve Revizyon
 
 Ölçümün beş sınırı var. Birincisi, başlangıç noktası: planın 2017 yılı için yazdığı değerler ile Eurostat'ın bugünkü 2017 yılı değerleri farklı; yazı gerçekleşenler için Eurostat'ı kullanıyor. İkincisi, tanım: planda özel sektör, Eurostat'ta işletme sektörü. İki tanımın bire bir aynı olduğunu belgeleyemedik; özel sektörün payında iki kaynağın 2017 yılı değerleri arasında 6,94 puan fark var.
 
@@ -115,7 +115,7 @@ Bu yazıda mesafe her hedef için kendi birimiyle yazılıyor: oran için puan, 
 
 Beşincisi, hedefin niteliği. Plan tablosu hedefi tek bir rakam olarak veriyor; en az mı, yaklaşık mı olduğunu belirtmiyor. Biz rakamı nokta hedef olarak okuduk. Hedefin bir eşik değil bir aralık olarak okunması, özellikle personel sayısında fark yorumunu değiştirirdi: 290.850 ile 300.000 arasındaki 9.150 kişilik fark, hedefin yaklaşık yüzde üçü.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Hedefleri, planın yayımlanmış metninden, ilgili tablonun satırı ve sütunuyla birlikte kaydettik. Gerçekleşenleri Eurostat'ın Ar-Ge harcaması ve Ar-Ge personeli tablolarından aldık. Her değeri API'den çektik ve ayrı bir istekle yeniden çekip karşılaştırdık.
 

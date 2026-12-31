@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ girişimi Cognition Zellic ve V12'yi satın aldı"
+title: "Yapay Zekâ Girişimi Cognition Zellic ve V12'yi Satın Aldı"
 description: "Yapay zekâ yazılım mühendisi Devin'i geliştiren Cognition, güvenlik araştırma şirketi Zellic ve otonom güvenlik sistemi V12'yi bünyesine kattı."
 date: 2026-12-21T00:20:53+03:00
 category: girisimler

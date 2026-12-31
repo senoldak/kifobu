@@ -1,5 +1,5 @@
 ---
-title: "TÜİK 2025 yılı girişimcilik ve iş demografisi istatistiklerini yayımladı"
+title: "TÜİK 2025 Yılı Girişimcilik ve İş Demografisi İstatistiklerini Yayımladı"
 description: "Türkiye'de 2025 yılında kurulan girişimlerin doğum oranı %15,3, istihdam payı %5,1 oldu."
 date: 2026-12-16T14:20:48+03:00
 category: analiz

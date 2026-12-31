@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ girişimi Blueprints AI inşaat projelerini dakikalar içinde tasarlıyor"
+title: "Yapay Zekâ Girişimi Blueprints AI İnşaat Projelerini Dakikalar İçinde Tasarlıyor"
 description: "Al Drams ve Coco Cao tarafından kurulan Blueprints AI, mimari projeleri ve yapı çizimlerini kısa sürede üreten ikinci nesil yapay zekâ yazılımını duyurdu."
 date: 2026-10-12T19:52:27+03:00
 category: yapay-zeka

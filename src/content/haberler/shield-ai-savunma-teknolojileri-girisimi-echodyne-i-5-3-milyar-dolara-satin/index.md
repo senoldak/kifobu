@@ -1,5 +1,5 @@
 ---
-title: "Shield AI, savunma teknolojileri girişimi Echodyne'i 5,3 milyar dolara satın alıyor"
+title: "Shield AI, Savunma Teknolojileri Girişimi Echodyne'i 5,3 Milyar Dolara Satın Alıyor"
 description: "Savunma teknolojileri şirketi Shield AI, radar üreticisi Echodyne'i 5,3 milyar dolara satın almak için anlaşmaya vardı."
 date: 2026-11-05T22:20:52+03:00
 category: girisimler

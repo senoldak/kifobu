@@ -1,5 +1,5 @@
 ---
-title: "Neurosterix, Seri B turunda 105 milyon dolar yatırım aldı"
+title: "Neurosterix, Seri B Turunda 105 Milyon Dolar Yatırım Aldı"
 description: "Biyoteknoloji girişimi Neurosterix, şizofreni tedavisi çalışmalarını ilerletmek amacıyla RTW Investments liderliğinde 105 milyon dolarlık Seri B yatırımı aldı."
 date: 2026-11-12T20:20:51+03:00
 category: yatirimlar

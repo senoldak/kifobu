@@ -1,5 +1,5 @@
 ---
-title: "Fermat, tohum yatırım turunda 8 milyon dolar yatırım aldı"
+title: "Fermat, Tohum Yatırım Turunda 8 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ tabanlı moda tasarım platformu Fermat, tohum yatırım turunda 8 milyon dolar topladı. Girişim, bu kaynağı ABD pazarına açılmak ve üretim süreçlerine yönelik yazılımını geliştirmek için kullanacak."
 date: 2026-11-17T12:21:05+03:00
 category: yatirimlar

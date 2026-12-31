@@ -72,7 +72,7 @@ const G = {
     </p>
 
     <section aria-labelledby="gunluk">
-      <h2 id="gunluk">Günlük yayımlanan haber</h2>
+      <h2 id="gunluk">Günlük Yayımlanan Haber</h2>
       <svg class="cubuklar" viewBox={`0 0 ${G.genislik} 200`} width={G.genislik} height="200" role="img" aria-labelledby="gunluk">
         <line class="taban" x1="0" x2={G.genislik} y1="176" y2="176" />
         {
@@ -88,7 +88,7 @@ const G = {
         }
       </svg>
       <details class="tablo">
-        <summary>Tablo olarak göster</summary>
+        <summary>Tablo Olarak Göster</summary>
         <table>
           <thead><tr><th scope="col">Gün</th><th scope="col">Taranan aday</th><th scope="col">Yayımlanan haber</th></tr></thead>
           <tbody>{v.gunluk.map((g) => <tr><th scope="row">{gunAdi(g.gun)}</th><td>{sayi(g.taranan)}</td><td>{g.yayinlanan}</td></tr>)}</tbody>
@@ -97,7 +97,7 @@ const G = {
     </section>
 
     <section aria-labelledby="kaynaklar">
-      <h2 id="kaynaklar">Taranan adayların kaynağı</h2>
+      <h2 id="kaynaklar">Taranan Adayların Kaynağı</h2>
       <table>
         <thead><tr><th scope="col">Kaynak türü</th><th scope="col">Kaynak</th><th scope="col">Taranan aday</th></tr></thead>
         <tbody>

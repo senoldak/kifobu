@@ -1,5 +1,5 @@
 ---
-title: "Opentrons, Seri E turunda 40 milyon dolar yatırım aldı"
+title: "Opentrons, Seri E Turunda 40 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ destekli laboratuvar otomasyonu geliştiren Opentrons Labworks, Seri E turunda 40 milyon dolar yatırım topladı."
 date: 2026-10-30T20:21:00+03:00
 category: yatirimlar

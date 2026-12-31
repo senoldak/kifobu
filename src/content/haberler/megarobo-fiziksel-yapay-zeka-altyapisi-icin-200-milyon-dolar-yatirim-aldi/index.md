@@ -1,5 +1,5 @@
 ---
-title: "MegaRobo, fiziksel yapay zekâ altyapısı için 200 milyon dolar yatırım aldı"
+title: "MegaRobo, Fiziksel Yapay Zekâ Altyapısı İçin 200 Milyon Dolar Yatırım Aldı"
 description: "MegaRobo, yapay zekâ sistemlerini bilimsel deneyler ve karmaşık fiziksel ortamlarla entegre eden altyapısını geliştirmek amacıyla yaklaşık 200 milyon dolar fon sağladı."
 date: 2026-11-19T22:20:51+03:00
 category: yatirimlar

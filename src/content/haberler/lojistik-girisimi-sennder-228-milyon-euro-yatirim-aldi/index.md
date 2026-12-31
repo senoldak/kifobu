@@ -1,5 +1,5 @@
 ---
-title: "Lojistik girişimi sennder 228 milyon euro yatırım aldı"
+title: "Lojistik Girişimi Sennder 228 Milyon Euro Yatırım Aldı"
 description: "Alman lojistik girişimi sennder, yeni finansman turunda 228 milyon euro tutarında kaynak sağladı."
 date: 2026-11-11T16:20:54+03:00
 category: yatirimlar

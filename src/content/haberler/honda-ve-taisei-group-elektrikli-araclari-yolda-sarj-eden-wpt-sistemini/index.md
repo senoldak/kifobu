@@ -1,5 +1,5 @@
 ---
-title: "Honda ve Taisei Group elektrikli araçları yolda şarj eden WPT sistemini geliştiriyor"
+title: "Honda ve Taisei Group Elektrikli Araçları Yolda Şarj Eden WPT Sistemini Geliştiriyor"
 description: "Honda, Taisei Group iş birliğiyle elektrikli araçların hareket halindeyken kablosuz şarj edilmesini sağlayan WPT teknolojisi üzerinde çalışmaya başladı."
 date: 2026-10-11T16:02:17+03:00
 category: donanim

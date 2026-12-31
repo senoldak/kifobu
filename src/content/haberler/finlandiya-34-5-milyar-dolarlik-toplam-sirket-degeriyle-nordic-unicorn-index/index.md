@@ -1,5 +1,5 @@
 ---
-title: "Finlandiya, 34,5 milyar dolarlık toplam şirket değeriyle Nordic Unicorn Index raporunda zirveye yerleşti"
+title: "Finlandiya, 34,5 Milyar Dolarlık Toplam Şirket Değeriyle Nordic Unicorn Index Raporunda Zirveye Yerleşti"
 description: "Hurun Research Institute raporuna göre Finlandiya, toplam 34,5 milyar dolarlık unicorn değerlemesiyle bölgede lider konuma yükseldi."
 date: 2026-10-21T18:21:01+03:00
 category: analiz

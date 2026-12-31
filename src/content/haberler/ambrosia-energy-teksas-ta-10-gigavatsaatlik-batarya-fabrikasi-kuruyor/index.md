@@ -1,5 +1,5 @@
 ---
-title: "Ambrosia Energy Teksas'ta 10 gigavatsaatlik batarya fabrikası kuruyor"
+title: "Ambrosia Energy Teksas'ta 10 Gigavatsaatlik Batarya Fabrikası Kuruyor"
 description: "Şebekeden bağımsız veri merkezleri için enerji santralleri kuran Ambrosia Energy, Teksas'ta büyük bir batarya üretim tesisi inşa etmeye başladığını duyurdu."
 date: 2026-10-14T23:20:17+03:00
 category: girisimler

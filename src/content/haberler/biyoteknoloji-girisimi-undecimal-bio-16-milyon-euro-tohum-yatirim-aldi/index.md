@@ -1,5 +1,5 @@
 ---
-title: "Biyoteknoloji girişimi Undecimal Bio 16 milyon euro tohum yatırım aldı"
+title: "Biyoteknoloji Girişimi Undecimal Bio 16 Milyon Euro Tohum Yatırım Aldı"
 description: "Cambridge merkezli Undecimal Bio, yapay zekâ destekli RNA dağıtım platformunu geliştirmek üzere 16 milyon euro tohum yatırım topladı."
 date: 2026-10-13T15:23:42+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Taalas, Advanced Micro Devices tarafından 2,9 milyar dolar değerlemeyle satın alındı"
+title: "Taalas, Advanced Micro Devices Tarafından 2,9 Milyar Dolar Değerlemeyle Satın Alındı"
 description: "Yapay zekâ çipi girişimi Taalas, Advanced Micro Devices bünyesine katıldı ve işlem 2,9 milyar dolar değerlemeyle tamamlandı."
 date: 2026-11-23T14:20:49+03:00
 category: girisimler

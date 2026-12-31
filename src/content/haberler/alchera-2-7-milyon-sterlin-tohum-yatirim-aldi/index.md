@@ -1,5 +1,5 @@
 ---
-title: "Alchera 2,7 milyon sterlin tohum yatırım aldı"
+title: "Alchera 2,7 Milyon Sterlin Tohum Yatırım Aldı"
 description: "Cambridge merkezli yapay zekâ girişimi Alchera, yol çalışmaları ve trafik planlaması için geliştirdiği yazılımı büyütmek amacıyla yatırım turunu tamamladı."
 date: 2026-10-13T11:20:34+03:00
 category: yatirimlar

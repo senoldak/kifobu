@@ -1,5 +1,5 @@
 ---
-title: "Avrupa yapay zekâ ekosisteminde en çok yatırım alan girişimler"
+title: "Avrupa Yapay Zekâ Ekosisteminde En Çok Yatırım Alan Girişimler"
 description: "Avrupa yapay zekâ ekosisteminde ocak ve haziran döneminde en fazla yatırım alan şirketler ve yatırım detayları."
 date: 2026-10-15T15:21:00+03:00
 category: analiz

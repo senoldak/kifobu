@@ -1,5 +1,5 @@
 ---
-title: "Guava, tohum yatırım turunda 12,5 milyon dolar aldı"
+title: "Guava, Tohum Yatırım Turunda 12,5 Milyon Dolar Aldı"
 description: "Yapay zekâ tabanlı sesli asistanlar geliştiren Guava, Acrew Capital liderliğindeki tohum yatırım turunda 12,5 milyon dolar fon sağladı."
 date: 2026-11-06T16:20:52+03:00
 category: yatirimlar

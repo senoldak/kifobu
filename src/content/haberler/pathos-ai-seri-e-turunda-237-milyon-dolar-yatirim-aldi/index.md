@@ -1,5 +1,5 @@
 ---
-title: "Pathos AI, Seri E turunda 237 milyon dolar yatırım aldı"
+title: "Pathos AI, Seri E Turunda 237 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ destekli ilaç geliştirme platformu Pathos AI, 3 milyar dolar değerlemeyle 237 milyon dolar Seri E yatırım topladı."
 date: 2026-10-23T22:20:57+03:00
 category: yatirimlar

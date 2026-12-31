@@ -1,5 +1,5 @@
 ---
-title: "Outset, Seri C turunda 80 milyon dolar yatırım aldı"
+title: "Outset, Seri C Turunda 80 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ destekli müşteri araştırmaları ve simülasyon araçları geliştiren Outset, Scale Venture Partners liderliğinde 80 milyon dolar yatırım topladı."
 date: 2026-12-03T18:20:54+03:00
 category: yatirimlar

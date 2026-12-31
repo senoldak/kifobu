@@ -1,5 +1,5 @@
 ---
-title: "Green Aero, Seri A turunda 14 milyon dolar yatırım aldı"
+title: "Green Aero, Seri A Turunda 14 Milyon Dolar Yatırım Aldı"
 description: "Havacılık ve savunma teknolojileri girişimi Green Aero, jet motoru geliştirme ve otonom hava araçları üretimi için Seri A turunda 14 milyon dolar topladı."
 date: 2026-11-26T08:20:48+03:00
 category: yatirimlar

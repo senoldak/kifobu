@@ -1,5 +1,5 @@
 ---
-title: "Sainaptic pre-seed turunda 1 milyon sterlin yatırım aldı"
+title: "Sainaptic Pre-Seed Turunda 1 Milyon Sterlin Yatırım Aldı"
 description: "Kadın kurucu ortaklara sahip yapay zekâ girişimi Sainaptic, sınav değerlendirme süreçleri için geliştirdiği teknolojiyle tohum öncesi turda yatırım topladı."
 date: 2026-10-13T09:20:26+03:00
 category: yatirimlar

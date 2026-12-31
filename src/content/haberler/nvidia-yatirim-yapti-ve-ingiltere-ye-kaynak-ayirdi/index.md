@@ -1,5 +1,5 @@
 ---
-title: "Nvidia yatırım yaptı ve İngiltere'ye kaynak ayırdı"
+title: "Nvidia Yatırım Yaptı ve İngiltere'ye Kaynak Ayırdı"
 description: "Nvidia, Avrupa'daki faaliyetleri kapsamında Fransa merkezli bazı girişimlere yatırım yaparken İngiltere'deki yapay zekâ araştırmaları için de destek duyurusu yaptı."
 date: 2026-10-14T13:20:20+03:00
 category: dunya

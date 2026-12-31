@@ -1,5 +1,5 @@
 ---
-title: "Kara yapay zekâ çiplerini soğutmak için 8,2 milyon dolar topladı"
+title: "Kara Yapay Zekâ Çiplerini Soğutmak İçin 8,2 Milyon Dolar Topladı"
 description: "Y Combinator destekli Kara, yapay zekâ çiplerindeki ısınma sorununu laboratuvar üretimi elmaslarla çözmek için tohum yatırım turunu tamamladı."
 date: 2026-12-14T20:21:08+03:00
 category: yatirimlar

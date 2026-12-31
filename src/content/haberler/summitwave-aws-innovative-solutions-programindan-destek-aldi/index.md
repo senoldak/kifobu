@@ -1,5 +1,5 @@
 ---
-title: "Summitwave, aws Innovative Solutions programından destek aldı"
+title: "Summitwave, Aws Innovative Solutions Programından Destek Aldı"
 description: "Innsbruck merkezli girişim Summitwave, kamusal alanlarda işitmeyi kolaylaştıran ses sistemini geliştirmek üzere aws'den hibe desteği aldı."
 date: 2026-12-02T10:21:12+03:00
 category: girisimler

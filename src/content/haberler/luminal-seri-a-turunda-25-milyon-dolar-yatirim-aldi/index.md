@@ -1,5 +1,5 @@
 ---
-title: "Luminal, Seri A turunda 25 milyon dolar yatırım aldı"
+title: "Luminal, Seri A Turunda 25 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ altyapı girişimi Luminal, Nvidia donanımlarına olan bağımlılığı azaltmayı hedefleyen çıkarım teknolojileri geliştirmek için 25 milyon dolar Seri A yatırımı topladı."
 date: 2026-11-12T20:20:51+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Mogul, Seri A turunda 15,5 milyon dolar yatırım aldı"
+title: "Mogul, Seri A Turunda 15,5 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ destekli gayrimenkul yatırım platformu Mogul, Draper Associates liderliğinde yapılan Seri A turunda 15,5 milyon dolar topladı."
 date: 2026-10-20T14:21:02+03:00
 category: yatirimlar

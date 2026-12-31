@@ -1,5 +1,5 @@
 ---
-title: "Cihaz yaşam döngüsü platformu Apkudo 105 milyon dolar topladı"
+title: "Cihaz Yaşam Döngüsü Platformu Apkudo 105 Milyon Dolar Topladı"
 description: "Cihaz yaşam döngüsü ve yapay zekâ altyapısı sunan Apkudo, Mitsubishi UFJ Financial Group ve Grotech Ventures öncülüğünde 105 milyon dolar finansman sağladı."
 date: 2026-12-23T20:20:59+03:00
 category: yatirimlar

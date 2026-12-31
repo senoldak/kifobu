@@ -2,7 +2,7 @@
 date: 2026-10-29T08:00:00+03:00
 yaziTuru: analiz
 uretim: yazi-isleri
-title: "2025'te kitle fonlaması nominalde arttı, reelde %25,1 daraldı"
+title: "2025'te Kitle Fonlaması Nominalde Arttı, Reelde %25,1 Daraldı"
 description: "SPK verilerine göre 2025'te 320,6 milyon TL'ye ulaşan kitle fonlaması hacmi, TÜFE'den arındırıldığında bir önceki yıla göre %25,1 daraldı."
 category: kampanyalar
 why_matters: "Enflasyonist dönemlerde nominal büyüme ile reel değişim taban tabana zıt sinyaller verebiliyor; 2025 yılı verisi bu ayrımın en somut örneklerinden."
@@ -21,7 +21,7 @@ Kitle fonlaması, çok sayıda kişinin küçük tutarlarla bir girişime platfo
 
 ![Sütun grafik: Nominal tutar beş yılda hızla büyüdü, son yılda neredeyse yerinde kaldı: Nominal tutar: 2021 yılında 19,6 milyon TL, 2022 yılında 37,1 milyon TL, 2023 yılında 137,7 milyon TL, 2024 yılında 317,2 milyon TL, 2025 yılında 320,6 milyon TL.](./graf-1.svg)
 *Kitle fonlaması yoluyla sağlanan finansman tutarı, nominal. Kaynak: SPK.*
-## Beş yılın nominal serisi
+## Beş Yılın Nominal Serisi
 
 SPK belgelerine göre yıllık finansman tutarı 2021 yılında 19,6 milyon TL, 2022'de 37,1 milyon TL, 2023'te 137,7 milyon TL, 2024'te 317,2 milyon TL ve 2025'te 320,6 milyon TL olarak gerçekleşti. İlk değer 2022–2026 Stratejik Plan'dan, sonraki dört değer ise SPK faaliyet raporlarının strateji değerlendirme bölümlerinden geliyor.
 
@@ -33,7 +33,7 @@ Beş yıllık toplam da hangi pencereden bakıldığına göre değişiyor. Nomi
 
 İlk bakışta güçlü bir büyüme izlenimi veren nominal tablo, aynı yıllardaki fiyat artışlarıyla birlikte okunduğunda bambaşka bir şekil alıyor.
 
-## Fiyatlar aynı beş yılda nasıl hareket etti
+## Fiyatlar Aynı Beş Yılda Nasıl Hareket Etti
 
 Fiyat düzeyini Türkiye İstatistik Kurumu'nun (TÜİK) tüketici fiyat endeksiyle (TÜFE) ölçtük. Endeksin yıllık ortalaması 2021 yılında 561,6 iken 2025 yılında 3.183,2 oldu; yani fiyat düzeyi 5,7 katına çıktı. Yıllık adımlar 2022 yılında %72,3, 2023 yılında %53,9, 2024 yılında %58,5 ve 2025 yılında %34,9.
 
@@ -43,7 +43,7 @@ Endeksle her yılın tutarını 2025 yılı fiyatlarına çevirdik. Sonuç: 2021
 *Kitle fonlaması yoluyla sağlanan finansman tutarı, nominal ve 2025 yılı fiyatlarıyla. Kaynak: SPK, TÜİK (TCMB EVDS).*
 ![Rakam kutusu: Nominal tutar fiyat düzeyinden çok daha hızlı büyüdü: Nominal: Nominal tutar, beş yılda kat: 16,4; Karşılaştırma: Fiyat düzeyi (TÜFE): 5,7, Fiyatlardan arındırılmış tutar: 2,9.](./graf-3.svg)
 *Beş yılda kaç katına çıktı, nominal tutar, fiyat düzeyi ve fiyatlardan arındırılmış tutar. Kaynak: SPK, TÜİK (TCMB EVDS).*
-## Yıl yıl: nominal ve reel adımlar
+## Yıl Yıl: Nominal ve Reel Adımlar
 
 ![Halter grafik: Nominal ile reel değişim arasındaki fark son yılda işaret değiştirdi: Nominal: 2022 yılında %89,29, 2023 yılında %271,16, 2024 yılında %130,36, 2025 yılında %1,07; Fiyatlardan arındırılmış: 2022 yılında %9,85, 2023 yılında %141,23, 2024 yılında %45,33, 2025 yılında %−25,07.](./graf-4.svg)
 *Bir önceki yıla göre yüzde değişim. Kaynak: SPK, TÜİK (TCMB EVDS).*
@@ -55,7 +55,7 @@ Reel serinin zirvesi 427,8 milyon TL ile 2024 yılı. 2025'te 320,6 milyon TL'ye
 
 Nominal büyümeyi fiyat ve reel değişim çarpanlarına ayırdığımızda oynaklığın kaynağı da ortaya çıkıyor. 2022'de nominal 1,89 katlık büyümenin 1,72 katı fiyat düzeyinden, 1,10 katı reel artıştan geldi. 2023'te nominal 3,71 kat (fiyat 1,54; reel 2,41), 2024'te nominal 2,30 kat (fiyat 1,59; reel 1,45), 2025'te ise nominal 1,01 kat (fiyat 1,35; reel 0,75) oldu. Fiyat çarpanı 1,35 ile 1,72 arasında dar bir bantta gezerken, reel çarpan 2,41'den 0,75'e kadar savruldu. Yıllar arasındaki dalgalanma enflasyondan değil, doğrudan reel hacimdeki değişimden kaynaklanıyor.
 
-## Listedeki platform sayısıyla birlikte okumak
+## Listedeki Platform Sayısıyla Birlikte Okumak
 
 Raporlar tutarla birlikte listeye alınan platform sayısını da yayımlıyor: 2021 yılında 5, 2022 yılında 8, 2023 yılında 14, 2025 yılında 19. 2024 yılı için raporda bir sayı bulamadık; Kurul bültenlerinden hesapladık. O yıl altı platform listeye alındı, ikisi listeden çıkarıldı; böylece yıl sonu sayısı 18 çıkıyor. Aynı yöntemi 2025 yılına uyguladığımızda ikisi eklenen, biri çıkarılan platformla 19'a varıyoruz; bu, SPK'nın raporundaki sayıyla aynı. Beş yılda platform sayısı 3,8 katına çıktı. 2024 yılı ve 2025 yılında listeye alınan platformlar toplam sekiz, listeden çıkarılanlar toplam üç. 2026 yılında bir platform daha listeden çıkarıldı; SPK'nın 4 Mayıs 2026 tarihli listesinde 18 platform yer alıyor. Bu son sayı, bir önceki yıl sonundaki 19'dan bir eksik.
 
@@ -65,7 +65,7 @@ Fiyatlardan arındırılmış tutarı bu sayıya bölünce platform başına bir
 *Fiyatlardan arındırılmış tutarın yıl sonu listeli platform sayısına oranı, 2025 yılı fiyatlarıyla. Kaynak: SPK, TÜİK (TCMB EVDS).*
 2021–2024 döneminde reel tutar 3,9 katına, listedeki platform sayısı ise 3,6 katına çıkmıştı; 2025 yılında platform sayısı bir artarken reel tutar geriledi. Ancak listede yer almakla aktif kampanya yürütmek aynı şey değil. SPK'nın toplam serisi hangi platformun o yıl kaç kampanya yürüttüğünü göstermediği için, platform başına düşen ortalamayı bir nedensellik kanıtı değil, yalnızca genel bir ölçek göstergesi olarak okumak gerekiyor.
 
-## Karşı okuma: taban küçükken büyüme oranları yanıltır
+## Karşı Okuma: Taban Küçükken Büyüme Oranları Yanıltır
 
 İlk yılın verisi tam bir takvim yılını kapsamıyor. SPK ilk platformu 1 Nisan 2021'de listeye aldığı için 2021 tutarı en fazla dokuz aylık bir dönemin toplamı. Taban bu kadar küçük olunca sonraki yılların büyüme oranları da doğal olarak yüksek görünüyor. Baz yılı olarak 2022'yi aldığımızda 2022–2025 arasında nominal tutar 8,6 katına, reel tutar 2,6 katına çıkıyor; fiyat düzeyi ise bu üç yılda 3,3 katına yükseliyor. Ölçek küçülse de ana resim değişmiyor: nominal ve reel arasındaki makası fiyat artışı açıyor.
 
@@ -73,7 +73,7 @@ Bir diğer nokta deflatör tercihi. TÜFE bir tüketim sepetini izler; kitle fon
 
 Son olarak, Stratejik Plan hedeflerinin nominal TL üzerinden belirlendiğini hatırlamak gerek. Gerçekleşmelerin hedeflere oranı da bu nedenle nominal bir karşılaştırma sunuyor.
 
-## Ölçümün sınırları
+## Ölçümün Sınırları
 
 Seri, SPK'nın raporlarında kitle fonlaması yoluyla sağlanan finansman tutarı adıyla yer alıyor; raporlar hangi tür kampanyaları kapsadığını ve tutarın nasıl hesaplandığını ayrıca tarif etmiyor. SPK'nın listesindeki platformların tamamı paya dayalı kitle fonlaması faaliyeti için listeye alınmış durumda. SPK ise 2025 yılı raporunda borçlanmaya dayalı kitle fonlaması için bilgi formunun yayımlandığını da bildiriyor. Yani tutar ağırlıkla paya dayalı modelden geliyor olabilir, ama raporlar türe göre ayırmıyor.
 
@@ -85,7 +85,7 @@ Taban yılı da bir tercih. Yıllık ortalama endeksi kullandık, çünkü fon y
 
 Son olarak kaynak yılları: 2021 yılı değeri Stratejik Plan'daki gerçekleşme sütunundan, 2022 yılı ve 2023 yılı değerleri 2023 yılı raporundan, 2024 yılı ve 2025 yılı değerleri 2025 yılı raporundan alındı. Aynı göstergenin farklı yıl raporlarında revize edilip edilmediğini görmek için 2024 yılı raporuna baktık; o raporda bu gösterge yer almıyor, bu yüzden 2024 yılı değeri yalnız 2025 yılı raporundan geliyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Tutarları SPK'nın Stratejik Plan'ından ve faaliyet raporlarından aldık. Fiyat düzeyini TCMB'nin EVDS sisteminden TÜİK'in tüketici fiyat endeksinin yıllık ortalaması olarak çektik. Her yılın nominal tutarını, o yılın endeksine bölüp 2025 yılı endeksiyle çarparak 2025 yılı fiyatlarına çevirdik. Yıllık değişim, iki yıl arasındaki farkın ilk yıla oranıdır. Katlar iki yılın değerinin birbirine oranıdır. Platform sayısını raporlardan aldık; 2024 yılı için Kurul bültenlerinde listeye alınma ve listeden çıkarılma kararlarını saydık. Platform başına tutar, fiyatlardan arındırılmış tutarın yıl sonundaki listeli platform sayısına bölünmesidir. Hiçbir rakam elle girilmedi; her hesap kanıt dosyasındaki kayıtlardan yeniden üretilebiliyor.
 

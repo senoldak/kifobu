@@ -1,5 +1,5 @@
 ---
-title: "Jónsbók, Crowberry Capital ve Leo Capital'den yatırım aldı"
+title: "Jónsbók, Crowberry Capital ve Leo Capital'den Yatırım Aldı"
 description: "Reykjavík merkezli hukuk teknolojileri girişimi Jónsbók, ürün geliştirmesini hızlandırmak ve Avrupa'da büyümek amacıyla yatırım aldığını açıkladı."
 date: 2026-10-27T10:21:00+03:00
 category: yatirimlar

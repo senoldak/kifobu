@@ -2,7 +2,7 @@
 date: 2026-11-09T08:00:00+03:00
 yaziTuru: analiz
 uretim: yazi-isleri
-title: "Yeni işletmelerdeki artışın %73'ü üç sektörden: Kurye faaliyetleri 37,7 katına çıktı"
+title: "Yeni İşletmelerdeki Artışın %73'ü Üç Sektörden: Kurye Faaliyetleri 37,7 Katına Çıktı"
 description: "Posta ve kurye faaliyetlerinde doğan işletme sayısı 2019 yılında 1.349 iken 2024 yılında 50.905 oldu; bu alt bölümde 2024 yılında doğanların %96,9'unun ücretli çalışanı yok."
 category: girisimler
 why_matters: "Toplam doğum sayısı altındaki sektörel dağılımı gizler; bileşenlere ayırmak, artışın geniş tabanlı mı yoksa birkaç alt bölümde mi yoğunlaştığını gösterir."
@@ -19,7 +19,7 @@ key_points:
 
 Kullandığımız veri Eurostat'ın işletme demografisi tablosu (bd_size). Tablo, Türkiye için 2011 yılından itibaren yıllık doğum, faal işletme ve doğum oranı sayılarını sektör bölümlerine ve alt bölümlere göre veriyor. Eurostat'a göre doğum, sıfırdan yeni bir faaliyetin başlamasıdır; birleşme, bölünme ya da yeniden yapılanmayla ortaya çıkan tüzel kişilikler ve iki yıl içinde yeniden faaliyete geçen uyuyan işletmeler doğum sayılmaz. Sayılar sektörlerin yalnızca iş ve ticaret alanını kapsıyor; tarım ve kamu yönetimi dışarıda.
 
-## Artış sektörlere nasıl dağılıyor?
+## Artış Sektörlere Nasıl Dağılıyor?
 
 Doğan işletme sayısı 2019 yılından 2024 yılına 201.400 arttı. On sekiz sektör bölümünün katkılarını topladığımızda bu rakam tam olarak tutuyor: parçalar toplamı eksiksiz açıklıyor.
 
@@ -29,7 +29,7 @@ Katkıların dağılımı eşit değil. Ulaştırma ve depolama 61.374, toptan v
 *Doğan işletme sayısındaki değişim, sektörlere göre, 2019 yılından 2024 yılına. Kaynak: Eurostat.*
 Üç sektörün ortak noktası bu aşamada yok; yalnızca onların toplamın dörtte üçüne yakınını taşıdığını biliyoruz. Bir sonraki adım, bu üç bölümün içine bakmak.
 
-## Üç sektörün içinde iki alt bölüm
+## Üç Sektörün İçinde İki Alt Bölüm
 
 Ulaştırma ve depolamadaki 61.374'lük artışın 49.556'sı tek bir alt bölümden, posta ve kurye faaliyetlerinden geliyor; bu, bölümün artışının %80,7'si. Toptan ve perakende ticarette de benzer bir yığılma var: 45.427'lik artışın 26.662'si, mağaza, tezgâh ve pazar dışındaki perakendeden. Mağaza dışı perakendenin ticaret bölümünün artışındaki payı %58,7. Eurostat'ın kullandığı NACE sınıflamasına göre bu grup posta siparişi ve internet üzerinden yapılan perakende satışı da kapsıyor.
 
@@ -45,7 +45,7 @@ Seri, yükselişin ne zaman olduğunu gösteriyor. 2011–2018 yılları arasın
 
 Eurostat verisi bu yükselişin sebebini söylemiyor. Kaynakta bir neden açıklaması yok; biz de bir neden kurmuyoruz.
 
-## Doğanların ücretli çalışanı yok
+## Doğanların Ücretli Çalışanı Yok
 
 İşletmelerin büyüklük sınıfına bakınca tablo daha net. 2024 yılında posta ve kurye faaliyetlerinde doğan 50.905 işletmenin 49.326'sı, yani %96,9'u ücretli çalışanı olmayan işletme. Mağaza dışı perakendede bu oran %91,3: 33.945 doğumun 30.991'i.
 
@@ -53,7 +53,7 @@ Eurostat verisi bu yükselişin sebebini söylemiyor. Kaynakta bir neden açıkl
 
 Buradan çıkan sonuç net: iki alt bölümdeki doğum sayısını yalnızca işletme sayısı olarak okumak gerekiyor; istihdam ya da faaliyet hacmi olarak yorumlamak veriden çıkmıyor.
 
-## Doğum oranı: Pay mı büyüdü, payda mı?
+## Doğum Oranı: Pay mı Büyüdü, Payda mı?
 
 Bir sektörün doğum oranı, doğan işletmelerin faal işletmelere oranıdır. Sayılar büyürken oran sabit kalıyorsa sektör kendi büyüklüğüyle birlikte genişlemiş demektir; oran yükseliyorsa yeni doğumlar mevcut stoktan daha hızlı artmıştır.
 
@@ -65,7 +65,7 @@ Payın ve paydanın ayrı ayrı hareketine de bakılabilir. İnşaatta doğum sa
 
 Posta ve kurye alt bölümünde doğum oranı %26,63'ten %39,18'e çıkarken faal işletme sayısı 5.066'dan 129.917'ye, yani 25,6 katına yükseldi. Başka bir deyişle oran yükselirken payda da hızla büyüdü; alt bölüm hem çok daha fazla işletme barındırıyor hem de doğum oranı hâlâ çok yüksek.
 
-## Yerinde duranlar
+## Yerinde Duranlar
 
 Her sektör bu hareketin içinde değil. Konaklama ve yiyecek hizmetlerinde doğan işletme sayısı yalnızca 2.085 arttı ve doğum oranı %18,71'den %19,07'ye, 0,36 puan çıktı. Bölümün büyük kalemi olan yiyecek ve içecek hizmetlerinde doğum sayısı 53.550'den 51.350'ye indi ve doğum oranı %18,90'dan %18,63'e geriledi. Yani beş yıl önceki seviyeyle neredeyse aynı tempoda yenileniyor. İmalatta oran %12,00'den %12,44'e (0,44 puan), ticarette %13,38'den %14,66'ya (1,28 puan) çıktı; mesleki ve teknik faaliyetlerde %12,59'dan %12,72'ye. Finans ve sigortada oran hem 2019 yılında hem 2024 yılında en düşük sınıftaydı: %5,73 ve %7,04.
 
@@ -77,7 +77,7 @@ Bileşimin değişimi de aynı hikâyeyi anlatıyor. Ulaştırma ve depolamanın
 
 ![Pay grafiği: Doğan işletmelerin yaklaşık üçte biri ticaret sektöründe: Pay: Ticaret: %32,3, Ulaştırma: %17,0, İnşaat: %10,2, İmalat: %9,5, Konaklama ve yiyecek: %9,5, Diğer: %21,6.](./graf-5.svg)
 *Doğan işletmelerin sektörlere göre payı, 2024 yılı. Kaynak: Eurostat.*
-## Doğum eksi sona erme: Net tablo
+## Doğum Eksi Sona Erme: Net Tablo
 
 Yalnızca girişi gösteren bir sayı, resmin yarısıdır. Çıkışı görmek için 2023 yılına bakıyoruz; 2024 yılına ait sona erme verisi tabloda henüz yok. Ulaştırma ve depolamada 2023 yılında 105.442 işletme doğdu, 75.752 işletme sona erdi; faal işletme sayısı %4,19 arttı. Mesleki ve teknik faaliyetlerde 40.870 doğuma 22.704 sona erme karşılık geldi ve faal sayı %6,50 arttı. Ticarette 197.243 doğum ve 177.402 sona erme var; faal sayı %1,60 arttı.
 
@@ -87,7 +87,7 @@ Yalnızca girişi gösteren bir sayı, resmin yarısıdır. Çıkışı görmek 
 *Faal işletme sayısındaki yıllık değişim, 2023 yılı. Kaynak: Eurostat.*
 İnşaatın tablosu ilk bakışta çelişkili görünüyor: doğumlar sona ermelerden fazla, ama faal sayı azalmış. Eurostat'ın tanımı böyle bir farka izin veriyor: faaliyetini değiştirerek bir sektöre giren ya da sektörden çıkan işletme ne doğum ne de sona erme sayılıyor, ama o sektörün faal sayısını değiştiriyor. Tablo bu geçişlerin büyüklüğünü ayrı göstermiyor; çelişkinin ne kadarının bu tanımdan geldiğini ayıramıyoruz.
 
-## Karşı okuma: Doğum sayısı büyüme midir?
+## Karşı Okuma: Doğum Sayısı Büyüme Midir?
 
 Artışın bu kadar yoğunlaştığı alt bölümlerde sayının ne anlama geldiği tartışmalı olabilir. Doğum sayısı, istatistiksel kayıtta yeni bir birimin ortaya çıkışını sayar; o işletmenin ciro, çalışan sayısı ya da faaliyet süresiyle ilgili hiçbir şey söylemez.
 
@@ -95,7 +95,7 @@ Posta ve kurye alt bölümünde 2023 yılı bunu gösteriyor. O yıl 48.986 işl
 
 Bu iki okuma birbiriyle çelişmiyor; ama aynı şeyi de söylemiyor. Doğumlar çok, sona erenler de çok, ve net artış hâlâ pozitif. Veri bu devirin sektör için normal mi yoksa geçici mi olduğunu söylemiyor.
 
-## Bu veri neyi kapsamıyor?
+## Bu Veri Neyi Kapsamıyor?
 
 Analiz, Eurostat'ın iş ve ticaret alanı tanımıyla sınırlı. Tarım, ormancılık ve balıkçılık ile kamu yönetimi kapsam dışında. Sektör bölümleri işletmenin ana faaliyetine göre belirleniyor; bir işletme birden çok işte çalışıyorsa tek bir bölümde sayılıyor.
 
@@ -105,7 +105,7 @@ Doğum oranı faal işletme stokuna bölündüğü için, stok hızla büyüyen 
 
 Ayrıntı arttıkça tabloda boş hücreler de çoğalıyor. Eurostat bazı alt bölümlerin değerlerini gizlilik gerekçesiyle yayımlamıyor; örneğin finansal hizmetler gibi bazı gruplarda 2024 yılı değeri yok. Bu yüzden yazıda alt bölüm düzeyine yalnızca değerlerin eksiksiz yayımlandığı iki grupta (posta ve kurye ile mağaza dışı perakende) ve birkaç karşılaştırmada inildi. Türkiye için doğum verisi 2011 yılında başlıyor; öncesi için bu tablodan bir şey söylenemez.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Kaynak, Eurostat'ın bd_size tablosu, Türkiye, yıllık, toplam yaş sınıfı. Doğum sayıları (ENT_BRTH_NR), faal işletme sayıları (ENT_NR), sona erme sayıları (ENT_DTH_NR) ve doğum oranları (ENT_BRTHR_PC) 23 Ekim 2026 tarihinde çekildi.
 

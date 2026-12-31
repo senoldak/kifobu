@@ -1,5 +1,5 @@
 ---
-title: "Simya VC, endüstriyel yapay zekâ odaklı ilk demo day etkinliğini yaptı"
+title: "Simya VC, Endüstriyel Yapay Zekâ Odaklı İlk Demo Day Etkinliğini Yaptı"
 description: "Erken aşama hızlandırma fonu Simya VC, Endüstriyel Yapay Zekâ temalı ilk demo day etkinliğini düzenledi."
 date: 2026-11-11T18:20:51+03:00
 category: girisimler

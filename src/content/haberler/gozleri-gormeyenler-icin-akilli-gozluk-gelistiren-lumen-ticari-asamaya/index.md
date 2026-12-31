@@ -1,5 +1,5 @@
 ---
-title: "Gözleri görmeyenler için akıllı gözlük geliştiren .lumen ticari aşamaya hazırlanıyor"
+title: "Gözleri Görmeyenler İçin Akıllı Gözlük Geliştiren .lumen Ticari Aşamaya Hazırlanıyor"
 description: "Görme engelliler için rehber köpeklerin avantajlarını sunmayı amaçlayan .lumen, teknolojisini ve ticari üretime geçiş sürecini anlattı."
 date: 2026-10-15T13:20:53+03:00
 category: girisimler

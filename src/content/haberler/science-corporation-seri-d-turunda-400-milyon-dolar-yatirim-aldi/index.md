@@ -1,5 +1,5 @@
 ---
-title: "Science Corporation, Seri D turunda 400 milyon dolar yatırım aldı"
+title: "Science Corporation, Seri D Turunda 400 Milyon Dolar Yatırım Aldı"
 description: "Tıbbi teknoloji girişimi Science Corporation, 400 milyon dolarlık Seri D yatırım turunu tamamlayarak şirket değerlemesini 3,5 milyar dolara çıkardı."
 date: 2026-11-17T20:20:54+03:00
 category: yatirimlar

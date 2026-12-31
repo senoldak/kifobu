@@ -1,5 +1,5 @@
 ---
-title: "ArcaScience, yaklaşık 7 milyon euro tutarında Flow Predict programını başlattı"
+title: "ArcaScience, Yaklaşık 7 Milyon Euro Tutarında Flow Predict Programını Başlattı"
 description: "ArcaScience, ilaç adaylarının risk ve faydalarını erken aşamada değerlendirmek üzere yaklaşık 7 milyon euro tutarındaki Flow Predict programını duyurdu."
 date: 2026-12-04T00:20:54+03:00
 category: yatirimlar

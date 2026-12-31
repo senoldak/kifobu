@@ -1,5 +1,5 @@
 ---
-title: "Tiberius Aerospace, seri A turunda 85 milyon dolar yatırım alarak unicorn oldu"
+title: "Tiberius Aerospace, Seri A Turunda 85 Milyon Dolar Yatırım Alarak Unicorn Oldu"
 description: "Savunma teknolojileri girişimi Tiberius Aerospace, Lakestar ve Rochefort Asset Management ortak liderliğinde düzenlenen seri A turunda 85 milyon dolar yatırım toplayarak 1 milyar dolar değerlemeye ulaştı."
 date: 2026-11-17T14:20:55+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Indra Group ve Inveready, savunma ve güvenlik odaklı 300 milyon euro hedefli fon kurdu"
+title: "Indra Group ve Inveready, Savunma ve Güvenlik Odaklı 300 Milyon Euro Hedefli Fon Kurdu"
 description: "Indra Group ve Inveready, savunma ve güvenlik alanında faaliyet gösteren şirketlere yatırım yapmak üzere 300 milyon euro hedefli bir fon için iş birliği başlattı."
 date: 2026-12-04T08:20:54+03:00
 category: yatirimlar

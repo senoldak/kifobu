@@ -1,5 +1,5 @@
 ---
-title: "Matter machine pre-seri A turunda 4 milyon sterlin yatırım aldı"
+title: "Matter Machine Pre-Seri A Turunda 4 Milyon Sterlin Yatırım Aldı"
 description: "Liverpool üniversitesi spin-out'u matter machine, yapay zekâ destekli malzeme keşfi odaklı çalışmaları için pre-seri A turunda 4 milyon sterlin yatırım topladı."
 date: 2026-10-12T15:20:55+03:00
 category: yatirimlar

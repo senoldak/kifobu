@@ -1,5 +1,5 @@
 ---
-title: "Northeast Indiana Angel Network, erken aşama girişimler için faaliyete geçti"
+title: "Northeast Indiana Angel Network, Erken Aşama Girişimler İçin Faaliyete Geçti"
 description: "Northeast Indiana Regional Partnership ve VisionTech, bölgedeki girişimciler ile yatırımcıları bir araya getirmek amacıyla yeni bir melek yatırım ağı kurdu."
 date: 2026-11-12T20:20:51+03:00
 category: yatirimlar

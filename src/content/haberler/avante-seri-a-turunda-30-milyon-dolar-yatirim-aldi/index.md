@@ -1,5 +1,5 @@
 ---
-title: "Avante, Seri A turunda 30 milyon dolar yatırım aldı"
+title: "Avante, Seri A Turunda 30 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ tabanlı çalışan yan haklar platformu Avante, Seri A turunda 30 milyon dolar yatırım toplayarak toplam fonlamasını 40 milyon dolara çıkardı."
 date: 2026-10-29T14:21:00+03:00
 category: yatirimlar

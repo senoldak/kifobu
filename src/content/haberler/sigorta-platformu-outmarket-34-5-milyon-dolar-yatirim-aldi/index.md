@@ -1,5 +1,5 @@
 ---
-title: "Sigorta platformu Outmarket 34,5 milyon dolar yatırım aldı"
+title: "Sigorta Platformu Outmarket 34,5 Milyon Dolar Yatırım Aldı"
 description: "San Francisco merkezli Outmarket, Seri B turunda aldığı yatırımla toplam finansmanını 56,5 milyon dolara çıkardı ve 2026'da gelirlerini 10 kat artırdı."
 date: 2026-12-26T18:21:13+03:00
 category: yatirimlar

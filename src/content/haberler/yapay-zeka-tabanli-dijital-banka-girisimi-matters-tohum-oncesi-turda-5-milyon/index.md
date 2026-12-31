@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ tabanlı dijital banka girişimi Matters tohum öncesi turda 5 milyon dolar aldı"
+title: "Yapay Zekâ Tabanlı Dijital Banka Girişimi Matters Tohum Öncesi Turda 5 Milyon Dolar Aldı"
 description: "Kullanıcıların tasarruflarını artırmayı ve harcamalarını yönetmeyi hedefleyen yapay zekâ odaklı kişisel finans girişimi Matters, gizlilik aşamasından çıkarak 5 milyon dolar tohum öncesi yatırım aldığını duyurdu."
 date: 2026-10-15T11:20:50+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "OfBusiness, halka arz öncesi FY26 döneminde 724 Cr rupi net kâr açıkladı"
+title: "OfBusiness, Halka Arz Öncesi FY26 Döneminde 724 Cr Rupi Net Kâr Açıkladı"
 description: "Halka arz hazırlığı yapan B2B ticaret ve finansman girişimi OfBusiness, FY26 döneminde konsolide gelirlerinde düşüş yaşasa da net kârını artırdı"
 date: 2026-10-30T18:21:00+03:00
 category: girisimler

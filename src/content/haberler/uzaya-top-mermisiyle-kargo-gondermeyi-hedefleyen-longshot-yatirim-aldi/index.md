@@ -1,5 +1,5 @@
 ---
-title: "Uzaya top mermisiyle kargo göndermeyi hedefleyen Longshot yatırım aldı"
+title: "Uzaya Top Mermisiyle Kargo Göndermeyi Hedefleyen Longshot Yatırım Aldı"
 description: "Uzaya roketler yerine büyük toplar kullanarak kargo fırlatmayı amaçlayan girişim Longshot Space Technology, risk sermayesi yatırımcılarından yaklaşık 20 milyon dolar topladı."
 date: 2026-10-13T23:21:04+03:00
 category: girisimler

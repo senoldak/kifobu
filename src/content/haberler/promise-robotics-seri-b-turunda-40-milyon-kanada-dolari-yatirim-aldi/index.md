@@ -1,5 +1,5 @@
 ---
-title: "Promise Robotics, Seri B turunda 40 milyon Kanada doları yatırım aldı"
+title: "Promise Robotics, Seri B Turunda 40 Milyon Kanada Doları Yatırım Aldı"
 description: "Toronto merkezli girişim, yapay zekâ ve robotik teknolojileriyle ev inşası süreçlerini hızlandırmak için 40 milyon Kanada doları tutarında Seri B yatırımı aldı."
 date: 2026-11-17T22:20:54+03:00
 category: yatirimlar

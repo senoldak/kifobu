@@ -1,5 +1,5 @@
 ---
-title: "CoverGo, Seri B1 turunun ilk kapanışında 6 milyon dolar yatırım aldı"
+title: "CoverGo, Seri B1 Turunun İlk Kapanışında 6 Milyon Dolar Yatırım Aldı"
 description: "Yapay zeka odaklı sigorta teknolojileri girişimi CoverGo, küresel büyümesini hızlandırmak amacıyla Seri B1 turunun ilk kapanışını gerçekleştirdi."
 date: 2026-10-29T22:20:58+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Kolay İK araştırmasına göre şirketlerin ilk gündemi ücret dengesi"
+title: "Kolay İK Araştırmasına Göre Şirketlerin İlk Gündemi Ücret Dengesi"
 description: "Kolay İK'nın insan kaynakları profesyonelleriyle yaptığı çalışmaya göre şirketlerin önceliği bütçe ve ücret dengesi oldu."
 date: 2026-10-15T11:20:50+03:00
 category: analiz

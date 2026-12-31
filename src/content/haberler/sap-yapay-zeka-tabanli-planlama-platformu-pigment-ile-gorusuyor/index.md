@@ -1,5 +1,5 @@
 ---
-title: "SAP yapay zekâ tabanlı planlama platformu Pigment ile görüşüyor"
+title: "SAP Yapay Zekâ Tabanlı Planlama Platformu Pigment ile Görüşüyor"
 description: "Yazılım şirketi SAP, Paris merkezli iş planlama girişimi Pigment'i satın almak için münhasır görüşmelere başladığını ve sürecin 2027 yılının ilk yarısında tamamlanmasının beklendiğini duyurdu."
 date: 2026-12-22T18:20:55+03:00
 category: girisimler

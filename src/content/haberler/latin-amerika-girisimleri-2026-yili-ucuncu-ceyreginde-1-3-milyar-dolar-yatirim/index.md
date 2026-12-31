@@ -1,5 +1,5 @@
 ---
-title: "Latin Amerika girişimleri 2026 yılı üçüncü çeyreğinde 1,3 milyar dolar yatırım aldı"
+title: "Latin Amerika Girişimleri 2026 Yılı Üçüncü Çeyreğinde 1,3 Milyar Dolar Yatırım Aldı"
 description: "Latin Amerika'daki girişimler 2026'nın üçüncü çeyreğinde tohum ve büyüme aşamalarındaki turlarda toplam 1,3 milyar dolar topladı."
 date: 2026-10-19T14:20:56+03:00
 category: analiz

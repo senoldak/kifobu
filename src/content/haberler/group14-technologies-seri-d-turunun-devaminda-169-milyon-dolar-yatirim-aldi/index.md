@@ -1,5 +1,5 @@
 ---
-title: "Group14 Technologies, Seri D turunun devamında 169 milyon dolar yatırım aldı"
+title: "Group14 Technologies, Seri D Turunun Devamında 169 Milyon Dolar Yatırım Aldı"
 description: "Batarya malzemeleri girişimi Group14 Technologies, 169 milyon dolarlık yeni finansmanla İspanya'da üretim tesisi kurmayı hedefliyor."
 date: 2026-10-29T16:21:02+03:00
 category: yatirimlar

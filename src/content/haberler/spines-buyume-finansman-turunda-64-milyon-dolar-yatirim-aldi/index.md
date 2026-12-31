@@ -1,5 +1,5 @@
 ---
-title: "Spines, büyüme finansman turunda 64 milyon dolar yatırım aldı"
+title: "Spines, Büyüme Finansman Turunda 64 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ destekli yayıncılık platformu Spines, büyüme finansmanı kapsamında toplam 64 milyon dolar kaynak sağladı."
 date: 2026-11-10T00:20:50+03:00
 category: yatirimlar

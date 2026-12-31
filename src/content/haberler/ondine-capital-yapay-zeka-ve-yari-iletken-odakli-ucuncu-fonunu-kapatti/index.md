@@ -1,5 +1,5 @@
 ---
-title: "Ondine capital, yapay zeka ve yarı iletken odaklı üçüncü fonunu kapattı"
+title: "Ondine Capital, Yapay Zeka ve Yarı İletken Odaklı Üçüncü Fonunu Kapattı"
 description: "Ondine Capital, yapay zeka ve yarı iletken teknolojilerine yatırım yapmak amacıyla kurduğu üçüncü fonunun ilk kapanışını gerçekleştirdi."
 date: 2026-11-08T06:20:50+03:00
 category: yatirimlar

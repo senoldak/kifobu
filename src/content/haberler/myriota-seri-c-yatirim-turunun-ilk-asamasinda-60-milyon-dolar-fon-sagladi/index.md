@@ -1,5 +1,5 @@
 ---
-title: "Myriota, Seri C yatırım turunun ilk aşamasında 60 milyon dolar fon sağladı"
+title: "Myriota, Seri C Yatırım Turunun İlk Aşamasında 60 Milyon Dolar Fon Sağladı"
 description: "Adelaide merkezli uydu girişimi Myriota, Seri C yatırım turunun ilk kapanışını 60 milyon dolar ile tamamlayarak toplam finansmanını 160 milyon doların üzerine taşıdı."
 date: 2026-11-24T06:20:52+03:00
 category: yatirimlar

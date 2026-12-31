@@ -1,5 +1,5 @@
 ---
-title: "Bending Spoons, Mailchimp'i 3,35 milyar euro karşılığında satın almak için anlaşmaya vardı"
+title: "Bending Spoons, Mailchimp'i 3,35 Milyar Euro Karşılığında Satın Almak İçin Anlaşmaya Vardı"
 description: "Milan merkezli teknoloji şirketi Bending Spoons, Intuit bünyesindeki Mailchimp'i 3,35 milyar euro karşılığında satın alacağını duyurdu."
 date: 2026-11-22T06:20:51+03:00
 category: girisimler

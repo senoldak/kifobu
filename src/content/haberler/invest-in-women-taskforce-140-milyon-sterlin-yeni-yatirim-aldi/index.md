@@ -1,5 +1,5 @@
 ---
-title: "Invest in Women Taskforce, 140 milyon sterlin yeni yatırım aldı"
+title: "Invest in Women Taskforce, 140 Milyon Sterlin Yeni Yatırım Aldı"
 description: "Birleşik Krallık hükümeti destekli girişim, kadın kuruculu işletmelere yönelik fon havuzunu 775 milyon sterline yükseltti."
 date: 2026-12-01T12:20:58+03:00
 category: yatirimlar

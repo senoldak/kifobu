@@ -1,5 +1,5 @@
 ---
-title: "Pigment, Seri E turunda 250 milyon dolar yatırım aldı"
+title: "Pigment, Seri E Turunda 250 Milyon Dolar Yatırım Aldı"
 description: "Fransa merkezli kurumsal yazılım girişimi Pigment, 250 milyon dolar yatırım alarak değerlemesini 2,3 milyar dolara taşıdı."
 date: 2026-10-21T12:20:54+03:00
 category: yatirimlar

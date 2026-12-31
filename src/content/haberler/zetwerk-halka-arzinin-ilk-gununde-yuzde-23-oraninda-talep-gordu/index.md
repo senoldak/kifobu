@@ -1,5 +1,5 @@
 ---
-title: "Zetwerk, halka arzının ilk gününde yüzde 23 oranında talep gördü"
+title: "Zetwerk, Halka Arzının İlk Gününde Yüzde 23 Oranında Talep Gördü"
 description: "B2B üretim platformu Zetwerk'ün halka arzı, ilk gününde yüzde 23 oranında talep topladı."
 date: 2026-10-17T00:41:24+03:00
 category: girisimler

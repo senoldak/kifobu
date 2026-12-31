@@ -1,5 +1,5 @@
 ---
-title: "Our Next Energy, Wen Acquisition Corp ile birleşerek halka açılıyor"
+title: "Our Next Energy, Wen Acquisition Corp ile Birleşerek Halka Açılıyor"
 description: "Batarya girişimi Our Next Energy, SPAC yoluyla Nasdaq borsasına girmeye hazırlanıyor. Şirket, 1 milyar dolar değerleme hedefiyle 400 milyon dolarlık brüt gelir bekliyor."
 date: 2026-11-16T22:20:53+03:00
 category: girisimler

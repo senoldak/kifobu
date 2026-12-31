@@ -1,5 +1,5 @@
 ---
-title: "Flapping Airplanes, Seri A turunda 6 milyar dolar değerlemeyle 1 milyar dolar aldı"
+title: "Flapping Airplanes, Seri A Turunda 6 Milyar Dolar Değerlemeyle 1 Milyar Dolar Aldı"
 description: "Yapay zekâ laboratuvarı Flapping Airplanes, Index Ventures ve Lux Capital liderliğindeki Seri A yatırım turunda 6 milyar dolar değerleme üzerinden 1 milyar dolar topladı."
 date: 2026-10-22T15:34:28+03:00
 category: yatirimlar

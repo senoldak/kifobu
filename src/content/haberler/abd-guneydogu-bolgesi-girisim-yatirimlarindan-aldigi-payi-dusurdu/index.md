@@ -1,5 +1,5 @@
 ---
-title: "ABD Güneydoğu bölgesi girişim yatırımlarından aldığı payı düşürdü"
+title: "ABD Güneydoğu Bölgesi Girişim Yatırımlarından Aldığı Payı Düşürdü"
 description: "ABD'nin Güneydoğu eyaletleri, nüfus artışına rağmen girişim yatırımlarından aldığı payı %3'ün altına düşürdü. Bölge 2026 yılında toplam 13 milyar dolarlık yatırım çekti."
 date: 2026-12-29T16:20:59+03:00
 category: analiz

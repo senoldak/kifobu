@@ -1,5 +1,5 @@
 ---
-title: "Jeotermal enerji girişimi TerraWave 22 milyon dolar topladı"
+title: "Jeotermal Enerji Girişimi TerraWave 22 Milyon Dolar Topladı"
 description: "ABD ve İsrail ortaklı jeotermal teknoloji girişimi TerraWave Energy, lazerle sondaj teknolojisini geliştirmek için 22 milyon dolar topladı."
 date: 2026-12-13T16:20:48+03:00
 category: yatirimlar

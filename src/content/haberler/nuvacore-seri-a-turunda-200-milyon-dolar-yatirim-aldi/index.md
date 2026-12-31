@@ -1,5 +1,5 @@
 ---
-title: "Nuvacore, Seri A turunda 200 milyon dolar yatırım aldı"
+title: "Nuvacore, Seri A Turunda 200 Milyon Dolar Yatırım Aldı"
 description: "Eski Apple mühendisleri tarafından kurulan çip girişimi Nuvacore, Coatue liderliğinde düzenlenen Seri A turunda 200 milyon dolar yatırım alarak değerlemesini 2,2 milyar dolara çıkardı."
 date: 2026-11-30T22:20:52+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Speakeasy, Seri A turunda 18,8 milyon dolar yatırım aldı"
+title: "Speakeasy, Seri A Turunda 18,8 Milyon Dolar Yatırım Aldı"
 description: "Canlı etkinlik ve ağırlama sektörü için operasyonel altyapı geliştiren Speakeasy, VMG Technology liderliğindeki Seri A turunda 18,8 milyon dolar fon topladı."
 date: 2026-11-19T00:20:53+03:00
 category: yatirimlar

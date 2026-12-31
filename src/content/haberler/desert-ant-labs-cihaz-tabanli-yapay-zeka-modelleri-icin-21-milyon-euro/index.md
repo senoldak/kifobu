@@ -1,5 +1,5 @@
 ---
-title: "Desert Ant Labs cihaz tabanlı yapay zekâ modelleri için 21 milyon euro topladı"
+title: "Desert Ant Labs Cihaz Tabanlı Yapay Zekâ Modelleri İçin 21 Milyon Euro Topladı"
 description: "Desert Ant Labs, cihaz üzerinde çalışan yapay zekâ modelleri geliştirmek için 21 milyon euro yatırım aldı."
 date: 2026-12-23T20:20:59+03:00
 category: yatirimlar

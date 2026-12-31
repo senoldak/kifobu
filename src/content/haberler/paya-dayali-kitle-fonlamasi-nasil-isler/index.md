@@ -3,7 +3,7 @@ date: 2026-11-30T08:00:00+03:00
 yaziTuru: referans
 kjede: {"runder":{},"kontrollert":92,"hentet":0}
 uretim: yazi-isleri
-title: "Paya dayalı kitle fonlaması nasıl işler: fon bloke hesapta bekler"
+title: "Paya Dayalı Kitle Fonlaması Nasıl İşler: Fon Bloke Hesapta Bekler"
 description: "Kampanya süresi, onaylı bilgi formunun yayımlanmasıyla başlar ve 60 günü geçemez. Hedef toplanamazsa bloke tutarlar ve varsa neması yatırımcılara iade edilir; nitelikli yatırımcı olmayan gerçek kişinin yıllık sınırı 2026'da en çok 500.000 TL."
 category: analiz
 why_matters: "SPK Kitle Fonlaması Tebliği bir kampanyanın adımlarını farklı maddelerde düzenliyor. Bu adımlar, yatırımcının parasının hangi aşamada nerede durduğunu ve hangi durumda iade edildiğini belirliyor."
@@ -18,7 +18,7 @@ Paya dayalı kitle fonlamasında kampanya süreci, girişimci ya da girişim şi
 
 Sermaye Piyasası Kurulu (SPK) Kitle Fonlaması Tebliği, paya dayalı kitle fonlaması terimiyle “Pay karşılığında platformlar aracılığıyla halktan para toplanmasını” kastediyor. Platform, bu işe aracılık eden ve elektronik ortamda hizmet veren kuruluştur. SPK'nın Mayıs 2026'da güncellenen listesinde 18 platform var ve hepsinin faaliyet türü paya dayalı kitle fonlaması; listede borçlanmaya dayalı faaliyet türüyle yer alan platform yok.
 
-## Kampanya nasıl başlar?
+## Kampanya Nasıl Başlar?
 
 Süreç girişimcinin ya da girişim şirketinin platforma başvurusuyla başlar. Tebliğ'e göre girişim şirketi, Türkiye'de kurulu, gelişme potansiyeli taşıyan ve projesine kaynak ihtiyacı bulunan bir anonim şirkettir. Limited şirketler de girişim şirketi sayılabilir, ama toplanan fon bloke hesaba aktarılmadan önce anonim şirkete dönüşmeleri zorunludur. Girişim şirketlerinin mevcut paylarının satışıyla fon toplanamaz.
 
@@ -28,7 +28,7 @@ Formu platformun yatırım komitesi onaylar. Tebliğ bu komiteyi, fizibilite ve/
 
 Tebliğ'in tanımında kampanya, fon toplama talebinin platformun internet sitesinde kamuya duyurulmasıdır. Kampanya süresi onaylı bilgi formunun yayımlandığı tarihte başlar ve 60 günü geçemez. Bilgi formunda açıklanmak ve ihraç sınırını geçmemek kaydıyla, talep edilen fon miktarının en çok %20'si kadar ek fon toplanabilir.
 
-## Kampanya süresince para nerede bekler?
+## Kampanya Süresince Para Nerede Bekler?
 
 Yatırım yapmak için yatırımcının platforma elektronik ortamda üye olması zorunludur. Platform, yatırımcılardan gelen fon sağlama taleplerini kampanya süresi boyunca anlık olarak Merkezi Kayıt Kuruluşuna (MKK) ve emanet yetkilisine iletir.
 
@@ -40,7 +40,7 @@ Yatırımcı talebinden vazgeçebilir. Ödeme emrini verdiği andan itibaren 48 
 
 Büyük kampanyalarda ayrı bir şart var. Hedeflenen fon 2026'da 9 milyon TL'yi aşıyorsa, hedefin toplanmış sayılması için hedeflenen fonun en az %5'inin kampanya süresi içinde nitelikli yatırımcılarca karşılanmış olması gerekir. Tebliğ metninde bu eşik 1 milyon TL olarak yazılı. Tebliğ nitelikli yatırımcıyı kendisi tanımlamıyor; Kurul'un [girişim sermayesi yatırım ortaklıklarına](/haber/girisim-sermayesi-yatirim-ortakliklari-piyasa-degeri-ve-portfoy/) ilişkin düzenlemelerindeki tanıma atıf yapıyor.
 
-## Kampanya sonunda ne olur?
+## Kampanya Sonunda Ne Olur?
 
 Kampanya iki yoldan biriyle biter: hedeflenen fon toplanır ya da toplanamaz.
 
@@ -61,13 +61,13 @@ Hedeflenen fon toplanamazsa yol daha kısadır. Kampanya süresinin bitiminde ya
 ![Tablo: Paya dayalı kitle fonlamasında Tebliğ'in koyduğu süreler: Süre: Kampanya süresi üst sınırı: 60, Yatırımcı cayma hakkı: 48, Girişimci: anonim şirket kuruluşu: 90, Limited şirket: anonim şirkete dönüşüm: 90, Sermaye artırımı: 30, Bilgi formu değişikliği onayı: 2.](./graf-1.svg)
 *Tebliğ'de düzenlenen adımların azami tamamlanma süreleri. Kaynak: SPK.*
 
-## Yatırımcı ne kadar yatırabilir?
+## Yatırımcı Ne Kadar Yatırabilir?
 
 Nitelikli yatırımcı olmayan gerçek kişi, bir takvim yılı içinde paya dayalı kitle fonlaması yoluyla 2026'da en çok 500.000 TL yatırım yapabilir.
 
 Yatırımcı yıllık net gelirini platforma beyan ederse sınır, bu gelirin %10'u olarak uygulanabilir. Bu yolla uygulanan sınır 2026'da 2 milyon TL'yi aşamaz. Bu üst tutar, genel sınırın 4 katıdır.
 
-## Neden tutarlar her yıl değişiyor?
+## Neden Tutarlar Her Yıl Değişiyor?
 
 Tebliğ'deki tutarlar, her yıl bir önceki yıla ilişkin olarak Hazine ve Maliye Bakanlığınca ilan edilen yeniden değerleme oranı dikkate alınarak yeniden belirlenebilir. SPK, 2026 yılı için geçerli tutarları Kurul bülteninde ilan etti.
 
@@ -80,7 +80,7 @@ Gelir beyanıyla uygulanan üst tutar Tebliğ metninde 200.000 TL'ydi. 2024'te 1
 
 Nitelikli yatırımcı şartının başladığı eşik de Tebliğ metnindeki 1 milyon TL'den 2024'te 5 milyon TL'ye, 2025'te 7 milyon TL'ye, 2026'da 9 milyon TL'ye yükseldi. Tebliğ metnindeki tutara göre artış %800 oldu.
 
-## Rakamlar neyi ölçüyor?
+## Rakamlar Neyi Ölçüyor?
 
 Bu yazıdaki süreler ve tutarlar, Tebliğ'in ve SPK bülteninin koyduğu kurallardır. Süreler, bir adımın en geç ne zamana kadar yapılacağını gösterir. 500.000 TL ve 2 milyon TL yatırım için üst sınırdır; 9 milyon TL ise nitelikli yatırımcı şartının başladığı eşiktir.
 

@@ -1,5 +1,5 @@
 ---
-title: "Wealthsimple, 425 milyon CAD finansman turuyla 13,8 milyar CAD değerlemeye ulaştı"
+title: "Wealthsimple, 425 Milyon CAD Finansman Turuyla 13,8 Milyar CAD Değerlemeye Ulaştı"
 description: "Kanadalı finansal hizmetler şirketi Wealthsimple, mevcut yatırımcılarından 425 milyon CAD tutarında finansman sağladı."
 date: 2026-10-28T18:21:02+03:00
 category: yatirimlar

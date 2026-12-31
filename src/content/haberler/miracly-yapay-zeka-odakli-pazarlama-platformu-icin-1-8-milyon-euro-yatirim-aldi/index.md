@@ -1,5 +1,5 @@
 ---
-title: "Miracly, yapay zekâ odaklı pazarlama platformu için 1,8 milyon euro yatırım aldı"
+title: "Miracly, Yapay Zekâ Odaklı Pazarlama Platformu İçin 1,8 Milyon Euro Yatırım Aldı"
 description: "Yapay zekâ pazarlama platformu Miracly, tohum öncesi yatırım turunda 1,8 milyon euro fon topladı."
 date: 2026-10-14T15:21:01+03:00
 category: yatirimlar

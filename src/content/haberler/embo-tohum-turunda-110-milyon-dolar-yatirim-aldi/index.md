@@ -1,5 +1,5 @@
 ---
-title: "Embo, tohum turunda 110 milyon dolar yatırım aldı"
+title: "Embo, Tohum Turunda 110 Milyon Dolar Yatırım Aldı"
 description: "Robotların bilinmeyen nesneler ve görevlerle başa çıkabilmesini sağlayan yapay zekâ modelleri geliştiren Embo, 110 milyon dolar yatırım aldı"
 date: 2026-11-25T22:21:06+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Initiativ, tohum turunda 4 milyon euro yatırım aldı"
+title: "Initiativ, Tohum Turunda 4 Milyon Euro Yatırım Aldı"
 description: "Paris merkezli finansal teknoloji girişimi Initiativ, emtia ticaretini yeniden şekillendirmek amacıyla yürüttüğü çalışmalar için 4 milyon euro tutarında tohum yatırım topladı."
 date: 2026-12-02T16:20:53+03:00
 category: yatirimlar

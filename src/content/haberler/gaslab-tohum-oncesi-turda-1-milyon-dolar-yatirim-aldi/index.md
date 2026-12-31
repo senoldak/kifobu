@@ -1,5 +1,5 @@
 ---
-title: "GasLab, tohum öncesi turda 1 milyon dolar yatırım aldı"
+title: "GasLab, Tohum Öncesi Turda 1 Milyon Dolar Yatırım Aldı"
 description: "DJ ve yapımcı Reinier Zonneveld tarafından kurulan üretken yapay zekâ müzik platformu GasLab, tohum öncesi yatırım turunda 1 milyon dolar topladı."
 date: 2026-10-17T20:20:55+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "FuriosaAI, Seri D turunda 620 milyon dolar aldı"
+title: "FuriosaAI, Seri D Turunda 620 Milyon Dolar Aldı"
 description: "FuriosaAI, Seri D finansman turunda 620 milyon dolar elde etti."
 date: 2026-10-30T18:21:00+03:00
 category: yatirimlar

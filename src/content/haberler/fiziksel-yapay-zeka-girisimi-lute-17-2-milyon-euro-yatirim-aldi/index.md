@@ -1,5 +1,5 @@
 ---
-title: "Fiziksel yapay zekâ girişimi Lute 17,2 milyon euro yatırım aldı"
+title: "Fiziksel Yapay Zekâ Girişimi Lute 17,2 Milyon Euro Yatırım Aldı"
 description: "Varşova ve San Mateo merkezli Lute, robotların dokunma duyusu kazanmasını sağlayan modelleri için gerçekleştirdiği tohum ve tohum öncesi yatırım turlarında 17,2 milyon euro kaynak topladı."
 date: 2026-11-26T18:21:03+03:00
 category: yatirimlar

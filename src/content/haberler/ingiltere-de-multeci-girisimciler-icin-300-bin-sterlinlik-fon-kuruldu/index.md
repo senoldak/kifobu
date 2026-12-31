@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de mülteci girişimciler için 300 bin sterlinlik fon kuruldu"
+title: "İngiltere'de Mülteci Girişimciler İçin 300 Bin Sterlinlik Fon Kuruldu"
 description: "İngiltere merkezli Refugee Venture Fund, mülteci kurucuların yönettiği yüksek büyüme potansiyeline sahip girişimleri desteklemek amacıyla 300 bin sterlin başlangıç sermayesiyle faaliyete geçti."
 date: 2026-10-14T03:20:19+03:00
 category: yatirimlar

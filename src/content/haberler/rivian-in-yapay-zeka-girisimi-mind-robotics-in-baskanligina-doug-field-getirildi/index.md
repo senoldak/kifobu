@@ -1,5 +1,5 @@
 ---
-title: "Rivian'ın yapay zekâ girişimi Mind Robotics'in başkanlığına Doug Field getirildi"
+title: "Rivian'ın Yapay Zekâ Girişimi Mind Robotics'in Başkanlığına Doug Field Getirildi"
 description: "Ford ve Apple'ın eski yöneticisi Doug Field, Rivian kurucusu RJ Scaringe'in endüstriyel yapay zekâ girişimi Mind Robotics'in başkanı oldu."
 date: 2026-10-13T23:21:04+03:00
 category: girisimler

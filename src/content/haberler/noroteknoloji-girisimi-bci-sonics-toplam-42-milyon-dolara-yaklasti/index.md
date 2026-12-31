@@ -1,5 +1,5 @@
 ---
-title: "Nöroteknoloji girişimi BCI SONICS toplam 42 milyon dolara yaklaştı"
+title: "Nöroteknoloji Girişimi BCI SONICS Toplam 42 Milyon Dolara Yaklaştı"
 description: "Şanghay merkezli nöroteknoloji girişimi BCI SONICS, invaziv olmayan yapay zekâ ve ultrason tabanlı beyin-bilgisayar arayüzü çalışmaları kapsamında kümülatif finansmanının 42 milyon dolara yaklaştığını açıkladı."
 date: 2026-12-13T18:21:00+03:00
 category: girisimler

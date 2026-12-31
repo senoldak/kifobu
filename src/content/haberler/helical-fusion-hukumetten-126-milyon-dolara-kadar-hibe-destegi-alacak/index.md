@@ -1,5 +1,5 @@
 ---
-title: "Helical Fusion, hükümetten 126 milyon dolara kadar hibe desteği alacak"
+title: "Helical Fusion, Hükümetten 126 Milyon Dolara Kadar Hibe Desteği Alacak"
 description: "Ticari füzyon enerjisi üzerinde çalışan Helical Fusion, 19,2 milyar yen tutarındaki yeni kaynakla toplam finansmanını 218 milyon dolara çıkardı."
 date: 2026-11-18T20:20:51+03:00
 category: yatirimlar

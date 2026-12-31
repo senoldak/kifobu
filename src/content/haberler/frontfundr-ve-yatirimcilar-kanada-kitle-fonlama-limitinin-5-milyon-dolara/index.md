@@ -1,5 +1,5 @@
 ---
-title: "FrontFundr ve yatırımcılar, Kanada kitle fonlama limitinin 5 milyon dolara çıkarılmasını istiyor"
+title: "FrontFundr ve Yatırımcılar, Kanada Kitle Fonlama Limitinin 5 Milyon Dolara Çıkarılmasını İstiyor"
 description: "Kanada'daki kitle fonlama platformları ve yatırımcı kuruluşları, girişimlerin yıllık fon toplama limitinin 1,5 milyon dolardan 5 milyon dolara yükseltilmesi için federal hükümete açık mektup gönderdi."
 date: 2026-12-04T20:20:51+03:00
 category: mevzuat

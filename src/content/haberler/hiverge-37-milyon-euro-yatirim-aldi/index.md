@@ -1,5 +1,5 @@
 ---
-title: "Hiverge, 37 milyon euro yatırım aldı"
+title: "Hiverge, 37 Milyon Euro Yatırım Aldı"
 description: "İngiltere merkezli yapay zekâ girişimi Hiverge, Plural liderliğindeki yatırım turunda 37 milyon euro topladı."
 date: 2026-12-03T18:20:54+03:00
 category: yatirimlar

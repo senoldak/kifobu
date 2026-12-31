@@ -1,5 +1,5 @@
 ---
-title: "Fractile, C Serisi yatırım turunda 720 milyon dolar topladı"
+title: "Fractile, C Serisi Yatırım Turunda 720 Milyon Dolar Topladı"
 description: "Yapay zeka çipleri geliştiren İngiliz girişimi Fractile, Egemen Yapay Zeka Fonu destekli C Serisi turunda 720 milyon dolar yatırım aldı."
 date: 2026-11-12T00:20:54+03:00
 category: yatirimlar

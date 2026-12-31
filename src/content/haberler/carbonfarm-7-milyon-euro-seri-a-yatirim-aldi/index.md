@@ -1,5 +1,5 @@
 ---
-title: "CarbonFarm 7 milyon euro seri A yatırım aldı"
+title: "CarbonFarm 7 Milyon Euro Seri A Yatırım Aldı"
 description: "Çeltik üretiminde metan emisyonunu azaltmaya odaklanan iklim teknolojisi girişimi CarbonFarm, Seri A turunda 7 milyon euro yatırım topladı."
 date: 2026-10-13T09:20:26+03:00
 category: yatirimlar

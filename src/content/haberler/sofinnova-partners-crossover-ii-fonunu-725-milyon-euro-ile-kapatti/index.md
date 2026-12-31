@@ -1,5 +1,5 @@
 ---
-title: "Sofinnova Partners, Crossover II fonunu 725 milyon euro ile kapattı"
+title: "Sofinnova Partners, Crossover II Fonunu 725 Milyon Euro ile Kapattı"
 description: "Paris merkezli girişim sermayesi şirketi Sofinnova Partners, yaşam bilimleri şirketlerini desteklemek amacıyla oluşturduğu Crossover II fonunu 725 milyon euro büyüklükle tamamladı."
 date: 2026-11-16T14:20:53+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "PixoAnalytics, ACT Venture Partners liderliğinde 1 milyon euro yatırım aldı"
+title: "PixoAnalytics, ACT Venture Partners Liderliğinde 1 Milyon Euro Yatırım Aldı"
 description: "Görüntü işleme teknolojileri geliştiren PixoAnalytics, aldığı 1 milyon euro yatırımla Avrupa'daki faaliyetlerini genişletmeyi ve Kuzey Amerika pazarına açılmayı hedefliyor."
 date: 2026-11-26T20:20:51+03:00
 category: yatirimlar

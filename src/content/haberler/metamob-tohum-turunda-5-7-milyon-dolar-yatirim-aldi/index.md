@@ -1,5 +1,5 @@
 ---
-title: "MetaMob, tohum turunda 5,7 milyon dolar yatırım aldı"
+title: "MetaMob, Tohum Turunda 5,7 Milyon Dolar Yatırım Aldı"
 description: "Nazara Technologies ve Absolute Sports eski yöneticileri tarafından kurulan oyun girişimi MetaMob, tohum turunda 5,7 milyon dolar yatırım topladı."
 date: 2026-12-03T14:20:53+03:00
 category: yatirimlar

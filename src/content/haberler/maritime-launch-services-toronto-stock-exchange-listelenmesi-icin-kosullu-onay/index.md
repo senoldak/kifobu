@@ -1,5 +1,5 @@
 ---
-title: "Maritime Launch Services, Toronto Stock Exchange listelenmesi için koşullu onay aldı"
+title: "Maritime Launch Services, Toronto Stock Exchange Listelenmesi İçin Koşullu Onay Aldı"
 description: "Kanadalı ticari uzay şirketi Maritime Launch Services, hisselerinin Toronto Stock Exchange borsasında listelenmesi yönünde koşullu onay elde etti."
 date: 2026-10-17T18:36:52+03:00
 category: girisimler

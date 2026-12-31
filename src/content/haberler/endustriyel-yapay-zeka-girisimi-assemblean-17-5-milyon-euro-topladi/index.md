@@ -1,5 +1,5 @@
 ---
-title: "Endüstriyel yapay zekâ girişimi assemblean 17,5 milyon euro topladı"
+title: "Endüstriyel Yapay Zekâ Girişimi Assemblean 17,5 Milyon Euro Topladı"
 description: "Paderborn merkezli assemblean, BMW i Ventures ve Move Capital ortaklığında düzenlenen Seri A turunda 17,5 milyon euro yatırım aldı."
 date: 2026-12-15T10:20:49+03:00
 category: yatirimlar

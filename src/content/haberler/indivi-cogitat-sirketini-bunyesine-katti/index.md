@@ -1,5 +1,5 @@
 ---
-title: "Indivi, Cogitat şirketini bünyesine kattı"
+title: "Indivi, Cogitat Şirketini Bünyesine Kattı"
 description: "İsviçre merkezli nöroteknoloji şirketi Indivi, Imperial College London girişimlerinden Cogitat'ı satın aldı."
 date: 2026-11-17T12:21:05+03:00
 category: girisimler

@@ -1,5 +1,5 @@
 ---
-title: "Interlatent, Y Combinator destek programına seçildi"
+title: "Interlatent, Y Combinator Destek Programına Seçildi"
 description: "Oyuncu Madhuri Dixit'in oğlu Ryan Nene'nin kurucu ortakları arasında yer aldığı yapay zekâ girişimi Interlatent, Y Combinator'dan destek aldı ve video altyapı platformu Ivy'yi duyurdu."
 date: 2026-12-05T16:20:47+03:00
 category: girisimler

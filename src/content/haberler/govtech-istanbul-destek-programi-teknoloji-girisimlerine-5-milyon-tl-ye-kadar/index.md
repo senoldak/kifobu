@@ -1,5 +1,5 @@
 ---
-title: "GovTech İstanbul Destek Programı teknoloji girişimlerine 5 milyon TL'ye kadar fon sağlıyor"
+title: "GovTech İstanbul Destek Programı Teknoloji Girişimlerine 5 Milyon TL'ye Kadar Fon Sağlıyor"
 description: "Sanayi ve Teknoloji Bakanlığı koordinasyonunda yürütülen GovTech İstanbul Destek Programı, kamu kurumlarının dijital dönüşüm ihtiyaçlarını teknoloji girişimlerinin çözümleriyle karşılamayı hedefliyor."
 date: 2026-12-08T14:20:49+03:00
 category: girisimler

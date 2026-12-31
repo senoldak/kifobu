@@ -1,5 +1,5 @@
 ---
-title: "Aries Global, General Catalyst'ten 500 milyon dolar finansman aldı"
+title: "Aries Global, General Catalyst'ten 500 Milyon Dolar Finansman Aldı"
 description: "Londra merkezli AI dönüşüm platformu Aries Global, B2B teknoloji şirketlerini satın alıp yapay zekâ ile yeniden yapılandırmak üzere General Catalyst'ten 500 milyon dolar finansman sağladı."
 date: 2026-12-01T12:20:58+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Whimscope kullanıcıları rutinlerden uzaklaştıran yeni uygulamasını yayına aldı"
+title: "Whimscope Kullanıcıları Rutinlerden Uzaklaştıran Yeni Uygulamasını Yayına Aldı"
 description: "Ukraynalı girişimci Vladislav Kuksenko'nun askeri görevi sırasında geliştirdiği aktivite keşif uygulaması Whimscope, Apple App Store ve Google Play'de kullanıcılarla buluştu."
 date: 2026-10-13T15:23:42+03:00
 category: girisimler

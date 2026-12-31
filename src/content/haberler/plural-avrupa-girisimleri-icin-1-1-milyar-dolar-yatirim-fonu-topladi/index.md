@@ -1,5 +1,5 @@
 ---
-title: "Plural, Avrupa girişimleri için 1,1 milyar dolar yatırım fonu topladı"
+title: "Plural, Avrupa Girişimleri İçin 1,1 Milyar Dolar Yatırım Fonu Topladı"
 description: "Erken aşama girişim yatırım fonu Plural, Avrupa genelinde enerji, yapay zekâ altyapısı ve savunma teknolojilerine odaklanacak yeni fonunu 1,1 milyar dolar büyüklükle kapattı."
 date: 2026-11-16T10:21:03+03:00
 category: yatirimlar

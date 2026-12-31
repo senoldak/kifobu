@@ -1,5 +1,5 @@
 ---
-title: "Girişim sermayesi şirketi Sandbox Industries yeni fonunu kapattı"
+title: "Girişim Sermayesi Şirketi Sandbox Industries Yeni Fonunu Kapattı"
 description: "Sandbox Industries, Blue Venture Fund ortaklığıyla kurduğu Sandbox Clinical Ventures fonunun kapandığını duyurdu. Bu hamleyle firmanın toplam sermaye taahhütleri 1,6 milyar doları aştı."
 date: 2026-12-13T18:21:00+03:00
 category: yatirimlar

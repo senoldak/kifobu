@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ çip girişimi Nuvacore 2,5 milyar dolar değerlemeyle fon arıyor"
+title: "Yapay Zekâ Çip Girişimi Nuvacore 2,5 Milyar Dolar Değerlemeyle Fon Arıyor"
 description: "Apple ve Qualcomm eski yöneticileri tarafından kurulan yapay zekâ çip girişimi Nuvacore, henüz bir ürün ortaya koymadan 2,5 milyar dolar değerleme üzerinden yatırım turuna hazırlanıyor."
 date: 2026-10-12T13:20:35+03:00
 category: girisimler

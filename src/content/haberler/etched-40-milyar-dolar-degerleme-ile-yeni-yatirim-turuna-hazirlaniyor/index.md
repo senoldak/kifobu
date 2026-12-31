@@ -1,5 +1,5 @@
 ---
-title: "Etched, 40 milyar dolar değerleme ile yeni yatırım turuna hazırlanıyor"
+title: "Etched, 40 Milyar Dolar Değerleme ile Yeni Yatırım Turuna Hazırlanıyor"
 description: "Yapay zekâ çipi girişimi Etched, Khosla Ventures liderliğinde gerçekleşmesi beklenen yeni turla değerlemesini 40 milyar dolara taşımayı hedefliyor."
 date: 2026-12-03T10:20:52+03:00
 category: yatirimlar

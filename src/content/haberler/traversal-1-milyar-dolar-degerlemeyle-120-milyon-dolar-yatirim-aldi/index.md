@@ -1,5 +1,5 @@
 ---
-title: "Traversal, 1 milyar dolar değerlemeyle 120 milyon dolar yatırım aldı"
+title: "Traversal, 1 Milyar Dolar Değerlemeyle 120 Milyon Dolar Yatırım Aldı"
 description: "Yapay zeka tabanlı site güvenilirlik mühendisliği platformu Traversal, yeni yatırım turunda 120 milyon dolar toplayarak 1 milyar dolar değerlemeye ulaştı."
 date: 2026-11-03T22:21:03+03:00
 category: yatirimlar

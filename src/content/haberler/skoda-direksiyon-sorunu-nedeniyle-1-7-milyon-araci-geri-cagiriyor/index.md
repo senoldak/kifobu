@@ -1,5 +1,5 @@
 ---
-title: "Skoda direksiyon sorunu nedeniyle 1,7 milyon aracı geri çağırıyor"
+title: "Skoda Direksiyon Sorunu Nedeniyle 1,7 Milyon Aracı Geri Çağırıyor"
 description: "Skoda, direksiyon sistemindeki bir cıvata korozyonu riski nedeniyle dünya genelinde 1,7 milyondan fazla aracını servislere çağırıyor."
 date: 2026-10-11T19:25:12+03:00
 category: donanim

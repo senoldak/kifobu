@@ -1,5 +1,5 @@
 ---
-title: "InSpace, 7,5 milyon euro yatırım aldı"
+title: "InSpace, 7,5 Milyon Euro Yatırım Aldı"
 description: "Hollanda merkezli teknoloji girişimi InSpace, yapay zekâ arama motorlarında görünürlük sağlayan platformunu geliştirmek ve uluslararası pazarlara açılmak için yatırım turunu tamamladı."
 date: 2026-12-03T12:20:59+03:00
 category: yatirimlar

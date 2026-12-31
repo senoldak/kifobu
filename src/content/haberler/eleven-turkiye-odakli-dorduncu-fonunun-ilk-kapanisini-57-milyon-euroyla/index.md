@@ -1,5 +1,5 @@
 ---
-title: "Eleven, Türkiye odaklı dördüncü fonunun ilk kapanışını 57 milyon euroyla gerçekleştirdi"
+title: "Eleven, Türkiye Odaklı Dördüncü Fonunun İlk Kapanışını 57 Milyon Euroyla Gerçekleştirdi"
 description: "Sofya merkezli VC Eleven, 100 milyon euro büyüklüğe ulaşması hedeflenen yeni fonunun ilk kapanışını 57 milyon euro ile tamamladı."
 date: 2026-11-26T20:20:51+03:00
 category: yatirimlar

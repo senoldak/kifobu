@@ -1,5 +1,5 @@
 ---
-title: "LoQus23 Therapeutics, Eli Lilly tarafından 725 milyon dolara kadar nakit bedelle satın alındı"
+title: "LoQus23 Therapeutics, Eli Lilly Tarafından 725 Milyon Dolara Kadar Nakit Bedelle Satın Alındı"
 description: "Birleşik Krallık merkezli biyoteknoloji girişimi LoQus23 Therapeutics, nöroloji portföyünü güçlendirmek isteyen Eli Lilly and Company ile satın alma anlaşması imzaladı."
 date: 2026-11-24T06:20:52+03:00
 category: girisimler

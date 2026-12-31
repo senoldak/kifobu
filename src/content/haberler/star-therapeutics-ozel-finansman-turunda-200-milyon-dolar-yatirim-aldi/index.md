@@ -1,5 +1,5 @@
 ---
-title: "Star Therapeutics, özel finansman turunda 200 milyon dolar yatırım aldı"
+title: "Star Therapeutics, Özel Finansman Turunda 200 Milyon Dolar Yatırım Aldı"
 description: "Star Therapeutics, klinik öncesi programlarını ilerletmek ve yeni tedavi projeleri geliştirmek amacıyla 200 milyon dolar finansman sağladı."
 date: 2026-10-24T00:21:01+03:00
 category: yatirimlar

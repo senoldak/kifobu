@@ -1,5 +1,5 @@
 ---
-title: "ZaiNar 3,5 milyar dolar değerlemeyle 190 milyon dolar yatırım aldı"
+title: "ZaiNar 3,5 Milyar Dolar Değerlemeyle 190 Milyon Dolar Yatırım Aldı"
 description: "Fiziksel yapay zekâ için mekânsal zekâ altyapısı geliştiren ZaiNar, Seri A2 turunda 190 milyon dolar yatırım topladı."
 date: 2026-12-11T00:20:55+03:00
 category: yatirimlar

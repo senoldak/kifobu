@@ -1,5 +1,5 @@
 ---
-title: "Thermosphr, Seri A turunda 9 milyon euro yatırım aldı"
+title: "Thermosphr, Seri A Turunda 9 Milyon Euro Yatırım Aldı"
 description: "Ticari gayrimenkuller için enerji otomasyonu geliştiren Berlin merkezli girişim Thermosphr, Seri A turunda 9 milyon euro topladı."
 date: 2026-12-02T10:21:12+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Hercules, Seri A turunda 41 milyon dolar yatırım aldı"
+title: "Hercules, Seri A Turunda 41 Milyon Dolar Yatırım Aldı"
 description: "Fig girişimini Amazon'a satan Brendan Falk tarafından kurulan Hercules, işletmelere yönelik yapay zekâ destekli yazılım platformu için 41 milyon dolar yatırım topladı."
 date: 2026-12-09T20:21:03+03:00
 category: yatirimlar

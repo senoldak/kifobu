@@ -1,5 +1,5 @@
 ---
-title: "Dreamteam, yapay zekâ odaklı CRM platformu için 53 milyon dolar yatırım aldı"
+title: "Dreamteam, Yapay Zekâ Odaklı CRM Platformu İçin 53 Milyon Dolar Yatırım Aldı"
 description: "Eski Freshworks yöneticileri tarafından kurulan Dreamteam, tohum ve Seri A turlarını kapsayan 53 milyon dolarlık yatırımla yapay zekâ tabanlı CRM pazarındaki yerini güçlendiriyor."
 date: 2026-11-16T16:20:51+03:00
 category: yatirimlar

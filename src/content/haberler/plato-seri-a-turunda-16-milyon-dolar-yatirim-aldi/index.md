@@ -1,5 +1,5 @@
 ---
-title: "Plato, Seri A turunda 16 milyon dolar yatırım aldı"
+title: "Plato, Seri A Turunda 16 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ eğitim simülasyonları geliştiren Plato, Nava Ventures liderliğinde 16 milyon dolar yatırım topladı."
 date: 2026-10-30T06:20:59+03:00
 category: yatirimlar

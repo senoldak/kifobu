@@ -1,5 +1,5 @@
 ---
-title: "Mintive, tohum turunda 7 milyon dolar yatırım aldı"
+title: "Mintive, Tohum Turunda 7 Milyon Dolar Yatırım Aldı"
 description: "Yapay zeka ajan yönetimi girişimi Mintive, Cowboy Ventures liderliğinde gerçekleştirilen turda 7 milyon dolar topladı ve toplam yatırımını 11 milyon dolara çıkardı."
 date: 2026-10-29T22:20:58+03:00
 category: yatirimlar

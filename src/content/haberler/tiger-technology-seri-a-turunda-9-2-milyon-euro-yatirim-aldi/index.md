@@ -1,5 +1,5 @@
 ---
-title: "Tiger Technology, Seri A turunda 9,2 milyon euro yatırım aldı"
+title: "Tiger Technology, Seri A Turunda 9,2 Milyon Euro Yatırım Aldı"
 description: "Bulgaristan merkezli altyapı girişimi Tiger Technology, hibrit bulut veri yönetimi platformunu büyütmek için 9,2 milyon euro Seri A yatırımı topladı."
 date: 2026-12-02T16:20:53+03:00
 category: yatirimlar

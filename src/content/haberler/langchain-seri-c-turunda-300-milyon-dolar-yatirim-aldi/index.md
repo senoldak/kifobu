@@ -1,5 +1,5 @@
 ---
-title: "LangChain, Seri C turunda 300 milyon dolar yatırım aldı"
+title: "LangChain, Seri C Turunda 300 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ ajanı girişimi LangChain, CapitalG liderliğinde düzenlenen Seri C turunda 300 milyon dolar yatırım alarak değerlemesini 3 milyar dolara çıkardı."
 date: 2026-11-14T00:20:54+03:00
 category: yatirimlar

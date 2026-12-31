@@ -1,5 +1,5 @@
 ---
-title: "Firstwork, Seri A turunda 15 milyon dolar yatırım aldı"
+title: "Firstwork, Seri A Turunda 15 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ tabanlı süreç otomasyonu sunan Firstwork, Earlybird liderliğinde 15 milyon dolar Seri A yatırımı topladı."
 date: 2026-10-21T16:20:57+03:00
 category: yatirimlar

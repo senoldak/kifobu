@@ -1,5 +1,5 @@
 ---
-title: "Archer, yeni yatırım turunda 9,1 milyon euro aldı"
+title: "Archer, Yeni Yatırım Turunda 9,1 Milyon Euro Aldı"
 description: "Yapay zekâ tabanlı işe alım ajanı Archer, yeni yatırım turunda 9,1 milyon euro fon topladı."
 date: 2026-11-22T06:20:51+03:00
 category: yatirimlar

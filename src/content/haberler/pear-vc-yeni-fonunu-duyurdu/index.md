@@ -1,5 +1,5 @@
 ---
-title: "Pear VC yeni fonunu duyurdu"
+title: "Pear VC Yeni Fonunu Duyurdu"
 description: "Pear VC, varlık yönetimindeki toplam büyüklüğünü 1,1 milyar doların üzerine taşıyan yeni fonunu duyurdu."
 date: 2026-10-14T15:21:01+03:00
 category: yatirimlar

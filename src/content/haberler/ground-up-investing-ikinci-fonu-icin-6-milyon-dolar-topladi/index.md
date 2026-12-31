@@ -1,5 +1,5 @@
 ---
-title: "Ground Up Investing, ikinci fonu için 6 milyon dolar topladı"
+title: "Ground Up Investing, İkinci Fonu İçin 6 Milyon Dolar Topladı"
 description: "Corus International'ın yatırım kolu Ground Up Investing, Afrika ve Latin Amerika'daki tarım işletmelerini desteklemek amacıyla kurduğu 20 milyon dolar hedefli ikinci fonunun ilk kapanışını 6 milyon dolarla gerçekleştirdi."
 date: 2026-10-28T16:21:01+03:00
 category: yatirimlar

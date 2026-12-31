@@ -1,5 +1,5 @@
 ---
-title: "Edelbyte 70 milyon dolar yatırımla 500 milyon dolar değerlemeye ulaştı"
+title: "Edelbyte 70 Milyon Dolar Yatırımla 500 Milyon Dolar Değerlemeye Ulaştı"
 description: "Yapay zekâ odaklı veri analitiği girişimi Edelbyte, tohum ve Seri A turlarında toplam 70 milyon dolar yatırım topladı."
 date: 2026-11-12T16:20:55+03:00
 category: yatirimlar

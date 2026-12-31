@@ -1,5 +1,5 @@
 ---
-title: "IonQ, siber güvenlik girişimi Elisity'yi 1,3 milyar dolara satın alıyor"
+title: "IonQ, Siber Güvenlik Girişimi Elisity'yi 1,3 Milyar Dolara Satın Alıyor"
 description: "Kuantum bilgisayar şirketi IonQ, sıfır güven mimarisi sunan siber güvenlik girişimi Elisity'yi 1,3 milyar dolara varan hisse anlaşmasıyla bünyesine katıyor."
 date: 2026-10-13T23:21:04+03:00
 category: girisimler

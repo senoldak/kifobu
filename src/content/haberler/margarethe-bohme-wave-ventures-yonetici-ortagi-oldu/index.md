@@ -1,5 +1,5 @@
 ---
-title: "Margarethe Böhme, Wave Ventures yönetici ortağı oldu"
+title: "Margarethe Böhme, Wave Ventures Yönetici Ortağı Oldu"
 description: "Margarethe Böhme, 23 yaşında 10 milyon euro büyüklüğündeki Nordic risk sermayesi fonunun yönetici ortağı olarak Avrupa'nın en genç VC yönetici ortağı unvanını aldı."
 date: 2026-10-13T09:20:26+03:00
 category: girisimler

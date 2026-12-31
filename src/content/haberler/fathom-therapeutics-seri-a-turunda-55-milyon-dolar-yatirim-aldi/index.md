@@ -1,5 +1,5 @@
 ---
-title: "Fathom Therapeutics, Seri A turunda 55 milyon dolar yatırım aldı"
+title: "Fathom Therapeutics, Seri A Turunda 55 Milyon Dolar Yatırım Aldı"
 description: "Biyoteknoloji girişimi Fathom Therapeutics, Sutter Hill Ventures liderliğinde gerçekleştirilen Seri A yatırım turunda 55 milyon dolar topladı."
 date: 2026-11-09T22:20:53+03:00
 category: yatirimlar

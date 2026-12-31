@@ -1,5 +1,5 @@
 ---
-title: "Anthropic, yeni yapay zekâ modeli Claude Haiku 5.5'i duyurdu"
+title: "Anthropic, Yeni Yapay Zekâ Modeli Claude Haiku 5.5'i Duyurdu"
 description: "Anthropic, yüksek hacimli ve tekrarlayan görevler için geliştirdiği Claude Haiku 5.5 modelini kullanıma sundu."
 date: 2026-10-11T03:06:03+03:00
 category: gundem

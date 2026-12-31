@@ -1,5 +1,5 @@
 ---
-title: "TimeTeller, kişiselleştirilmiş tıp için tüketicilere yönelik test sunuyor"
+title: "TimeTeller, Kişiselleştirilmiş Tıp İçin Tüketicilere Yönelik Test Sunuyor"
 description: "Angela Relógio tarafından kurulan girişim TimeTeller, sirkadiyen ritmi anlamaya yönelik tüketicilere yönelik tükürük test kiti geliştirdi."
 date: 2026-10-14T23:20:17+03:00
 category: girisimler

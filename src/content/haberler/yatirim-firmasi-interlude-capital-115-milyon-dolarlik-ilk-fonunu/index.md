@@ -1,5 +1,5 @@
 ---
-title: "Yatırım firması Interlude Capital 115 milyon dolarlık ilk fonunu kapattı"
+title: "Yatırım Firması Interlude Capital 115 Milyon Dolarlık İlk Fonunu Kapattı"
 description: "Girişim çalışanlarına ve kuruculara hisse senedi karşılığı likidite sağlayan Interlude Capital, 115 milyon dolarlık ilk fonunu duyurdu."
 date: 2026-12-16T16:20:58+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Blue J, Seri E turunda 176 milyon dolar yatırım aldı"
+title: "Blue J, Seri E Turunda 176 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ tabanlı vergi araştırma platformu Blue J, Seri E yatırım turunda 176 milyon dolar topladı ve değerlemesini 700 milyon doların üzerine çıkardı."
 date: 2026-11-10T16:20:50+03:00
 category: yatirimlar

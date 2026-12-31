@@ -1,5 +1,5 @@
 ---
-title: "Stark Future, 150 milyon euronun üzerinde yatırım alarak 1,2 milyar euro değerlemeye ulaştı"
+title: "Stark Future, 150 Milyon Euronun Üzerinde Yatırım Alarak 1,2 Milyar Euro Değerlemeye Ulaştı"
 description: "Elektrikli motosiklet üreticisi Stark Future, Highland Europe liderliğinde gerçekleştirilen finansman turunda 150 milyon euronun üzerinde yatırım aldı."
 date: 2026-11-16T16:20:51+03:00
 category: yatirimlar

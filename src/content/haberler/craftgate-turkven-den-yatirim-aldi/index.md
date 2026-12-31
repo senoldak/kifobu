@@ -1,5 +1,5 @@
 ---
-title: "Craftgate, Turkven'den yatırım aldı"
+title: "Craftgate, Turkven'den Yatırım Aldı"
 description: "Ödeme orkestrasyonu platformu Craftgate, Türkiye ve uluslararası pazarlardaki büyümesini hızlandırmak amacıyla Turkven'den yatırım aldı."
 date: 2026-10-12T13:20:35+03:00
 category: yatirimlar

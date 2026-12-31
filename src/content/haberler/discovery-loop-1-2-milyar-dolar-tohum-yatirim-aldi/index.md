@@ -1,5 +1,5 @@
 ---
-title: "Discovery Loop, 1,2 milyar dolar tohum yatırım aldı"
+title: "Discovery Loop, 1,2 Milyar Dolar Tohum Yatırım Aldı"
 description: "Yapay zekâ odaklı bilimsel araştırmalar yapan Discovery Loop, Radical Ventures ve Khosla Ventures liderliğindeki yatırım turunda 1,2 milyar dolar kaynak yarattı."
 date: 2026-12-03T16:20:49+03:00
 category: yatirimlar

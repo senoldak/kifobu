@@ -1,5 +1,5 @@
 ---
-title: "New York girişimleri kasım ayında 36 turda 1,02 milyar dolar yatırım aldı"
+title: "New York Girişimleri Kasım Ayında 36 Turda 1,02 Milyar Dolar Yatırım Aldı"
 description: "New York merkezli girişimler kasım ayında 36 yatırım turunda toplam 1,02 milyar dolar fon topladı."
 date: 2026-12-01T20:21:03+03:00
 category: analiz

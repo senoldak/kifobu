@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ güvenlik girişimi Harmonic Security seri B turunda 50 milyon dolar aldı"
+title: "Yapay Zekâ Güvenlik Girişimi Harmonic Security Seri B Turunda 50 Milyon Dolar Aldı"
 description: "Çalışanların yapay zekâ kullanımını güvenli hâle getiren Harmonic Security, Crosspoint Capital Partners liderliğinde 50 milyon dolar yatırım topladı."
 date: 2026-10-14T15:21:01+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Starfire Ventures 200 milyon dolar hedefli yeni fonunu duyurdu"
+title: "Starfire Ventures 200 Milyon Dolar Hedefli Yeni Fonunu Duyurdu"
 description: "Serena Williams ve Beth Ferreira, yapay zekâ odaklı girişimleri desteklemek amacıyla Starfire Ventures adlı yeni bir girişim sermayesi firması kurdu."
 date: 2026-11-16T20:20:53+03:00
 category: yatirimlar

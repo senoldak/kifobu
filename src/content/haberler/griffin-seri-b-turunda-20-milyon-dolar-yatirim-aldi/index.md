@@ -1,5 +1,5 @@
 ---
-title: "Griffin, Seri B turunda 20 milyon dolar yatırım aldı"
+title: "Griffin, Seri B Turunda 20 Milyon Dolar Yatırım Aldı"
 description: "Birleşik Krallık merkezli bankacılık altyapısı girişimi Griffin, Seri B yatırım turunda 20 milyon dolar fon topladı. Şirket, bu turla birlikte değerlemesini 100 milyon doların üzerine çıkardı."
 date: 2026-11-14T20:21:01+03:00
 category: yatirimlar

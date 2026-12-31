@@ -1,5 +1,5 @@
 ---
-title: "Fransa merkezli yapay zekâ girişimi Wiremind 35 milyon euro yatırım aldı"
+title: "Fransa Merkezli Yapay Zekâ Girişimi Wiremind 35 Milyon Euro Yatırım Aldı"
 description: "Ulaşım, hava kargo ve etkinlik sektörlerine yönelik yapay zekâ yazılımları geliştiren Wiremind, 12 yıllık faaliyet sürecinin ardından ilk dış yatırımını aldı."
 date: 2026-10-12T09:20:54+03:00
 category: yatirimlar

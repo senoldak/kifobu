@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ girişimi Duvo, Seri A turunda 32 milyon dolar yatırım aldı"
+title: "Yapay Zekâ Girişimi Duvo, Seri A Turunda 32 Milyon Dolar Yatırım Aldı"
 description: "Tomáš Čupr tarafından kurulan yapay zekâ işletim sistemi Duvo, Balderton Capital liderliğinde yapılan Seri A turunda 32 milyon dolar yatırım topladı."
 date: 2026-10-14T17:21:05+03:00
 category: yatirimlar

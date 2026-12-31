@@ -1,5 +1,5 @@
 ---
-title: "EOS-X Space, Global Emerging Markets liderliğinde 120 milyon dolar yatırım aldı"
+title: "EOS-X Space, Global Emerging Markets Liderliğinde 120 Milyon Dolar Yatırım Aldı"
 description: "İspanya merkezli uzay turizmi girişimi EOS-X Space, 1,2 milyar dolar değerlemeyle 120 milyon dolar yatırım topladı."
 date: 2026-11-06T14:20:50+03:00
 category: yatirimlar

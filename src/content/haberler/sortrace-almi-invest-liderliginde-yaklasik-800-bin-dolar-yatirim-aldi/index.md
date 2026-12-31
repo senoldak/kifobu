@@ -1,5 +1,5 @@
 ---
-title: "Sortrace, Almi Invest liderliğinde yaklaşık 800 bin dolar yatırım aldı"
+title: "Sortrace, Almi Invest Liderliğinde Yaklaşık 800 Bin Dolar Yatırım Aldı"
 description: "Atık teknolojileri girişimi Sortrace, belediyelerin evsel atık ayrıştırma süreçlerini iyileştirmesine yardımcı olmak amacıyla yaklaşık 800 bin dolar fon sağladı."
 date: 2026-11-02T14:20:56+03:00
 category: yatirimlar

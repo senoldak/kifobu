@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ girişimi micro1 OpenHands platformunu satın alıyor"
+title: "Yapay Zekâ Girişimi micro1 OpenHands Platformunu Satın Alıyor"
 description: "Yapay zekâ platformu micro1, açık kaynaklı yapay zekâ ajan platformu OpenHands'i 100 milyon doları aşan bir değerlemeyle satın almak için anlaşma sağladı."
 date: 2026-12-30T14:20:54+03:00
 category: girisimler

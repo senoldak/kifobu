@@ -1,5 +1,5 @@
 ---
-title: "CONEX, yapay zekâ girişimi traide'i bünyesine kattı"
+title: "CONEX, Yapay Zekâ Girişimi Traide'i Bünyesine Kattı"
 description: "Avrupa merkezli gümrük yazılım grubu CONEX, yapay zekâ tabanlı çözümler geliştiren traide'i satın aldı."
 date: 2026-11-18T16:20:49+03:00
 category: girisimler

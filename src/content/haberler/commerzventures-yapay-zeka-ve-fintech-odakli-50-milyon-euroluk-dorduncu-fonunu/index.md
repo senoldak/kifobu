@@ -1,5 +1,5 @@
 ---
-title: "CommerzVentures, yapay zekâ ve fintech odaklı 50 milyon euroluk dördüncü fonunu kurdu"
+title: "CommerzVentures, Yapay Zekâ ve Fintech Odaklı 50 Milyon Euroluk Dördüncü Fonunu Kurdu"
 description: "Avrupa merkezli girişim sermayesi fonu CommerzVentures, yapay zekâ ve finansal hizmetler alanındaki erken aşama girişimlere odaklanan 50 milyon euroluk dördüncü fonunu duyurdu."
 date: 2026-11-24T08:20:49+03:00
 category: yatirimlar

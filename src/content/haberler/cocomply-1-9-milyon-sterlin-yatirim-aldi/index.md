@@ -1,5 +1,5 @@
 ---
-title: "CoComply, 1,9 milyon sterlin yatırım aldı"
+title: "CoComply, 1,9 Milyon Sterlin Yatırım Aldı"
 description: "İngiltere merkezli uyum teknolojileri girişimi CoComply, Mercia Ventures ve Haatch öncülüğündeki turda 1,9 milyon sterlin yatırım topladı."
 date: 2026-10-19T14:20:56+03:00
 category: yatirimlar

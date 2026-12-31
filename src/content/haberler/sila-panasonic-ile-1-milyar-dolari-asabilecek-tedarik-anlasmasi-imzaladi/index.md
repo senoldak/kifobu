@@ -1,5 +1,5 @@
 ---
-title: "Sila, Panasonic ile 1 milyar doları aşabilecek tedarik anlaşması imzaladı"
+title: "Sila, Panasonic ile 1 Milyar Doları Aşabilecek Tedarik Anlaşması İmzaladı"
 description: "Batarya malzemeleri girişimi Sila, Panasonic ile 1 milyar doları aşması beklenen bir müşteri anlaşması duyurdu ve Washington'daki tesisini genişleterek 500 kişilik ek istihdam yaratmayı planladığını açıkladı."
 date: 2026-11-18T10:20:47+03:00
 category: girisimler

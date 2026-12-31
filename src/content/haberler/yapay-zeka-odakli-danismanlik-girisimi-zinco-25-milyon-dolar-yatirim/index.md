@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ odaklı danışmanlık girişimi Zinco 25 milyon dolar yatırım aldı"
+title: "Yapay Zekâ Odaklı Danışmanlık Girişimi Zinco 25 Milyon Dolar Yatırım Aldı"
 description: "Küçük ve orta ölçekli işletmelere hizmet veren Zinco, Seri A turunda topladığı 25 milyon dolarla İspanya'daki satın almalarını hızlandırmayı ve Avrupa pazarına açılmayı hedefliyor."
 date: 2026-12-16T06:20:49+03:00
 category: yatirimlar

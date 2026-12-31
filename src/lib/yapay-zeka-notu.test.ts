@@ -43,7 +43,7 @@ test('yazı işleri zinciri (uretim yazi-isleri): sahibin olmayan yazı zincir n
   assert.doesNotMatch(ZINCIR_NOTU, /sorumlu/i);
 });
 
-test('sahibin yazısı zincirden gelse de "Bu yazı nasıl hazırlandı" satırlarını alır; çeviri ve "sorumlu" yok', () => {
+test('sahibin yazısı zincirden gelse de "Bu Yazı Nasıl Hazırlandı" satırlarını alır; çeviri ve "sorumlu" yok', () => {
   for (const veri of [{ uretim: 'yazi-isleri', yaziTuru: 'aciklayici' }, { uretim: 'yazi-isleri', yaziTuru: 'referans', author: 'Şenol Dak' }]) {
     const n = yapayZekaNotu(veri, 'x', URL_);
     assert.equal(n?.tur, 'sahip');

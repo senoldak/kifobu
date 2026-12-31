@@ -1,5 +1,5 @@
 ---
-title: "Ancep, 8,5 milyon dolar yatırım aldı"
+title: "Ancep, 8,5 Milyon Dolar Yatırım Aldı"
 description: "Londra merkezli sigorta teknolojileri girişimi Ancep, ticari sigorta brokerleri için geliştirdiği yapay zekâ çözümleriyle 8,5 milyon dolar yatırım topladı."
 date: 2026-11-10T20:20:52+03:00
 category: yatirimlar

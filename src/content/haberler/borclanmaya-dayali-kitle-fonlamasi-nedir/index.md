@@ -3,7 +3,7 @@ date: 2026-12-29T08:00:00+03:00
 yaziTuru: referans
 kjede: {"runder":{"arastirma":1,"dil":2,"redaksiyon":1,"yazim":2},"kontrollert":95,"hentet":0}
 uretim: yazi-isleri
-title: "Borçlanmaya dayalı kitle fonlaması nedir: yatırımcı alacaklı olur"
+title: "Borçlanmaya Dayalı Kitle Fonlaması Nedir: Yatırımcı Alacaklı Olur"
 description: "Yatırımcı pay değil, şirketin taksitle geri ödeyeceği bir borçlanma aracı alıyor; vade en çok 5 yıl. SPK'nın 15 Aralık 2026'da erişilen listesindeki 18 platformun tamamı paya dayalı modelde."
 category: analiz
 why_matters: "Kitle Fonlaması Tebliği iki ayrı model tanımlıyor ve borç modelinde yatırımcının hakkı, sınırı ve riski paya dayalı modelden farklı kurallara bağlı. SPK listesi bu modelin platform tarafındaki karşılığını gösteriyor."
@@ -18,7 +18,7 @@ Borçlanmaya dayalı kitle fonlamasında yatırımcı şirketin payını değil,
 
 Bu yazı, Tebliğ'in borç modeline ayırdığı ve farklı maddelere dağılmış hükümleri bir araya getiriyor, paya dayalı modelle yan yana koyuyor ve SPK listesindeki karşılığına bakıyor.
 
-## Yatırımcı ne satın alıyor?
+## Yatırımcı Ne Satın Alıyor?
 
 Tebliğ'deki tanıma göre borçlanmaya dayalı kitle fonlaması, “Kitle fonlaması borçlanma aracı karşılığında platformlar aracılığıyla halktan para toplanmasını” ifade ediyor. Paya dayalı modelde yatırımcı, fonlanan şirketin sermayesini temsil eden ve ortaklık hakkı veren bir pay alıyor. Bu modelin işleyişi [paya dayalı kitle fonlamasının nasıl işlediğini](/haber/paya-dayali-kitle-fonlamasi-nasil-isler/) anlatan yazıda ayrıca yer alıyor.
 
@@ -26,7 +26,7 @@ Borçlanma aracı, Tebliğ'deki tanımıyla, girişimci ya da girişim şirketin
 
 SPK, Ağustos 2021'deki basın duyurusunda taslağın amacını “borçlanmaya dayalı kitle fonlaması modelinin sermaye piyasası mevzuatına kazandırılması” olarak açıklamıştı.
 
-## Kampanyada hangi kurallar işliyor?
+## Kampanyada Hangi Kurallar İşliyor?
 
 Projenin değerlendirilmesinde iki aktör var. Platform, Tebliğ'e göre etkin ve şeffaf bir kredi derecelendirme sistemi kurmak zorunda; projenin kredi skorunu hesaplayıp kredibilite raporuyla birlikte yatırım komitesine sunuyor. Fon toplayan taraf bir girişim şirketiyse risk değerlendirmesinde şirketin geçmiş faaliyetleri, borçlarını geri ödeme performansı, talep edilen fonun büyüklüğü, sektör ve teminat yapısı da dikkate alınıyor. Yatırım komitesi ise raporunda fonlanan şirketin yatırımcılara geri ödemeleri düzenli olarak yapıp yapamayacağını değerlendiriyor.
 
@@ -36,7 +36,7 @@ Faiz ve benzeri getiri, vade ve ödeme koşulları bilgi formunda açıkça yaz�
 
 Kampanya en çok 60 gün sürüyor ve yatırımcının ödeme emrinden itibaren 48 saat içinde cayma hakkı var. Aynı proje için borç kampanyası sürerken paya dayalı bir kampanyanın da aynı anda yürütülebileceğini Tebliğ ayrıca düzenliyor.
 
-## Geri ödeme nasıl yapılıyor?
+## Geri Ödeme Nasıl Yapılıyor?
 
 Geri ödeme yükümlülükleri, Tebliğ'e göre, “vade tarihinde tek seferde yerine getirilemez”. Vade uzadıkça vadeden önceki son dönemde ödenebilecek payın sınırı da değişiyor. Vadesi bir yıldan iki yıla kadar olan araçta son üç ayda yükümlülüklerin en fazla %15'i, iki yıldan üç yıla kadar olanda son altı ayda en fazla %25'i ödenebiliyor. Üç yıldan dört yıla kadar vadede son bir yılda en fazla %30, dört yıldan beş yıla kadar vadede yine son bir yılda en fazla %25 sınırı var.
 
@@ -49,7 +49,7 @@ Geri ödeme nakit dışında da yapılabiliyor. Bilgi formunda açıkça yer alm
 
 Temerrüt bilgisi de Tebliğ'de ayrı yer tutuyor. Borç modeline aracılık eden platform, kampanyalardaki temerrüt oranlarını ve uygulanan faiz oranlarını internet sitesinde sürekli duyurmakla yükümlü. Tebliğ ayrıca, varsa fonlanan şirketin temerrüde düştüğü kampanya sayısını ve toplam temerrüt tutarını açıklanacak bilgiler arasında sayıyor.
 
-## Yatırımcı ne kadar yatırabilir?
+## Yatırımcı Ne Kadar Yatırabilir?
 
 Sınırlar nitelikli yatırımcı olmayan gerçek kişiler için konuyor ve Tebliğ'deki tutarlar her yıl yeniden değerleniyor. SPK'nın 31 Aralık 2025 tarihli bülteni 2026 için yeniden değerleme oranını %25,49 olarak veriyor.
 
@@ -60,7 +60,7 @@ Borç modelinde tek bir projeye yapılabilecek yatırımın sınırı Tebliğ me
 
 Bir takvim yılı içindeki sınırı Tebliğ paya dayalı ve borçlanmaya dayalı model için ayrı maddelerde koyuyor, SPK bülteni ise iki maddenin tutarını aynı satırda veriyor. Her model için ayrı geçerli bu sınır 2024'te bültene göre 250.000 TL idi; 2025'te sınır 400.000 TL'ye, 2026'da ise sınır 500.000 TL'ye yükseldi ve son yıldaki artış %25 oldu. Yıllık net gelirini platforma beyan eden kişi için sınır gelirinin %10'u; bu sınırın 2026'daki tavanı 2.000.000 TL.
 
-## Paya dayalı modelden hangi kurallarla ayrılıyor?
+## Paya Dayalı Modelden Hangi Kurallarla Ayrılıyor?
 
 İki model kampanya süresinde ve on iki ayda fon toplanabilecek kampanya sayısında aynı sınırlara bağlı; yatırımcının aldığı hakta ve toplanan fonun denetiminde ise ayrılıyorlar. Kitle fonlamasının genel çerçevesi [paya dayalı modelin ve bir kampanyanın işleyişini](/haber/paya-dayali-kitle-fonlamasi-nedir-kampanya-nasil-isler/) anlatan yazıda yer alıyor.
 
@@ -77,7 +77,7 @@ Bir takvim yılı içindeki sınırı Tebliğ paya dayalı ve borçlanmaya dayal
 
 Paya dayalı modelde toplanan fonun aktarılmasından önce girişimcinin yeni bir anonim şirket kurması zorunlu ve girişim şirketlerinin mevcut paylarının satışıyla fon toplanamıyor. Borç modelinde ise Tebliğ toplanacak tutarı kredibilite raporundaki nakit akımlarının indirgenmiş değerine, faiz tavanını devlet iç borçlanma senetlerinin faizine bağlıyor. Kurulun borçlanma araçlarının ihracına, borçlanma araçları sahipleri kuruluna, teminat yönetim sözleşmesine ve teminat yöneticisine ilişkin düzenlemeleri bu modelde uygulanmıyor.
 
-## SPK listesinde borç modelinin karşılığı var mı?
+## SPK Listesinde Borç Modelinin Karşılığı Var mı?
 
 SPK'nın kitle fonlaması faaliyeti için listeye aldığı platformlar sayfası 15 Aralık 2026'da 18 platform gösteriyor. Tablonun faaliyet türü sütununda 18 platformun 18'i için paya dayalı kitle fonlaması yazıyor; bu, listenin %100'ü. Faaliyet türü borçlanmaya dayalı kitle fonlaması olan satır sayısı 0.
 
@@ -86,7 +86,7 @@ SPK'nın kitle fonlaması faaliyeti için listeye aldığı platformlar sayfası
 
 Borçlanmaya dayalı faaliyet türüyle kayıtlı platform bulunmamasının nedenini SPK'nın sayfası açıklamıyor.
 
-## Rakamlar neyi ölçüyor?
+## Rakamlar Neyi Ölçüyor?
 
 Oranlar ve süreler Tebliğ'de üst sınır olarak yer alıyor; bir kampanyada uygulanan faizi, vadeyi ya da toplanan tutarı göstermiyor. Faiz tavanı devlet iç borçlanma senetlerinin kampanya başlangıcından bir gün önceki oranlarına bağlı olduğu için tek bir rakam değil, her kampanyada yeniden hesaplanan bir sınır.
 

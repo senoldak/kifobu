@@ -1,5 +1,5 @@
 ---
-title: "Siber güvenlik girişimleri üçüncü çeyrekte 6,8 milyar dolar yatırım aldı"
+title: "Siber Güvenlik Girişimleri Üçüncü Çeyrekte 6,8 Milyar Dolar Yatırım Aldı"
 description: "Küresel siber güvenlik ve gizlilik odaklı girişimler, 2026 yılının üçüncü çeyreğinde toplam 6,8 milyar dolar yatırım çekti."
 date: 2026-10-15T15:21:00+03:00
 category: analiz

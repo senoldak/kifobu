@@ -1,5 +1,5 @@
 ---
-title: "Nvidia Avrupa'daki girişim yatırımlarını ve iş birliklerini açıkladı"
+title: "Nvidia Avrupa'daki Girişim Yatırımlarını ve İş Birliklerini Açıkladı"
 description: "Nvidia, Berlin'de düzenlenecek etkinlik öncesinde İngiltere, Fransa ve İsveç'teki girişimlere yönelik planlarını ve ortaklıklarını duyurdu"
 date: 2026-10-15T15:21:00+03:00
 category: yatirimlar

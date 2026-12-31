@@ -1,5 +1,5 @@
 ---
-title: "Nominal, Seri C turunda 240 milyon dolar yatırım alarak değerlemesini 3 milyar dolara çıkardı"
+title: "Nominal, Seri C Turunda 240 Milyon Dolar Yatırım Alarak Değerlemesini 3 Milyar Dolara Çıkardı"
 description: "Karmaşık donanımların testi için yapay zekâ platformu sunan Nominal, 240 milyon dolar Seri C yatırım turunu tamamladı."
 date: 2026-11-10T00:20:50+03:00
 category: yatirimlar

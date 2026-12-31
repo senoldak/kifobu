@@ -1,5 +1,5 @@
 ---
-title: "Tıbbi teknoloji girişimi SonoMotion Seri D turunda 76 milyon dolar topladı"
+title: "Tıbbi Teknoloji Girişimi SonoMotion Seri D Turunda 76 Milyon Dolar Topladı"
 description: "ABD merkezli tıbbi teknoloji girişimi SonoMotion, böbrek taşı tedavisinde kullanılan sistemlerinin ticari büyümesi için 76 milyon dolar yatırım aldı."
 date: 2026-12-10T18:20:56+03:00
 category: yatirimlar

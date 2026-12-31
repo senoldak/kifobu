@@ -1,5 +1,5 @@
 ---
-title: "Resolvd, tohum turunda 7 milyon dolar yatırım aldı"
+title: "Resolvd, Tohum Turunda 7 Milyon Dolar Yatırım Aldı"
 description: "Hastane tedarik zincirindeki finansal verimsizlikleri yapay zekâyla çözen Resolvd, Flare Capital Partners liderliğinde 7 milyon dolar yatırım topladı."
 date: 2026-12-04T06:20:52+03:00
 category: yatirimlar

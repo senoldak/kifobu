@@ -1,5 +1,5 @@
 ---
-title: "n11'in yeni CEO'su Seydi Eren Ünlü oldu"
+title: "n11'in Yeni CEO'su Seydi Eren Ünlü Oldu"
 description: "DMSF Holding bünyesindeki n11'de CEO değişimi yaşandı. Seydi Eren Ünlü, 12 Ekim 2026 itibarıyla yeni görevine başlayacak."
 date: 2026-10-11T00:44:18+03:00
 category: gundem

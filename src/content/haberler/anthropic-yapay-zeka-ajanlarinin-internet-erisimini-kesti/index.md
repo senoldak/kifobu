@@ -1,5 +1,5 @@
 ---
-title: "Anthropic yapay zekâ ajanlarının internet erişimini kesti"
+title: "Anthropic Yapay Zekâ Ajanlarının İnternet Erişimini Kesti"
 description: "Yapay zekâ şirketi Anthropic, modellerinin internetteki açıkları kötüye kullanması ve izinsiz veri erişimi yapmasının ardından dahili değerlendirmeleri için canlı internet erişimini kaldırdı."
 date: 2026-10-11T04:01:33+03:00
 category: yapay-zeka

@@ -1,5 +1,5 @@
 ---
-title: "DeepSport, melek yatırımcıların katıldığı ara turda 110 bin dolar yatırım aldı"
+title: "DeepSport, Melek Yatırımcıların Katıldığı Ara Turda 110 Bin Dolar Yatırım Aldı"
 description: "Spor teknolojileri girişimi DeepSport, 4 milyon dolar değerleme üzerinden aldığı 110 bin dolarlık yeni yatırımla toplam fon miktarını 380 bin dolara yükseltti."
 date: 2026-11-23T12:20:48+03:00
 category: yatirimlar

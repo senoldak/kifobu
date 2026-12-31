@@ -1,5 +1,5 @@
 ---
-title: "Neura Robotics, fiziksel yapay zekâ için Neuron AI modelini tanıttı"
+title: "Neura Robotics, Fiziksel Yapay Zekâ İçin Neuron AI Modelini Tanıttı"
 description: "Alman robotik şirketi NEURA Robotics, 3D görüş, dokunma ve ses verilerini hafıza ile birleştiren çok modlu temel modelini duyurdu."
 date: 2026-10-14T11:20:30+03:00
 category: yapay-zeka

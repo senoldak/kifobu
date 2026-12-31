@@ -1,5 +1,5 @@
 ---
-title: "Polemos Industries, Y Combinator programından 500 bin dolar yatırım aldı"
+title: "Polemos Industries, Y Combinator Programından 500 Bin Dolar Yatırım Aldı"
 description: "Letonyalı 16 yaşındaki kurucu Henrijs Dandzbergs'in savunma girişimi Polemos Industries, Y Combinator programına kabul edilerek 500 bin dolar aldı."
 date: 2026-11-24T14:20:48+03:00
 category: girisimler

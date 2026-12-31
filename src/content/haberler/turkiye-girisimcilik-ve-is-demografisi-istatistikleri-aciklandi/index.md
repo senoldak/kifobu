@@ -1,5 +1,5 @@
 ---
-title: "Türkiye girişimcilik ve iş demografisi istatistikleri açıklandı"
+title: "Türkiye Girişimcilik ve İş Demografisi İstatistikleri Açıklandı"
 description: "Türkiye İstatistik Kurumu 2025 yılı verilerine göre girişimlerin doğum oranı %15,3, hızlı büyüyen girişimlerin oranı ise %13,5 oldu."
 date: 2026-12-16T12:20:49+03:00
 category: analiz

@@ -1,5 +1,5 @@
 ---
-title: "Veri merkezleri ve savunma araçları için yakıt hücresi geliştiren Petra Power büyüyor"
+title: "Veri Merkezleri ve Savunma Araçları İçin Yakıt Hücresi Geliştiren Petra Power Büyüyor"
 description: "Yapay zekânın artan enerji ihtiyacına çözüm sunmayı hedefleyen Petra Power, veri merkezleri ve savunma araçları için katı oksit yakıt hücreleri geliştiriyor."
 date: 2026-10-11T23:19:01+03:00
 category: girisimler

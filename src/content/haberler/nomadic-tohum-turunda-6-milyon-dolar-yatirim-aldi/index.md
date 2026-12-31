@@ -1,5 +1,5 @@
 ---
-title: "Nomadic, tohum turunda 6 milyon dolar yatırım aldı"
+title: "Nomadic, Tohum Turunda 6 Milyon Dolar Yatırım Aldı"
 description: "Münih merkezli enerji teknolojisi girişimi Nomadic, yüksek gerilim hatlarını şarj olabilen otonom dronlarla izleyen teknolojisini büyütmek için tohum turunda 6 milyon dolar topladı."
 date: 2026-11-17T12:21:05+03:00
 category: yatirimlar

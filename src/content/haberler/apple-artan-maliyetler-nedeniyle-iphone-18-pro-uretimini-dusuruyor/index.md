@@ -1,5 +1,5 @@
 ---
-title: "Apple, artan maliyetler nedeniyle iPhone 18 Pro üretimini düşürüyor"
+title: "Apple, Artan Maliyetler Nedeniyle iPhone 18 Pro Üretimini Düşürüyor"
 description: "Yükselen bellek maliyetleri ve fiyat artışları nedeniyle Apple, iPhone 18 Pro ve Pro Max modellerinin üretiminde kesintiye gidiyor."
 date: 2026-10-11T00:39:23+03:00
 category: gundem

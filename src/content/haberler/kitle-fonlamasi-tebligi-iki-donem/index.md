@@ -2,7 +2,7 @@
 date: 2026-12-21T08:00:00+03:00
 yaziTuru: analiz
 uretim: yazi-isleri
-title: "Kitle fonlaması sınırı kağıt üzerinde 10 kat büyüdü, reel artış 1,34 katta kaldı"
+title: "Kitle Fonlaması Sınırı Kağıt Üzerinde 10 Kat Büyüdü, Reel Artış 1,34 Katta Kaldı"
 description: "27 Ekim 2021 ile 2026 arasında yıllık kitle fonlaması yatırım sınırı 50.000 TL'den 500.000 TL'ye, listedeki platform sayısı ise 4'ten 18'e yükseldi."
 category: mevzuat
 why_matters: "SPK'nın her yıl sonunda güncellediği yatırım ve sermaye sınırları, enflasyonla birlikte okunmadığında gerçek genişleme olduğundan çok daha büyük görünebiliyor."
@@ -21,7 +21,7 @@ Kısa bir çerçeve: kitle fonlaması, çok sayıda kişinin küçük tutarlarla
 
 ![Sütun grafik: Yıllık yatırım sınırı her yıl yükseldi, artış hızı ikinci yıldan sonra düştü: Yıllık sınır: 2021 yılında 50.000, 2022 yılında 68.100, 2023 yılında 150.000, 2024 yılında 250.000, 2025 yılında 400.000, 2026 yılında 500.000.](./graf-1.svg)
 *Nitelikli yatırımcı olmayan gerçek kişilerin yıllık yatırım sınırı, TL. Kaynak: SPK.*
-## İki tarih, altı tutar
+## İki Tarih, Altı Tutar
 
 Tebliğ, 27 Ekim 2021 tarihli Resmî Gazete'de yayımlanarak yürürlüğe girdi. Aşağıdaki tablo, SPK'nın yeniden değerleme bültenlerinde yer alan altı tutarı iki tarih için yan yana koyuyor. İlk sütun Tebliğ'deki ilk değer, ikinci sütun 31 Aralık 2025 tarihli bültende 2026 yılı için ilan edilen değer.
 
@@ -40,7 +40,7 @@ Gelir beyanıyla yıllık sınır şu anlama geliyor: yatırımcı yıllık net 
 
 Düzenleme, bir girişimin on iki ayda toplayabileceği fonu, izahname hazırlama muafiyetine bağlı ve her yıl Kurul Bülteni'yle ilan edilen bir ihraç sınırına bağlıyor. Bültende bu satırda iki değer var; biz üst değeri aldık. 2021 yılı değeri Tebliğ'in yürürlüğe girdiği yıldaki yeniden değerlenmiş tutar, Tebliğ'deki ilk değer değil; çünkü bu muafiyet satırı Tebliğ'den daha eski.
 
-## Her yıl sonunda güncelleme
+## Her Yıl Sonunda Güncelleme
 
 SPK, yeniden değerlemeye tabi tutarları her yıl aralık ayının sonunda bültenle yeniden ilan ediyor. 2021 yılı sonundan 2025 yılı sonuna kadar beş bülten bu satırları içeriyor. Yıllık yatırım sınırı bu bültenlere göre şöyle ilerledi: 50.000 TL, 2022 yılında 68.100 TL, 2023 yılında 150.000 TL, 2024 yılında 250.000 TL, 2025 yılında 400.000 TL ve 2026 yılında 500.000 TL.
 
@@ -48,7 +48,7 @@ Yıllık artışlar eşit değil. 2022 yılında sınır %36,2 arttı, 2023 yıl
 
 Fon toplama üst sınırı da aynı çizgide ilerledi, ama daha dik. 2021 yılında 10.911.000 TL olan sınır 2022 yılında 20.000.000 TL, 2023 yılında 45.000.000 TL, 2024 yılında 75.000.000 TL, 2025 yılında 112.500.000 TL ve 2026 yılında 142.500.000 TL oldu. Beş yılda 13,1 katına çıktı; yıllık yatırım sınırının 10 katından fazla.
 
-## Güncelleme oranı ile sınır artışı
+## Güncelleme Oranı ile Sınır Artışı
 
 Bültenlerin başlığında her yıl için bir yeniden değerleme oranı yazıyor: 2022 yılı için %36,20, 2023 yılı için %122,93, 2024 yılı için %58,46, 2025 yılı için %43,93, 2026 yılı için %25,49.
 
@@ -58,7 +58,7 @@ Bültenin dipnotunda Kurul, oranın uygulanmasının zorunlu tutulmadığı hall
 
 ![Halter grafik: Sınır artışı ile yeniden değerleme oranı yıllara göre ayrıştı: Yeniden değerleme oranı: 2022 yılında %36,20, 2023 yılında %122,93, 2024 yılında %58,46, 2025 yılında %43,93, 2026 yılında %25,49; Yıllık sınırın artışı: 2022 yılında %36,20, 2023 yılında %120,26, 2024 yılında %66,67, 2025 yılında %60,00, 2026 yılında %25,00.](./graf-2.svg)
 *Bir önceki yıla göre yüzde değişim ve yeniden değerleme oranı. Kaynak: SPK.*
-## Nominal on kat, reel bir buçuk kata yakın
+## Nominal On Kat, Reel Bir Buçuk Kata Yakın
 
 Nominal artış tek başına bir şey söylemez, çünkü TL'nin değeri aynı sürede değişti. Fiyatlardan arındırmak için Tebliğ'in yürürlüğe girdiği Ekim 2021 ile veri olarak ulaşabildiğimiz son ay olan Eylül 2026 arasındaki TÜFE değişimini kullandık. TÜİK'in endeksi bu dönemde 7,5 katına çıktı.
 
@@ -70,13 +70,13 @@ Başka kalemlerde reel artış farklı. Nitelikli yatırımcı payının zorunlu
 *Altı tutarın 2026 yılı değerinin Tebliğ yürürlüğündeki değerine oranı. Kaynak: SPK.*
 ![Halter grafik: Altı kalemin hepsinde reel kat, nominal katın altında kaldı: Nominal kat: Yıllık yatırım sınırı: 10,00, Gelir beyanıyla yıllık sınır: 10,00, Borçlanmaya dayalı proje sınırı: 10,00, Nitelikli yatırımcı payı eşiği: 9,00, Platform asgari sermayesi: 15,00, Fon toplama üst sınırı: 13,06; Reel kat: Yıllık yatırım sınırı: 1,34, Gelir beyanıyla yıllık sınır: 1,34, Borçlanmaya dayalı proje sınırı: 1,34, Nitelikli yatırımcı payı eşiği: 1,20, Platform asgari sermayesi: 2,01, Fon toplama üst sınırı: 1,75.](./graf-4.svg)
 *Altı tutarın nominal ve fiyatlardan arındırılmış artışı, kat olarak. Kaynak: SPK, TÜİK (TCMB EVDS).*
-## Değişmeyen sayılar
+## Değişmeyen Sayılar
 
 Her sayı yeniden değerlenmiyor. Fon toplama süresi hem paya dayalı hem borçlanmaya dayalı kitle fonlamasında 60 günü geçemiyor. On iki aylık dönemde bir girişim ya da girişim şirketi, paya dayalı kitle fonlamasında en çok iki kampanya ile fon toplayabiliyor; borçlanmaya dayalı kitle fonlamasında da aynı en çok iki kampanya sınırı var. Yatırımcının ödeme emrini verdikten sonra cayma hakkını kullanabileceği süre her iki türde 48 saat. Paya dayalı kitle fonlamasında talep edilen fonun en çok %20'sine kadar ek fon toplanabiliyor. Yine paya dayalı kitle fonlamasında, Tebliğ'deki eşiği aşan fon taleplerinde hedeflenen fonun en az %5'inin nitelikli yatırımcılarca karşılanması gerekiyor.
 
 Söz konusu sayılar bültenlerde yeniden değerleme tablosunda yer almıyor. SPK'nın Mevzuat Sistemi'nde yayımlanan güncel Tebliğ metninde bu sayılar 27 Ekim 2021 tarihli metindekilerle aynı: kampanya süresi 60 gün; on iki ayda en çok iki kampanya (paya dayalı ve borçlanmaya dayalı kitle fonlamasında ayrı ayrı); cayma süresi 48 saat; paya dayalı kitle fonlamasında ek fon üst sınırı %20 ve nitelikli yatırımcı payı %5. Güncel metnin başlığında yalnızca 27 Ekim 2021 tarihli Resmî Gazete yayımı yazıyor; metinde değişiklik ibaresi yok.
 
-## Listedeki platform sayısı
+## Listedeki Platform Sayısı
 
 27 Ekim 2021'e kadar SPK'nın dört platformu listeye aldığı, Kurul bültenlerinden görülüyor. SPK'nın listesi, 4 Mayıs 2026 tarihli sayfasında 18 platform gösteriyor; sonraki bültenlerde (22 Ekim 2026 tarihli son bülten dahil) yeni bir listeye alınma ya da çıkarma kararı görmedik. Yani listedeki platform sayısı 4'ten 18'e, 4,5 katına çıktı; net artış 14.
 
@@ -88,7 +88,7 @@ Paya dayalı kitle fonlamasında girişim başarısız olursa yatırılan sermay
 *Kitle fonlama platformlarının listedeki sayısı. Kaynak: SPK.*
 İki tarihteki tutarları yan yana koymak, tutarların birbirine oranının da değiştiğini gösteriyor. Fon toplama üst sınırının yıllık yatırım sınırına oranı 2021 yılında 218,2 iken 2026 yılında 285,0. Yani üst sınır 13,1 kat, yıllık yatırım sınırı 10 kat arttığı için iki tutarın oranı yükseldi.
 
-## Karşı okuma: nominal artış ne ölçüyor?
+## Karşı Okuma: Nominal Artış Ne Ölçüyor?
 
 Reel 1,34 katlık artış ilk bakışta küçük görünse de, bu yine de bir genişlemeye işaret ediyor. Sınırların nominal on katı ile reel 1,34 katı arasındaki fark, aynı dönemde TÜFE'nin 7,5 katına çıkmasından kaynaklanıyor; yani sınır enflasyonun üzerinde bir miktar büyümüş durumda.
 
@@ -96,13 +96,13 @@ Reel 1,34 katlık artış ilk bakışta küçük görünse de, bu yine de bir ge
 
 Son olarak, Ekim 2021 ile Eylül 2026 aylık endekslerini baz aldık. Yıllık ortalama endekslerle yapılan bir hesaplama aylık oynaklık nedeniyle küçük farklar yaratabilir; ayrıca Eylül 2026 verisi yılın tamamını temsil etmiyor.
 
-## Ölçümün sınırları
+## Ölçümün Sınırları
 
 Bu analiz Tebliğ'in sayısal kurallarını ve SPK'nın yeniden değerleme bültenlerini esas alıyor; her tutar doğrudan bir bülten satırına dayanıyor.
 
 En kritik nokta fon toplama üst sınırı satırının okunuşu. Bültende izahname muafiyeti satırı iki değer içeriyor. İzahname Tebliği bu muafiyet sınırını toplam satış bedeli olarak tanımladığı için satırdaki üst değeri aldık. Ayrıca altı tutarın beşi Tebliğ'in ilk değeriyken, üst sınır satırının 2021 değeri o yılın yeniden değerlenmiş tutarıdır; bu nedenle son satırdaki nominal kat ilk beş satırla birebir kıyaslanamaz. Tabloda yalnızca yasal sınırlar yer alıyor; platformların kendi iç kuralları, komisyonları veya ek koşulları kapsam dışında. Süre ve oran gibi değişmeyen sayılar ise Resmî Gazete'deki ilk metinden alınıp SPK Mevzuat Sistemi'ndeki güncel metinle teyit edildi.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Altı tutarı SPK'nın 2021–2025 yıllarının son bültenlerindeki yeniden değerleme tablolarından aldık. Nominal kat, 2026 yılı değerinin 2021 yılı değerine oranıdır. Reel karşılığı için TÜFE'nin Ekim 2021 ve Eylül 2026 değerlerini kullandık; Ekim 2021'in eski temel yıllı serideki değerini, 2025 yılı ortalamasına bölerek yeni temel yıllı seriye taşıdık. 2021 yılı tutarını Eylül 2026 fiyatlarına çevirdik ve 2026 yılı tutarını bu değere böldük. Platform sayısını Kurul bültenlerinden ve SPK'nın liste sayfasından saydık. Hiçbir rakam elle girilmedi; her hesap kanıt dosyasındaki kayıtlardan yeniden üretilebiliyor.
 

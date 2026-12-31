@@ -1,5 +1,5 @@
 ---
-title: "Workup Gaming hızlandırma programının 4. döneminden 6 girişim mezun oldu"
+title: "Workup Gaming Hızlandırma Programının 4. Döneminden 6 Girişim Mezun Oldu"
 description: "Türkiye İş Bankası desteğiyle yürütülen Workup Gaming programının 4. dönemi tamamlanırken, mezun olan oyun girişimleri projelerini yatırımcılara sundu."
 date: 2026-11-30T16:21:00+03:00
 category: girisimler

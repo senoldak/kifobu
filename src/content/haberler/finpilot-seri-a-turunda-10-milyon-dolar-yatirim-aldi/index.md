@@ -1,5 +1,5 @@
 ---
-title: "Finpilot, Seri A turunda 10 milyon dolar yatırım aldı"
+title: "Finpilot, Seri A Turunda 10 Milyon Dolar Yatırım Aldı"
 description: "Kurumsal yatırımcılar için yapay zekâ tabanlı otomasyon çözümleri geliştiren Finpilot, Lobby Capital liderliğinde gerçekleştirilen Seri A turunda 10 milyon dolar yatırım topladı."
 date: 2026-11-04T18:20:56+03:00
 category: yatirimlar

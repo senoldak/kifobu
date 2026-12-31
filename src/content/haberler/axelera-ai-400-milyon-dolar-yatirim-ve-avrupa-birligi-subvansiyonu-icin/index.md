@@ -1,5 +1,5 @@
 ---
-title: "Axelera AI, 400 milyon dolar yatırım ve Avrupa Birliği sübvansiyonu için görüşüyor"
+title: "Axelera AI, 400 Milyon Dolar Yatırım ve Avrupa Birliği Sübvansiyonu İçin Görüşüyor"
 description: "Hollanda merkezli yapay zekâ çip üreticisi Axelera AI, ek 400 milyon dolar yatırım toplamak ve AB desteği almak amacıyla temaslarına devam ediyor."
 date: 2026-11-24T14:20:48+03:00
 category: yatirimlar

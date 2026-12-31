@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ girişimi ScaleDown 5 milyon dolar yatırım aldı"
+title: "Yapay Zekâ Girişimi ScaleDown 5 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ ajanları için özelleştirilmiş modeller geliştiren ScaleDown, Menlo Ventures liderliğinde 5 milyon dolar yatırım topladı."
 date: 2026-12-18T20:20:56+03:00
 category: yatirimlar

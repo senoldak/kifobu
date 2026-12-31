@@ -1,5 +1,5 @@
 ---
-title: "Town, Seri B turunda 108 milyon dolar yatırım alarak unicorn değerlemeye ulaştı"
+title: "Town, Seri B Turunda 108 Milyon Dolar Yatırım Alarak Unicorn Değerlemeye Ulaştı"
 description: "Yapay zekâ asistanı geliştiren San Francisco merkezli Town, Seri B turunda 108 milyon dolar yatırım alarak unicorn statüsüne ulaştı."
 date: 2026-10-19T22:20:57+03:00
 category: yatirimlar

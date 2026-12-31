@@ -1,5 +1,5 @@
 ---
-title: "Entourage, yapay zekâ ve derin teknoloji odaklı 100 milyon euro büyüklüğündeki ikinci fonunu kapattı"
+title: "Entourage, Yapay Zekâ ve Derin Teknoloji Odaklı 100 Milyon Euro Büyüklüğündeki İkinci Fonunu Kapattı"
 description: "Erken aşama girişim sermayesi fonu Entourage, ilk hedefi olan 75 milyon euroyu iki haftada aşarak ikinci fonunu 100 milyon euro büyüklükle tamamladı."
 date: 2026-10-29T10:20:59+03:00
 category: yatirimlar

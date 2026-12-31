@@ -1,5 +1,5 @@
 ---
-title: "RayNeo, seri C turunda yüz milyonlarca yuan fon toplayarak unicorn statüsüne ulaştı"
+title: "RayNeo, Seri C Turunda Yüz Milyonlarca Yuan Fon Toplayarak Unicorn Statüsüne Ulaştı"
 description: "Akıllı gözlük üreticisi RayNeo, Seri C yatırım turunu tamamlayarak unicorn statüsü kazandı ve dünya genelinde 1 milyon sevkiyat eşiğini aştı."
 date: 2026-12-08T20:20:52+03:00
 category: yatirimlar

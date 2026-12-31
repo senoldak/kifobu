@@ -1,5 +1,5 @@
 ---
-title: "Avrupalı girişimcilerden AB Inc reformu uyarısı"
+title: "Avrupalı Girişimcilerden AB Inc Reformu Uyarısı"
 description: "Avrupalı girişimciler ve yatırımcılar, AB Inc girişiminin müzakereler sonucunda özünden uzaklaştırıldığını ve rekabet gücünü artırma amacını yitirdiğini belirtti."
 date: 2026-10-15T15:21:00+03:00
 category: mevzuat

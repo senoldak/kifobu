@@ -1,5 +1,5 @@
 ---
-title: "Eka Robotics, Seri A turunda 150 milyon dolar yatırım aldı"
+title: "Eka Robotics, Seri A Turunda 150 Milyon Dolar Yatırım Aldı"
 description: "Robotik girişimi Eka Robotics, a16z ve F-Prime liderliğinde gerçekleştirilen Seri A turunda 150 milyon dolar yatırım toplayarak 1,45 milyar dolar değerlemeye ulaştı."
 date: 2026-10-21T08:21:01+03:00
 category: yatirimlar

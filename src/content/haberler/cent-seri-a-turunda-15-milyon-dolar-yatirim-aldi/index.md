@@ -1,5 +1,5 @@
 ---
-title: "Cent, Seri A turunda 15 milyon dolar yatırım aldı"
+title: "Cent, Seri A Turunda 15 Milyon Dolar Yatırım Aldı"
 description: "Sağlık teknolojileri girişimi Cent, yapay zekâ destekli koruyucu sağlık platformunu büyütmek amacıyla Seri A turunda 15 milyon dolar topladı."
 date: 2026-10-27T12:21:00+03:00
 category: yatirimlar

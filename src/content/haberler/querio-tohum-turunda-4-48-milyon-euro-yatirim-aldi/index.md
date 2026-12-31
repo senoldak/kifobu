@@ -1,5 +1,5 @@
 ---
-title: "Querio, Tohum turunda 4,48 milyon euro yatırım aldı"
+title: "Querio, Tohum Turunda 4,48 Milyon Euro Yatırım Aldı"
 description: "Londra merkezli veri analitiği girişimi Querio, şirketlerin yapay zekâ araçlarında tutarlı yanıtlar almasını sağlamak amacıyla 4,48 milyon euro yatırım alarak faaliyete geçti."
 date: 2026-10-27T14:20:57+03:00
 category: yatirimlar

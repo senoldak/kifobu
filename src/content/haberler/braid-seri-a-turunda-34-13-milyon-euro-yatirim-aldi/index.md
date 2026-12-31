@@ -1,5 +1,5 @@
 ---
-title: "Braid, Seri A turunda 34,13 milyon euro yatırım aldı"
+title: "Braid, Seri A Turunda 34,13 Milyon Euro Yatırım Aldı"
 description: "Next Communications'tan Braid'e dönüşen girişim, Octopus Ventures liderliğinde ilk dış yatırımını aldı."
 date: 2026-10-29T10:20:59+03:00
 category: yatirimlar

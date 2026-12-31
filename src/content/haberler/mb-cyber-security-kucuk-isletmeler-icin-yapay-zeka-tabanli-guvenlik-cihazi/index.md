@@ -1,5 +1,5 @@
 ---
-title: "MB Cyber Security küçük işletmeler için yapay zekâ tabanlı güvenlik cihazı geliştirdi"
+title: "MB Cyber Security Küçük İşletmeler İçin Yapay Zekâ Tabanlı Güvenlik Cihazı Geliştirdi"
 description: "İsviçre merkezli girişim, 2025 yazında kuruldu ve 2026 yılı sonunda bir yatırım turu planlıyor."
 date: 2026-11-17T22:20:54+03:00
 category: girisimler

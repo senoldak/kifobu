@@ -1,5 +1,5 @@
 ---
-title: "Commit Biologics, Tohum turunda 60 milyon dolar yatırım aldı"
+title: "Commit Biologics, Tohum Turunda 60 Milyon Dolar Yatırım Aldı"
 description: "Danimarka merkezli biyoteknoloji girişimi Commit Biologics, bağışıklık sistemini hedefleyen platformunu geliştirmek üzere 60 milyon dolar tutarında tohum yatırım topladı."
 date: 2026-12-02T20:20:52+03:00
 category: yatirimlar

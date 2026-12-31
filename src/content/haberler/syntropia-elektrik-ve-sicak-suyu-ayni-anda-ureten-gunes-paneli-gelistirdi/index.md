@@ -1,5 +1,5 @@
 ---
-title: "Syntropia elektrik ve sıcak suyu aynı anda üreten güneş paneli geliştirdi"
+title: "Syntropia Elektrik ve Sıcak Suyu Aynı Anda Üreten Güneş Paneli Geliştirdi"
 description: "İtalyan girişim Syntropia, aynı yüzey alanından hem elektrik hem de sıcak su üretebilen DuoSolis adlı hibrit güneş panelini tanıttı."
 date: 2026-10-11T00:44:18+03:00
 category: gundem

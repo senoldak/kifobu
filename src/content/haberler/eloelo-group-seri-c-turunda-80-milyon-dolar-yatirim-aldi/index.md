@@ -1,5 +1,5 @@
 ---
-title: "EloElo Group, Seri C turunda 80 milyon dolar yatırım aldı"
+title: "EloElo Group, Seri C Turunda 80 Milyon Dolar Yatırım Aldı"
 description: "Mikrodrama platformu Story TV'nin çatı şirketi EloElo Group, NBCUniversal ve Hornbill Capital liderliğinde gerçekleştirilen Seri C turunda 80 milyon dolar yatırım topladı."
 date: 2026-11-04T10:20:53+03:00
 category: yatirimlar

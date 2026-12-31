@@ -1,5 +1,5 @@
 ---
-title: "NeoSci Ventures ilk biyoteknoloji fonu için 53 milyon dolar topladı"
+title: "NeoSci Ventures İlk Biyoteknoloji Fonu İçin 53 Milyon Dolar Topladı"
 description: "Girişim sermayesi firması NeoSci Ventures, ilk kurumsal fonunun ilk kapanışını 53 milyon dolarla yaptı."
 date: 2026-12-13T18:21:00+03:00
 category: yatirimlar

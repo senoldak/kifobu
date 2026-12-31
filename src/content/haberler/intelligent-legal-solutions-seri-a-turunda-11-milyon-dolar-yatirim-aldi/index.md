@@ -1,5 +1,5 @@
 ---
-title: "Intelligent Legal Solutions, Seri A turunda 11 milyon dolar yatırım aldı"
+title: "Intelligent Legal Solutions, Seri A Turunda 11 Milyon Dolar Yatırım Aldı"
 description: "Londra merkezli hukuk teknolojileri girişimi ILS, fon yönetimi süreçlerini otomatize eden platformu ProVision için 11 milyon dolar Seri A yatırımı topladı."
 date: 2026-11-24T12:20:49+03:00
 category: yatirimlar

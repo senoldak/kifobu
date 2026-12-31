@@ -1,5 +1,5 @@
 ---
-title: "SenseNet, Seri B turunda 43 milyon dolar yatırım aldı"
+title: "SenseNet, Seri B Turunda 43 Milyon Dolar Yatırım Aldı"
 description: "Orman yangını tespiti ve izleme teknolojileri geliştiren SenseNet, Idealist Capital liderliğinde 43 milyon dolar yatırım topladı."
 date: 2026-11-30T06:20:51+03:00
 category: yatirimlar

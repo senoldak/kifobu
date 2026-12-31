@@ -1,5 +1,5 @@
 ---
-title: "Ares Intelligence, 2,6 milyon euro yatırım aldı"
+title: "Ares Intelligence, 2,6 Milyon Euro Yatırım Aldı"
 description: "Londra merkezli yapay zekâ girişimi Ares Intelligence, çalışan görüşlerini yapay zekâ dönüşüm planlarına dönüştürmek amacıyla 2,6 milyon euro yatırım topladı."
 date: 2026-10-30T10:20:58+03:00
 category: yatirimlar

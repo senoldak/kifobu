@@ -1,5 +1,5 @@
 ---
-title: "PitchBook, erken aşama girişimler için ücretsiz veri programı ve yeni yatırımcı aracını tanıttı"
+title: "PitchBook, Erken Aşama Girişimler İçin Ücretsiz Veri Programı ve Yeni Yatırımcı Aracını Tanıttı"
 description: "PitchBook, erken aşama girişimlerin mali ve şirket detaylarını paylaşması karşılığında platform verilerine ücretsiz erişim sağlayacağı yeni bir program duyurdu."
 date: 2026-11-10T20:20:52+03:00
 category: analiz

@@ -1,5 +1,5 @@
 ---
-title: "Elektrikli kamyon girişimi Harbinger 240 milyon dolar yatırım aldı"
+title: "Elektrikli Kamyon Girişimi Harbinger 240 Milyon Dolar Yatırım Aldı"
 description: "Los Angeles merkezli elektrikli kamyon üreticisi Harbinger, savunma ve batarya depolama alanlarına genişleme stratejisi kapsamında Seri D yatırım turunu tamamladı."
 date: 2026-11-05T22:20:52+03:00
 category: yatirimlar

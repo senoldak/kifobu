@@ -1,5 +1,5 @@
 ---
-title: "Girişim HyLight 13 milyon euro yatırım aldı"
+title: "Girişim HyLight 13 Milyon Euro Yatırım Aldı"
 description: "Hidrojen yakıt hücreli denetim hava gemileri geliştiren HyLight, Rubio Impact Ventures ve DRW öncülüğündeki turda 13 milyon euro yatırım topladı"
 date: 2026-10-12T13:20:35+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Marlowe, tohum yatırım turunda 277 milyon dolar yatırım aldı"
+title: "Marlowe, Tohum Yatırım Turunda 277 Milyon Dolar Yatırım Aldı"
 description: "Eski Microsoft yöneticileri tarafından kurulan yapay zekâ altyapı girişimi Marlowe, aldığı tohum yatırımla 1,15 milyar dolar değerlemeye ulaştı."
 date: 2026-11-23T16:20:55+03:00
 category: yatirimlar

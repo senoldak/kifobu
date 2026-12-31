@@ -1,5 +1,5 @@
 ---
-title: "Isomorphic Labs, 2026 yılında üç turda toplam 7,1 milyar dolar yatırım aldı"
+title: "Isomorphic Labs, 2026 Yılında Üç Turda Toplam 7,1 Milyar Dolar Yatırım Aldı"
 description: "Yapay zekâ ve biyoteknoloji alanındaki girişimler 2026 yılında yüksek fonlama rakamlarına ulaşırken, yatırımcılar sermayeyi daha az sayıda şirkete odaklıyor. Isomorphic Labs, Seri C turunda 5 milyar dolar toplayarak rekor kırdı."
 date: 2026-12-02T16:20:53+03:00
 category: analiz

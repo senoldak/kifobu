@@ -1,5 +1,5 @@
 ---
-title: "AppLovin reklam teknolojileri şirketi Criteo için 1,5 milyar dolar teklif etti"
+title: "AppLovin Reklam Teknolojileri Şirketi Criteo İçin 1,5 Milyar Dolar Teklif Etti"
 description: "ABD merkezli AppLovin, Paris merkezli Criteo'yu satın almak için hisse başına 27,50 dolar nakit ödeme içeren bağlayıcı bir teklif sundu."
 date: 2026-12-16T20:20:49+03:00
 category: girisimler

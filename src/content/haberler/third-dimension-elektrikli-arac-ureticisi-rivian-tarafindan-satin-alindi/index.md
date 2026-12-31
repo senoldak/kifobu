@@ -1,5 +1,5 @@
 ---
-title: "Third Dimension, elektrikli araç üreticisi Rivian tarafından satın alındı"
+title: "Third Dimension, Elektrikli Araç Üreticisi Rivian Tarafından Satın Alındı"
 description: "Tolga Kart ile Piotr Sokolski ortaklığında kurulan Third Dimension, elektrikli araç üreticisi Rivian tarafından satın alındı ve anlaşmanın finansal detayları basınla paylaşılmadı."
 date: 2026-10-23T16:21:07+03:00
 category: girisimler

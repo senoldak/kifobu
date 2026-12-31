@@ -1,5 +1,5 @@
 ---
-title: "Lynxight, 15 milyon dolar yatırım aldı"
+title: "Lynxight, 15 Milyon Dolar Yatırım Aldı"
 description: "Havuz güvenliği odaklı yapay zekâ girişimi Lynxight, Egis Capital Partners liderliğinde 15 milyon dolar yatırım aldı."
 date: 2026-12-09T20:21:03+03:00
 category: yatirimlar

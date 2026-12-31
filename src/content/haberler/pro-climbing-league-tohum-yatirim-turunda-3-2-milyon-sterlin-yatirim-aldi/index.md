@@ -1,5 +1,5 @@
 ---
-title: "Pro Climbing League, tohum yatırım turunda 3,2 milyon sterlin yatırım aldı"
+title: "Pro Climbing League, Tohum Yatırım Turunda 3,2 Milyon Sterlin Yatırım Aldı"
 description: "Tırmanış ligi Pro Climbing League, Redrice Ventures liderliğindeki tohum yatırım turunda 3,2 milyon sterlin fon sağladı ve 2027 sezonu için genişleme planlarını açıkladı."
 date: 2026-11-13T12:20:53+03:00
 category: yatirimlar

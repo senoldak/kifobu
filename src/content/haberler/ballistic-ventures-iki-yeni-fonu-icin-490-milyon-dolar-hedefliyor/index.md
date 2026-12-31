@@ -1,5 +1,5 @@
 ---
-title: "Ballistic Ventures, iki yeni fonu için 490 milyon dolar hedefliyor"
+title: "Ballistic Ventures, İki Yeni Fonu İçin 490 Milyon Dolar Hedefliyor"
 description: "Siber güvenlik odaklı girişim sermayesi şirketi Ballistic Ventures, yapay zekâ kaynaklı tehditlere karşı teknoloji geliştiren girişimleri desteklemek amacıyla 490 milyon dolarlık yeni fon hedefiyle başvuruda bulundu."
 date: 2026-11-14T18:20:49+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Burma Burma çatı şirketi Hunger Pangs halka arz için başvurdu"
+title: "Burma Burma Çatı Şirketi Hunger Pangs Halka Arz İçin Başvurdu"
 description: "Restoran zinciri Burma Burma'nın çatı şirketi Hunger Pangs, 1,5 milyar rupi tutarında yeni pay ihracını içeren halka arz için izahname sundu."
 date: 2026-10-17T20:20:55+03:00
 category: girisimler

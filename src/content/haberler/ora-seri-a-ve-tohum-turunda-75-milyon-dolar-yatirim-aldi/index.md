@@ -1,5 +1,5 @@
 ---
-title: "Ora, Seri A ve tohum turunda 75 milyon dolar yatırım aldı"
+title: "Ora, Seri A ve Tohum Turunda 75 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ ajanlarının internet siteleriyle etkileşim kurmasını sağlayan San Francisco merkezli Ora, Sequoia Capital, Index Ventures ve Bessemer Venture Partners liderliğinde 75 milyon dolar yatırım alarak gizlilikten çıktı."
 date: 2026-12-02T16:20:53+03:00
 category: yatirimlar

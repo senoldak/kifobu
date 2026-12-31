@@ -1,5 +1,5 @@
 ---
-title: "Avrupa emeklilik fonları girişim sermayesine düşük pay ayırıyor"
+title: "Avrupa Emeklilik Fonları Girişim Sermayesine Düşük Pay Ayırıyor"
 description: "Avrupa'daki 13,8 trilyon euroluk emeklilik ve sigorta varlıklarının girişim sermayesine yönelimi, uzun vadeli büyüme potansiyelini kısıtlıyor."
 date: 2026-12-14T14:20:48+03:00
 category: analiz

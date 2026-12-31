@@ -1,5 +1,5 @@
 ---
-title: "Dreeze, tohum turunda 33 milyon dolar yatırım aldı"
+title: "Dreeze, Tohum Turunda 33 Milyon Dolar Yatırım Aldı"
 description: "Bulut dayanıklılık girişimi Dreeze, bulut uygulamalarının kesinti sonrası kurtarılması için hazırladığı platformunu duyururken 33 milyon dolar tohum sermayesi sağladı."
 date: 2026-11-12T14:20:52+03:00
 category: yatirimlar

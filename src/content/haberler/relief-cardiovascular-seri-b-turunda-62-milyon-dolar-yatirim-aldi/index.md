@@ -1,5 +1,5 @@
 ---
-title: "Relief Cardiovascular, Seri B turunda 62 milyon dolar yatırım aldı"
+title: "Relief Cardiovascular, Seri B Turunda 62 Milyon Dolar Yatırım Aldı"
 description: "Kalp yetmezliği tedavisi için tıbbi cihaz geliştiren Relief Cardiovascular, EQT Life Sciences liderliğindeki Seri B yatırım turunda 62 milyon dolar fon topladı."
 date: 2026-12-04T22:20:48+03:00
 category: yatirimlar

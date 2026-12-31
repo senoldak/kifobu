@@ -1,5 +1,5 @@
 ---
-title: "HiCCUP, 42 milyon dolar erken aşama yatırım aldı"
+title: "HiCCUP, 42 Milyon Dolar Erken Aşama Yatırım Aldı"
 description: "Global ticaret altyapısı sunan HiCCUP, 42 milyon dolar yatırım alarak uluslararası pazarlara açılmak isteyen markalara yönelik operasyonel altyapısını güçlendirmeyi hedefliyor."
 date: 2026-12-09T20:21:03+03:00
 category: yatirimlar

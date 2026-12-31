@@ -1,5 +1,5 @@
 ---
-title: "Adams Street Partners, uluslararası yatırımcılar için yeni girişim sermayesi fonunu hayata geçirdi"
+title: "Adams Street Partners, Uluslararası Yatırımcılar İçin Yeni Girişim Sermayesi Fonunu Hayata Geçirdi"
 description: "Adams Street Partners, ABD dışındaki uygun yatırımcıların girişim sermayesi ve büyüme yatırımlarına erişimini sağlayacak AVNGR Lux adlı yeni fonunu duyurdu."
 date: 2026-11-20T06:20:48+03:00
 category: yatirimlar

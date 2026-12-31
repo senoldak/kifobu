@@ -1,5 +1,5 @@
 ---
-title: "Optimizzer, Raiffeisen Salzburg yatırımıyla yüzde 6,67 hisse devri gerçekleştirdi"
+title: "Optimizzer, Raiffeisen Salzburg Yatırımıyla Yüzde 6,67 Hisse Devri Gerçekleştirdi"
 description: "Avusturyalı girişim Optimizzer, Raiffeisen Salzburg Start-Up eGen'den yatırım alarak yüzde 6,67 oranında hisse devri gerçekleştirdi."
 date: 2026-10-17T22:21:05+03:00
 category: yatirimlar

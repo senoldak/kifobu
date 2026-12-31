@@ -1,5 +1,5 @@
 ---
-title: "Causa Prima tohum turda 20 milyon dolar yatırım aldı"
+title: "Causa Prima Tohum Turda 20 Milyon Dolar Yatırım Aldı"
 description: "Otonom finans platformu geliştiren Causa Prima, Base10 Partners liderliğinde 20 milyon dolar tohum yatırım aldı."
 date: 2026-10-13T15:23:42+03:00
 category: yatirimlar

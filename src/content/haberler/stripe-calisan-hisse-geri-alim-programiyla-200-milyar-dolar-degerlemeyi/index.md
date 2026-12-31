@@ -1,5 +1,5 @@
 ---
-title: "Stripe, çalışan hisse geri alım programıyla 200 milyar dolar değerlemeyi tartışıyor"
+title: "Stripe, Çalışan Hisse Geri Alım Programıyla 200 Milyar Dolar Değerlemeyi Tartışıyor"
 description: "Ödeme sistemleri şirketi Stripe, çalışanların hisselerini satabileceği yeni bir geri alım programı üzerinde görüşmeler yürütüyor."
 date: 2026-11-25T10:20:56+03:00
 category: girisimler

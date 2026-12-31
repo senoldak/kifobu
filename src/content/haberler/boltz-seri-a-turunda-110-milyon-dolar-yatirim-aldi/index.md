@@ -1,5 +1,5 @@
 ---
-title: "Boltz, Seri A turunda 110 milyon dolar yatırım aldı"
+title: "Boltz, Seri A Turunda 110 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ tabanlı ilaç keşif girişimi Boltz, Bessemer Venture Partners liderliğinde yapılan Seri A turunda 110 milyon dolar yatırım topladı."
 date: 2026-11-19T14:21:01+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Ceres, yapay zekâ çıkarımı için fotonik çip geliştirmek üzere 65 milyon dolar yatırım aldı"
+title: "Ceres, Yapay Zekâ Çıkarımı İçin Fotonik Çip Geliştirmek Üzere 65 Milyon Dolar Yatırım Aldı"
 description: "Berkeley merkezli çip üreticisi Ceres, Maverick Silicon liderliğindeki yatırım turunda 65 milyon dolar kaynak sağladı. Şirket, ışık tabanlı işlemcileriyle yapay zekâ modellerinde enerji verimliliğini artırmayı hedefliyor."
 date: 2026-12-09T00:20:50+03:00
 category: yatirimlar

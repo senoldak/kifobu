@@ -1,5 +1,5 @@
 ---
-title: "Hone Health, 228 milyon dolar finansman sağladı"
+title: "Hone Health, 228 Milyon Dolar Finansman Sağladı"
 description: "Uzun ömürlülük odaklı sağlık girişimi Hone Health, 28 milyon doları öz sermaye ve 200 milyon doları büyüme finansmanı olmak üzere toplam 228 milyon dolar kaynak sağladı."
 date: 2026-11-18T18:20:51+03:00
 category: yatirimlar

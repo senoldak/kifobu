@@ -1,5 +1,5 @@
 ---
-title: "Otonom lojistik girişimi Slip Robotics 60 milyon dolar yatırım aldı"
+title: "Otonom Lojistik Girişimi Slip Robotics 60 Milyon Dolar Yatırım Aldı"
 description: "Endüstriyel malzeme taşıma robotları geliştiren Slip Robotics, Seri C turunda 60 milyon dolar topladı. Şirket, bu yatırımla üretim kapasitesini artırmayı ve yeni pazarlara açılmayı hedefliyor."
 date: 2026-12-10T22:20:51+03:00
 category: yatirimlar

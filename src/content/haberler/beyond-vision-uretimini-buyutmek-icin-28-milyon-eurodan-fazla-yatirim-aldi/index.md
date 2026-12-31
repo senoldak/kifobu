@@ -1,5 +1,5 @@
 ---
-title: "Beyond Vision, üretimini büyütmek için 28 milyon eurodan fazla yatırım aldı"
+title: "Beyond Vision, Üretimini Büyütmek İçin 28 Milyon Eurodan Fazla Yatırım Aldı"
 description: "Portekiz merkezli insansız hava aracı üreticisi Beyond Vision, üretim kapasitesini artırmak ve küresel pazarda büyümek için 28 milyon eurodan fazla yatırım topladı."
 date: 2026-10-22T18:21:02+03:00
 category: yatirimlar

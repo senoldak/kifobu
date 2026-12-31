@@ -1,5 +1,5 @@
 ---
-title: "Powerlattice, seksen altı milyon dolar yatırım aldı"
+title: "Powerlattice, Seksen Altı Milyon Dolar Yatırım Aldı"
 description: "Yapay zeka işlemcilerinin enerji tüketimini azaltmaya yönelik bileşenler geliştiren Powerlattice, seksen altı milyon dolar topladı."
 date: 2026-10-31T00:20:58+03:00
 category: yatirimlar

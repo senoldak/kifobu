@@ -1,5 +1,5 @@
 ---
-title: "ABD girişimleri 2026'nın on birinci ayında 26,69 milyar dolar yatırım aldı"
+title: "ABD Girişimleri 2026'nın On Birinci Ayında 26,69 Milyar Dolar Yatırım Aldı"
 description: "ABD merkezli girişimler 423 yatırım turunda 26,69 milyar dolar fon sağladı; yapay zekâ odaklı şirketler toplam sermayenin büyük kısmını oluşturdu."
 date: 2026-12-14T22:21:03+03:00
 category: analiz

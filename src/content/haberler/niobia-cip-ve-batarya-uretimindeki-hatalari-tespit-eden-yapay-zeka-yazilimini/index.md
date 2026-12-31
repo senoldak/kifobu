@@ -1,5 +1,5 @@
 ---
-title: "Niobia, çip ve batarya üretimindeki hataları tespit eden yapay zekâ yazılımını geliştirdi"
+title: "Niobia, Çip ve Batarya Üretimindeki Hataları Tespit Eden Yapay Zekâ Yazılımını Geliştirdi"
 description: "San Francisco merkezli girişim Niobia, batarya ve yarı iletken üretim hatlarındaki kusurları tespit eden yapay zekâ destekli yazılımı tanıttı."
 date: 2026-10-13T23:21:04+03:00
 category: yapay-zeka

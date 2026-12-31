@@ -1,5 +1,5 @@
 ---
-title: "Kalepa, Seri B yatırım turunda 75 milyon dolar fon sağladı"
+title: "Kalepa, Seri B Yatırım Turunda 75 Milyon Dolar Fon Sağladı"
 description: "Sigorta sektörüne yönelik yapay zekâ çözümleri geliştiren Kalepa, Seri B yatırım turunu 75 milyon dolar ile tamamladı."
 date: 2026-11-05T18:20:51+03:00
 category: yatirimlar

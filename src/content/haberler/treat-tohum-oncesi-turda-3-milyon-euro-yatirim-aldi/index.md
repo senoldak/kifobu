@@ -1,5 +1,5 @@
 ---
-title: "Treat, tohum öncesi turda 3 milyon euro yatırım aldı"
+title: "Treat, Tohum Öncesi Turda 3 Milyon Euro Yatırım Aldı"
 description: "Helsinki merkezli yapay zekâ tabanlı sağlık teknolojileri girişimi Treat, byFounders ve Illusian liderliğinde 3 milyon euro tohum öncesi yatırım topladı."
 date: 2026-11-17T10:20:52+03:00
 category: yatirimlar

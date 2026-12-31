@@ -1,5 +1,5 @@
 ---
-title: "The 81 Collection, ikinci fonunu 82 milyon dolarla kapattı"
+title: "The 81 Collection, İkinci Fonunu 82 Milyon Dolarla Kapattı"
 description: "Chicago merkezli yatırım firması The 81 Collection, fiziki ekonomi odaklı ikinci fonunu 82 milyon dolarlık ek kapanışla tamamladı."
 date: 2026-11-12T00:20:54+03:00
 category: yatirimlar

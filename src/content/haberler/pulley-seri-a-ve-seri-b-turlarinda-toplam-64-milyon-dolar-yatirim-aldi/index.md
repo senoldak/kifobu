@@ -1,5 +1,5 @@
 ---
-title: "Pulley, Seri A ve Seri B turlarında toplam 64 milyon dolar yatırım aldı"
+title: "Pulley, Seri A ve Seri B Turlarında Toplam 64 Milyon Dolar Yatırım Aldı"
 description: "Pulley, izin ve ruhsatlandırma hizmetlerini büyütmek ve gayrimenkul geliştirme süreçlerine yeni ürünler eklemek amacıyla iki finansman turunda toplam 64 milyon dolar yatırım topladı."
 date: 2026-11-19T22:20:51+03:00
 category: yatirimlar

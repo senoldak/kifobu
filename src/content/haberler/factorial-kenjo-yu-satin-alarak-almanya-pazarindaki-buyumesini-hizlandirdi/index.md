@@ -1,5 +1,5 @@
 ---
-title: "Factorial, Kenjo'yu satın alarak Almanya pazarındaki büyümesini hızlandırdı"
+title: "Factorial, Kenjo'yu Satın Alarak Almanya Pazarındaki Büyümesini Hızlandırdı"
 description: "İspanyol İK girişimi Factorial, Berlin merkezli Kenjo'yu bünyesine katarak Almanya pazarındaki gelirini artırmayı hedeflerken, yapay zekâ altyapı şirketi Agyn'i de satın alarak yeni bir laboratuvar kuruyor."
 date: 2026-12-10T12:20:48+03:00
 category: girisimler

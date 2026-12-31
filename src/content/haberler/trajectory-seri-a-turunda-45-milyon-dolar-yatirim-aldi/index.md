@@ -1,5 +1,5 @@
 ---
-title: "Trajectory, Seri A turunda 45 milyon dolar yatırım aldı"
+title: "Trajectory, Seri A Turunda 45 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ modellerinin eğitim süreçlerini otomatikleştiren Trajectory, Sequoia liderliğinde 45 milyon dolar yatırım alarak değerlemesini 300 milyon dolara çıkardı."
 date: 2026-11-03T06:20:59+03:00
 category: yatirimlar

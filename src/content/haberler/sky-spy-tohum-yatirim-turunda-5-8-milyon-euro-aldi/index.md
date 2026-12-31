@@ -1,5 +1,5 @@
 ---
-title: "Sky Spy, tohum yatırım turunda 5,8 milyon euro aldı"
+title: "Sky Spy, Tohum Yatırım Turunda 5,8 Milyon Euro Aldı"
 description: "Amerika ve Estonya merkezli savunma teknolojileri girişimi Sky Spy, Tech Horizons ve Expeditions Fund ortaklığında tohum yatırım turunu tamamladı."
 date: 2026-12-07T14:20:51+03:00
 category: yatirimlar

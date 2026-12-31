@@ -1,5 +1,5 @@
 ---
-title: "Oro Mobility, 80 milyon dolar stratejik özkaynak yatırımı aldı"
+title: "Oro Mobility, 80 Milyon Dolar Stratejik Özkaynak Yatırımı Aldı"
 description: "Hertz destekli mobilite girişimi Oro Mobility, Cohen Private Ventures ve diğer fonların katıldığı konsorsiyumdan 80 milyon dolar yatırım aldı."
 date: 2026-10-21T00:20:56+03:00
 category: yatirimlar

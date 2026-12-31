@@ -1,5 +1,5 @@
 ---
-title: "Helsinki merkezli geri dönüştürülmüş plastik girişimi Ambio, tohum turda 5,1 milyon euro aldı"
+title: "Helsinki Merkezli Geri Dönüştürülmüş Plastik Girişimi Ambio, Tohum Turda 5,1 Milyon Euro Aldı"
 description: "Yapay zekâ tabanlı geri dönüştürülmüş plastik tedarik platformu Ambio, tohum yatırım turunda 5,1 milyon euro fon topladı."
 date: 2026-10-14T09:20:24+03:00
 category: yatirimlar

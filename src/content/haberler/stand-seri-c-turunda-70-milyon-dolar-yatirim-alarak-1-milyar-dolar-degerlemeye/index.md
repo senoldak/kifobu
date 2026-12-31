@@ -1,5 +1,5 @@
 ---
-title: "Stand, Seri C turunda 70 milyon dolar yatırım alarak 1 milyar dolar değerlemeye ulaştı"
+title: "Stand, Seri C Turunda 70 Milyon Dolar Yatırım Alarak 1 Milyar Dolar Değerlemeye Ulaştı"
 description: "Doğal afet bölgelerindeki evleri sigortalayan InsurTech girişimi Stand, Seri C yatırım turunda 70 milyon dolar toplayarak 1 milyar dolar değerlemeye ulaştı."
 date: 2026-10-17T18:36:52+03:00
 category: yatirimlar

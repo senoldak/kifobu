@@ -1,5 +1,5 @@
 ---
-title: "B2B e-ticaret platformu Omni Pika Insights'ı satın aldı"
+title: "B2B E-Ticaret Platformu Omni Pika Insights'ı Satın Aldı"
 description: "Nijerya merkezli B2B e-ticaret şirketi Omni gayriresmi perakendecilerin satış verilerini dijitalleştiren Pika Insights'ı bünyesine kattı"
 date: 2026-12-21T20:20:57+03:00
 category: girisimler

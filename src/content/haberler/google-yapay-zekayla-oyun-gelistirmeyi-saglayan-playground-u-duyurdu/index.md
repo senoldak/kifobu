@@ -1,5 +1,5 @@
 ---
-title: "Google, yapay zekayla oyun geliştirmeyi sağlayan Playground'u duyurdu"
+title: "Google, Yapay Zekayla Oyun Geliştirmeyi Sağlayan Playground'u Duyurdu"
 description: "Google, kodlama bilgisi gerektirmeyen ve yazılı komutlarla oyun oluşturmaya imkan tanıyan deneysel platformu Playground'u kullanıma sundu."
 date: 2026-10-11T03:06:03+03:00
 category: gundem

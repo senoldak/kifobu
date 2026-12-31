@@ -1,5 +1,5 @@
 ---
-title: "EasyPost, American Drive ile birleşerek Nasdaq'ta halka açılmayı planlıyor"
+title: "EasyPost, American Drive ile Birleşerek Nasdaq'ta Halka Açılmayı Planlıyor"
 description: "Kargo teknolojisi şirketi EasyPost, American Drive Acquisition Company ile yaptığı birleşme anlaşması sonucunda 576 milyon dolar değerlemeyle Nasdaq'ta işlem görmeye hazırlanıyor."
 date: 2026-11-19T06:20:54+03:00
 category: girisimler

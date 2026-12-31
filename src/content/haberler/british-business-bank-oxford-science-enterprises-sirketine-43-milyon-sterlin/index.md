@@ -1,5 +1,5 @@
 ---
-title: "British Business Bank, Oxford Science Enterprises şirketine 43 milyon sterlin yatırım yaptı"
+title: "British Business Bank, Oxford Science Enterprises Şirketine 43 Milyon Sterlin Yatırım Yaptı"
 description: "British Business Bank, Oxford Üniversitesi araştırmalarını girişime dönüştüren Oxford Science Enterprises'a 43 milyon sterlin yatırım yaparak hisse aldı."
 date: 2026-11-24T06:20:52+03:00
 category: yatirimlar

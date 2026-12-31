@@ -1,5 +1,5 @@
 ---
-title: "GHGSat, Mitsubishi Electric, MUFG Bank ve Climate Investment'tan yatırım aldı"
+title: "GHGSat, Mitsubishi Electric, MUFG Bank ve Climate Investment'tan Yatırım Aldı"
 description: "Montreal merkezli uydu izleme girişimi GHGSat, sera gazı emisyonlarını ölçen uzay tabanlı teknolojisini geliştirmek üzere yeni bir yatırım aldı."
 date: 2026-11-09T22:20:53+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "triPica, 12,4 milyon euro yatırım aldı"
+title: "triPica, 12,4 Milyon Euro Yatırım Aldı"
 description: "Enerji ve telekomünikasyon şirketlerine faturalandırma yazılımı sunan triPica, TiLT Capital Partners liderliğinde 12,4 milyon euro yatırım aldı."
 date: 2026-11-10T14:20:53+03:00
 category: yatirimlar

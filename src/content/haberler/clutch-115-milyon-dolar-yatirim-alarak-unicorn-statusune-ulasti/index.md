@@ -1,5 +1,5 @@
 ---
-title: "Clutch, 115 milyon dolar yatırım alarak unicorn statüsüne ulaştı"
+title: "Clutch, 115 Milyon Dolar Yatırım Alarak Unicorn Statüsüne Ulaştı"
 description: "Kanada merkezli çevrim içi ikinci el araç perakendecisi Clutch, 1,24 milyar dolar değerleme üzerinden 115 milyon dolar yatırım aldığını duyurdu."
 date: 2026-12-08T14:20:49+03:00
 category: yatirimlar

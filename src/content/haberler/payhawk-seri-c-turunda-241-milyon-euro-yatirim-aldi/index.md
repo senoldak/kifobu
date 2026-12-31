@@ -1,5 +1,5 @@
 ---
-title: "Payhawk, Seri C turunda 241 milyon euro yatırım aldı"
+title: "Payhawk, Seri C Turunda 241 Milyon Euro Yatırım Aldı"
 description: "Harcama yönetimi girişimi Payhawk, Goldman Sachs Alternatives liderliğindeki Seri C turunda 241 milyon euro yatırım topladı."
 date: 2026-11-18T12:20:53+03:00
 category: yatirimlar

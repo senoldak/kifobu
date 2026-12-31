@@ -1,5 +1,5 @@
 ---
-title: "Bumble, Ithaca Holdings tarafından 1,3 milyar dolara satın alınıyor"
+title: "Bumble, Ithaca Holdings Tarafından 1,3 Milyar Dolara Satın Alınıyor"
 description: "Çevrim içi flört platformu Bumble, Ithaca Holdings ile 1,3 milyar dolarlık satın alma anlaşması imzaladı. İşlem tamamlandığında şirket borsadan çekilerek özel bir firma haline gelecek."
 date: 2026-10-13T19:22:37+03:00
 category: girisimler

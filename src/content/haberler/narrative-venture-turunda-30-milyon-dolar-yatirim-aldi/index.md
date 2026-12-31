@@ -1,5 +1,5 @@
 ---
-title: "Narrative, Venture turunda 30 milyon dolar yatırım aldı"
+title: "Narrative, Venture Turunda 30 Milyon Dolar Yatırım Aldı"
 description: "Risk ve uyum süreçleri için yapay zekâ çözümleri geliştiren Narrative, Venture turunda 30 milyon dolar yatırım elde etti."
 date: 2026-12-02T22:20:53+03:00
 category: yatirimlar

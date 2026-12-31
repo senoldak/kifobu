@@ -1,5 +1,5 @@
 ---
-title: "Veri ve yapay zekâ girişimi Databricks 4 milyar dolar topladı"
+title: "Veri ve Yapay Zekâ Girişimi Databricks 4 Milyar Dolar Topladı"
 description: "San Francisco merkezli veri ve yapay zekâ şirketi Databricks, TPG liderliğinde gerçekleştirdiği turda 4 milyar dolar yeni sermaye topladı."
 date: 2026-12-18T16:20:59+03:00
 category: yatirimlar

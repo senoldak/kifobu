@@ -5,11 +5,11 @@ import Base from '../layouts/Base.astro';
 import Yol from '../components/Yol.astro';
 ---
 
-<Base title="Haberlerde ara" description="kifobu haberlerinde başlık, spot ve bölüme göre arama." noindex>
+<Base title="Haberlerde Ara" description="kifobu haberlerinde başlık, spot ve bölüme göre arama." noindex>
   <article class="makale arama">
       <Yol adimlar={[{ ad: 'Anasayfa', url: '/' }, { ad: 'Arama' }]} />
       <header class="makale-bas">
-        <h1>Haberlerde ara</h1>
+        <h1>Haberlerde Ara</h1>
       </header>
       <form class="arama-form" action="/arama/" method="get" role="search">
         <label for="arama-q">Aranacak kelimeler</label>

@@ -1,5 +1,5 @@
 ---
-title: "Patientdesk.ai, yeni Türkçe ses modeli Alania-2'yi duyurdu"
+title: "Patientdesk.ai, Yeni Türkçe Ses Modeli Alania-2'yi Duyurdu"
 description: "Türk kurucuların girişim şirketi Patientdesk.ai, telefon görüşmeleri için geliştirdiği 488 milyon parametrelik ses modeli Alania-2'yi erişime açtı."
 date: 2026-10-12T19:52:27+03:00
 category: yapay-zeka

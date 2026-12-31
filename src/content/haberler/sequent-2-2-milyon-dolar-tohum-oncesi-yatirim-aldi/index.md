@@ -1,5 +1,5 @@
 ---
-title: "Sequent, 2,2 milyon dolar tohum öncesi yatırım aldı"
+title: "Sequent, 2,2 Milyon Dolar Tohum Öncesi Yatırım Aldı"
 description: "Yazılım güvenliğini matematiksel kanıtlarla sağlayan yapay zekâ girişimi Sequent, tohum öncesi yatırım turunu tamamladı."
 date: 2026-11-25T10:20:56+03:00
 category: yatirimlar

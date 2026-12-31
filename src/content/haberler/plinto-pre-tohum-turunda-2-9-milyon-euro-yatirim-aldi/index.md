@@ -1,5 +1,5 @@
 ---
-title: "Plinto, pre-Tohum turunda 2,9 milyon euro yatırım aldı"
+title: "Plinto, Pre-Tohum Turunda 2,9 Milyon Euro Yatırım Aldı"
 description: "Kopenhag merkezli yapay zekâ girişimi Plinto, şirketlerin finansal işlemlerindeki hataları tespit edip çözmek için People Ventures ve Emblem liderliğinde yatırım topladı."
 date: 2026-10-20T10:20:54+03:00
 category: yatirimlar

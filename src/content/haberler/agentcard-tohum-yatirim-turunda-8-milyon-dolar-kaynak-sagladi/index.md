@@ -1,5 +1,5 @@
 ---
-title: "Agentcard, tohum yatırım turunda 8 milyon dolar kaynak sağladı"
+title: "Agentcard, Tohum Yatırım Turunda 8 Milyon Dolar Kaynak Sağladı"
 description: "Yapay zekâ ajanlarının internetten alışveriş yapmasını sağlayan ödeme altyapısı Agentcard, 8 milyon dolar tohum yatırım aldı."
 date: 2026-11-13T18:20:53+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Sentetik grafit girişimi Terrion 13,25 milyon dolar topladı"
+title: "Sentetik Grafit Girişimi Terrion 13,25 Milyon Dolar Topladı"
 description: "Amerikan kömüründen sentetik grafit üreten Terrion, 13,25 milyon dolar tohum yatırım turuyla faaliyetlerini duyurdu."
 date: 2026-12-17T00:20:54+03:00
 category: yatirimlar

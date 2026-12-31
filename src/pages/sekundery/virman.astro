@@ -13,7 +13,7 @@ import { tumAnahtarlar } from '../../lib/sekundery-veri.mjs';
 const V = virman as any;
 const { donemler, sirketler, donemMedyan, donemSayi, tumMedyan } = virmanOzeti(V, new Date().toISOString().slice(0, 10));
 const son = donemler.length - 1;
-const baslik = 'Virman süreleri';
+const baslik = 'Virman Süreleri';
 const aciklama = 'İlan dönemlerinden sonra girişimlerin pay virmanını tamamladığını kaç günde duyurduğu: dönem dönem medyan ve girişim girişim bütün dönemler.';
 const adimlar = [{ ad: 'Anasayfa', url: '/' }, { ad: 'Sekundery', url: '/sekundery/' }, { ad: 'Virman', url: '/sekundery/virman/' }];
 
@@ -44,7 +44,7 @@ const satirlar = [...sirketler].sort(([a], [b]) => a.localeCompare(b, 'tr')).map
     <SekunderyMenu etkin="virman" />
     <header class="vs-bas">
       <p class="vs-etiket">SEKUNDERY · VİRMAN</p>
-      <h1>Virman süreleri</h1>
+      <h1>Virman Süreleri</h1>
       <p class="vs-spot">Her ilan döneminden sonra girişimin, el değiştiren payları yatırımcı hesaplarına aktardığını ("Pay Virman Tamamlanma Duyurusu") kaç günde duyurduğu. Temmuz 2024'ten bugüne {donemler.length} dönem, {sirketler.length} girişim.</p>
     </header>
 
@@ -55,7 +55,7 @@ const satirlar = [...sirketler].sort(([a], [b]) => a.localeCompare(b, 'tr')).map
       <div><dt>Bütün dönemlerin medyanı</dt><dd>{sayiYaz(tumMedyan)} <small>gün</small></dd></div>
     </dl>
 
-    <h2>Dönem dönem medyan süre</h2>
+    <h2>Dönem Dönem Medyan Süre</h2>
     <p class="vs-a">Her sütun bir ilan dönemi (açılış ayı). Sarı: son dönem; virmanları bitmemiş olabilir, sayı artabilir.</p>
     <figure class="vs-fig">
       <svg viewBox={`0 0 ${G.w} ${G.h}`} role="img" aria-label="Dönemlere göre medyan virman süresi">
@@ -79,13 +79,13 @@ const satirlar = [...sirketler].sort(([a], [b]) => a.localeCompare(b, 'tr')).map
     </figure>
 
     <DonemSutun
-      baslik="Virman duyurusu yapan girişim"
+      baslik="Virman Duyurusu Yapan Girişim"
       alt="Her ilan döneminden sonra pay virmanını tamamladığını duyuran girişim sayısı"
-      noktalar={donemler.map((d: any, i: number) => ({ tarih: d.acilis, deger: donemSayi[i], baslik: `${uzunTarih(d.acilis)} dönemi: ${donemSayi[i]} girişim` }))}
+      noktalar={donemler.map((d: any, i: number) => ({ tarih: d.acilis, deger: donemSayi[i], baslik: `${uzunTarih(d.acilis)} Dönemi: ${donemSayi[i]} Girişim` }))}
       birim="girişim"
     />
 
-    <h2>Girişim girişim, bütün dönemler</h2>
+    <h2>Girişim Girişim, Bütün Dönemler</h2>
     <p class="vs-a">Satır: girişim. Sütun: dönem, en eskiden en yeniye. Hücre: virman duyurusuna kadar geçen gün. Nokta: o dönemde duyuru yok. Başlığa tıklayınca sıralanır.</p>
     <div class="vs-arac">
       <label><span class="gorunmez">Girişim ara</span><input type="search" placeholder="Kod ya da unvan ara" data-ara autocomplete="off" /></label>

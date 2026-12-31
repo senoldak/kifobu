@@ -1,5 +1,5 @@
 ---
-title: "First Circle Capital, 26 milyon dolar büyüklüğündeki fonunu kapattı"
+title: "First Circle Capital, 26 Milyon Dolar Büyüklüğündeki Fonunu Kapattı"
 description: "Girişim sermayesi fonu First Circle Capital, erken aşama fintech girişimlerine odaklanan First Circle Africa Fund I fonu için 26 milyon dolar topladı."
 date: 2026-11-19T14:21:01+03:00
 category: yatirimlar

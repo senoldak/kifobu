@@ -1,5 +1,5 @@
 ---
-title: "Burro, Seri C turunda 30 milyon dolar yatırım aldı"
+title: "Burro, Seri C Turunda 30 Milyon Dolar Yatırım Aldı"
 description: "Dış mekân otonom robotik çözümleri geliştiren Burro, Seri C yatırım turunda 30 milyon dolar fon topladı. Şirket, yeni sermayeyi üretim kapasitesini artırmak ve Avrupa pazarına açılmak için kullanacak."
 date: 2026-12-08T22:20:50+03:00
 category: yatirimlar

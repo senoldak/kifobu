@@ -1,5 +1,5 @@
 ---
-title: "Lumaril, Seri A turunda 66 milyon dolar yatırım aldı"
+title: "Lumaril, Seri A Turunda 66 Milyon Dolar Yatırım Aldı"
 description: "Endüstriyel yapay zekâ platformu Lumaril, 400 milyon dolar değerlemeyle 66 milyon dolar Seri A yatırım topladı."
 date: 2026-11-02T06:20:58+03:00
 category: yatirimlar

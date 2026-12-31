@@ -1,5 +1,5 @@
 ---
-title: "Youthall'un yapay zeka destekli işe alım platformu Hireall kullanıma açıldı"
+title: "Youthall'un Yapay Zeka Destekli İşe Alım Platformu Hireall Kullanıma Açıldı"
 description: "Youthall ekosisteminin 12 yıllık deneyimiyle geliştirilen Hireall, işe alım süreçlerini tek bir merkezde topluyor."
 date: 2026-10-12T17:21:58+03:00
 category: girisimler

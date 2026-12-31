@@ -1,5 +1,5 @@
 ---
-title: "Otonom su altı aracı girişimi Strydent 15,3 milyon dolar yatırım aldı"
+title: "Otonom Su Altı Aracı Girişimi Strydent 15,3 Milyon Dolar Yatırım Aldı"
 description: "Strydent Autonomous Technologies, geliştirdiği taşınabilir otonom su altı araçları için tohum yatırım turunu 15,3 milyon dolarla tamamladı."
 date: 2026-12-16T22:20:51+03:00
 category: yatirimlar

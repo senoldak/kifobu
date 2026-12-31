@@ -1,5 +1,5 @@
 ---
-title: "Yazılım ürünleri Cyber Resilience Act düzenlemesine hazır mı"
+title: "Yazılım Ürünleri Cyber Resilience Act Düzenlemesine Hazır mı"
 description: "Avrupa Birliği'nin dijital ürünleri kapsayan siber güvenlik düzenlemesi Cyber Resilience Act, üreticilere yeni yükümlülükler getiriyor"
 date: 2026-10-13T15:23:42+03:00
 category: mevzuat

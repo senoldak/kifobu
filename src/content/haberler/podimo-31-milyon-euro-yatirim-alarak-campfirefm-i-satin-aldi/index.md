@@ -1,5 +1,5 @@
 ---
-title: "Podimo, 31 milyon euro yatırım alarak CampfireFM'i satın aldı"
+title: "Podimo, 31 Milyon Euro Yatırım Alarak CampfireFM'i Satın Aldı"
 description: "Danimarka merkezli ses ve podcast platformu Podimo, mevcut ortaklarının katıldığı turda 31 milyon euro finansman sağladı ve Berlin merkezli CampfireFM'i bünyesine kattı."
 date: 2026-12-04T10:20:47+03:00
 category: yatirimlar

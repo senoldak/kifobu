@@ -1,5 +1,5 @@
 ---
-title: "Green Flag Ventures, ikinci fonunun ilk kapanışında 20 milyon euro topladı"
+title: "Green Flag Ventures, İkinci Fonunun İlk Kapanışında 20 Milyon Euro Topladı"
 description: "Green Flag Ventures, Ukrayna ve Avrupa odaklı ikinci fonunun ilk kapanışını 30 yatırımcıdan 20 milyon euroyu aşkın bir tutarla gerçekleştirdi."
 date: 2026-12-02T16:20:53+03:00
 category: yatirimlar

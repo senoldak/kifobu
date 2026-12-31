@@ -1,5 +1,5 @@
 ---
-title: "Jenni AI, Digital Science tarafından satın alındı"
+title: "Jenni AI, Digital Science Tarafından Satın Alındı"
 description: "Akademik yapay zekâ yazım platformu Jenni AI, araştırma teknolojileri şirketi Digital Science tarafından satın alındı."
 date: 2026-10-31T18:21:06+03:00
 category: girisimler

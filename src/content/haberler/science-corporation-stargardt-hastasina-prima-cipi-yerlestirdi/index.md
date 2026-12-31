@@ -1,5 +1,5 @@
 ---
-title: "Science Corporation Stargardt hastasına PRIMA çipi yerleştirdi"
+title: "Science Corporation Stargardt Hastasına PRIMA Çipi Yerleştirdi"
 description: "Science Corporation, görme yetisini geri kazandıran PRIMA çipini ilk Stargardt hastasına yerleştirdiğini duyurdu."
 date: 2026-10-14T03:20:19+03:00
 category: girisimler

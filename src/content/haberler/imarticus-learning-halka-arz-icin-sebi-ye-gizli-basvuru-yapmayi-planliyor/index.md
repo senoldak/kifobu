@@ -1,5 +1,5 @@
 ---
-title: "Imarticus Learning, halka arz için SEBI'ye gizli başvuru yapmayı planlıyor"
+title: "Imarticus Learning, Halka Arz İçin SEBI'ye Gizli Başvuru Yapmayı Planlıyor"
 description: "Edtech girişimi Imarticus Learning, SEBI'ye gizli başvuru yaparak halka arz planlıyor."
 date: 2026-10-26T16:26:04+03:00
 category: girisimler

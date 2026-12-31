@@ -1,5 +1,5 @@
 ---
-title: "Pedestal AI, 4,7 milyon dolar tohum yatırım aldı"
+title: "Pedestal AI, 4,7 Milyon Dolar Tohum Yatırım Aldı"
 description: "Tedarik zinciri süreçlerini yapay zekâ ajanlarıyla optimize etmeyi hedefleyen Pedestal AI, Eclipse liderliğindeki yatırım turunda 4,7 milyon dolar fon sağladı."
 date: 2026-11-17T22:20:54+03:00
 category: yatirimlar

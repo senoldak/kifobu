@@ -1,5 +1,5 @@
 ---
-title: "Warhound, tohum yatırım turunda 200 milyon dolar elde etti"
+title: "Warhound, Tohum Yatırım Turunda 200 Milyon Dolar Elde Etti"
 description: "Savunma ve biyoteknoloji alanında çalışmalar yürüten Warhound, yaptığı tohum yatırım turunda 200 milyon dolar toplayarak 1,2 milyar dolar değerlemeye ulaştı."
 date: 2026-10-23T18:21:05+03:00
 category: yatirimlar

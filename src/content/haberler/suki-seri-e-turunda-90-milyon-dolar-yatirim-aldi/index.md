@@ -1,5 +1,5 @@
 ---
-title: "Suki, Seri E turunda 90 milyon dolar yatırım aldı"
+title: "Suki, Seri E Turunda 90 Milyon Dolar Yatırım Aldı"
 description: "Sağlık odaklı yapay zekâ girişimi Suki, Seri E finansman turunda 90 milyon dolar yatırım topladı."
 date: 2026-10-20T18:20:57+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "LionVolt, Seri A turunda 31 milyon euro yatırım aldı"
+title: "LionVolt, Seri A Turunda 31 Milyon Euro Yatırım Aldı"
 description: "Hollandalı derin teknoloji girişimi LionVolt, lityum-metal pil teknolojisini geliştirmek ve üretimini artırmak için Seri A turunda 31 milyon euro topladı."
 date: 2026-12-02T08:20:49+03:00
 category: yatirimlar

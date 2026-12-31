@@ -1,5 +1,5 @@
 ---
-title: "Monzo, satış ve özel sermaye görüşmelerinin ardından yedi buçuk milyar sterlin değerlemeyle finansman arayışında"
+title: "Monzo, Satış ve Özel Sermaye Görüşmelerinin Ardından Yedi Buçuk Milyar Sterlin Değerlemeyle Finansman Arayışında"
 description: "Nubank'ın satın alma teklifinin ve özel sermaye firmalarıyla yürütülen görüşmelerin sonuçlanmaması üzerine dijital banka Monzo, yedi buçuk milyar sterlin değerlemeyle yeni bir finansman turuna hazırlanıyor."
 date: 2026-11-06T14:20:50+03:00
 category: yatirimlar

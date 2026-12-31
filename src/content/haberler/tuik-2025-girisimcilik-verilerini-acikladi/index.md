@@ -1,5 +1,5 @@
 ---
-title: "TÜİK 2025 girişimcilik verilerini açıkladı"
+title: "TÜİK 2025 Girişimcilik Verilerini Açıkladı"
 description: "Türkiye İstatistik Kurumu, 2025 yılına ait girişimcilik ve iş demografisi verilerini yayımladı; yeni kurulan girişimlerin toplam istihdamdaki payı %5,1 olarak kaydedildi."
 date: 2026-12-16T18:21:11+03:00
 category: analiz

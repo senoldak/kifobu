@@ -1,5 +1,5 @@
 ---
-title: "Avrupa teknoloji girişimleri 6 milyar euro yatırım aldı"
+title: "Avrupa Teknoloji Girişimleri 6 Milyar Euro Yatırım Aldı"
 description: "Avrupa teknoloji ekosisteminde yatırım hacmi 6 milyar euro seviyesine ulaştı. Birleşik Krallık pazar liderliğini korurken, sağlık teknolojileri en çok fonlanan sektör oldu."
 date: 2026-11-17T06:20:59+03:00
 category: analiz

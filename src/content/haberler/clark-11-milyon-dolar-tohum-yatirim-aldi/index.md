@@ -1,5 +1,5 @@
 ---
-title: "Clark, 11 milyon dolar tohum yatırım aldı"
+title: "Clark, 11 Milyon Dolar Tohum Yatırım Aldı"
 description: "Muhasebe ve denetim sektörü için yazılım geliştiren yapay zekâ girişimi Clark, 11 milyon dolar tutarında tohum yatırım aldı."
 date: 2026-11-04T20:20:53+03:00
 category: yatirimlar

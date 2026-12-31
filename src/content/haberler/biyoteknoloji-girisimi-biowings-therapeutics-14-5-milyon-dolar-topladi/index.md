@@ -1,5 +1,5 @@
 ---
-title: "Biyoteknoloji girişimi Biowings Therapeutics 14,5 milyon dolar topladı"
+title: "Biyoteknoloji Girişimi Biowings Therapeutics 14,5 Milyon Dolar Topladı"
 description: "Yapay zekâ tabanlı protein mühendisliği alanında faaliyet gösteren Biowings Therapeutics, Qiming Venture Partners liderliğinde düzenlenen tohum turunda 14,5 milyon dolar yatırım aldı."
 date: 2026-12-19T06:20:56+03:00
 category: yatirimlar

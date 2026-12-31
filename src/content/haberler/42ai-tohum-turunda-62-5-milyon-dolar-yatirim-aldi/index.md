@@ -1,5 +1,5 @@
 ---
-title: "42AI, tohum turunda 62,5 milyon dolar yatırım aldı"
+title: "42AI, Tohum Turunda 62,5 Milyon Dolar Yatırım Aldı"
 description: "İnsan davranışlarını tahmin edebilen davranışsal dünya modeli geliştiren 42AI, gizlilik sürecini sonlandırarak 62,5 milyon dolar tutarında tohum yatırımı açıkladı."
 date: 2026-11-02T20:21:00+03:00
 category: yatirimlar

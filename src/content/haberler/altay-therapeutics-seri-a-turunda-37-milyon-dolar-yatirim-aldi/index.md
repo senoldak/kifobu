@@ -1,5 +1,5 @@
 ---
-title: "Altay Therapeutics, Seri A turunda 37 milyon dolar yatırım aldı"
+title: "Altay Therapeutics, Seri A Turunda 37 Milyon Dolar Yatırım Aldı"
 description: "Biyoteknoloji girişimi Altay Therapeutics, kas distrofisi tedavisinde kullanılacak adayını klinik aşamaya taşımak için 37 milyon dolar topladı."
 date: 2026-10-20T16:21:21+03:00
 category: yatirimlar

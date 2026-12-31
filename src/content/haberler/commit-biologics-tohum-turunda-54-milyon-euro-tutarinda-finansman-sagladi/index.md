@@ -1,5 +1,5 @@
 ---
-title: "Commit Biologics, tohum turunda 54 milyon euro tutarında finansman sağladı"
+title: "Commit Biologics, Tohum Turunda 54 Milyon Euro Tutarında Finansman Sağladı"
 description: "Danimarka merkezli biyoteknoloji girişimi Commit Biologics, kanser ve otoimmün hastalık tedavileri geliştirilmesini ilerletmek için 54 milyon euro ve 60 milyon dolar tutarında tohum finansmanı elde etti."
 date: 2026-11-18T06:20:49+03:00
 category: yatirimlar

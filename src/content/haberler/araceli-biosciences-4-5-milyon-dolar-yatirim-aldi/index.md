@@ -1,5 +1,5 @@
 ---
-title: "Araceli Biosciences, 4,5 milyon dolar yatırım aldı"
+title: "Araceli Biosciences, 4,5 Milyon Dolar Yatırım Aldı"
 description: "Araceli Biosciences, insan hücresi tabanlı ilaç test platformunu geliştirmek için 4,5 milyon dolar tutarında finansman sağladı."
 date: 2026-11-12T22:20:53+03:00
 category: yatirimlar

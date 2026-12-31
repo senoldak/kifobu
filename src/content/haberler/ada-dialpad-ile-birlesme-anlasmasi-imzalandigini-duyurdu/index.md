@@ -1,5 +1,5 @@
 ---
-title: "Ada, Dialpad ile birleşme anlaşması imzalandığını duyurdu"
+title: "Ada, Dialpad ile Birleşme Anlaşması İmzalandığını Duyurdu"
 description: "Toronto merkezli müşteri hizmetleri teknolojileri şirketi Ada, yapay zekâ odaklı yazılımlar sunan ABD'li Dialpad ile birleşiyor."
 date: 2026-11-04T22:20:54+03:00
 category: girisimler

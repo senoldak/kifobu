@@ -1,5 +1,5 @@
 ---
-title: "Agon, Seri A turunda 450 milyon dolar değerlemeyle 70 milyon dolar yatırım aldı"
+title: "Agon, Seri A Turunda 450 Milyon Dolar Değerlemeyle 70 Milyon Dolar Yatırım Aldı"
 description: "Londra merkezli savunma yapay zekâsı girişimi Agon, Northzone liderliğinde gerçekleştirilen Seri A turunda 70 milyon dolar yatırım topladı."
 date: 2026-11-23T14:20:49+03:00
 category: yatirimlar

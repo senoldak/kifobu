@@ -1,5 +1,5 @@
 ---
-title: "Avusturyalı yapay zekâ girişimleri 2026 yılında 92,1 milyon euro topladı"
+title: "Avusturyalı Yapay Zekâ Girişimleri 2026 Yılında 92,1 Milyon Euro Topladı"
 description: "Yayımlanan AI Landscape Austria raporuna göre Avusturya'daki yapay zekâ girişimleri 2026 yılında gerçekleştirilen 17 yatırım turunda toplam 92,1 milyon euro fon elde etti."
 date: 2026-12-16T14:20:48+03:00
 category: analiz

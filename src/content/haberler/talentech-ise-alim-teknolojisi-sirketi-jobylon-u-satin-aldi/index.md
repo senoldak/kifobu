@@ -1,5 +1,5 @@
 ---
-title: "Talentech, işe alım teknolojisi şirketi Jobylon'u satın aldı"
+title: "Talentech, İşe Alım Teknolojisi Şirketi Jobylon'u Satın Aldı"
 description: "Talentech, Kuzey Avrupa ve Benelux bölgesindeki büyüme stratejisi doğrultusunda işe alım platformu Jobylon'u bünyesine kattı."
 date: 2026-12-05T08:21:02+03:00
 category: girisimler

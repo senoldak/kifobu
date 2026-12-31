@@ -1,5 +1,5 @@
 ---
-title: "BharatPe, yaklaşık 100 milyon dolar yatırım turu için Tiger Global ile görüşmeler yürütüyor"
+title: "BharatPe, Yaklaşık 100 Milyon Dolar Yatırım Turu İçin Tiger Global ile Görüşmeler Yürütüyor"
 description: "Hindistan merkezli fintech girişimi BharatPe, yeni yatırım turu kapsamında yaklaşık 100 milyon dolar toplamak üzere Tiger Global ile görüşmeler gerçekleştiriyor."
 date: 2026-12-03T08:20:50+03:00
 category: yatirimlar

@@ -3,7 +3,7 @@ date: 2026-11-30T08:00:00+03:00
 yaziTuru: referans
 kjede: {"runder":{"grafik":1,"redaksiyon":2,"yazim":1},"kontrollert":80,"hentet":0}
 uretim: yazi-isleri
-title: "GSYO nedir: aktifinin çoğunu girişim sermayesine ayıran ortaklık"
+title: "GSYO Nedir: Aktifinin Çoğunu Girişim Sermayesine Ayıran Ortaklık"
 description: "Girişim sermayesi yatırım ortaklığında asgari sermaye 20 milyon TL'dir; paylarını yalnız nitelikli yatırımcılara satan ortaklıkta bu sınır 5 milyon TL'ye iner. Yatırım ve çıkış kararları iki iş günü içinde KAP'ta ilan edilir."
 category: analiz
 why_matters: "Tebliğ, bir GSYO'nun aktif toplamının en az %51'inin girişim sermayesi yatırımı olmasını şart koşar. Kalan kısmın nereye gidebileceğini, ortaklığın ne kadar borçlanabileceğini ve ne zaman açıklama yapacağını da aynı kurallar sınırlar."
@@ -18,7 +18,7 @@ Girişim sermayesi yatırım ortaklığı (GSYO), Sermaye Piyasası Kurulu'nun (
 
 Borsadaki ortaklıkların [piyasa değeri ve portföy verisi](/haber/girisim-sermayesi-yatirim-ortakliklari-piyasa-degeri-ve-portfoy/) ayrı bir yazıda yer alıyor. Bu sayfa, o rakamların arkasındaki kuralları bir arada anlatır.
 
-## GSYO nedir?
+## GSYO Nedir?
 
 9 Ekim 2013 tarihli Resmî Gazete'de yayımlanan Girişim Sermayesi Yatırım Ortaklıklarına İlişkin Esaslar Tebliği, ortaklığı bir sermaye piyasası kurumu olarak tanımlar. Tebliğ'e göre ortaklık, “girişim sermayesi yatırımları, sermaye piyasası araçları ve Kurulca belirlenecek diğer varlık ve haklardan oluşan portföyü işletmek amacıyla” kurulur ya da esas sözleşme değişikliğiyle bu yapıya dönüşür. Hukuki biçimi, kayıtlı sermaye sistemine tabi anonim ortaklıktır.
 
@@ -28,7 +28,7 @@ Rehber girişim sermayesini de tanımlar: fon fazlası olan yatırımcıların, 
 
 SPK rehberine göre bu ortaklıkların portföy işletmeciliğinden doğan kazançları “kurumlar vergisinden muaf tutulmuştur”. Rehber bu muafiyeti, devletin teknolojik gelişmeyi ulusal bir sorun olarak görmesine ve SPK düzenlemesine bağlı, halka açık bir yatırım ortaklığı yapısını vergiyle teşvik etmesine bağlar.
 
-## Portföyün ne kadarı girişimlere gitmeli?
+## Portföyün Ne Kadarı Girişimlere Gitmeli?
 
 En az %51. Tebliğ'e göre girişim sermayesi yatırımları ortaklığın aktif toplamının en az %51'ini oluşturmalıdır.
 
@@ -39,7 +39,7 @@ Küçük ve orta ölçekli işletme (KOBİ) şartlarını taşıyan girişim şi
 
 Rehber aynı kuralı başka bir tabanla anlatır: girişim sermayesi dışındaki yatırımlar portföy değerinin %49'unu aşamaz. Rehbere göre portföy değeri, “girişim sermayesi yatırımları ile ikincil piyasalarda işlem gören para ve sermaye piyasası araçları ve ters repo işlemlerinin rayiç değerleri toplamını ifade eder.” Tebliğ'deki %51 aktif toplamına, rehberdeki %49 portföy değerine göre tanımlanır; iki oran farklı tabanlara dayanır.
 
-## Kalan para nereye gidebilir?
+## Kalan Para Nereye Gidebilir?
 
 %49'luk bölüm için rehber izin verilen yatırımları sayar: borsada işlem gören ya da görmek üzere ihraç edilen sermaye piyasası araçları, borsada ters repo, Takasbank Para Piyasası işlemleri, yatırım fonu katılma payları ile Türk lirası ve döviz cinsinden mevduat ve katılma hesabı. Tebliğ bu kalemlerden ikisine aktif toplamına göre ayrı tavan koyar. Türk lirası ve döviz cinsinden vadeli ve vadesiz mevduat ile katılma hesabı en çok %20 olabilir. Tek bir ihraççının sermaye piyasası araçları ise en çok %10'dur.
 
@@ -55,7 +55,7 @@ Borçlanmanın sınırı, halka arz eden ortaklıklar için Tebliğ ekindeki kon
 
 Masraflar da sınırlıdır. Ortaklığın dışarıdan aldığı hizmetlerin ücretleri, performans ücreti hariç, son yıllık aktif toplamının %2,5'ini geçemez. Portföy yönetim şirketine ödenebilecek performans ücreti, çıkış tutarı ile yatırım maliyeti arasındaki fark üzerinden bulunan tutarın en çok %20'sidir.
 
-## Kuruluş için ne kadar sermaye gerekir?
+## Kuruluş İçin Ne Kadar Sermaye Gerekir?
 
 20 milyon TL. Tebliğ'e göre kuruluşta başlangıç sermayesi, var olan bir şirketin dönüşümünde ise ödenmiş ya da çıkarılmış sermaye ile özsermayenin her biri bu tutardan az olamaz. Paylarını yalnız nitelikli yatırımcılara satan ortaklıkta alt sınır 5 milyon TL'dir. Aradaki fark 15 milyon TL; genel alt sınır, ötekinin 4 katıdır.
 
@@ -75,7 +75,7 @@ Rehbere göre ortaklık, esas sözleşmesiyle halka arzı yalnız nitelikli yat�
 
 *Kaynak: SPK, Girişim Sermayesi Yatırım Ortaklıklarına İlişkin Esaslar Tebliği ve tanıtım rehberi.*
 
-## Nasıl denetlenir, ne zaman açıklama yapar?
+## Nasıl Denetlenir, Ne Zaman Açıklama Yapar?
 
 Ortaklığın yatırım ve çıkış kararları, sözleşmeler gibi belgeler altı iş günü içinde Kurula gönderilir. Girişim şirketine yatırım ve çıkış kararları gibi bilgiler ise iki iş günü içinde Kamuyu Aydınlatma Platformu'nda (KAP) ilan edilir.
 
@@ -90,7 +90,7 @@ Finansal raporların açıklanma sürelerini rehber, ortaklığın konsolide tab
 
 *Açıklama süresi, gün. Kaynak: SPK, GSYO tanıtım rehberi (17.05.2022).*
 
-## Rakamlar neyi ölçüyor?
+## Rakamlar Neyi Ölçüyor?
 
 Bu sayfadaki oranlar ve tutarlar Tebliğ'in ve SPK tanıtım rehberinin koyduğu kurallardır; tek tek ortaklıkların bugünkü portföyünü ya da sermayesini göstermez. Girişim sermayesi payı ve sermaye tutarları alt sınırdır; öbür yatırım oranları, borç oranları ve ücretler üst sınırdır.
 

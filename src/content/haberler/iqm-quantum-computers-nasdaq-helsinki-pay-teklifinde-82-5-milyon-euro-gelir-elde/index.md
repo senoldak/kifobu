@@ -1,5 +1,5 @@
 ---
-title: "IQM Quantum Computers, Nasdaq Helsinki pay teklifinde 82,5 milyon euro gelir elde etti"
+title: "IQM Quantum Computers, Nasdaq Helsinki Pay Teklifinde 82,5 Milyon Euro Gelir Elde Etti"
 description: "Finlandiya merkezli kuantum bilişim şirketi IQM Quantum Computers, Nasdaq Helsinki borsasındaki ilk pay teklifiyle 82,5 milyon euro brüt gelir sağladı"
 date: 2026-12-08T22:20:50+03:00
 category: girisimler

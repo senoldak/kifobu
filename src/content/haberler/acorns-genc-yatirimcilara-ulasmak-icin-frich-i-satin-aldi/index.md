@@ -1,5 +1,5 @@
 ---
-title: "Acorns, genç yatırımcılara ulaşmak için Frich'i satın aldı"
+title: "Acorns, Genç Yatırımcılara Ulaşmak İçin Frich'i Satın Aldı"
 description: "ABD merkezli finans platformu Acorns, 1,6 milyon üyeye sahip finansal eğitim topluluğu Frich'i bünyesine kattı."
 date: 2026-10-19T18:20:57+03:00
 category: girisimler

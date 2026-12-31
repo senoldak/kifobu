@@ -1,5 +1,5 @@
 ---
-title: "Zevia, GP Investments'tan 20 milyon dolar büyüme sermayesi yatırımı aldı"
+title: "Zevia, GP Investments'tan 20 Milyon Dolar Büyüme Sermayesi Yatırımı Aldı"
 description: "Zevia, stratejik yenilenme sürecini desteklemek amacıyla GP Investments'tan 20 milyon dolar büyüme sermayesi yatırımı aldı."
 date: 2026-10-24T00:21:01+03:00
 category: yatirimlar

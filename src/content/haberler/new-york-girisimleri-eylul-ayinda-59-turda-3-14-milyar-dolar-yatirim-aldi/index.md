@@ -1,5 +1,5 @@
 ---
-title: "New York girişimleri eylül ayında 59 turda 3,14 milyar dolar yatırım aldı"
+title: "New York Girişimleri Eylül Ayında 59 Turda 3,14 Milyar Dolar Yatırım Aldı"
 description: "New York merkezli girişimler eylül ayında bir önceki aya göre yüzde 274 artışla 3,14 milyar dolar yatırım topladı."
 date: 2026-10-26T20:21:02+03:00
 category: analiz

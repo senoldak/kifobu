@@ -1,5 +1,5 @@
 ---
-title: "Linkener, platformunu büyütmek için yedi buçuk milyon euro yatırım aldı"
+title: "Linkener, Platformunu Büyütmek İçin Yedi Buçuk Milyon Euro Yatırım Aldı"
 description: "Enerji teknolojileri girişimi Linkener, yeni bir yatırım turunda finansman sağladı."
 date: 2026-10-19T14:20:56+03:00
 category: yatirimlar

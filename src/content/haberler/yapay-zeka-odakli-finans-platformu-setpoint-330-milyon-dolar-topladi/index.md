@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ odaklı finans platformu Setpoint 330 milyon dolar topladı"
+title: "Yapay Zekâ Odaklı Finans Platformu Setpoint 330 Milyon Dolar Topladı"
 description: "Varlık destekli finans sektöründe faaliyet gösteren Setpoint, Avrupa pazarına açılmak ve yapay zekâ ürünlerini geliştirmek amacıyla 330 milyon dolar büyüme sermayesi yatırımı aldı."
 date: 2026-12-10T14:20:52+03:00
 category: yatirimlar

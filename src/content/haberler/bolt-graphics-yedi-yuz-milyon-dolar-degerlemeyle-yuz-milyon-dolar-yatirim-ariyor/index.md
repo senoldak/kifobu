@@ -1,5 +1,5 @@
 ---
-title: "Bolt Graphics, yedi yüz milyon dolar değerlemeyle yüz milyon dolar yatırım arıyor"
+title: "Bolt Graphics, Yedi Yüz Milyon Dolar Değerlemeyle Yüz Milyon Dolar Yatırım Arıyor"
 description: "Yapay zekâ odaklı olmayan çip geliştirme çalışmalarına odaklanan Bolt Graphics, Zeus grafik işlemcisi için yaklaşık yüz milyon dolar toplamaya çalışıyor."
 date: 2026-10-17T18:36:52+03:00
 category: yatirimlar

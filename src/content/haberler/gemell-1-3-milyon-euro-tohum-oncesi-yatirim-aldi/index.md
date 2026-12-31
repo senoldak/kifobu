@@ -1,5 +1,5 @@
 ---
-title: "Gemell, 1,3 milyon euro tohum öncesi yatırım aldı"
+title: "Gemell, 1,3 Milyon Euro Tohum Öncesi Yatırım Aldı"
 description: "İrlanda merkezli derin teknoloji girişimi Gemell, tekstil üretiminde dijital ikiz teknolojisiyle numune atıklarını azaltmak için 1,3 milyon euro tohum öncesi yatırım topladı."
 date: 2026-12-03T12:20:59+03:00
 category: yatirimlar

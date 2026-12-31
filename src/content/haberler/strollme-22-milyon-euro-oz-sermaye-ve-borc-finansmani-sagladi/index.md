@@ -1,5 +1,5 @@
 ---
-title: "StrollMe, 22 milyon euro öz sermaye ve borç finansmanı sağladı"
+title: "StrollMe, 22 Milyon Euro Öz Sermaye ve Borç Finansmanı Sağladı"
 description: "Çocuk ürünleri abonelik platformu StrollMe, Avrupa'daki büyümesini hızlandırmak ve kiralama filosunu genişletmek amacıyla 22 milyon euro finansman sağladı."
 date: 2026-10-29T16:21:02+03:00
 category: yatirimlar

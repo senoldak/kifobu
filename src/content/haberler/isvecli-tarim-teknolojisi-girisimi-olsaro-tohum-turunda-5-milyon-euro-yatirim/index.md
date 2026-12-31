@@ -1,5 +1,5 @@
 ---
-title: "İsveçli tarım teknolojisi girişimi OlsAro tohum turunda 5 milyon euro yatırım aldı"
+title: "İsveçli Tarım Teknolojisi Girişimi OlsAro Tohum Turunda 5 Milyon Euro Yatırım Aldı"
 description: "İklim şartlarına dayanıklı tarım ürünleri geliştiren İsveç merkezli OlsAro, Industrifonden ve Nordic Foodtech VC liderliğinde 5 milyon euro tohum yatırımı topladı."
 date: 2026-10-14T09:20:24+03:00
 category: yatirimlar

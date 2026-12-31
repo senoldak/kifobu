@@ -1,5 +1,5 @@
 ---
-title: "Adsilico, Seri A turunda 10 milyon sterlin yatırım aldı"
+title: "Adsilico, Seri A Turunda 10 Milyon Sterlin Yatırım Aldı"
 description: "Leeds Üniversitesi spinout'u adsilico, tıbbi cihaz testlerindeki çeşitlilik açığını kapatmak amacıyla gerçekleştirdiği Seri A turunda 10 milyon sterlin yatırım topladı."
 date: 2026-10-26T20:21:02+03:00
 category: yatirimlar

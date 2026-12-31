@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ tabanlı halkla ilişkiler girişimi Honeyjar tanıtıldı"
+title: "Yapay Zekâ Tabanlı Halkla İlişkiler Girişimi Honeyjar Tanıtıldı"
 description: "Michelle Masek ve Nadia Jamshidi tarafından kurulan Honeyjar, iletişim süreçlerini ve medya ilişkilerini yapay zekâ ile optimize etmeyi amaçlıyor"
 date: 2026-10-12T19:52:27+03:00
 category: yapay-zeka

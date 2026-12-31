@@ -1,5 +1,5 @@
 ---
-title: "Veriqus Group, 40,2 milyon dolar yatırım aldı"
+title: "Veriqus Group, 40,2 Milyon Dolar Yatırım Aldı"
 description: "Hindistan merkezli WealthTech girişimi Veriqus Group, Norwest Venture Partners liderliğindeki turda 40,2 milyon dolar yatırım topladı."
 date: 2026-11-13T12:20:53+03:00
 category: yatirimlar

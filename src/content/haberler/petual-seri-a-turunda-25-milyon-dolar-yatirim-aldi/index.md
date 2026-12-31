@@ -1,5 +1,5 @@
 ---
-title: "Petual, Seri A turunda 25 milyon dolar yatırım aldı"
+title: "Petual, Seri A Turunda 25 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ tabanlı denetim platformu Petual, ICONIQ liderliğinde düzenlenen Seri A turunda 25 milyon dolar yatırım topladı."
 date: 2026-12-03T18:20:54+03:00
 category: yatirimlar

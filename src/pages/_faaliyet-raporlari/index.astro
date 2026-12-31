@@ -38,10 +38,10 @@ const jsonLd = sayfaLd({ site: Astro.site!, yol: '/faaliyet-raporlari/', ad: 'Fa
 const sinif = (y: 'art' | 'az' | 'yok') => (y === 'art' ? 'sayi sayi--artis' : y === 'az' ? 'sayi fin-az' : 'sayi');
 ---
 
-<Base title="Faaliyet raporları: girişim finansalları" description={aciklama}>
+<Base title="Faaliyet Raporları: Girişim Finansalları" description={aciklama}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div slot="tahta" class="kategori-bas">
-    <h1 class="kategori-isim">Faaliyet raporları</h1>
+    <h1 class="kategori-isim">Faaliyet Raporları</h1>
     <p class="kategori-sayi">{satirlar.length} girişimin son raporu · {girisimler.length} girişim izleniyor</p>
   </div>
 
@@ -50,7 +50,7 @@ const sinif = (y: 'art' | 'az' | 'yok') => (y === 'art' ? 'sayi sayi--artis' : y
 
     <section class="bolum bolum-ilk" aria-labelledby="fr-toplu">
       <div class="bolum-bas">
-        <h2 class="bolum-baslik" id="fr-toplu">Toplu tablo</h2>
+        <h2 class="bolum-baslik" id="fr-toplu">Toplu Tablo</h2>
       </div>
       {
         satirlar.length === 0 ? (
@@ -60,7 +60,7 @@ const sinif = (y: 'art' | 'az' | 'yok') => (y === 'art' ? 'sayi sayi--artis' : y
             <p class="dizin-not">Girişimlerin son raporu, satışa göre sıralı.</p>
             <div class="tablo-kap">
               <table class="veri-tablo fin-tablo">
-                <caption class="sr-only">Girişimlerin son faaliyet raporu özeti</caption>
+                <caption class="sr-only">Girişimlerin Son Faaliyet Raporu Özeti</caption>
                 <thead>
                   <tr>
                     <th scope="col">Girişim</th>
@@ -110,12 +110,12 @@ const sinif = (y: 'art' | 'az' | 'yok') => (y === 'art' ? 'sayi sayi--artis' : y
 
     <section class="bolum" aria-labelledby="fr-karne">
       <div class="bolum-bas">
-        <h2 class="bolum-baslik" id="fr-karne">Platform karnesi</h2>
+        <h2 class="bolum-baslik" id="fr-karne">Platform Karnesi</h2>
       </div>
       <p class="dizin-not">Fonlanan girişimlerin faaliyet raporunun platform sayfasında bulunma oranı.</p>
       <div class="tablo-kap">
         <table class="veri-tablo fin-tablo">
-          <caption class="sr-only">Platformlara göre faaliyet raporu bulunma oranı</caption>
+          <caption class="sr-only">Platformlara Göre Faaliyet Raporu Bulunma Oranı</caption>
           <thead>
             <tr>
               <th scope="col">Platform</th>
@@ -164,7 +164,7 @@ const sinif = (y: 'art' | 'az' | 'yok') => (y === 'art' ? 'sayi sayi--artis' : y
 
     <section class="bolum" aria-labelledby="fr-yok">
       <div class="bolum-bas">
-        <h2 class="bolum-baslik" id="fr-yok">2024 raporu platformda bulunamayanlar</h2>
+        <h2 class="bolum-baslik" id="fr-yok">2024 Raporu Platformda Bulunamayanlar</h2>
         <span class="dizin-not fin-say">{yok2024.length} girişim</span>
       </div>
       {
@@ -173,7 +173,7 @@ const sinif = (y: 'art' | 'az' | 'yok') => (y === 'art' ? 'sayi sayi--artis' : y
         ) : (
           <div class="tablo-kap">
             <table class="veri-tablo fin-tablo">
-              <caption class="sr-only">2024 faaliyet raporu bulunamayan girişimler</caption>
+              <caption class="sr-only">2024 Faaliyet Raporu Bulunamayan Girişimler</caption>
               <thead>
                 <tr>
                   <th scope="col">Girişim</th>

@@ -1,5 +1,5 @@
 ---
-title: "Bilt, spor sadakat platformu LAVA'yı 300 milyon dolara satın aldı"
+title: "Bilt, Spor Sadakat Platformu LAVA'yı 300 Milyon Dolara Satın Aldı"
 description: "Konut ve mahalle odaklı sadakat platformu Bilt, spor dünyasına yönelik teknoloji şirketi LAVA'yı bünyesine kattı. Bu satın almayla Bilt, spor takımlarının sadakat programlarını yerel işletmelerle entegre etmeyi hedefliyor."
 date: 2026-11-05T18:20:51+03:00
 category: girisimler

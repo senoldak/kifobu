@@ -1,5 +1,5 @@
 ---
-title: "Neura robotics, Tether liderliğindeki turda 1,4 milyar dolar yatırım aldı"
+title: "Neura Robotics, Tether Liderliğindeki Turda 1,4 Milyar Dolar Yatırım Aldı"
 description: "Almanya merkezli robotik girişimi Neura Robotics, haziran ayında yapılan finansman turunda 1,4 milyar dolara kadar yatırım topladı."
 date: 2026-10-19T14:20:56+03:00
 category: yatirimlar

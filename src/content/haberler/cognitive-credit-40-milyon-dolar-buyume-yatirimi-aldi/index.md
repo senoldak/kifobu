@@ -1,5 +1,5 @@
 ---
-title: "Cognitive Credit, 40 milyon dolar büyüme yatırımı aldı"
+title: "Cognitive Credit, 40 Milyon Dolar Büyüme Yatırımı Aldı"
 description: "Kurumsal kredi verileri ve yapay zekâ tabanlı analitik çözümleri sunan Cognitive Credit, Summit Partners liderliğinde 40 milyon dolar yatırım elde etti."
 date: 2026-10-23T00:20:59+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "2026 üçüncü çeyreğinde aktif girişim yatırımcılarının faaliyet hızı korundu"
+title: "2026 Üçüncü Çeyreğinde Aktif Girişim Yatırımcılarının Faaliyet Hızı Korundu"
 description: "Genel risk sermayesi fonlamasında düşüş yaşanmasına rağmen 2026'nın üçüncü çeyreğinde en aktif yatırımcılar anlaşma hızlarını korudu veya artırdı."
 date: 2026-10-12T01:21:05+03:00
 category: analiz

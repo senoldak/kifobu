@@ -1,5 +1,5 @@
 ---
-title: "Afrika teknoloji sektöründe birçok satın alma işlemi sonuçsuz kaldı"
+title: "Afrika Teknoloji Sektöründe Birçok Satın Alma İşlemi Sonuçsuz Kaldı"
 description: "Afrika teknoloji ekosisteminde birleşme ve satın alma faaliyetleri artsa da, düzenleyici engeller ve finansal zorluklar nedeniyle birçok işlem tamamlanamadı."
 date: 2026-12-15T16:20:51+03:00
 category: analiz

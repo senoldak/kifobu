@@ -1,5 +1,5 @@
 ---
-title: "Kevel, ticaret medyası altyapısını büyütmek için 52 milyon dolar yatırım aldı"
+title: "Kevel, Ticaret Medyası Altyapısını Büyütmek İçin 52 Milyon Dolar Yatırım Aldı"
 description: "Yapay zeka destekli reklam teknolojileri geliştiren Kevel, aldığı yeni yatırımla toplam fon miktarını 100 milyon doların üzerine çıkardı."
 date: 2026-10-28T16:21:01+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Brightmind Partners, 250 milyon dolar büyüklüğünde ikinci siber güvenlik fonunu kuruyor"
+title: "Brightmind Partners, 250 Milyon Dolar Büyüklüğünde İkinci Siber Güvenlik Fonunu Kuruyor"
 description: "Stephen Ward tarafından yönetilen Brightmind Partners, ikinci siber güvenlik fonu için 250 milyon dolar hedefiyle sermaye toplama sürecini başlattı."
 date: 2026-11-05T22:20:52+03:00
 category: yatirimlar

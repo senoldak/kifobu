@@ -26,7 +26,7 @@ export interface NasilSatiri {
   metin: string;
   baglanti?: { parca: string; adres: string };
 }
-export const NASIL_BASLIK = 'Bu yazı nasıl hazırlandı';
+export const NASIL_BASLIK = 'Bu Yazı Nasıl Hazırlandı';
 export const NASIL_SATIRLAR: NasilSatiri[] = [
   {
     etiket: 'Yazar',

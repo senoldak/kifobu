@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ girişimi Mentiora tohum turunda 12 milyon euro topladı"
+title: "Yapay Zekâ Girişimi Mentiora Tohum Turunda 12 Milyon Euro Topladı"
 description: "Yapay zekâ ajanları için müşteri veri altyapısı geliştiren Mentiora, OneTarget liderliğinde düzenlenen Tohum turunda 12 milyon euro yatırım aldı."
 date: 2026-12-15T12:21:02+03:00
 category: yatirimlar

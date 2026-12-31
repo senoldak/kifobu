@@ -1,5 +1,5 @@
 ---
-title: "Rabot Energy, Seri B turunda 50 milyon dolar yatırım aldı"
+title: "Rabot Energy, Seri B Turunda 50 Milyon Dolar Yatırım Aldı"
 description: "Almanya merkezli iklim teknolojisi girişimi Rabot Energy, ev bataryalarını sanal bir enerji santraline dönüştürmek amacıyla çıktığı Seri B turunda 50 milyon dolar topladı."
 date: 2026-10-15T13:20:53+03:00
 category: yatirimlar

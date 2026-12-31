@@ -1,5 +1,5 @@
 ---
-title: "Reonic, Seri B turunda 40 milyon eurodan fazla yatırım aldı"
+title: "Reonic, Seri B Turunda 40 Milyon Eurodan Fazla Yatırım Aldı"
 description: "Yenilenebilir enerji kurulumcularına yönelik yapay zekâ işletim sistemi Reonic, Seri B turunda 40 milyon eurodan fazla yatırım topladı."
 date: 2026-12-01T10:20:54+03:00
 category: yatirimlar

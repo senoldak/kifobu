@@ -1,5 +1,5 @@
 ---
-title: "Supa, tohum turunda 21 milyon sterlin yatırım aldı"
+title: "Supa, Tohum Turunda 21 Milyon Sterlin Yatırım Aldı"
 description: "Howsy kurucularının yapay zekâ odaklı bina yönetimi girişimi Supa, 2150 ve OpenOcean liderliğinde 21 milyon sterlin tohum yatırım topladı."
 date: 2026-11-04T14:40:49+03:00
 category: yatirimlar

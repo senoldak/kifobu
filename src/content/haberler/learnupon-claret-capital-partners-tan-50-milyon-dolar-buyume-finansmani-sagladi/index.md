@@ -1,5 +1,5 @@
 ---
-title: "LearnUpon, Claret Capital Partners'tan 50 milyon dolar büyüme finansmanı sağladı"
+title: "LearnUpon, Claret Capital Partners'tan 50 Milyon Dolar Büyüme Finansmanı Sağladı"
 description: "Yapay zekâ destekli kurumsal öğrenme teknolojileri sunan LearnUpon, Claret Capital Partners'tan 50 milyon dolar büyüme finansmanı alarak organizasyonunu ve yönetim kadrosunu yeniden yapılandırdı."
 date: 2026-11-11T16:20:54+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Overland AI, Seri B turunda 360 milyon dolar yatırım aldı"
+title: "Overland AI, Seri B Turunda 360 Milyon Dolar Yatırım Aldı"
 description: "Otonom askeri kara araçları geliştiren Overland AI, 1,5 milyar dolar değerlemeye ulaştığı Seri B yatırım turunu tamamladı. Şirket, elde ettiği kaynağı yeni bir üretim tesisi kurmak için kullanacak."
 date: 2026-12-08T22:20:50+03:00
 category: yatirimlar

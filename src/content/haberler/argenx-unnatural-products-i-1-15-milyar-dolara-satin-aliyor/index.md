@@ -1,5 +1,5 @@
 ---
-title: "Argenx, Unnatural Products'ı 1,15 milyar dolara satın alıyor"
+title: "Argenx, Unnatural Products'ı 1,15 Milyar Dolara Satın Alıyor"
 description: "İmmünoloji odaklı biyoteknoloji şirketi Argenx, makrosiklik peptit ilaç keşfi teknolojisi geliştiren Unnatural Products'ı 550 milyon doları peşin olmak üzere toplam 1,15 milyar dolara kadar çıkan bir anlaşmayla satın almak için kesin anlaşmaya vardı."
 date: 2026-11-14T18:20:49+03:00
 category: girisimler

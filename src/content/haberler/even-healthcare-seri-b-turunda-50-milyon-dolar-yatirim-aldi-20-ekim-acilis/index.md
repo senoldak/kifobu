@@ -1,5 +1,5 @@
 ---
-title: "Even Healthcare, seri B turunda 50 milyon dolar yatırım aldı · 20 Ekim, açılış"
+title: "Even Healthcare, Seri B Turunda 50 Milyon Dolar Yatırım Aldı · 20 Ekim, Açılış"
 description: "Bengaluru merkezli girişim Even Healthcare, hastane ağını genişletmek amacıyla yapılan seri B turunda 50 milyon dolar yatırım topladı."
 date: 2026-10-20T12:20:55+03:00
 category: yatirimlar

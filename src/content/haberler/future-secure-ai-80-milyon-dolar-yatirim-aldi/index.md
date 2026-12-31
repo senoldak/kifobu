@@ -1,5 +1,5 @@
 ---
-title: "Future Secure AI, 80 milyon dolar yatırım aldı"
+title: "Future Secure AI, 80 Milyon Dolar Yatırım Aldı"
 description: "Yapay zeka tabanlı iş arkadaşı çözümleri geliştiren Future Secure AI, 1,2 milyar dolar değerleme üzerinden 80 milyon dolar yatırım topladı."
 date: 2026-11-06T06:20:48+03:00
 category: yatirimlar

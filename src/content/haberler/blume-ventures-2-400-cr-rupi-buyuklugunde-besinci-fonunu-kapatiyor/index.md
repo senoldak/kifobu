@@ -1,5 +1,5 @@
 ---
-title: "Blume Ventures 2.400 Cr rupi büyüklüğünde beşinci fonunu kapatıyor"
+title: "Blume Ventures 2.400 Cr Rupi Büyüklüğünde Beşinci Fonunu Kapatıyor"
 description: "Mumbai merkezli girişim sermayesi şirketi Blume Ventures, derin teknoloji ve yapay zekâ odaklı erken aşama girişimleri desteklemek amacıyla 2.400 Cr rupi büyüklüğündeki beşinci fonunu tamamlamaya hazırlanıyor."
 date: 2026-12-18T10:20:53+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Intergrid, 23,5 milyon euro yatırım aldı"
+title: "Intergrid, 23,5 Milyon Euro Yatırım Aldı"
 description: "Helsinki merkezli enerji teknolojisi girişimi Intergrid, uluslararası büyümesini hızlandırmak amacıyla 23,5 milyon euro toplam fon sağladı."
 date: 2026-11-16T10:21:03+03:00
 category: yatirimlar

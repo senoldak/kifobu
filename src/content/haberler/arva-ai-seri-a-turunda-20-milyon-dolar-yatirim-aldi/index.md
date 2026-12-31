@@ -1,5 +1,5 @@
 ---
-title: "Arva AI, Seri A turunda 20 milyon dolar yatırım aldı"
+title: "Arva AI, Seri A Turunda 20 Milyon Dolar Yatırım Aldı"
 description: "Bankacılık süreçlerinde karar alma mekanizmalarını otomatize eden Arva AI, Arthur Ventures liderliğindeki Seri A turunda 20 milyon dolar kaynak sağladı."
 date: 2026-11-20T00:20:53+03:00
 category: yatirimlar

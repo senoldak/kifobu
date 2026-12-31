@@ -1,5 +1,5 @@
 ---
-title: "Enerji teknolojileri girişimi Epyr, Seri A turunda 15 milyon euro yatırım aldı"
+title: "Enerji Teknolojileri Girişimi Epyr, Seri A Turunda 15 Milyon Euro Yatırım Aldı"
 description: "Endüstriyel ısı depolama çözümleri sunan start-up Epyr, SlateVC liderliğinde gerçekleşen Seri A turunda 15 milyon euro yatırım topladı."
 date: 2026-10-13T13:20:55+03:00
 category: yatirimlar

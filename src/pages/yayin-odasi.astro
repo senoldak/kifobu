@@ -32,7 +32,7 @@ const yolLd = {
 };
 ---
 
-<Base title="Yayın odası" description="kifobu'yu bir gazeteci ve üç ekip yapay zekâ ajanı hazırlıyor. Sayfada haber botunun bugünkü sayıları ve uzun yazıların nasıl denetlendiği var.">
+<Base title="Yayın Odası" description="kifobu'yu bir gazeteci ve üç ekip yapay zekâ ajanı hazırlıyor. Sayfada haber botunun bugünkü sayıları ve uzun yazıların nasıl denetlendiği var.">
   <Fragment slot="head">
     <script type="application/ld+json" set:html={jsonLdMetni(yolLd)} />
   </Fragment>
@@ -40,7 +40,7 @@ const yolLd = {
   <div class="yo">
     <div class="yo-bas">
       <Yol adimlar={[{ ad: 'Anasayfa', url: '/' }, { ad: 'Yayın odası' }]} />
-      <h1>Yayın odası</h1>
+      <h1>Yayın Odası</h1>
       <p>
         kifobu’yu bir gazeteci ve üç ekip yapay zekâ ajanı hazırlıyor. Haber masası kısa haberleri yazıyor, yazı masası uzun yazıları
         hazırlıyor, yazar odasında da Şenol Dak’ın kendi yazılarının dili düzeltiliyor. Bir figüre dokunursanız ne iş yaptığını
@@ -77,14 +77,14 @@ const yolLd = {
 
     <section class="kort" aria-live="polite">
       <div id="kort">
-        <h2>Bir figür seçin</h2>
+        <h2>Bir Figür Seçin</h2>
         <p>Her figür, haberin bulunmasından yayımlanmasına kadar işin bir parçasını yapar.</p>
       </div>
     </section>
 
     <section class="panel">
       <div class="pano">
-        <h2>Bugünün sayıları</h2>
+        <h2>Bugünün Sayıları</h2>
         {
           R.gun ? (
             <>
@@ -121,7 +121,7 @@ const yolLd = {
       </div>
 
       <div class="pano">
-        <h2>Son uzun yazı</h2>
+        <h2>Son Uzun Yazı</h2>
         {
           R.sonZincir ? (
             <>

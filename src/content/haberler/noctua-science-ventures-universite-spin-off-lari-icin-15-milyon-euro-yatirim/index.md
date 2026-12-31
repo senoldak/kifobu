@@ -1,5 +1,5 @@
 ---
-title: "Noctua Science Ventures üniversite spin-off'ları için 15 milyon euro yatırım topladı"
+title: "Noctua Science Ventures Üniversite Spin-Off'ları İçin 15 Milyon Euro Yatırım Topladı"
 description: "Avusturya merkezli Noctua Science Ventures, üniversite kaynaklı derin teknoloji girişimlerini desteklemek amacıyla 15 milyon euro ile ilk kapanışını tamamladı."
 date: 2026-11-10T14:20:53+03:00
 category: yatirimlar

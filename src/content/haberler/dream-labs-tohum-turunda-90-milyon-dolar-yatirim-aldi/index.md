@@ -1,5 +1,5 @@
 ---
-title: "Dream Labs, Tohum turunda 90 milyon dolar yatırım aldı"
+title: "Dream Labs, Tohum Turunda 90 Milyon Dolar Yatırım Aldı"
 description: "NVIDIA eski robotik araştırmacısı Joel Jang tarafından kurulan Dream Labs, günlük robotlar için temel modeller geliştirmek amacıyla 90 milyon dolar tohum yatırımı elde etti."
 date: 2026-10-19T22:20:57+03:00
 category: yatirimlar

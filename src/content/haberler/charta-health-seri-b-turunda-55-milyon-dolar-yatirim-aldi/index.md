@@ -1,5 +1,5 @@
 ---
-title: "Charta Health, Seri B turunda 55 milyon dolar yatırım aldı"
+title: "Charta Health, Seri B Turunda 55 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ tabanlı tıbbi dosya inceleme platformu Charta Health, Insight Partners liderliğinde gerçekleştirilen Seri B turunda 55 milyon dolar yatırım topladı."
 date: 2026-11-12T08:20:52+03:00
 category: yatirimlar

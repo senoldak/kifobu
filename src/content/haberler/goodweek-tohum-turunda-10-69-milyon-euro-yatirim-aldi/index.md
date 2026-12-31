@@ -1,5 +1,5 @@
 ---
-title: "Goodweek, tohum turunda 10,69 milyon euro yatırım aldı"
+title: "Goodweek, Tohum Turunda 10,69 Milyon Euro Yatırım Aldı"
 description: "Yapay zekâ yönetim platformu sunan Goodweek, Adara Ventures liderliğinde yapılan tohum turunda 10,69 milyon euro fon topladı."
 date: 2026-10-17T22:21:05+03:00
 category: yatirimlar

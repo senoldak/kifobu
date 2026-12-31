@@ -1,5 +1,5 @@
 ---
-title: "Helix carbon yüksek fırın kirliliğini geri dönüştürerek daha ucuz demir üretimini hedefliyor"
+title: "Helix Carbon Yüksek Fırın Kirliliğini Geri Dönüştürerek Daha Ucuz Demir Üretimini Hedefliyor"
 description: "Demir ve çelik endüstrisindeki karbon emisyonlarını azaltmayı amaçlayan Helix Carbon, yüksek fırın atıklarını geri dönüştürerek üretim maliyetlerini düşürmeyi planlıyor."
 date: 2026-10-14T01:21:06+03:00
 category: girisimler

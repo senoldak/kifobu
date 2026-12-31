@@ -1,5 +1,5 @@
 ---
-title: "Ace Waves, müşteri hizmetleri yapay zekâsı için 8,6 milyon avro yatırım aldı"
+title: "Ace Waves, Müşteri Hizmetleri Yapay Zekâsı İçin 8,6 Milyon Avro Yatırım Aldı"
 description: "Litvanya merkezli Ace Waves, müşteri hizmetleri süreçlerini uçtan uca yöneten yapay zekâ temsilcileri geliştirmek için 8,6 milyon avro yatırım topladı."
 date: 2026-11-30T16:21:00+03:00
 category: yatirimlar

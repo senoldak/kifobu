@@ -1,5 +1,5 @@
 ---
-title: "AuxoAI, Seri A turunda 20,7 milyon dolar yatırım aldı"
+title: "AuxoAI, Seri A Turunda 20,7 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ odaklı girişim AuxoAI, NTTVC liderliğinde gerçekleştirilen Seri A turunda 20,7 milyon dolar yatırım topladı."
 date: 2026-10-20T16:21:21+03:00
 category: yatirimlar

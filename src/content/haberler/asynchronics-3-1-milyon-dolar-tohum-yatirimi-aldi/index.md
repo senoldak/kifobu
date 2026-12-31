@@ -1,5 +1,5 @@
 ---
-title: "Asynchronics, 3,1 milyon dolar tohum yatırımı aldı"
+title: "Asynchronics, 3,1 Milyon Dolar Tohum Yatırımı Aldı"
 description: "Uzay araçları için dijital ikiz pazaryeri geliştiren Polonya merkezli Asynchronics, tohum yatırım turunu tamamladı."
 date: 2026-11-17T12:21:05+03:00
 category: yatirimlar

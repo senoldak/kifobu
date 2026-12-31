@@ -1,5 +1,5 @@
 ---
-title: "Rox, Seri B turunda 100 milyon dolar yatırım aldı"
+title: "Rox, Seri B Turunda 100 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ odaklı gelir ajanları geliştiren Rox, 1,3 milyar dolar değerlemeyle 100 milyon dolar tutarında Seri B yatırım topladı."
 date: 2026-11-12T00:20:54+03:00
 category: yatirimlar

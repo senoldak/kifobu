@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ güvenlik girişimi Goodfire 200 milyon dolar topladı"
+title: "Yapay Zekâ Güvenlik Girişimi Goodfire 200 Milyon Dolar Topladı"
 description: "OpenAI güvenlik denetçileri arasında yer alan yapay zekâ girişimi Goodfire, Seri C yatırım turunda NEA liderliğinde 200 milyon dolar elde etti."
 date: 2026-12-16T06:20:49+03:00
 category: yatirimlar

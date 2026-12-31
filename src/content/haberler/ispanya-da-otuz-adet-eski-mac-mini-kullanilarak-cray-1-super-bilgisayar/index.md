@@ -1,5 +1,5 @@
 ---
-title: "İspanya'da otuz adet eski Mac Mini kullanılarak Cray-1 süper bilgisayar replikası üretildi"
+title: "İspanya'da Otuz Adet Eski Mac Mini Kullanılarak Cray-1 Süper Bilgisayar Replikası Üretildi"
 description: "İspanya'daki bir müze, Cray-1 ve Apple'ın kuruluş yıl dönümleri anısına otuz adet eski Mac Mini ile çalışan bir süper bilgisayar replikası tasarladı"
 date: 2026-10-11T14:01:48+03:00
 category: donanim

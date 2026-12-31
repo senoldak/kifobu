@@ -1,5 +1,5 @@
 ---
-title: "Talus Bio, yapay zekâ odaklı ilaç keşif çalışmaları için 14 milyon dolar yatırım aldı"
+title: "Talus Bio, Yapay Zekâ Odaklı İlaç Keşif Çalışmaları İçin 14 Milyon Dolar Yatırım Aldı"
 description: "Seattle merkezli girişim Talus Bio, zorlu proteinleri hedefleyen yapay zekâ modellerini geliştirmek üzere 14 milyon dolar yatırım topladı."
 date: 2026-12-02T16:20:53+03:00
 category: yatirimlar

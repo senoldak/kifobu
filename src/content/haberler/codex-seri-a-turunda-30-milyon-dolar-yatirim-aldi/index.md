@@ -1,5 +1,5 @@
 ---
-title: "Codex, Seri A turunda 30 milyon dolar yatırım aldı"
+title: "Codex, Seri A Turunda 30 Milyon Dolar Yatırım Aldı"
 description: "Stablecoin ve itibari para birimleri için döviz altyapısı sunan Codex, sınır ötesi ödeme işini büyütmek amacıyla 30 milyon dolar Seri A yatırımı topladı."
 date: 2026-11-20T00:20:53+03:00
 category: yatirimlar

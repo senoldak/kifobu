@@ -1,5 +1,5 @@
 ---
-title: "Lojistik girişimi Seven Senders'ın çoğunluk hissesi Austrian Post'a geçti"
+title: "Lojistik Girişimi Seven Senders'ın Çoğunluk Hissesi Austrian Post'a Geçti"
 description: "Avusturya merkezli Austrian Post, Berlin merkezli lojistik ve kargo platformu Seven Senders'ın %90 hissesini yaklaşık 100 milyon euro karşılığında satın almak üzere anlaşma sağladı."
 date: 2026-12-10T20:20:51+03:00
 category: girisimler

@@ -1,5 +1,5 @@
 ---
-title: "Google, Avrupa'daki 200 bilim insanına yapay zekâ modelleri için erişim sağlayacak"
+title: "Google, Avrupa'daki 200 Bilim İnsanına Yapay Zekâ Modelleri İçin Erişim Sağlayacak"
 description: "Google, Avrupa merkezli araştırmacıların gelişmiş yapay zekâ modellerine ve hesaplama kredilerine erişebilmesi için yeni bir program başlattı."
 date: 2026-10-14T15:21:01+03:00
 category: yapay-zeka

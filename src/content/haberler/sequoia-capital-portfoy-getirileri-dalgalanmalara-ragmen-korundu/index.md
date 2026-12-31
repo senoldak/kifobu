@@ -1,5 +1,5 @@
 ---
-title: "Sequoia Capital portföy getirileri dalgalanmalara rağmen korundu"
+title: "Sequoia Capital Portföy Getirileri Dalgalanmalara Rağmen Korundu"
 description: "University of California özel sermaye portföyü verilerine göre, Sequoia Capital fonlarının getirileri piyasadaki zorluklara rağmen güçlü kalmayı sürdürdü."
 date: 2026-12-19T06:20:56+03:00
 category: analiz

@@ -1,5 +1,5 @@
 ---
-title: "Robin Capital, 15 milyon euro büyüklüğündeki ikinci fonunu kapattı"
+title: "Robin Capital, 15 Milyon Euro Büyüklüğündeki İkinci Fonunu Kapattı"
 description: "Berlin merkezli girişim sermayesi şirketi Robin Capital, erken aşama yatırımlar için oluşturduğu 15 milyon euro değerindeki ikinci fonunu tamamladı."
 date: 2026-11-03T12:21:01+03:00
 category: yatirimlar

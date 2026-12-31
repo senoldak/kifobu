@@ -1,5 +1,5 @@
 ---
-title: "Healthleap, tohum ve Seri A turunda 38 milyon dolar yatırım aldı"
+title: "Healthleap, Tohum ve Seri A Turunda 38 Milyon Dolar Yatırım Aldı"
 description: "Klinik yapay zekâ girişimi Healthleap, Sequoia Capital, First Round Capital ve Hummingbird Ventures'ın katıldığı yatırım turunda 38 milyon dolar topladı."
 date: 2026-10-19T10:20:55+03:00
 category: yatirimlar

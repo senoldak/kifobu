@@ -1,5 +1,5 @@
 ---
-title: "Sennder, C.H. Robinson Avrupa operasyonlarının entegrasyonuyla bu yıl 1 milyar euro yıllık gelir hedefliyor"
+title: "Sennder, C.H. Robinson Avrupa Operasyonlarının Entegrasyonuyla Bu Yıl 1 Milyar Euro Yıllık Gelir Hedefliyor"
 description: "Alman dijital karayolu nakliye girişimi sennder, C.H. Robinson’ın Avrupa operasyonlarının entegrasyonunu tamamlayarak bu yıl 1 milyar euro yıllık gelire ulaşmayı hedefliyor."
 date: 2026-10-21T12:20:54+03:00
 category: girisimler

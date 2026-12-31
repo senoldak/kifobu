@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ bulut altyapısı sunan Modal, 750 milyon dolar yatırım aldı"
+title: "Yapay Zekâ Bulut Altyapısı Sunan Modal, 750 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ ajanları için bulut altyapısı geliştiren Modal, Accel liderliğinde düzenlenen turda 15,75 milyar dolar değerlemeyle 750 milyon dolar yatırım topladı."
 date: 2026-10-15T11:20:50+03:00
 category: yatirimlar

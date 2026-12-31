@@ -1,5 +1,5 @@
 ---
-title: "Alecto 20 milyon dolar tohum yatırım aldı"
+title: "Alecto 20 Milyon Dolar Tohum Yatırım Aldı"
 description: "Yapay zekâ tabanlı hukuk girişimi Alecto, Insight Partners'ın liderliğindeki tohum yatırım turunda 20 milyon dolar kaynak sağladı."
 date: 2026-11-16T20:20:53+03:00
 category: yatirimlar

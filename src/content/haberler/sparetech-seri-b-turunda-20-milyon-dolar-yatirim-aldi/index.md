@@ -1,5 +1,5 @@
 ---
-title: "SPARETECH, Seri B turunda 20 milyon dolar yatırım aldı"
+title: "SPARETECH, Seri B Turunda 20 Milyon Dolar Yatırım Aldı"
 description: "Endüstriyel yedek parça yönetimi için yapay zekâ çözümleri geliştiren SPARETECH, Seri B yatırım turunda 20 milyon dolar topladı."
 date: 2026-11-12T06:20:47+03:00
 category: yatirimlar

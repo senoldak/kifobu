@@ -1,5 +1,5 @@
 ---
-title: "Ubitium 14 milyon dolar tohum yatırım aldı"
+title: "Ubitium 14 Milyon Dolar Tohum Yatırım Aldı"
 description: "Fiziksel yapay zekâ uygulamaları için evrensel işlemci geliştiren yarı iletken girişimi Ubitium, tohum yatırım turunda 14 milyon dolar topladı."
 date: 2026-10-13T11:20:34+03:00
 category: yatirimlar

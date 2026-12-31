@@ -78,7 +78,7 @@ const jsonLd = sayfaLd({
 });
 ---
 
-<Base title={`${g.ad} faaliyet raporları ve finansalları`} description={aciklama} noindex={rakamli.length === 0 && !bulunanVar}>
+<Base title={`${g.ad} Faaliyet Raporları ve Finansalları`} description={aciklama} noindex={rakamli.length === 0 && !bulunanVar}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div slot="tahta" class="kategori-bas">
     <h1 class="kategori-isim">{g.ad}</h1>
@@ -102,7 +102,7 @@ const jsonLd = sayfaLd({
 
     <section class="bolum bolum-ilk" aria-labelledby="fin-kunye">
       <div class="bolum-bas">
-        <h2 class="bolum-baslik" id="fin-kunye">Fonlama künyesi</h2>
+        <h2 class="bolum-baslik" id="fin-kunye">Fonlama Künyesi</h2>
         {kampanya && <a href={`/kampanya/${kampanya.slug}/`}>Kampanya sayfası</a>}
       </div>
       {
@@ -176,7 +176,7 @@ const jsonLd = sayfaLd({
       {
         rakamli.map((r) => (
           <>
-            <h3 class="fin-rapor-yil">{r.yil} faaliyet raporu</h3>
+            <h3 class="fin-rapor-yil">{r.yil} Faaliyet Raporu</h3>
             <FinansalTablo rapor={r} />
           </>
         ))

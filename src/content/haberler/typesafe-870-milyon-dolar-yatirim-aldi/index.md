@@ -1,5 +1,5 @@
 ---
-title: "Typesafe 870 milyon dolar yatırım aldı"
+title: "Typesafe 870 Milyon Dolar Yatırım Aldı"
 description: "Yapay zeka girişimi TypeSafe, piyasaya çıkışından kısa süre sonra Andreessen Horowitz liderliğinde 870 milyon dolar yatırım alarak 7,5 milyar dolar değerlemeye ulaştı."
 date: 2026-10-11T23:19:01+03:00
 category: yatirimlar

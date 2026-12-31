@@ -1,5 +1,5 @@
 ---
-title: "Remedy Robotics, Seri B turunda 62 milyon dolar yatırım aldı"
+title: "Remedy Robotics, Seri B Turunda 62 Milyon Dolar Yatırım Aldı"
 description: "Kardiyovasküler robotik platformu geliştiren Remedy Robotics, Seri B yatırım turunda 62 milyon dolar topladı. Şirket, bu kaynağı klinik deneyler ve FDA onay süreçleri için kullanacak."
 date: 2026-11-17T00:20:51+03:00
 category: yatirimlar

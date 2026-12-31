@@ -1,5 +1,5 @@
 ---
-title: "Calytrix Bio, Eli Lilly tarafından 1,5 milyar dolara kadar varan bedelle satın alınıyor"
+title: "Calytrix Bio, Eli Lilly Tarafından 1,5 Milyar Dolara Kadar Varan Bedelle Satın Alınıyor"
 description: "Biyoteknoloji girişimi Calytrix Bio, klinik öncesi antikor programını geliştirmek üzere Eli Lilly ile satın alma anlaşması imzaladı."
 date: 2026-11-16T16:20:51+03:00
 category: girisimler

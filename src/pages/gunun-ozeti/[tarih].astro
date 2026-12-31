@@ -61,7 +61,7 @@ const kisa = (t: string) => ozetSayfasi({ ...kayit, tarih: t }, undefined).tarih
     s.bultenler.length > 0 && (
       <section class="bolum" aria-labelledby="ozet-bultenler">
         <div class="bolum-bas">
-          <h2 class="bolum-baslik" id="ozet-bultenler">Bülten yazıları</h2>
+          <h2 class="bolum-baslik" id="ozet-bultenler">Bülten Yazıları</h2>
         </div>
         <div class="satir-izgara">
           {s.bultenler.map((h) => (
@@ -76,7 +76,7 @@ const kisa = (t: string) => ozetSayfasi({ ...kayit, tarih: t }, undefined).tarih
     s.haberler.length > 0 && (
       <section class="bolum" aria-labelledby="ozet-haberler">
         <div class="bolum-bas">
-          <h2 class="bolum-baslik" id="ozet-haberler">{s.tarihAd} haberleri</h2>
+          <h2 class="bolum-baslik" id="ozet-haberler">{s.tarihAd} Haberleri</h2>
         </div>
         <div class="satir-izgara">
           {s.haberler.map((h) => (

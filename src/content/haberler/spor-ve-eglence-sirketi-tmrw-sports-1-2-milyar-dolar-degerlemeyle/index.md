@@ -1,5 +1,5 @@
 ---
-title: "Spor ve eğlence şirketi TMRW Sports 1,2 milyar dolar değerlemeyle yatırım aldı"
+title: "Spor ve Eğlence Şirketi TMRW Sports 1,2 Milyar Dolar Değerlemeyle Yatırım Aldı"
 description: "Tiger Woods ve Rory McIlroy ortaklığıyla kurulan TMRW Sports, Bessemer Venture Partners ve Dynasty Equity ortak liderliğinde Seri B yatırım turunu tamamladı."
 date: 2026-12-21T18:20:55+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "OpenTable, Avustralyalı konuk ağırlama teknolojisi şirketi Me&u'yü 450 milyon dolara satın almaya hazırlanıyor"
+title: "OpenTable, Avustralyalı Konuk Ağırlama Teknolojisi Şirketi Me&u'yü 450 Milyon Dolara Satın Almaya Hazırlanıyor"
 description: "Rezervasyon devi OpenTable, Mr Yum ile birleşen Avustralyalı teknoloji şirketi Me&u'yü 450 milyon dolar karşılığında bünyesine katmaya hazırlanıyor"
 date: 2026-11-25T06:20:51+03:00
 category: girisimler

@@ -1,5 +1,5 @@
 ---
-title: "Endüstriyel yapay zekâ girişimi Rive 12,5 milyon dolar topladı"
+title: "Endüstriyel Yapay Zekâ Girişimi Rive 12,5 Milyon Dolar Topladı"
 description: "SAP eski çalışanları tarafından kurulan Rive, Norwest, Defy ve Converge katılımıyla tohum turunda 12,5 milyon dolar elde etti."
 date: 2026-12-11T00:20:55+03:00
 category: yatirimlar

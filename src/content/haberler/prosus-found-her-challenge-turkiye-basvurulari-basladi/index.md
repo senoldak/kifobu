@@ -1,5 +1,5 @@
 ---
-title: "Prosus Found-HER Challenge Türkiye başvuruları başladı"
+title: "Prosus Found-HER Challenge Türkiye Başvuruları Başladı"
 description: "Endeavor Türkiye ve iyzico iş birliğiyle hayata geçirilen Prosus Found-HER Challenge Türkiye ayağında başvurular 16 Ekim tarihine kadar sürecek."
 date: 2026-10-13T11:20:34+03:00
 category: girisimler

@@ -1,5 +1,5 @@
 ---
-title: "Sovereign Tech Equity Fund yapay zekâ ve kuantum bilişime 50 milyar avroya kadar finansman sağlayabilir"
+title: "Sovereign Tech Equity Fund Yapay Zekâ ve Kuantum Bilişime 50 Milyar Avroya Kadar Finansman Sağlayabilir"
 description: "Avrupa Komisyonu dokümanlarında ortaya çıkan Sovereign Tech Equity Fund, stratejik teknolojilere 50 milyar avroya kadar kamu desteği aktarmayı hedefliyor."
 date: 2026-11-25T14:21:01+03:00
 category: mevzuat

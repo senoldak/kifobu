@@ -10,7 +10,7 @@ import KisaGorunum from '../../components/sekundery/KisaGorunum.astro';
 import Yol from '../../components/Yol.astro';
 import { sonGun } from '../../lib/sekundery-veri.mjs';
 
-const baslik = 'Sekundery tabloları';
+const baslik = 'Sekundery Tabloları';
 const aciklama = 'Pay gruplarının en düşük satış ilanı; dağıtım fiyatına, en yüksek alış ilanına ve geçmiş ilan dönemlerine göre.';
 const adimlar = [{ ad: 'Anasayfa', url: '/' }, { ad: 'Sekundery', url: '/sekundery/' }, { ad: 'Tablolar', url: '/sekundery/tablolar/' }];
 const tarihYaz = (t: string) => new Date(`${t}T12:00:00`).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });

@@ -1,5 +1,5 @@
 ---
-title: "Albert Invent, büyüme turunda Applied Ventures'tan yatırım aldı"
+title: "Albert Invent, Büyüme Turunda Applied Ventures'tan Yatırım Aldı"
 description: "Yapay zekâ platformu geliştiren Albert Invent, küresel büyümesini ve teknoloji altyapısını genişletmek amacıyla yatırım aldı."
 date: 2026-10-23T22:20:57+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Tessera Labs, Seri A turunda 60 milyon dolar yatırım aldı"
+title: "Tessera Labs, Seri A Turunda 60 Milyon Dolar Yatırım Aldı"
 description: "Kurumsal yapay zekâ girişimi Tessera Labs, Andreessen Horowitz liderliğindeki Seri A yatırım turunda 60 milyon dolar fon sağladı."
 date: 2026-12-09T08:20:52+03:00
 category: yatirimlar

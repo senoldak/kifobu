@@ -1,5 +1,5 @@
 ---
-title: "Kişisel yapay zekâ girişimi Pickle 73 milyon dolar yatırım aldı"
+title: "Kişisel Yapay Zekâ Girişimi Pickle 73 Milyon Dolar Yatırım Aldı"
 description: "Y Combinator Winter 2025 programı mezunu Pickle, kullanıcıların dijital görevlerini yerine getiren yapay zekâ ajanı için 73 milyon dolar topladı."
 date: 2026-12-23T20:20:59+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Naturiga ürünlerini eczanelere ve diyetisyen kliniklerine taşıyor"
+title: "Naturiga Ürünlerini Eczanelere ve Diyetisyen Kliniklerine Taşıyor"
 description: "Fonbulucu'da iki kitle fonlaması kampanyası yapan Naturiga Gıda, Aralık 2026 yatırımcı bülteninde ürünlerini eczane, diyetisyen kliniği, fonksiyonel tıp merkezi ve özel hastanelerde satmaya karar verdiğini ve bu kanalın başına diyetisyen Erdi Uğur'u getirdiğini açıkladı."
 date: 2026-12-10T12:40:00+03:00
 category: girisimler
@@ -15,7 +15,7 @@ Glütensiz ve bitkisel bazlı gıda üreten Naturiga Gıda A.Ş., kitle fonlamas
 
 Dünyada reçetesiz satış (OTC, over the counter) kanalı diye bilinen bu yola Türkiye'de medikal kanal deniyor; takviye gıdalar da en çok buradan satılıyor. Naturiga, organik ve glütensiz ürünlerinin yanında yeni başladığı takviye gıda kategorisini de bu kanaldan satmayı planlıyor.
 
-## Kararın gerekçesi
+## Kararın Gerekçesi
 
 Bülten, Genel Müdür Yılmaz Kekeç ile Yönetici Ortak Tuba Yapıncak'ın imzasını taşıyor. Yönetim, Türkiye'de ve dünyada süren ekonomik dalgalanmaların büyümeyi ve kâr seviyelerini etkileyebileceğini, güvenli görünen alanların bile eskisinden fazla risk taşıdığını yazıyor. Şirketin bulunduğu sağlıklı beslenme sektörü büyüse de perakendede rekabet ve yeni oyuncu sayısı aynı hızla artıyor. Yönetime göre yeni kanal, böyle bir dönemde şirketin kaynaklarını ve planlarını korumak için zamanında atılması gereken bir adım.
 
@@ -26,7 +26,7 @@ Bülten, Genel Müdür Yılmaz Kekeç ile Yönetici Ortak Tuba Yapıncak'ın imz
 - Yeni pazar ve sadık müşteri. Eliminasyon diyeti ya da ketojenik beslenme gibi bir protokolle uzman önerisiyle ürüne başlayan tüketici, sıradan perakende müşterisine göre daha düzenli ve uzun süre tekrar satın alıyor. Bülten, Türkiye'de büyüyen fonksiyonel tıp ve önleyici hekimlik çevresinin sentetik takviyeler yerine gıda formundaki besinlere yöneldiğini ve Naturiga'nın bu alanın yerli, sertifikalı öncüsü olabileceğini yazıyor.
 - Rekabet ve kârlılık. Şirket, pazaryerlerindeki yoğun indirim ve fiyat rekabetinden uzak durup medikal kanalda değer ve fayda odaklı fiyat uygulayabileceğini öngörüyor. Klinikler, wellness merkezleri ve eczane zincirleriyle yapılacak doğrudan anlaşmaların, tek tek tüketiciye satışa göre daha öngörülebilir ve yüksek hacimli stok devri sağlayabileceği belirtiliyor.
 
-## Erdi Uğur'un görevleri
+## Erdi Uğur'un Görevleri
 
 Şirket, yeni kanalın başında alanında deneyimli birinin bulunması gerektiği için Erdi Uğur'u ekibe aldığını açıklıyor. Bültene göre Uğur 2015'ten beri Naturiga'nın danışma kurulunda yer alıyor ve şirketin yeni kategorisi Longevidays'in stratejisine destek verdi. Kanalın kurulmasına karar verildikten sonra şirketin teklifini kabul edip tam zamanlı göreve başladı. Klinik diyetisyenliğin yanında Türkiye'deki birçok takviye gıda markasında medikal kanalda ürün müdürlüğü ve pazarlama görevlerinde bulundu; bülten bu markaların adını vermiyor.
 
@@ -40,7 +40,7 @@ Uğur'un sorumlulukları bültende beş başlıkta sıralanıyor:
 
 Bülten, kanal için bir satış ya da gelir hedefi, ayrılan bütçe veya kaç eczane ve kliniğe ulaşılacağına dair bir rakam içermiyor.
 
-## İki kampanya, 2.412 yatırımcı
+## İki Kampanya, 2.412 Yatırımcı
 
 Naturiga, Fonbulucu üzerinden iki paya dayalı kitle fonlaması kampanyası yaptı. 8 Ağustos ile 7 Ekim 2022 arasındaki ilk kampanyada 5.000.000 TL hedefe karşı 1.384 yatırımcıdan 6.278.687 TL topladı (%125,57); pay fiyatı 6,89 TL'ydi.
 

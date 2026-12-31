@@ -1,5 +1,5 @@
 ---
-title: "LegalZoom, Nav Technologies'i 52,5 milyon dolara satın aldı"
+title: "LegalZoom, Nav Technologies'i 52,5 Milyon Dolara Satın Aldı"
 description: "Çevrim içi yasal hizmetler platformu LegalZoom, ticari yapıların finansmana erişimini kolaylaştıran Nav Technologies'i nakit ödemeyle bünyesine kattı."
 date: 2026-12-15T22:21:04+03:00
 category: girisimler

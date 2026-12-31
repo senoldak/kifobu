@@ -1,5 +1,5 @@
 ---
-title: "Ia capital group, inter-atlantic opportunity fund i fonunun ilk kapanışını duyurdu"
+title: "Ia Capital Group, İnter-Atlantic Opportunity Fund I Fonunun İlk Kapanışını Duyurdu"
 description: "IA Capital Group, fintech ve insurtech odaklı yeni fonu Inter-Atlantic Opportunity Fund I için QBE Insurance Group desteğiyle ilk kapanışı tamamladı."
 date: 2026-11-07T06:20:55+03:00
 category: yatirimlar

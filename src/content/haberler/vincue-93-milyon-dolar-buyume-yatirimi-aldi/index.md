@@ -1,5 +1,5 @@
 ---
-title: "VINCUE, 93 milyon dolar büyüme yatırımı aldı"
+title: "VINCUE, 93 Milyon Dolar Büyüme Yatırımı Aldı"
 description: "Otomotiv perakendeciliği için yapay zekâ tabanlı platform geliştiren VINCUE, Wavecrest Growth Partners liderliğinde 93 milyon dolar yatırım aldı."
 date: 2026-11-18T16:20:49+03:00
 category: yatirimlar

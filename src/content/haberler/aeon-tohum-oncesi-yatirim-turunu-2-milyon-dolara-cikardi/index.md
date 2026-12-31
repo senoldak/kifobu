@@ -1,5 +1,5 @@
 ---
-title: "Aeon, tohum öncesi yatırım turunu 2 milyon dolara çıkardı"
+title: "Aeon, Tohum Öncesi Yatırım Turunu 2 Milyon Dolara Çıkardı"
 description: "Nijerya merkezli siber güvenlik girişimi Aeon, mühendislik ekibini büyütmek ve ürün geliştirmeyi hızlandırmak amacıyla tohum öncesi yatırım turunu 2 milyon dolara ulaştırdı."
 date: 2026-11-25T14:21:01+03:00
 category: yatirimlar

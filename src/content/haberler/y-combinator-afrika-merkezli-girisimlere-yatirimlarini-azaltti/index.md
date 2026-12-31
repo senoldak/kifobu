@@ -1,5 +1,5 @@
 ---
-title: "Y Combinator Afrika merkezli girişimlere yatırımlarını azalttı"
+title: "Y Combinator Afrika Merkezli Girişimlere Yatırımlarını Azalttı"
 description: "Y Combinator'ın Afrika kıtasındaki girişimlere yönelik yatırım iştahı, 2022'deki zirve noktasından sonra düşüşe geçti. Hızlandırıcının yapay zekâ ve B2B çözümlere yönelmesi, bu değişimin temel nedenleri arasında yer alıyor."
 date: 2026-11-25T10:20:56+03:00
 category: analiz

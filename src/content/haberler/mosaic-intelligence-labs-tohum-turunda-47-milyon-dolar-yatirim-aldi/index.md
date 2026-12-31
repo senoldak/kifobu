@@ -1,5 +1,5 @@
 ---
-title: "Mosaic Intelligence Labs, tohum turunda 47 milyon dolar yatırım aldı"
+title: "Mosaic Intelligence Labs, Tohum Turunda 47 Milyon Dolar Yatırım Aldı"
 description: "Stanford mezunları tarafından kurulan Mosaic Intelligence Labs, damar içi cerrahi operasyonlar için robotik ve yapay zekâ teknolojileri geliştirmek amacıyla 47 milyon dolar tutarında tohum yatırım topladı."
 date: 2026-11-11T14:20:49+03:00
 category: yatirimlar

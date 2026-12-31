@@ -1,5 +1,5 @@
 ---
-title: "Avrupa teknoloji ekosistemi 2026 yılında 73 milyar euro yatırım hedefliyor"
+title: "Avrupa Teknoloji Ekosistemi 2026 Yılında 73 Milyar Euro Yatırım Hedefliyor"
 description: "Atomico raporuna göre Avrupa teknoloji sektörü, 2026 yılının ilk dokuz ayındaki veriler ışığında 73 milyar euro yatırım hacmine ulaşma yolunda ilerliyor."
 date: 2026-11-19T00:20:53+03:00
 category: analiz

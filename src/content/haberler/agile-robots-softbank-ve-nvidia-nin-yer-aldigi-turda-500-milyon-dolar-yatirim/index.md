@@ -1,5 +1,5 @@
 ---
-title: "Agile Robots, SoftBank ve Nvidia'nın yer aldığı turda 500 milyon dolar yatırım aldı"
+title: "Agile Robots, SoftBank ve Nvidia'nın Yer Aldığı Turda 500 Milyon Dolar Yatırım Aldı"
 description: "Münih merkezli robotik girişimi Agile Robots, SoftBank ve Nvidia'nın katıldığı finansman turunda 500 milyon dolar yatırım alarak değerlemesini 8,5 milyar dolara yükseltti."
 date: 2026-11-12T10:20:48+03:00
 category: girisimler

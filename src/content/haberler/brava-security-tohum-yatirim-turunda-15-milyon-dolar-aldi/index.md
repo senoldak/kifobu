@@ -1,5 +1,5 @@
 ---
-title: "Brava Security, tohum yatırım turunda 15 milyon dolar aldı"
+title: "Brava Security, Tohum Yatırım Turunda 15 Milyon Dolar Aldı"
 description: "Yapay zekâ destekli siber güvenlik girişimi Brava Security, siber saldırıların tespit edilip edilmediğini doğrulayan teknolojisini geliştirmek için 15 milyon dolar topladı."
 date: 2026-11-04T18:20:56+03:00
 category: yatirimlar

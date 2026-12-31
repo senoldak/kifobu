@@ -1,5 +1,5 @@
 ---
-title: "Otomobil teknolojileri girişimi Waybox MILES cihazını sergileyecek"
+title: "Otomobil Teknolojileri Girişimi Waybox MILES Cihazını Sergileyecek"
 description: "Waybox, otomobiller için geliştirdiği yapay zekâ destekli yol arkadaşı MILES'ı CES 2027'de vitrine çıkaracak."
 date: 2026-12-20T06:21:07+03:00
 category: girisimler

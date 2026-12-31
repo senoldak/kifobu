@@ -1,5 +1,5 @@
 ---
-title: "Each::labs, Revo Capital ve EBRD liderliğinde 7 milyon dolar yatırım aldı"
+title: "Each::labs, Revo Capital ve EBRD Liderliğinde 7 Milyon Dolar Yatırım Aldı"
 description: "Üretken yapay zekâ altyapısı sunan each::labs, Revo Capital ve Avrupa İmar ve Kalkınma Bankası'nın eş liderlik ettiği tohum yatırım turunda 7 milyon dolar aldı."
 date: 2026-11-18T16:20:49+03:00
 category: yatirimlar

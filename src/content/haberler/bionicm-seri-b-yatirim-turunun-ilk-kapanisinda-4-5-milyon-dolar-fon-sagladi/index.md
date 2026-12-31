@@ -1,5 +1,5 @@
 ---
-title: "BionicM, Seri B yatırım turunun ilk kapanışında 4,5 milyon dolar fon sağladı"
+title: "BionicM, Seri B Yatırım Turunun İlk Kapanışında 4,5 Milyon Dolar Fon Sağladı"
 description: "Medikal robotik girişimi BionicM, Seri B yatırım turunun ilk aşamasını 4,5 milyon dolarla tamamladı. Şirket, bu kaynağı üretim kapasitesini artırmak ve ABD pazarındaki ticari faaliyetlerini genişletmek için kullanacak."
 date: 2026-11-12T06:20:47+03:00
 category: yatirimlar

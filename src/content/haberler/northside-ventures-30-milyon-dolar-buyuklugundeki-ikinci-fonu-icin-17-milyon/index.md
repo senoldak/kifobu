@@ -1,5 +1,5 @@
 ---
-title: "Northside Ventures, 30 milyon dolar büyüklüğündeki ikinci fonu için 17 milyon dolar topladı"
+title: "Northside Ventures, 30 Milyon Dolar Büyüklüğündeki İkinci Fonu İçin 17 Milyon Dolar Topladı"
 description: "Kanadalı erken aşama teknoloji girişimlerine odaklanan Northside Ventures, 30 milyon dolar hedefli ikinci fonu kapsamında şimdiye kadar 17 milyon dolar taahhüt elde etti."
 date: 2026-11-12T14:20:52+03:00
 category: yatirimlar

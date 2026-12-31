@@ -1,5 +1,5 @@
 ---
-title: "Thinking Machines Lab, 40 milyar dolar değerleme üzerinden 5 milyar dolar yatırım alıyor"
+title: "Thinking Machines Lab, 40 Milyar Dolar Değerleme Üzerinden 5 Milyar Dolar Yatırım Alıyor"
 description: "Mira Murati tarafından kurulan yapay zekâ girişimi Thinking Machines Lab, Accel liderliğindeki yeni yatırım turuyla değerlemesini 40 milyar dolara taşıyor."
 date: 2026-11-06T16:20:52+03:00
 category: yatirimlar

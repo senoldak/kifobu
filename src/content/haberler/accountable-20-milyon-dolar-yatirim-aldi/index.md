@@ -1,5 +1,5 @@
 ---
-title: "Accountable, 20 milyon dolar yatırım aldı"
+title: "Accountable, 20 Milyon Dolar Yatırım Aldı"
 description: "Vergi beyannamesi ve vatandaşlık platformu geliştiren Accountable, Acrew Capital ve M13 liderliğindeki yatırım turunda 20 milyon dolar topladı."
 date: 2026-11-16T18:20:55+03:00
 category: yatirimlar

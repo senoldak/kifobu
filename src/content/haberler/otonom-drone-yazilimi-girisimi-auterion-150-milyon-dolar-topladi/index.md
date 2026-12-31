@@ -1,5 +1,5 @@
 ---
-title: "Otonom drone yazılımı girişimi Auterion 150 milyon dolar topladı"
+title: "Otonom Drone Yazılımı Girişimi Auterion 150 Milyon Dolar Topladı"
 description: "Drone yazılım şirketi Auterion, Valor Equity Partners liderliğindeki Seri C yatırım turunda 150 milyon dolar toplayarak unicorn seviyesine ulaştı."
 date: 2026-12-11T18:20:55+03:00
 category: yatirimlar

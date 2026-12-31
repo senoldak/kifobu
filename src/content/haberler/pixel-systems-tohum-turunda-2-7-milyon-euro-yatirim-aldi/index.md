@@ -1,5 +1,5 @@
 ---
-title: "Pixel Systems, tohum turunda 2,7 milyon euro yatırım aldı"
+title: "Pixel Systems, Tohum Turunda 2,7 Milyon Euro Yatırım Aldı"
 description: "Yapay zekâ ile üretilen içerikleri tespit eden İsveç merkezli Pixel Systems, tohum turunda 2,7 milyon euro yatırım topladı."
 date: 2026-10-29T20:21:01+03:00
 category: yatirimlar

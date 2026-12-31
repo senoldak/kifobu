@@ -1,5 +1,5 @@
 ---
-title: "Reflexivity, LSEG liderliğindeki Seri C turunda 52 milyon dolar yatırım aldı"
+title: "Reflexivity, LSEG Liderliğindeki Seri C Turunda 52 Milyon Dolar Yatırım Aldı"
 description: "Kurumsal yatırımcılar için yapay zekâ tabanlı araştırma araçları geliştiren Reflexivity, LSEG liderliğindeki Seri C finansman turunda 52 milyon dolar kaynak sağladı."
 date: 2026-12-08T18:20:55+03:00
 category: yatirimlar

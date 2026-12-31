@@ -1,5 +1,5 @@
 ---
-title: "A16z crypto unvanını a16z frontier olarak değiştirerek yapay zekâ ve robotik alanlarına odaklanacağını açıkladı"
+title: "A16z Crypto Unvanını a16z Frontier Olarak Değiştirerek Yapay Zekâ ve Robotik Alanlarına Odaklanacağını Açıkladı"
 description: "Andreessen Horowitz, dijital varlık birimi a16z crypto'nun adını a16z frontier olarak değiştirerek yapay zekâ, robotik ve yeni ağ türleri gibi gelişen teknolojilere yöneldi."
 date: 2026-10-23T06:20:57+03:00
 category: yatirimlar

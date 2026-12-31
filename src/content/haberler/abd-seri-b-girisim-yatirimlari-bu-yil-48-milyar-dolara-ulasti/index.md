@@ -1,5 +1,5 @@
 ---
-title: "Abd seri b girişim yatırımları bu yıl 48 milyar dolara ulaştı"
+title: "Abd Seri B Girişim Yatırımları Bu Yıl 48 Milyar Dolara Ulaştı"
 description: "Abd genelinde seri b aşamasındaki girişim yatırımları bu yıl yaklaşık 48 milyar doları bulurken sermaye yapay zekâ odaklı büyük turlarda yoğunlaştı."
 date: 2026-10-29T14:21:00+03:00
 category: analiz

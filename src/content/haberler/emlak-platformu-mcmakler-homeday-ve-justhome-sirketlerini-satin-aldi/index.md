@@ -1,5 +1,5 @@
 ---
-title: "Emlak platformu McMakler, Homeday ve Justhome şirketlerini satın aldı"
+title: "Emlak Platformu McMakler, Homeday ve Justhome Şirketlerini Satın Aldı"
 description: "Berlin merkezli emlak aracılık platformu McMakler, rakibi Homeday ve yapay zekâ tabanlı finansman girişimi Justhome'u bünyesine kattı."
 date: 2026-12-11T22:20:50+03:00
 category: girisimler

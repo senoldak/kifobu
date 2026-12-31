@@ -1,5 +1,5 @@
 ---
-title: "LATO, tohum turunda 4,28 milyon euro yatırım aldı"
+title: "LATO, Tohum Turunda 4,28 Milyon Euro Yatırım Aldı"
 description: "Yapay zekâ tabanlı girişim araştırması ve durum tespiti çözümleri sunan LATO, tohum turunda Air Street Capital ve Axiom Partners liderliğinde 4,28 milyon euro yatırım topladı."
 date: 2026-11-19T10:20:50+03:00
 category: yatirimlar

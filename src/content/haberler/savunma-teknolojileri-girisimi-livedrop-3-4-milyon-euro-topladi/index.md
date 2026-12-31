@@ -1,5 +1,5 @@
 ---
-title: "Savunma teknolojileri girişimi LiveDrop 3,4 milyon euro topladı"
+title: "Savunma Teknolojileri Girişimi LiveDrop 3,4 Milyon Euro Topladı"
 description: "Hollanda merkezli savunma teknolojileri girişimi LiveDrop, NATO pazarlarındaki büyümesini hızlandırmak amacıyla Seri A turunda 3,4 milyon euro yatırım aldı."
 date: 2026-12-14T18:20:59+03:00
 category: yatirimlar

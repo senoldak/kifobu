@@ -1,5 +1,5 @@
 ---
-title: "Otonom mühendislik girişimi Vertical 15 milyon dolar yatırım topladı"
+title: "Otonom Mühendislik Girişimi Vertical 15 Milyon Dolar Yatırım Topladı"
 description: "Yapay zekâ tabanlı otonom mühendislik platformu Vertical, Founders Fund ve Creandum liderliğindeki tohum yatırım turunda 15 milyon dolar fon sağladı."
 date: 2026-12-17T18:21:01+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Garage, Seri B turunda 41 milyon dolar yatırım aldı"
+title: "Garage, Seri B Turunda 41 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ destekli ağır vasıta pazar yeri Garage, Seri B turunda 41 milyon dolar yatırım topladı."
 date: 2026-11-12T08:20:52+03:00
 category: yatirimlar

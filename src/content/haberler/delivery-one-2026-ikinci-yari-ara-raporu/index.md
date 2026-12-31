@@ -1,5 +1,5 @@
 ---
-title: "Delivery One yazılıma yöneldi, halka açık bir enerji firmasıyla sözleşme imzaladı"
+title: "Delivery One Yazılıma Yöneldi, Halka Açık Bir Enerji Firmasıyla Sözleşme İmzaladı"
 description: "2023'te Fonbulucu'da kitle fonlaması kampanyası yapan Delivery One, Ekim 2026 ara raporunda yedi yazılım ürününden dördünün müşteri kullanımında olduğunu ve bir enerji depolama firmasıyla yapay zekâ projesine başladığını açıkladı."
 date: 2026-10-26T14:00:00+03:00
 category: girisimler
@@ -15,7 +15,7 @@ Ankara merkezli Delivery One Teknoloji A.Ş., 2023'te Fonbulucu üzerinden yapt�
 
 Raporda öne çıkan gelişme, enerji depolama ürünleri üreten halka açık bir firmayla imzalanan sözleşme. Şirket, Temmuz 2026'daki ilk yarı raporunda imzanın Ağustos'ta atılmasını öngörmüştü; sözleşme bir ay sonra, Eylül 2026'da imzalandı. Proje, firmanın fabrika süreçlerinin dijitalleştirilmesini ve departmanlara özel yapay zekâ araçları geliştirilmesini kapsıyor. Üretim, Ar-Ge, Satış ve İK olmak üzere dört departmana yayılan çalışmanın ilk aşamasında Ar-Ge, Satış ve İK için araçlar geliştiriliyor. Üretim tarafı planlama aşamasında. Projenin Eylül 2027'de tamamlanması öngörülüyor. Firmanın adı, ticari gizlilik gerekçesiyle raporda yer almıyor.
 
-## Yedi ürün, dördü kullanımda
+## Yedi Ürün, Dördü Kullanımda
 
 Şirket son bir yılda yedi yazılım ürünü geliştirdi. Satın alma yönetimi Procurement, fuar yönetimi Expo, günlük durum takibi Daily Status ve Toplantı Tutanağı Platformu müşteriler tarafından kullanılıyor. Rapora göre bu ürünlerin bir kısmının ücretli satışı yapıldı, bir kısmı müşterilerde deneme kullanımında. Expo ve Procurement için 4 firmayla görüşmeler sürüyor.
 
@@ -23,7 +23,7 @@ Raporda öne çıkan gelişme, enerji depolama ürünleri üreten halka açık b
 
 Raporda dönem içinde ekibe üç yazılımcının katıldığı, şirketin internet sitesinin ve arama motoru altyapısının yenilendiği de belirtiliyor.
 
-## Kampanya hedeflerine ulaşılamadı
+## Kampanya Hedeflerine Ulaşılamadı
 
 Şirket, yön değişikliğinin gerekçesini raporda ayrı bir bölümde anlatıyor. 2023 kampanyasıyla birlikte son kilometre teslimatı için planlanan ürünlerin geliştirmesi tamamlandı; mekanik tasarım, yazılım, elektronik donanım ve üretim dokümanları hazır, alt yüklenici yapısı kuruldu. Ancak şirket yurt içinde bu ürünlere yeterli müşteri bulamadığını ve kampanyada paylaşılan kurulum ve satış hedeflerine bu nedenle ulaşamadığını yazıyor.
 
@@ -31,7 +31,7 @@ Yurt dışı pazarlar için ise cihazların bulunduğu her bölgede hızlı bak�
 
 Lojistik ürünler, talep geldiğinde üretilebilecek durumda bekletiliyor. Daha önce satışı yapılan teslimat ürünlerinin bakım, uzaktan izleme ve teknik desteği kesintisiz sürüyor.
 
-## 2027 öngörüleri
+## 2027 Öngörüleri
 
 Şirketin 2027 için sıraladığı öngörüler şunlar: DMS'in 1 Ocak 2027'de yayına alınması ve Mart 2027'de ilk müşteride kullanılmaya başlanması, enerji firması için geliştirilen araçların Eylül 2027'de tamamlanması, Puantaj ile Feedback Management'ın pazarlanması ve deneme kullanımındaki ürünlerin yıl boyunca ücretli satışa dönmesi. Satış sonrası hizmetin sürdürülmesi ve lojistik ürünlerin korunması da listede yer alıyor.
 

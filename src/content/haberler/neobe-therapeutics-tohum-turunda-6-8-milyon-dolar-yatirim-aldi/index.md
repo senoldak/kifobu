@@ -1,5 +1,5 @@
 ---
-title: "Neobe Therapeutics, tohum turunda 6,8 milyon dolar yatırım aldı"
+title: "Neobe Therapeutics, Tohum Turunda 6,8 Milyon Dolar Yatırım Aldı"
 description: "Genetiği değiştirilmiş bakteri teknolojileri geliştiren biyoteknoloji girişimi Neobe Therapeutics, tohum turunda 6,8 milyon dolar yatırım topladı."
 date: 2026-11-10T16:20:50+03:00
 category: yatirimlar

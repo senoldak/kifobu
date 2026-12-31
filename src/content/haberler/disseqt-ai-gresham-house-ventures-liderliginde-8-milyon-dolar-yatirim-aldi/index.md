@@ -1,5 +1,5 @@
 ---
-title: "Disseqt AI, Gresham House Ventures liderliğinde 8 milyon dolar yatırım aldı"
+title: "Disseqt AI, Gresham House Ventures Liderliğinde 8 Milyon Dolar Yatırım Aldı"
 description: "Dublin merkezli yapay zekâ girişimi Disseqt AI, kurumsal yapay zekâ ajanlarının güvenliğini ve uyumluluğunu test etmek amacıyla 8 milyon dolar yatırım topladı."
 date: 2026-11-19T16:20:59+03:00
 category: yatirimlar

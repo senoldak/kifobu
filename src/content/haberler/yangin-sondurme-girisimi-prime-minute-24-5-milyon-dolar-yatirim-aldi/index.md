@@ -1,5 +1,5 @@
 ---
-title: "Yangın söndürme girişimi Prime Minute 24,5 milyon dolar yatırım aldı"
+title: "Yangın Söndürme Girişimi Prime Minute 24,5 Milyon Dolar Yatırım Aldı"
 description: "Askeri taktikleri afet yönetimine uyarlayan Prime Minute, yangınlara havadan müdahale sağlayan sistemleri için 24,5 milyon dolar fon topladı."
 date: 2026-12-11T22:20:50+03:00
 category: yatirimlar

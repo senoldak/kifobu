@@ -1,5 +1,5 @@
 ---
-title: "Zocdoc, sigorta doğrulama girişimi Sohar Health'i satın aldı"
+title: "Zocdoc, Sigorta Doğrulama Girişimi Sohar Health'i Satın Aldı"
 description: "Sağlık teknolojileri platformu Zocdoc, kurulduğu günden bu yana ilk satın almasını yaparak sigorta uygunluk kontrolü yapan Sohar Health'i bünyesine kattı"
 date: 2026-10-17T22:21:05+03:00
 category: girisimler

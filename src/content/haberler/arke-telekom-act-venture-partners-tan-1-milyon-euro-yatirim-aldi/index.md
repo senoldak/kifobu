@@ -1,5 +1,5 @@
 ---
-title: "Arke Telekom, ACT Venture Partners'tan 1 milyon euro yatırım aldı"
+title: "Arke Telekom, ACT Venture Partners'tan 1 Milyon Euro Yatırım Aldı"
 description: "Savunma ve haberleşme teknolojileri geliştiren Arke Telekom, ACT Venture Partners'tan 1 milyon euro yatırım aldı."
 date: 2026-10-22T20:38:24+03:00
 category: yatirimlar

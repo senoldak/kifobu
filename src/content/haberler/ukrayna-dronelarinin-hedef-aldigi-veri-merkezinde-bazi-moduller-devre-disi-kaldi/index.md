@@ -1,5 +1,5 @@
 ---
-title: "Ukrayna dronelarının hedef aldığı veri merkezinde bazı modüller devre dışı kaldı"
+title: "Ukrayna Dronelarının Hedef Aldığı Veri Merkezinde Bazı Modüller Devre Dışı Kaldı"
 description: "Ukrayna'ya ait droneların hedef alması sonucunda veri merkezinin bazı modülleri devre dışı kaldı"
 date: 2026-10-11T04:01:33+03:00
 category: dunya

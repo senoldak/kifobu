@@ -1,5 +1,5 @@
 ---
-title: "T. Rowe Price, geç aşama girişimler için 880 milyon dolar topladı"
+title: "T. Rowe Price, Geç Aşama Girişimler İçin 880 Milyon Dolar Topladı"
 description: "Yatırım yönetimi şirketi T. Rowe Price, dünya genelindeki müşterilerinden sağladığı fonla Private Opportunities Fund'ı kapattı."
 date: 2026-12-04T06:20:52+03:00
 category: yatirimlar

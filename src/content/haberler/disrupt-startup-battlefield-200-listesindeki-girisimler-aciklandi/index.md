@@ -1,5 +1,5 @@
 ---
-title: "Disrupt Startup Battlefield 200 listesindeki girişimler açıklandı"
+title: "Disrupt Startup Battlefield 200 Listesindeki Girişimler Açıklandı"
 description: "Tüketici, eğitim teknolojileri ve sosyal etki alanlarında faaliyet gösteren 200 girişim, Startup Battlefield seçkisine dahil edildi."
 date: 2026-12-27T20:20:52+03:00
 category: girisimler

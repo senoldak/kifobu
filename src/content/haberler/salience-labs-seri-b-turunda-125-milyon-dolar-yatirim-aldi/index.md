@@ -1,5 +1,5 @@
 ---
-title: "Salience Labs Seri B turunda 125 milyon dolar yatırım aldı"
+title: "Salience Labs Seri B Turunda 125 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ veri merkezleri için fotonik çip teknolojisi geliştiren Salience Labs, aşırı talep gören Seri B turunda 125 milyon dolar yatırım topladı."
 date: 2026-10-14T17:21:05+03:00
 category: yatirimlar

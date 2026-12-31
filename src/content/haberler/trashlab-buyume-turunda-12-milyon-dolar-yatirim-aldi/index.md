@@ -1,5 +1,5 @@
 ---
-title: "TrashLab, büyüme turunda 12 milyon dolar yatırım aldı"
+title: "TrashLab, Büyüme Turunda 12 Milyon Dolar Yatırım Aldı"
 description: "Atık yönetimi ve geri dönüşüm işletmeleri için yapay zekâ tabanlı yazılım sunan TrashLab, Ventana liderliğindeki turda 12 milyon dolar topladı."
 date: 2026-10-30T20:21:00+03:00
 category: yatirimlar

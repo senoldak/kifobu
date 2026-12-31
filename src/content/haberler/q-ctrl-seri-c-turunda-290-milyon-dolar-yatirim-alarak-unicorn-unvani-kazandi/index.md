@@ -1,5 +1,5 @@
 ---
-title: "Q-CTRL, Seri C turunda 290 milyon dolar yatırım alarak unicorn unvanı kazandı"
+title: "Q-CTRL, Seri C Turunda 290 Milyon Dolar Yatırım Alarak Unicorn Unvanı Kazandı"
 description: "Kuantum yazılım girişimi Q-CTRL, Salesforce Ventures liderliğindeki Seri C yatırım turunda 290 milyon dolar toplayarak 1,4 milyar dolar değerlemeye ulaştı."
 date: 2026-11-13T06:20:54+03:00
 category: yatirimlar

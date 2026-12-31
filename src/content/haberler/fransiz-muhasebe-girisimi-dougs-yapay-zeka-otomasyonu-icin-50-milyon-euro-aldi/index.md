@@ -1,5 +1,5 @@
 ---
-title: "Fransız muhasebe girişimi Dougs, yapay zekâ otomasyonu için 50 milyon euro aldı"
+title: "Fransız Muhasebe Girişimi Dougs, Yapay Zekâ Otomasyonu İçin 50 Milyon Euro Aldı"
 description: "Fransa merkezli muhasebe ve finansal yönetim platformu Dougs, yapay zekâ tabanlı otomasyon süreçlerini hızlandırmak amacıyla 50 milyon euro yatırım aldı."
 date: 2026-10-15T09:20:58+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Synctera, yeni yatırım turunda 24,5 milyon dolar fon topladı"
+title: "Synctera, Yeni Yatırım Turunda 24,5 Milyon Dolar Fon Topladı"
 description: "Gömülü finans ve hizmet olarak bankacılık platformu Synctera, operasyonel dayanıklılık ve yasal uyumluluk odaklı büyümesini desteklemek amacıyla 24,5 milyon dolar yatırım aldı."
 date: 2026-11-09T18:20:51+03:00
 category: yatirimlar

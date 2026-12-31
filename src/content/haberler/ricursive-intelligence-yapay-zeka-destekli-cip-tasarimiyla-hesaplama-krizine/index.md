@@ -1,5 +1,5 @@
 ---
-title: "Ricursive Intelligence yapay zeka destekli çip tasarımıyla hesaplama krizine çözüm arıyor"
+title: "Ricursive Intelligence Yapay Zeka Destekli Çip Tasarımıyla Hesaplama Krizine Çözüm Arıyor"
 description: "Anna Goldie ve Azalia Mirhoseini tarafından kurulan Ricursive Intelligence, çip tasarım sürecini yapay zeka ile otomatikleştirip hızlandırarak hesaplama krizine çözüm bulmayı hedefliyor."
 date: 2026-10-15T09:20:58+03:00
 category: yapay-zeka

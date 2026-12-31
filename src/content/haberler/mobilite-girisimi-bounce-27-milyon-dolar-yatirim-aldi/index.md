@@ -1,5 +1,5 @@
 ---
-title: "Mobilite girişimi Bounce 27 milyon dolar yatırım aldı"
+title: "Mobilite Girişimi Bounce 27 Milyon Dolar Yatırım Aldı"
 description: "Hindistan merkezli mobilite girişimi Bounce, elektrikli scooter filosunu büyütmek ve operasyonlarını genişletmek amacıyla 27 milyon dolar topladı."
 date: 2026-12-24T16:20:56+03:00
 category: yatirimlar

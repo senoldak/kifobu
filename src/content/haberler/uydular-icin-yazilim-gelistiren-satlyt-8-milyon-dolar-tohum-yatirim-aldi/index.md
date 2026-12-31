@@ -1,5 +1,5 @@
 ---
-title: "Uydular için yazılım geliştiren Satlyt, 8 milyon dolar tohum yatırım aldı"
+title: "Uydular İçin Yazılım Geliştiren Satlyt, 8 Milyon Dolar Tohum Yatırım Aldı"
 description: "Google ve SpaceX'in reddettiği fikirle yola çıkan Rama Afullo'nun kurduğu Satlyt, uydularda yapay zekâ modellerinin çalışmasını sağlayan yazılımı için 8 milyon dolar yatırım topladı."
 date: 2026-10-13T23:21:04+03:00
 category: yatirimlar

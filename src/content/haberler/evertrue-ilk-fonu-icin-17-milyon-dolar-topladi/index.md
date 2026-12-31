@@ -1,5 +1,5 @@
 ---
-title: "Evertrue, ilk fonu için 17 milyon dolar topladı"
+title: "Evertrue, İlk Fonu İçin 17 Milyon Dolar Topladı"
 description: "Yvonne Bajela tarafından kurulan Evertrue, 17 milyon dolarlık ilk fonunun kapandığını duyurdu."
 date: 2026-11-03T12:21:01+03:00
 category: yatirimlar

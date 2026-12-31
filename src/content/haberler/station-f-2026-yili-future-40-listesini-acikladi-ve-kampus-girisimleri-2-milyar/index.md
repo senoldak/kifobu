@@ -1,5 +1,5 @@
 ---
-title: "STATION F, 2026 yılı Future 40 listesini açıkladı ve kampus girişimleri 2 milyar euro yatırım topladı"
+title: "STATION F, 2026 Yılı Future 40 Listesini Açıkladı ve Kampus Girişimleri 2 Milyar Euro Yatırım Topladı"
 description: "STATION F'in 2026 Future 40 listesi açıklanırken, kampüsteki girişimler yıl boyunca toplam 2 milyar euro yatırımla rekor kırdı."
 date: 2026-11-04T14:40:49+03:00
 category: analiz

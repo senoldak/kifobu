@@ -1,5 +1,5 @@
 ---
-title: "REMATIQ Seri A turunda 23 milyon dolar topladı"
+title: "REMATIQ Seri A Turunda 23 Milyon Dolar Topladı"
 description: "Yaşam bilimleri için yapay zekâ destekli uyumluluk platformu geliştiren REMATIQ, Acton Capital ve Karma Ventures liderliğinde 23 milyon dolar yatırım aldı."
 date: 2026-12-10T18:20:56+03:00
 category: yatirimlar

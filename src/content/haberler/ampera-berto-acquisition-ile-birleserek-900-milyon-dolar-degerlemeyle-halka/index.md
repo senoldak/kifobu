@@ -1,5 +1,5 @@
 ---
-title: "Ampera, Berto Acquisition ile birleşerek 900 milyon dolar değerlemeyle halka açılmayı planlıyor"
+title: "Ampera, Berto Acquisition ile Birleşerek 900 Milyon Dolar Değerlemeyle Halka Açılmayı Planlıyor"
 description: "Gelişmiş enerji şirketi Ampera, Berto Acquisition Corp. ile birleşme anlaşması imzalayarak Nasdaq'ta işlem görmeye hazırlanıyor."
 date: 2026-11-21T00:20:48+03:00
 category: girisimler

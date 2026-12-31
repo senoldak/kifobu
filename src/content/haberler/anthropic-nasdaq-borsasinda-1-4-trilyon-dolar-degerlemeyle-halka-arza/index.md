@@ -1,5 +1,5 @@
 ---
-title: "Anthropic, Nasdaq borsasında 1,4 trilyon dolar değerlemeyle halka arza hazırlanıyor"
+title: "Anthropic, Nasdaq Borsasında 1,4 Trilyon Dolar Değerlemeyle Halka Arza Hazırlanıyor"
 description: "Claude modelinin üreticisi Anthropic, 1,4 trilyon dolara ulaşan değerleme hedefiyle Nasdaq borsasında halka arz ediliyor."
 date: 2026-11-16T20:20:53+03:00
 category: girisimler

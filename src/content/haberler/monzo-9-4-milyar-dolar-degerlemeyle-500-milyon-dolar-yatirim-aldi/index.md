@@ -1,5 +1,5 @@
 ---
-title: "Monzo 9,4 milyar dolar değerlemeyle 500 milyon dolar yatırım aldı"
+title: "Monzo 9,4 Milyar Dolar Değerlemeyle 500 Milyon Dolar Yatırım Aldı"
 description: "İngiltere merkezli dijital bankacılık girişimi Monzo, yeni yatırım turunda 500 milyon dolar kaynak sağladı. Şirket, bu sermayeyi Avrupa pazarındaki büyümesini hızlandırmak için kullanacak."
 date: 2026-12-14T18:20:59+03:00
 category: yatirimlar

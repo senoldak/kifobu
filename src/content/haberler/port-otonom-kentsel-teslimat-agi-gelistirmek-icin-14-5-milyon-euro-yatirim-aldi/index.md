@@ -1,5 +1,5 @@
 ---
-title: "Port, otonom kentsel teslimat ağı geliştirmek için 14,5 milyon euro yatırım aldı"
+title: "Port, Otonom Kentsel Teslimat Ağı Geliştirmek İçin 14,5 Milyon Euro Yatırım Aldı"
 description: "Otonom kentsel lojistik sistemi geliştiren Port, 14,5 milyon euro tutarında yatırım aldığını duyurdu."
 date: 2026-11-18T08:20:51+03:00
 category: yatirimlar

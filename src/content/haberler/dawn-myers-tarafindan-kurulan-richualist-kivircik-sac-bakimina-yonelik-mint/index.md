@@ -1,5 +1,5 @@
 ---
-title: "Dawn Myers tarafından kurulan Richualist kıvırcık saç bakımına yönelik Mint cihazını geliştiriyor"
+title: "Dawn Myers Tarafından Kurulan Richualist Kıvırcık Saç Bakımına Yönelik Mint Cihazını Geliştiriyor"
 description: "Dawn Myers'ın kurduğu Richualist, kıvırcık ve dokulu saçların bakım sürecini kısaltan Mint adlı cihazını kullanıcılarla buluşturuyor."
 date: 2026-10-11T23:19:01+03:00
 category: girisimler

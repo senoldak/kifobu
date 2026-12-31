@@ -1,5 +1,5 @@
 ---
-title: "Skeleton Technologies, Siemens yatırımıyla 1 milyar dolar değerlemeyi aştı"
+title: "Skeleton Technologies, Siemens Yatırımıyla 1 Milyar Dolar Değerlemeyi Aştı"
 description: "Yapay zekâ veri merkezleri için güç sistemleri geliştiren Skeleton Technologies, Siemens'ten 9 haneli yatırım alarak değerlemesini 1 milyar doların üzerine çıkardı ve unicorn statüsüne ulaştı."
 date: 2026-10-14T17:21:05+03:00
 category: yatirimlar

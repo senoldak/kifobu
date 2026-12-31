@@ -1,5 +1,5 @@
 ---
-title: "Amazon, yapay zekâ girişimi Decart'ı satın almak için görüşüyor"
+title: "Amazon, Yapay Zekâ Girişimi Decart'ı Satın Almak İçin Görüşüyor"
 description: "Amazon, yapay zekâ çipleri ve gerçek zamanlı video modelleri geliştiren Decart'ı yaklaşık 7 milyar dolara satın almak üzere görüşmeler yürütüyor."
 date: 2026-10-12T13:20:35+03:00
 category: girisimler

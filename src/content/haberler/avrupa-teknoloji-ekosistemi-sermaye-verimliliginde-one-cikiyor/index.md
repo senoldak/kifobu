@@ -1,5 +1,5 @@
 ---
-title: "Avrupa teknoloji ekosistemi sermaye verimliliğinde öne çıkıyor"
+title: "Avrupa Teknoloji Ekosistemi Sermaye Verimliliğinde Öne Çıkıyor"
 description: "Atomico ve ESNA raporlarına göre Doğu Avrupa bölgesi, Avrupa genelinde en yüksek sermaye verimliliğine sahip olmasına rağmen yatırım alma konusunda geride kalıyor."
 date: 2026-12-28T16:20:57+03:00
 category: analiz

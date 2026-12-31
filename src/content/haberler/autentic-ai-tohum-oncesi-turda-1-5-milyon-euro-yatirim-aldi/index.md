@@ -1,5 +1,5 @@
 ---
-title: "Autentic AI tohum öncesi turda 1,5 milyon euro yatırım aldı"
+title: "Autentic AI Tohum Öncesi Turda 1,5 Milyon Euro Yatırım Aldı"
 description: "Yapay zekâ tabanlı pazar araştırması platformu Autentic AI; Baobab Ventures, Lanai Ventures, Acurio Ventures ve Masia VC'den tohum öncesi yatırım topladı."
 date: 2026-10-12T01:21:05+03:00
 category: yatirimlar

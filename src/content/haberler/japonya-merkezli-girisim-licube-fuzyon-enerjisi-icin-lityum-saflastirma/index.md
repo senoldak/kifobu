@@ -1,5 +1,5 @@
 ---
-title: "Japonya merkezli girişim Licube füzyon enerjisi için lityum saflaştırma teknolojisi geliştiriyor"
+title: "Japonya Merkezli Girişim Licube Füzyon Enerjisi İçin Lityum Saflaştırma Teknolojisi Geliştiriyor"
 description: "Hirosaki Üniversitesi'nden lisansladığı teknolojiyle lityum-6 izotopunu saflaştıran Licube, füzyon enerjisi sektörünün yakıt tedarik ihtiyacına çözüm sunmayı hedefliyor."
 date: 2026-10-13T23:21:04+03:00
 category: girisimler

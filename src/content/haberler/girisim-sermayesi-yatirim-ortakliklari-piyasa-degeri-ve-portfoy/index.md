@@ -3,7 +3,7 @@ date: 2026-10-21T08:00:00+03:00
 yaziTuru: aciklayici
 updated: 2026-10-22
 uretim: yazi-isleri
-title: "Borsadaki 8 girişim sermayesi ortaklığının piyasa değeri bir yılda %100,5 arttı"
+title: "Borsadaki 8 Girişim Sermayesi Ortaklığının Piyasa Değeri Bir Yılda %100,5 Arttı"
 description: "Haziran 2026'da borsadaki 8 ortaklığın toplam piyasa değeri 39,47 milyar TL. 2026'nın ikinci çeyreğinde girişim sermayesi yatırımlarının portföydeki payı ortaklık başına %83,00 ile %97,71 arasında."
 category: yatirimlar
 why_matters: "Piyasa değerindeki büyüme ile portföyün girişimlere ayrılan bölümü ayrı ölçülerdir. Piyasa değeri payların borsadaki fiyatını, portföy dağılımı ise portföyün ne kadarının girişimlerde olduğunu gösterir."
@@ -18,14 +18,14 @@ Borsada işlem gören 8 girişim sermayesi yatırım ortaklığının toplam piy
 
 Yazıdaki tüm veriler, SPK'nın 6 Ekim 2026'da güncellediği Temmuz 2026 aylık istatistik bültenine dayanıyor ve tutarlar bültendeki gibi nominal TL cinsinden.
 
-## Öne çıkanlar
+## Öne Çıkanlar
 
 - Toplam piyasa değeri Aralık 2024'te 19,50 milyar TL, Aralık 2025'te 32,62 milyar TL, Mart 2026'da ise 38,64 milyar TL düzeyindeydi.
 - Aralık 2025'ten Haziran 2026'ya artış %21,0 olurken, iki yıl sonu arasındaki büyüme %67,3'ü buldu.
 - Ortaklık sayısı Haziran 2025'ten bu yana 8 olarak sabit kaldı.
 - Bulls ve İş ortaklıkları tek başlarına toplam piyasa değerinin %54'ünü sırtlıyor.
 
-## Piyasa değeri 2008'den bu yana
+## Piyasa Değeri 2008'den Bu Yana
 
 Bültendeki uzun dönem seride Aralık 2008'de 2 ortaklık ve 40,8 milyon TL piyasa değeri yer alıyor. Aralık 2013'te 6 ortaklık ve 1,02 milyar TL vardı. Aralık 2013'ten Haziran 2026'ya piyasa değeri %3.752,9, ortaklık sayısı 2 arttı.
 
@@ -49,14 +49,14 @@ Seri düz bir çizgi değil. Aralık 2017'de 2,59 milyar TL olan piyasa değeri 
 
 *Dönem sonu piyasa değeri, nominal TL. Kaynak: SPK.*
 
-## Ortaklıklar arasında dağılım
+## Ortaklıklar Arasında Dağılım
 
 Bültenin şirket bazındaki tablosuna göre 8 ortaklığın ikinci çeyrek sonundaki piyasa değerlerinin toplamı 39.473.716.433 TL. En büyük iki ortaklık Bulls (10,77 milyar TL) ve İş (10,54 milyar TL); ardından Gözde (9,25 milyar TL) geliyor. Üçü birlikte toplamın %77'sinden fazlası.
 
 ![Çubuk grafik: Piyasa değerinin yarıdan fazlası iki ortaklıkta: Pay: Bulls: %27,28, Gözde: %23,43, Hedef: %6,90, Hub: %2,03, ICU: %4,71, İş: %26,70, Pardus: %3,53, Verusatürk: %5,43.](./graf-2.svg)
 *Ortaklıkların toplam piyasa değerindeki payı, 2026'nın ikinci çeyrek sonu, yüzde. Kaynak: SPK.*
 
-## Portföyün ne kadarı girişimlerde?
+## Portföyün Ne Kadarı Girişimlerde?
 
 SPK, ikinci çeyrek için portföy dağılımını ortaklık başına üç kalemde veriyor: girişim sermayesi yatırımları, para ve sermaye piyasası araçları ve diğer. Girişim sermayesi yatırımlarının payı Gözde'de %97,71 ile en yüksek, ICU'da %83,00 ile en düşük. Para ve sermaye piyasası araçlarının payı %0,00 ile %12,83, diğer kalemlerin payı %0,05 ile %17,00 arasında.
 
@@ -65,13 +65,13 @@ SPK, ikinci çeyrek için portföy dağılımını ortaklık başına üç kalem
 
 Bu oranlar ortaklık başınadır. Bültende sekiz ortaklık için toplu bir portföy oranı yer almıyor.
 
-## Toplu portföy verisi neden 2013'te kalıyor?
+## Toplu Portföy Verisi Neden 2013'te Kalıyor?
 
 Bültenin uzun dönem tablosu tüm ortaklıkların toplu portföy dağılımını da veriyordu. Girişim sermayesi yatırımlarının payı Aralık 2008'de %52,41, Aralık 2012'de %80,08, Aralık 2013'te %77,15 idi. Seri burada bitiyor. SPK dipnotta nedenini şöyle açıklıyor: “(*) Tebliğ değişikliği nedeniyle 31.12.2013 tarihinden itibaren girişim sermayesi yatırım ortaklıklarının portföy tablosu hazırlama yükümlülüğü bulunmamaktadır.”
 
 Bugünkü portföy verisi şirket bazındaki çeyreklik tablodan geliyor. Eski seri ile yeni tablo aynı kalemleri kullanmıyor: eski seride kamu borçlanma senetleri ayrı bir kalem, yeni tabloda para ve sermaye piyasası araçları tek kalem. Bu yüzden iki dönemin oranları yan yana konabilir ama birebir karşılaştırılamaz.
 
-## Rakamlar neyi ölçüyor?
+## Rakamlar Neyi Ölçüyor?
 
 Piyasa değeri, ortaklığın paylarının borsadaki fiyatı üzerinden hesaplanan değerdir; ortaklığın girişimlere yatırdığı tutar ya da portföyündeki girişimlerin değeri değildir. Eski seride yer alan net aktif değeri ayrı bir ölçüdür: Aralık 2013'te net aktif değeri 769,4 milyon TL, piyasa değeri 1,02 milyar TL idi.
 

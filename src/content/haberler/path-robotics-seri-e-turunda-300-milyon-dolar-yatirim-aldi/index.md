@@ -1,5 +1,5 @@
 ---
-title: "Path Robotics Seri E turunda 300 milyon dolar yatırım aldı"
+title: "Path Robotics Seri E Turunda 300 Milyon Dolar Yatırım Aldı"
 description: "Fiziksel yapay zekâ şirketi Path Robotics, Georgian liderliğindeki Seri E finansman turunda 2,45 milyar dolar değerleme üzerinden 300 milyon dolar yatırım sağladı."
 date: 2026-11-11T06:20:51+03:00
 category: yatirimlar

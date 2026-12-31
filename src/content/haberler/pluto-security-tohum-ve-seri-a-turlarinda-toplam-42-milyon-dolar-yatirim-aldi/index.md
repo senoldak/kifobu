@@ -1,5 +1,5 @@
 ---
-title: "Pluto Security, tohum ve Seri A turlarında toplam 42 milyon dolar yatırım aldı"
+title: "Pluto Security, Tohum ve Seri A Turlarında Toplam 42 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ araçlarının kurumsal kullanımındaki güvenlik açıklarına odaklanan Pluto Security, toplam 42 milyon dolarlık yatırım aldığını duyurdu."
 date: 2026-10-13T23:21:04+03:00
 category: yatirimlar

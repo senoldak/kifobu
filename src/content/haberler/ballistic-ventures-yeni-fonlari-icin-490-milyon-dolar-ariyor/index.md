@@ -1,5 +1,5 @@
 ---
-title: "Ballistic Ventures, yeni fonları için 490 milyon dolar arıyor"
+title: "Ballistic Ventures, Yeni Fonları İçin 490 Milyon Dolar Arıyor"
 description: "Siber güvenlik odaklı girişim sermayesi şirketi Ballistic Ventures, iki yeni fonu kapsamında toplam 490 milyon dolar toplamak için başvuruda bulundu."
 date: 2026-11-04T06:20:51+03:00
 category: yatirimlar

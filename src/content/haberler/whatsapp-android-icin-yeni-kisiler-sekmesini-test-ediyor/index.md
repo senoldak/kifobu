@@ -1,5 +1,5 @@
 ---
-title: "WhatsApp Android için yeni Kişiler sekmesini test ediyor"
+title: "WhatsApp Android İçin Yeni Kişiler Sekmesini Test Ediyor"
 description: "WhatsApp, Android beta sürümünde test ettiği yeni Kişiler sekmesi ile çevrimiçi durum takibi ve doğum günü hatırlatmaları sunmaya hazırlanıyor."
 date: 2026-10-11T10:01:45+03:00
 category: gundem

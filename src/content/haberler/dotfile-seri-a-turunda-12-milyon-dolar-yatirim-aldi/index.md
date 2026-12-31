@@ -1,5 +1,5 @@
 ---
-title: "Dotfile, Seri A turunda 12 milyon dolar yatırım aldı"
+title: "Dotfile, Seri A Turunda 12 Milyon Dolar Yatırım Aldı"
 description: "Paris merkezli RegTech girişimi Dotfile, otonom uyum teknolojilerini geliştirmek ve ABD pazarına açılmak amacıyla Seri A yatırım turunu tamamladı."
 date: 2026-12-08T22:20:50+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Igloo, Democrance'ı satın alarak Orta Doğu ve Afrika pazarına açıldı"
+title: "Igloo, Democrance'ı Satın Alarak Orta Doğu ve Afrika Pazarına Açıldı"
 description: "Sigorta teknolojileri şirketi Igloo, Orta Doğu ve Afrika pazarlarında büyüme stratejisi doğrultusunda Democrance'ı bünyesine kattı."
 date: 2026-11-30T14:20:52+03:00
 category: girisimler

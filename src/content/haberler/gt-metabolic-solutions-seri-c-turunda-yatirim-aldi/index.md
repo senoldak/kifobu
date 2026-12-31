@@ -1,5 +1,5 @@
 ---
-title: "GT Metabolic Solutions, Seri C turunda yatırım aldı"
+title: "GT Metabolic Solutions, Seri C Turunda Yatırım Aldı"
 description: "GT Metabolic Solutions, manyetik anastomoz teknolojisini ticari hale getirmek için J.P. Morgan Life Sciences Private Capital liderliğinde Seri C büyüme yatırımı aldı."
 date: 2026-10-30T06:20:59+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Discovered Materials, malzeme bilimindeki beş problem için 1 milyon dolarlık ödül programı başlattı"
+title: "Discovered Materials, Malzeme Bilimindeki Beş Problem İçin 1 Milyon Dolarlık Ödül Programı Başlattı"
 description: "Y Combinator destekli girişim, yapay zekâ modellerinin malzeme bilimindeki karmaşık fiziksel süreçleri çözmesi amacıyla 1 milyon dolarlık ödül havuzu oluşturdu."
 date: 2026-11-06T00:20:51+03:00
 category: girisimler

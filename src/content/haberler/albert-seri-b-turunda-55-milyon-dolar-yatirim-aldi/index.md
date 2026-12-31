@@ -1,5 +1,5 @@
 ---
-title: "Albert, Seri B turunda 55 milyon dolar yatırım aldı"
+title: "Albert, Seri B Turunda 55 Milyon Dolar Yatırım Aldı"
 description: "Kimya ve malzeme bilimi odaklı yapay zekâ girişimi Albert, TCV liderliğinde gerçekleştirilen Seri B turunda 55 milyon dolar yatırım topladı."
 date: 2026-10-20T08:20:56+03:00
 category: yatirimlar

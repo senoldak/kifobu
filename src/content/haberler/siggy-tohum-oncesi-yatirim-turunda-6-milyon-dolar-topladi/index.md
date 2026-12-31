@@ -1,5 +1,5 @@
 ---
-title: "Siggy, tohum öncesi yatırım turunda 6 milyon dolar topladı"
+title: "Siggy, Tohum Öncesi Yatırım Turunda 6 Milyon Dolar Topladı"
 description: "Yapay zekâ destekli ruh sağlığı hizmeti sunan New York merkezli girişim Siggy, Village Global liderliğindeki ilk dış yatırım turunu tamamladı."
 date: 2026-11-05T22:20:52+03:00
 category: yatirimlar

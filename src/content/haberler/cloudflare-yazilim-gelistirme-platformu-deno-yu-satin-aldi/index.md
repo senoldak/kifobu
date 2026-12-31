@@ -1,5 +1,5 @@
 ---
-title: "Cloudflare yazılım geliştirme platformu Deno'yu satın aldı"
+title: "Cloudflare Yazılım Geliştirme Platformu Deno'yu Satın Aldı"
 description: "Bulut platformu Cloudflare, Workers programlama modelini geliştirmek amacıyla açık kaynaklı çalışma zamanı Deno'yu bünyesine kattığını duyurdu."
 date: 2026-10-11T23:19:01+03:00
 category: girisimler

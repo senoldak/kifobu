@@ -1,5 +1,5 @@
 ---
-title: "Imprint, 1,9 milyar dolar değerlemeyle 130 milyon dolar yatırım aldı"
+title: "Imprint, 1,9 Milyar Dolar Değerlemeyle 130 Milyon Dolar Yatırım Aldı"
 description: "Ödeme ve sadakat platformu Imprint, 1,9 milyar dolar değerlemeyle 130 milyon dolar finansman sağladı."
 date: 2026-11-12T06:20:47+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Tonbo Imaging halka arzı ikinci günde yaklaşık sekiz kat talep gördü"
+title: "Tonbo Imaging Halka Arzı İkinci Günde Yaklaşık Sekiz Kat Talep Gördü"
 description: "Savunma teknolojileri şirketi Tonbo Imaging'in 8,52 milyar rupi değerindeki halka arzı, ikinci günün sonunda 7,78 kat talep topladı."
 date: 2026-10-17T20:20:55+03:00
 category: girisimler

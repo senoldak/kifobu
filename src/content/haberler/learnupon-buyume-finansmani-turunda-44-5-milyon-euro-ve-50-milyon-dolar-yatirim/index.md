@@ -1,5 +1,5 @@
 ---
-title: "LearnUpon, 44,5 milyon euro (yaklaşık 50 milyon dolar) büyüme borç finansmanı sağladı"
+title: "LearnUpon, 44,5 Milyon Euro (Yaklaşık 50 Milyon Dolar) Büyüme Borç Finansmanı Sağladı"
 description: "Dublin merkezli kurumsal öğrenme platformu LearnUpon, yapay zekâ tabanlı öğrenme platformunu büyütmek amacıyla Claret Capital Partners'tan 44,5 milyon euro yani 50 milyon dolar büyüme finansmanı sağladı."
 date: 2026-10-17T20:20:55+03:00
 category: yatirimlar

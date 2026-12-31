@@ -1,5 +1,5 @@
 ---
-title: "Finans ve muhasebe platformu Sibill 25,6 milyon euro yatırım aldı"
+title: "Finans ve Muhasebe Platformu Sibill 25,6 Milyon Euro Yatırım Aldı"
 description: "İtalya merkezli Sibill, Seri B turunda topladığı 25,6 milyon euro ile 2021'den bu yana aldığı toplam yatırımı 44,3 milyon euroya çıkardı."
 date: 2026-12-16T18:21:11+03:00
 category: yatirimlar

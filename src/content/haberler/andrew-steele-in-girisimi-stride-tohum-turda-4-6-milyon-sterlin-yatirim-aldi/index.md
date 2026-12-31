@@ -1,5 +1,5 @@
 ---
-title: "Andrew Steele’in girişimi Stride, tohum turda 4,6 milyon sterlin yatırım aldı"
+title: "Andrew Steele’in Girişimi Stride, Tohum Turda 4,6 Milyon Sterlin Yatırım Aldı"
 description: "Olimpiyat madalyalı Andrew Steele tarafından kurulan koruyucu sağlık girişimi Stride, tohum yatırım turunda 4,6 milyon sterlin topladı."
 date: 2026-10-14T11:20:30+03:00
 category: yatirimlar

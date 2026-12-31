@@ -1,5 +1,5 @@
 ---
-title: "Oxford Medical Products, Seri A yatırım turunda 18,5 milyon dolar fon sağladı"
+title: "Oxford Medical Products, Seri A Yatırım Turunda 18,5 Milyon Dolar Fon Sağladı"
 description: "Oxford merkezli girişim, etken madde içermeyen zayıflama kapsülü Sirona'nın geliştirilmesi ve onay süreçleri için Seri A yatırım turunu ve ek fonları tamamladı."
 date: 2026-12-04T16:20:49+03:00
 category: yatirimlar

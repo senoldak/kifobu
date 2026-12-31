@@ -1,5 +1,5 @@
 ---
-title: "AgXeed, otonom tarım teknolojilerini geliştirmek için 20 milyon euro yatırım aldı"
+title: "AgXeed, Otonom Tarım Teknolojilerini Geliştirmek İçin 20 Milyon Euro Yatırım Aldı"
 description: "Hollanda merkezli tarım teknolojileri girişimi AgXeed, uluslararası büyüme ve yazılım geliştirme çalışmaları için 20 milyon euro tutarında yeni bir finansman sağladı."
 date: 2026-12-08T00:20:49+03:00
 category: yatirimlar

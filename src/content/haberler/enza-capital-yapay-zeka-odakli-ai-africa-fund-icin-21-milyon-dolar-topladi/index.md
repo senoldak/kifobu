@@ -1,5 +1,5 @@
 ---
-title: "Enza Capital, yapay zekâ odaklı AI Africa Fund için 21 milyon dolar topladı"
+title: "Enza Capital, Yapay Zekâ Odaklı AI Africa Fund İçin 21 Milyon Dolar Topladı"
 description: "Girişim sermayesi şirketi Enza Capital, yeni fonu AI Africa Fund'ın ilk kapanışında 21 milyon dolar elde etti."
 date: 2026-11-13T12:20:53+03:00
 category: yatirimlar

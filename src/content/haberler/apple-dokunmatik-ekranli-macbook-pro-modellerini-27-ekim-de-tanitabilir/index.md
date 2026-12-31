@@ -1,5 +1,5 @@
 ---
-title: "Apple dokunmatik ekranlı MacBook Pro modellerini 27 Ekim'de tanıtabilir"
+title: "Apple Dokunmatik Ekranlı MacBook Pro Modellerini 27 Ekim'de Tanıtabilir"
 description: "Apple'ın ekim ayında düzenleyeceği etkinliklerde OLED ekranlı yeni MacBook Pro, iMac ve iPad mini modellerini tanıması bekleniyor."
 date: 2026-10-11T00:44:18+03:00
 category: gundem

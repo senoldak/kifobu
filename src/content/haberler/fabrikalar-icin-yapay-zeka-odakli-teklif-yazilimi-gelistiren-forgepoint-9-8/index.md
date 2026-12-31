@@ -1,5 +1,5 @@
 ---
-title: "Fabrikalar için yapay zekâ odaklı teklif yazılımı geliştiren Forgepoint, 9,8 milyon dolar yatırım aldı"
+title: "Fabrikalar İçin Yapay Zekâ Odaklı Teklif Yazılımı Geliştiren Forgepoint, 9,8 Milyon Dolar Yatırım Aldı"
 description: "Fabrika satış masaları için yapay zekâ yazılımları geliştiren Forgepoint, Primary ve a16z speedrun liderliğinde 9,8 milyon dolar tohum yatırım elde etti."
 date: 2026-10-14T15:21:01+03:00
 category: yatirimlar

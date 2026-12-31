@@ -1,5 +1,5 @@
 ---
-title: "SPK, girişim sermayesi yükümlülüğü olan şirketlere eski nitelikli yatırımcı eşiğini uygulayacak"
+title: "SPK, Girişim Sermayesi Yükümlülüğü Olan Şirketlere Eski Nitelikli Yatırımcı Eşiğini Uygulayacak"
 description: "4691 ve 5746 sayılı kanunlar gereğince girişim sermayesi yatırımı yapmak zorunda olan şirketler, bu yatırımı GSYF payı alarak yaparken Aralık 2025 öncesindeki tutarlarla nitelikli yatırımcı sayılacak. Süren fon taahhütlerine de aynı istisna tanındı."
 date: 2026-11-26T00:25:00+03:00
 category: mevzuat
@@ -23,7 +23,7 @@ kaynaklar:
 
 Sermaye Piyasası Kurulu (SPK), girişim sermayesi yatırım fonlarına (GSYF) yatırım yapmak zorunda olan şirketler için nitelikli yatırımcı eşiğini 19 Aralık 2025 öncesindeki tutarlara indirdi. Karar, SPK'nın 25 Kasım 2026 tarihli bülteninde i-SPK.37.11 sayılı İlke Kararı olarak yayımlandı. Kurul Karar Organı aynı gün aldığı 88/2084 sayılı kararla iki istisna kabul etti.
 
-## Yükümlü şirketlere istisna
+## Yükümlü Şirketlere İstisna
 
 İlk istisna, 4691 sayılı Teknoloji Geliştirme Bölgeleri Kanunu ile 5746 sayılı Araştırma, Geliştirme ve Tasarım Faaliyetlerinin Desteklenmesi Hakkında Kanun gereğince girişim sermayesi yatırım yükümlülüğü bulunan şirketleri kapsıyor. Bu şirketlere nitelikli yatırımcı statüsü bakımından 19 Aralık 2025'ten önce mevzuatta yer alan tutarlar uygulanacak.
 
@@ -31,7 +31,7 @@ Sermaye Piyasası Kurulu (SPK), girişim sermayesi yatırım fonlarına (GSYF) y
 
 İkinci istisna süren taahhütlerle ilgili. 26 Ekim 2026 tarihli i-SPK.37.10 sayılı İlke Kararı'ndan önce üstlenilmiş kaynak taahhütlerini yerine getirmek için GSYF payı satılacak nitelikli yatırımcılara da eski tutarlar uygulanacak. Bu istisna, devam eden taahhütler bitene kadar geçerli. Durumu gösteren bilgi ve belgeleri GSYF kurucuları temin edecek.
 
-## Eşikler bir yıl içinde iki kez yükseldi
+## Eşikler Bir Yıl İçinde İki Kez Yükseldi
 
 SPK, 18 Aralık 2025 tarihli i-SPK.37.7 sayılı kararla profesyonel müşteri ve nitelikli yatırımcı tutarlarını artırmıştı. Yeni tutarlar 19 Aralık 2025'te yürürlüğe girdi. O kararda gayrimenkul yatırım fonları (GYF) ile GSYF paylarının satılacağı nitelikli yatırımcılar istisna tutulmuş, bu yatırımcılara eski tutarlar uygulanmaya devam etmişti.
 

@@ -1,5 +1,5 @@
 ---
-title: "Dulo, tohum turunda 130 milyon dolar yatırım aldı"
+title: "Dulo, Tohum Turunda 130 Milyon Dolar Yatırım Aldı"
 description: "Sebastian Thrun ve Adrian Aoun tarafından kurulan yapay zekâ girişimi Dulo, donanım tasarımı odaklı mühendislik süper zekâsı geliştirmek üzere 130 milyon dolar tohum yatırımı topladı."
 date: 2026-10-31T20:21:18+03:00
 category: yatirimlar

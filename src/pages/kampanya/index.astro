@@ -29,7 +29,7 @@ const adimlar = [{ ad: 'Anasayfa', url: '/' }, { ad: 'Kampanyalar', url: '/kampa
 const jsonLd = sayfaLd({ site: Astro.site!, yol: '/kampanya/', ad: 'Kitle fonlama kampanyaları', aciklama, ogeler: kampanyalar.map((k) => `/kampanya/${k.slug}/`), adimlar });
 ---
 
-<Base title="Kitle fonlama kampanyaları" description={aciklama}>
+<Base title="Kitle Fonlama Kampanyaları" description={aciklama}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div slot="tahta" class="kategori-bas">
     <h1 class="kategori-isim">Kampanyalar</h1>
@@ -52,7 +52,7 @@ const jsonLd = sayfaLd({ site: Astro.site!, yol: '/kampanya/', ad: 'Kitle fonlam
 
   {
     bultendekiler.length > 0 ? (
-      <KampanyaTablosu kampanyalar={bultendekiler} baslik="Son bültendeki kitle fonlama kampanyaları" />
+      <KampanyaTablosu kampanyalar={bultendekiler} baslik="Son Bültendeki Kitle Fonlama Kampanyaları" />
     ) : (
       <p class="bos">Kampanya kaydı henüz yok.</p>
     )
@@ -61,11 +61,11 @@ const jsonLd = sayfaLd({ site: Astro.site!, yol: '/kampanya/', ad: 'Kitle fonlam
     onTalepler.length > 0 && (
       <section class="bolum" aria-labelledby="on-talep-baslik">
         <div class="bolum-bas">
-          <h2 class="bolum-baslik" id="on-talep-baslik">Ön talep</h2>
+          <h2 class="bolum-baslik" id="on-talep-baslik">Ön Talep</h2>
         </div>
         <div class="tablo-kap">
         <table class="veri-tablo">
-          <caption class="sr-only">Ön talepteki kampanyalar</caption>
+          <caption class="sr-only">Ön Talepteki Kampanyalar</caption>
           <thead>
             <tr>
               <th scope="col">Girişim</th>

@@ -1,5 +1,5 @@
 ---
-title: "Whiterock, Kuzey İrlanda'daki şirketlere 70 milyon sterlin aktardı"
+title: "Whiterock, Kuzey İrlanda'daki Şirketlere 70 Milyon Sterlin Aktardı"
 description: "Whiterock, iki fonu aracılığıyla Kuzey İrlanda'daki işletmelere 40 milyon sterlin özkaynak ve 30 milyon sterlin borç finansmanı sağladı."
 date: 2026-10-13T09:20:26+03:00
 category: yatirimlar

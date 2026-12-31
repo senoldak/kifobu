@@ -115,7 +115,7 @@ const adimlar = [{ ad: 'Anasayfa', url: '/' }, { ad: 'Kampanyalar', url: '/kampa
 const jsonLd = sayfaLd({ site: Astro.site!, yol, ad: `${g.ad} kitle fonlama kampanyaları`, aciklama, tur: 'WebPage', adimlar, ek: { about: { '@type': 'Organization', name: unvan ?? g.ad, ...orgLd(sirketKimligi) } } });
 ---
 
-<Base title={`${g.ad}: kitle fonlama kampanyaları`} description={aciklama}>
+<Base title={`${g.ad}: Kitle Fonlama Kampanyaları`} description={aciklama}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="gs">
     <Yol adimlar={adimlar} />
@@ -188,7 +188,7 @@ const jsonLd = sayfaLd({ site: Astro.site!, yol, ad: `${g.ad} kitle fonlama kamp
               <h2 class="gs-h2">Turlar</h2>
               <div class="gs-tablo">
                 <table>
-                  <caption class="sr-only">{g.ad} girişiminin kitle fonlama turları</caption>
+                  <caption class="sr-only">{g.ad} Girişiminin Kitle Fonlama Turları</caption>
                   <thead>
                     <tr>
                       <th scope="col">Tur</th>
@@ -224,10 +224,10 @@ const jsonLd = sayfaLd({ site: Astro.site!, yol, ad: `${g.ad} kitle fonlama kamp
         {
           gruplar.length > 0 && (
             <section id="pay-ilanlari">
-              <h2 class="gs-h2">Pay ilanları</h2>
+              <h2 class="gs-h2">Pay İlanları</h2>
               <div class="gs-tablo">
                 <table>
-                  <caption class="sr-only">{g.ad} pay gruplarının yayındaki ilan özeti</caption>
+                  <caption class="sr-only">{g.ad} Pay Gruplarının Yayındaki İlan Özeti</caption>
                   <thead>
                     <tr>
                       <th scope="col">Pay grubu</th>

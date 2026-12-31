@@ -1,5 +1,5 @@
 ---
-title: "Oura, yapay zeka odaklı sağlık girişimi Counsel Health'i 625 milyon dolara satın aldı"
+title: "Oura, Yapay Zeka Odaklı Sağlık Girişimi Counsel Health'i 625 Milyon Dolara Satın Aldı"
 description: "Akıllı yüzük üreticisi Oura, yapay zeka tabanlı birinci basamak sağlık hizmeti sunan Counsel Health'i 625 milyon dolar nakit karşılığında bünyesine kattığını duyurdu."
 date: 2026-11-11T00:20:49+03:00
 category: girisimler

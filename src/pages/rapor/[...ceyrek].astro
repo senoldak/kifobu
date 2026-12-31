@@ -122,7 +122,7 @@ const gomme = o ? gommeKodu(o, sayfaUrl, new URL(gorsel!, Astro.site).href) : ''
 
           {o.tutarlar.length > 0 && (
             <>
-              <h2>Haberlerdeki yatırım tutarları</h2>
+              <h2>Haberlerdeki Yatırım Tutarları</h2>
               <p>
                 Tutarlar para birimine göre ayrı toplanmıştır; kur çevirisi yapılmamıştır.
                 {o.tutarDisi > 0 && ` Fon kapanışı ve halka arz haberleri (${formatNumber(o.tutarDisi)} haber) girişim turu olmadığı için toplama katılmamıştır.`}
@@ -142,7 +142,7 @@ const gomme = o ? gommeKodu(o, sayfaUrl, new URL(gorsel!, Astro.site).href) : ''
 
           {o.turlar.length > 0 && (
             <>
-              <h2>Yatırım turları</h2>
+              <h2>Yatırım Turları</h2>
               <table>
                 <thead>
                   <tr><th scope="col">Tur</th><th scope="col">Haber</th></tr>
@@ -158,7 +158,7 @@ const gomme = o ? gommeKodu(o, sayfaUrl, new URL(gorsel!, Astro.site).href) : ''
 
           {o.enBuyukler.length > 0 && (
             <>
-              <h2>En büyük tutarlar</h2>
+              <h2>En Büyük Tutarlar</h2>
               <p>Her para biriminde en büyük beş girişim turu.</p>
               <ul>
                 {o.enBuyukler.map((e) => (
@@ -168,7 +168,7 @@ const gomme = o ? gommeKodu(o, sayfaUrl, new URL(gorsel!, Astro.site).href) : ''
             </>
           )}
 
-          <h2>Kitle fonlama kampanyaları</h2>
+          <h2>Kitle Fonlama Kampanyaları</h2>
           {o.kampanya.kayitGunu > 0 ? (
             <>
               <p>
@@ -190,7 +190,7 @@ const gomme = o ? gommeKodu(o, sayfaUrl, new URL(gorsel!, Astro.site).href) : ''
             <p>Bu çeyrekte kampanya kaydı yok.</p>
           )}
 
-          <h2>Raporu kullanın</h2>
+          <h2>Raporu Kullanın</h2>
           <p>
             Rapor <a href={LISANS.url} rel="license">{LISANS.ad}</a> lisansıyla yayımlanır: rakamları, tabloları ve görseli
             ticari işler dahil serbestçe kullanabilirsiniz; tek şart kaynak olarak bu sayfayı göstermek:

@@ -1,5 +1,5 @@
 ---
-title: "Beebop, Seri A yatırım turunda 20 milyon dolar topladı"
+title: "Beebop, Seri A Yatırım Turunda 20 Milyon Dolar Topladı"
 description: "Ev tipi bataryaları, elektrikli araçları ve ısı pompalarını sanal bir güç santralinde birleştiren Belçika merkezli Beebop, Left Lane Capital liderliğinde 20 milyon dolar Seri A yatırım aldı."
 date: 2026-12-10T12:20:48+03:00
 category: yatirimlar

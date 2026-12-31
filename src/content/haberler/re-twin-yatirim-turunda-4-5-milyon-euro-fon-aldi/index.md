@@ -1,5 +1,5 @@
 ---
-title: "Re-Twin, yatırım turunda 4,5 milyon euro fon aldı"
+title: "Re-Twin, Yatırım Turunda 4,5 Milyon Euro Fon Aldı"
 description: "Batarya depolama projeleri için dijital ikiz yazılımı geliştiren Frankfurt merkezli girişim Re-Twin, EnBW New Ventures liderliğinde 4,5 milyon euro yatırım topladı."
 date: 2026-12-02T10:21:12+03:00
 category: yatirimlar

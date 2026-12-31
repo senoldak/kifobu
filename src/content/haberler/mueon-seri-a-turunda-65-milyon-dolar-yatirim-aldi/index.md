@@ -1,5 +1,5 @@
 ---
-title: "Mueon, Seri A turunda 65 milyon dolar yatırım aldı"
+title: "Mueon, Seri A Turunda 65 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ altyapı girişimleri arasında yer alan Mueon, Maverick Silicon liderliğinde gerçekleştirilen Seri A turunda 65 milyon dolar topladı."
 date: 2026-10-17T20:20:55+03:00
 category: yatirimlar

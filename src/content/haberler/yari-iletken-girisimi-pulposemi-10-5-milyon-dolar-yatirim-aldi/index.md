@@ -1,5 +1,5 @@
 ---
-title: "Yarı iletken girişimi PulpoSemi 10,5 milyon dolar yatırım aldı"
+title: "Yarı İletken Girişimi PulpoSemi 10,5 Milyon Dolar Yatırım Aldı"
 description: "İrlanda merkezli PulpoSemi, yapay zekâ işlemcilerinde güç iletimini iyileştiren teknolojisi için 10,5 milyon dolar fon sağladı."
 date: 2026-12-14T12:20:58+03:00
 category: girisimler

@@ -1,5 +1,5 @@
 ---
-title: "Supertake, Tohum turunda 20 milyon dolar yatırım aldı"
+title: "Supertake, Tohum Turunda 20 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ tabanlı yatırım girişimi Supertake, piyasa öngörülerini portföylere dönüştüren hizmetini büyütmek için 20 milyon dolar topladı."
 date: 2026-11-24T06:20:52+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Monte Carlo Capital, yeni fonu için 13 milyon euro sağladı"
+title: "Monte Carlo Capital, Yeni Fonu İçin 13 Milyon Euro Sağladı"
 description: "Monako merkezli erken aşama girişim sermayesi şirketi Monte Carlo Capital, yeni fonunun ilk kapanışını 13 milyon euro ile yaptı."
 date: 2026-10-11T23:19:01+03:00
 category: yatirimlar

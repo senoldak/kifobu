@@ -1,5 +1,5 @@
 ---
-title: "New York girişimleri 2026 üçüncü çeyreğinde 5,69 milyar dolar yatırım aldı"
+title: "New York Girişimleri 2026 Üçüncü Çeyreğinde 5,69 Milyar Dolar Yatırım Aldı"
 description: "New York City merkezli girişimler 2026'nın üçüncü çeyreğinde 143 anlaşmayla 5,69 milyar dolar yatırım topladı. İşlem sayısı %40 azalırken medyan yatırım tutarı 13,0 milyon dolara yükseldi."
 date: 2026-11-20T00:20:53+03:00
 category: analiz

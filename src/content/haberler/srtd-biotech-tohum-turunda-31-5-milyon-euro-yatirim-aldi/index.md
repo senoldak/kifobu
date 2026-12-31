@@ -1,5 +1,5 @@
 ---
-title: "SRTD Biotech, tohum turunda 31,5 milyon euro yatırım aldı"
+title: "SRTD Biotech, Tohum Turunda 31,5 Milyon Euro Yatırım Aldı"
 description: "Almanya merkezli biyoteknoloji girişimi SRTD Biotech, tohum yatırım turunda 31,5 milyon euro topladı."
 date: 2026-11-09T16:20:48+03:00
 category: yatirimlar

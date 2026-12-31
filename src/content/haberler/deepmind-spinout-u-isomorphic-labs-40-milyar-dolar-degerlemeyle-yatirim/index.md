@@ -1,5 +1,5 @@
 ---
-title: "DeepMind spinout'u Isomorphic Labs 40 milyar dolar değerlemeyle yatırım görüşmelerinde"
+title: "DeepMind Spinout'u Isomorphic Labs 40 Milyar Dolar Değerlemeyle Yatırım Görüşmelerinde"
 description: "Yapay zekâ destekli ilaç keşif şirketi Isomorphic Labs, mayıs ayındaki büyük yatırım turunun ardından 40 milyar dolar ve üzeri değerlemeyle yeni fon arayışına başladı."
 date: 2026-10-12T01:21:05+03:00
 category: yapay-zeka

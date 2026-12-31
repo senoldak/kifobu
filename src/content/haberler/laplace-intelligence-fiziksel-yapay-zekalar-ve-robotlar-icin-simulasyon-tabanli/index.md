@@ -1,5 +1,5 @@
 ---
-title: "Laplace Intelligence, fiziksel yapay zekalar ve robotlar için simülasyon tabanlı test platformu geliştiriyor"
+title: "Laplace Intelligence, Fiziksel Yapay Zekalar ve Robotlar İçin Simülasyon Tabanlı Test Platformu Geliştiriyor"
 description: "Michigan Üniversitesi kökenli Laplace Intelligence, robotlar ve otonom araçlar gibi fiziksel yapay zekâ sistemlerini gerçek dünyaya çıkmadan önce test etmek için otomatik simülasyon platformu sunuyor."
 date: 2026-10-13T23:21:04+03:00
 category: yapay-zeka

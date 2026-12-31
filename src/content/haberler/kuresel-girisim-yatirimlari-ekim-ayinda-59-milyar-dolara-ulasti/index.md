@@ -1,5 +1,5 @@
 ---
-title: "Küresel girişim yatırımları ekim ayında 59 milyar dolara ulaştı"
+title: "Küresel Girişim Yatırımları Ekim Ayında 59 Milyar Dolara Ulaştı"
 description: "Küresel girişim finansmanı ekim ayında bir önceki yıla göre %45 artarak 59 milyar dolara ulaştı. Bu büyümede Çin merkezli DeepSeek'in 15,9 milyar dolarlık yatırımı belirleyici oldu."
 date: 2026-11-03T16:20:58+03:00
 category: analiz

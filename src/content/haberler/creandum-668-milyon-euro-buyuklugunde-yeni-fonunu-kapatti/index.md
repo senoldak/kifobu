@@ -1,5 +1,5 @@
 ---
-title: "Creandum, 668 milyon euro büyüklüğünde yeni fonunu kapattı"
+title: "Creandum, 668 Milyon Euro Büyüklüğünde Yeni Fonunu Kapattı"
 description: "Stockholm merkezli girişim sermayesi fonu Creandum, bugüne kadarki en büyük fonu olan Creandum VIII'i 668 milyon euro büyüklükle tamamladı."
 date: 2026-11-02T14:20:56+03:00
 category: yatirimlar

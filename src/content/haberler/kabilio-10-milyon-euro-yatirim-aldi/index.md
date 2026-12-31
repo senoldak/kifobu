@@ -1,5 +1,5 @@
 ---
-title: "Kabilio, 10 milyon euro yatırım aldı"
+title: "Kabilio, 10 Milyon Euro Yatırım Aldı"
 description: "Muhasebe firmalarına yönelik yapay zekâ çözümleri geliştiren Kabilio, Picus Capital ve Visionaries liderliğindeki turda 10 milyon euro yatırım topladı."
 date: 2026-11-05T08:20:56+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Olivaw, b2venture liderliğinde tohum yatırım turunu tamamladı"
+title: "Olivaw, b2venture Liderliğinde Tohum Yatırım Turunu Tamamladı"
 description: "Münih merkezli robotik girişimi Olivaw, farklı üreticilerin robot filolarını tek merkezden koordine eden platformu için tohum yatırımı aldı."
 date: 2026-12-03T12:20:59+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Norwest Venture Partners 4 milyar dolar büyüklüğünde yeni fon oluşturdu"
+title: "Norwest Venture Partners 4 Milyar Dolar Büyüklüğünde Yeni Fon Oluşturdu"
 description: "Norwest Venture Partners, 65 yıllık geçmişindeki en büyük sermaye havuzu olan 4 milyar dolarlık Norwest 18 fonunu tamamladı."
 date: 2026-11-13T12:20:53+03:00
 category: yatirimlar

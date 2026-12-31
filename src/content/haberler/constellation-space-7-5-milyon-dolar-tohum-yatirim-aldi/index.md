@@ -1,5 +1,5 @@
 ---
-title: "Constellation Space, 7,5 milyon dolar tohum yatırım aldı"
+title: "Constellation Space, 7,5 Milyon Dolar Tohum Yatırım Aldı"
 description: "Uydu filolarının operasyonel süreçlerini yönetmek için makine öğrenimi tabanlı yazılım geliştiren Constellation Space, tohum yatırım turunu tamamladı."
 date: 2026-11-12T22:20:53+03:00
 category: girisimler

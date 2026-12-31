@@ -1,5 +1,5 @@
 ---
-title: "Türkiye'deki yapay zeka girişimi sayısı 504'e yükseldi"
+title: "Türkiye'deki Yapay Zeka Girişimi Sayısı 504'e Yükseldi"
 description: "Türkiye Yapay Zeka İnisiyatifi'nin Ekim 2026 haritasına göre ekosistemdeki toplam girişim sayısı net 22 artışla 504 oldu."
 date: 2026-10-15T17:18:25+03:00
 category: analiz

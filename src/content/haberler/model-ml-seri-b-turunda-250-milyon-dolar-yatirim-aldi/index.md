@@ -1,5 +1,5 @@
 ---
-title: "Model ML, Seri B turunda 250 milyon dolar yatırım aldı"
+title: "Model ML, Seri B Turunda 250 Milyon Dolar Yatırım Aldı"
 description: "Finans ve profesyonel hizmetler sektörü için yapay zekâ ajanları üreten Model ML, aldığı 250 milyon dolarlık yeni yatırımla piyasa değerini 1,5 milyar dolara çıkardı."
 date: 2026-11-17T16:20:54+03:00
 category: yatirimlar

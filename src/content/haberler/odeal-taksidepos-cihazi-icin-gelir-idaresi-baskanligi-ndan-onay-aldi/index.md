@@ -1,5 +1,5 @@
 ---
-title: "Ödeal, TaksidePOS cihazı için Gelir İdaresi Başkanlığı'ndan onay aldı"
+title: "Ödeal, TaksidePOS Cihazı İçin Gelir İdaresi Başkanlığı'ndan Onay Aldı"
 description: "Ödeal, taksi sektöründe zorunlu hale gelen mali cihaz düzenlemesi kapsamında geliştirdiği TaksidePOS cihazı için GİB'den onay aldı ve ilk 20 bin kullanıcıya cihazı ücretsiz sunacağını duyurdu."
 date: 2026-12-09T18:20:51+03:00
 category: girisimler

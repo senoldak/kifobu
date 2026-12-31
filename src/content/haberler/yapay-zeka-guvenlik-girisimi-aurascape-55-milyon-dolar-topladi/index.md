@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ güvenlik girişimi Aurascape 55 milyon dolar topladı"
+title: "Yapay Zekâ Güvenlik Girişimi Aurascape 55 Milyon Dolar Topladı"
 description: "Yapay zekâ güvenlik girişimi Aurascape, Seri B turunda 55 milyon dolar yatırım alarak toplam sermayesini 100 milyon doların üzerine çıkardı."
 date: 2026-12-16T14:20:48+03:00
 category: yatirimlar

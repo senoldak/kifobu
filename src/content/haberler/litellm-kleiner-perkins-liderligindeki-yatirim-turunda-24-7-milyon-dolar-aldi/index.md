@@ -1,5 +1,5 @@
 ---
-title: "LiteLLM, Kleiner Perkins liderliğindeki yatırım turunda 24,7 milyon dolar aldı"
+title: "LiteLLM, Kleiner Perkins Liderliğindeki Yatırım Turunda 24,7 Milyon Dolar Aldı"
 description: "Yapay zekâ ağ geçidi girişimi LiteLLM, mühendislik ve liderlik kadrolarını genişletmek ve altyapısını ölçeklendirmek için 24,7 milyon dolar yatırım aldı."
 date: 2026-12-08T22:20:50+03:00
 category: yatirimlar

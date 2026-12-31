@@ -1,5 +1,5 @@
 ---
-title: "Re-Leased, Seri C turunda 183 milyon Avustralya doları yatırım aldı"
+title: "Re-Leased, Seri C Turunda 183 Milyon Avustralya Doları Yatırım Aldı"
 description: "Proptech girişimi Re-Leased, FTV Capital liderliğinde gerçekleştirilen Seri C turunda 183 milyon Avustralya doları elde etti."
 date: 2026-12-02T06:21:01+03:00
 category: yatirimlar

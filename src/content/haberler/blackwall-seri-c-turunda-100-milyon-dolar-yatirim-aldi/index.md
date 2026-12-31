@@ -1,5 +1,5 @@
 ---
-title: "Blackwall, Seri C turunda 100 milyon dolar yatırım aldı"
+title: "Blackwall, Seri C Turunda 100 Milyon Dolar Yatırım Aldı"
 description: "Web trafiği yönetim platformu Blackwall, AVP liderliğindeki Seri C turunda 100 milyon dolar yatırım alarak değerlemesini 2,2 milyar dolara çıkardı."
 date: 2026-10-20T12:20:55+03:00
 category: yatirimlar

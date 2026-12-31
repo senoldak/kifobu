@@ -1,5 +1,5 @@
 ---
-title: "Unicorn kurulu ekim ayında otuz dört yeni şirketle bir bin dokuz yüz sınırını aştı"
+title: "Unicorn Kurulu Ekim Ayında Otuz Dört Yeni Şirketle Bir Bin Dokuz Yüz Sınırını Aştı"
 description: "Crunchbase Unicorn Kurulu, ekim ayında eklenen 34 yeni şirketle 1.900 özel şirket sınırını aştı; yeni üyelerin yarısı dört yaşından küçük."
 date: 2026-11-10T16:20:50+03:00
 category: analiz

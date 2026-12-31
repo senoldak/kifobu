@@ -1,5 +1,5 @@
 ---
-title: "Broccoli, Seri A ve B turlarında toplam 52 milyon dolar yatırım aldı"
+title: "Broccoli, Seri A ve B Turlarında Toplam 52 Milyon Dolar Yatırım Aldı"
 description: "Ev hizmetleri için yapay zekâ platformu geliştiren Broccoli, Khosla Ventures liderliğinde tamamlanan Seri A ve Seri B turlarında 52 milyon dolar fon topladı."
 date: 2026-10-31T20:21:18+03:00
 category: yatirimlar

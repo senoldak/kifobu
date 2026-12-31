@@ -1,5 +1,5 @@
 ---
-title: "Aerium, tohum turunda 2,5 milyon dolar yatırım aldı"
+title: "Aerium, Tohum Turunda 2,5 Milyon Dolar Yatırım Aldı"
 description: "Toronto merkezli endüstriyel yapay zekâ girişimi Aerium, Gutter Capital ve melek yatırımcılardan 2,5 milyon dolar tohum yatırımı aldı."
 date: 2026-10-17T20:20:55+03:00
 category: yatirimlar

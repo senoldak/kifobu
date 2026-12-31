@@ -1,5 +1,5 @@
 ---
-title: "Ara Partners, 2,5 milyar dolar büyüklükle enerji fonunu kapattı"
+title: "Ara Partners, 2,5 Milyar Dolar Büyüklükle Enerji Fonunu Kapattı"
 description: "Ara Partners, 2,5 milyar dolar büyüklüğündeki ilk enerji fonu Ara Energy Fund I'ı kapattı."
 date: 2026-10-20T16:21:21+03:00
 category: yatirimlar

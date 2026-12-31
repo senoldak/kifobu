@@ -7,7 +7,7 @@ import SekunderyKart from '../../components/sekundery/SekunderyKart.astro';
 import SekunderyUyari from '../../components/sekundery/SekunderyUyari.astro';
 import { kartVerileri } from '../../lib/sekundery-kartlar.mjs';
 
-const baslik = 'Paylaşım kartları';
+const baslik = 'Paylaşım Kartları';
 const aciklama = 'Sekundery verisinden günlük paylaşım kartları.';
 const adimlar = [{ ad: 'Anasayfa', url: '/' }, { ad: 'Sekundery', url: '/sekundery/' }, { ad: 'Paylaşım kartları', url: '/sekundery/kartlar/' }];
 const { tarih, kartlar } = kartVerileri();
@@ -19,7 +19,7 @@ const { tarih, kartlar } = kartVerileri();
     <SekunderyMenu etkin="kartlar" />
     <header class="kr-bas">
       <p class="kr-etiket">SEKUNDERY · PAYLAŞIM KARTLARI</p>
-      <h1>Paylaşım kartları</h1>
+      <h1>Paylaşım Kartları</h1>
       <p class="kr-spot">Son güncellemenin verisinden kendiliğinden çizilir. Her kartın altındaki düğmeyle 1080 × 1350 piksel PNG olarak indirilir.</p>
     </header>
     <div class="kr-izgara">

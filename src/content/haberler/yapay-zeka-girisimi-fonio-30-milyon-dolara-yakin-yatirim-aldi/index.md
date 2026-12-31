@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ girişimi Fonio 30 milyon dolara yakın yatırım aldı"
+title: "Yapay Zekâ Girişimi Fonio 30 Milyon Dolara Yakın Yatırım Aldı"
 description: "Viyana merkezli yapay zekâ girişimi Fonio, başlangıçtaki hedefinin üzerine çıkarak yaklaşık 30 milyon dolar fon topladı."
 date: 2026-12-21T12:21:00+03:00
 category: yatirimlar

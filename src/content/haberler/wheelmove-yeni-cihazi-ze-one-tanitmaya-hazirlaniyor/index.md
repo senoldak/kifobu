@@ -1,5 +1,5 @@
 ---
-title: "WheelMove yeni cihazı Ze One'ı tanıtmaya hazırlanıyor"
+title: "WheelMove Yeni Cihazı Ze One'ı Tanıtmaya Hazırlanıyor"
 description: "Mobilite girişimi WheelMove, manuel sandalyeleri elektrikli hale getiren Ze One cihazını CES 2027'de sergileyecek."
 date: 2026-12-19T22:20:54+03:00
 category: girisimler

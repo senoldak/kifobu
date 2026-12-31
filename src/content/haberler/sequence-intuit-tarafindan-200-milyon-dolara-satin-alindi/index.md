@@ -1,5 +1,5 @@
 ---
-title: "Sequence, Intuit tarafından yaklaşık 200 milyon dolar değerlemeyle satın alındı"
+title: "Sequence, Intuit Tarafından Yaklaşık 200 Milyon Dolar Değerlemeyle Satın Alındı"
 description: "Yapay zekâ tabanlı gelir yönetimi girişimi Sequence, ABD'li yazılım devi Intuit'e satıldı."
 date: 2026-10-16T19:20:54+03:00
 category: girisimler

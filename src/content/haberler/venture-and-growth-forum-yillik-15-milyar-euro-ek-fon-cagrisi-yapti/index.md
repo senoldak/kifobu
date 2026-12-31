@@ -1,5 +1,5 @@
 ---
-title: "Venture and Growth Forum, yıllık 15 milyar euro ek fon çağrısı yaptı"
+title: "Venture and Growth Forum, Yıllık 15 Milyar Euro Ek Fon Çağrısı Yaptı"
 description: "Venture and Growth Forum, yerli kurumsal yatırımın artırılmasıyla büyüme aşamasındaki şirketler için her yıl 15 milyar euro ek özel sermaye sağlanabileceğini bildirdi."
 date: 2026-10-19T14:20:56+03:00
 category: analiz

@@ -1,5 +1,5 @@
 ---
-title: "Roma merkezli GraceX 7 milyon eurodan fazla yatırım aldı"
+title: "Roma Merkezli GraceX 7 Milyon Eurodan Fazla Yatırım Aldı"
 description: "Kurumsal şirketler için gizlilik odaklı bellek çözümleri geliştiren GraceX, tohum öncesi turda 7 milyon euroyu aşan bir finansman sağladı."
 date: 2026-12-17T20:20:51+03:00
 category: yatirimlar

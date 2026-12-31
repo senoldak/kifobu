@@ -1,5 +1,5 @@
 ---
-title: "OMass Therapeutics, Seri C turunda 275 milyon euro yatırım aldı"
+title: "OMass Therapeutics, Seri C Turunda 275 Milyon Euro Yatırım Aldı"
 description: "Oxford Üniversitesi spin-out'u OMass Therapeutics, 275 milyon euro tutarında Seri C yatırım turunu tamamladı."
 date: 2026-10-17T18:36:52+03:00
 category: yatirimlar

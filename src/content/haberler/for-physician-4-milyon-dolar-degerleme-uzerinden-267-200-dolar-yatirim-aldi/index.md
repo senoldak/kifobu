@@ -1,5 +1,5 @@
 ---
-title: "For Physician, 4 milyon dolar değerleme üzerinden 267.200 dolar yatırım aldı"
+title: "For Physician, 4 Milyon Dolar Değerleme Üzerinden 267.200 Dolar Yatırım Aldı"
 description: "Hekimlere özel olarak hazırlanan yapay zeka ve klinik iş birliği platformu, gerçekleştirilen tur kapsamında finansman sağladı."
 date: 2026-11-03T10:21:07+03:00
 category: yatirimlar

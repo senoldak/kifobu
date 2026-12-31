@@ -1,5 +1,5 @@
 ---
-title: "Foundry Robotics, Seri A turunda 100 milyon dolar yatırım aldı"
+title: "Foundry Robotics, Seri A Turunda 100 Milyon Dolar Yatırım Aldı"
 description: "Otonom üretim platformu geliştiren Foundry Robotics, Marlinspike Partners liderliğinde yapılan Seri A yatırım turunda 100 milyon dolar topladı."
 date: 2026-10-30T00:21:01+03:00
 category: yatirimlar

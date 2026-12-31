@@ -1,5 +1,5 @@
 ---
-title: "Proptech girişim HomeTruth Graham Martin'den yatırım aldı"
+title: "Proptech Girişim HomeTruth Graham Martin'den Yatırım Aldı"
 description: "Konut sahiplerine yapay zeka destekli mülk yönetimi sunan HomeTruth, Graham Martin'in hisse yatırımıyla büyüme sürecini hızlandırıyor."
 date: 2026-10-15T13:20:53+03:00
 category: girisimler

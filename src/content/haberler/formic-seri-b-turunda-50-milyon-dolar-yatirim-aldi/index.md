@@ -1,5 +1,5 @@
 ---
-title: "Formic, Seri B turunda 50 milyon dolar yatırım aldı"
+title: "Formic, Seri B Turunda 50 Milyon Dolar Yatırım Aldı"
 description: "Fiziksel yapay zekâ ve robotik platformu Formic, Mercato Partners liderliğindeki büyüme turunda 50 milyon dolar topladı."
 date: 2026-10-23T22:20:57+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "İş yeri odaklı yapay zekâlı mesajlaşma uygulaması Zenzap 44 milyon dolar yatırım aldı"
+title: "İş Yeri Odaklı Yapay Zekâlı Mesajlaşma Uygulaması Zenzap 44 Milyon Dolar Yatırım Aldı"
 description: "Şirket içi iletişimi yapay zekâyla destekleyen özel mesajlaşma platformu Zenzap ilk yatırım turunda fon sağladı."
 date: 2026-10-14T19:21:06+03:00
 category: yatirimlar

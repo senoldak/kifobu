@@ -1,5 +1,5 @@
 ---
-title: "Re:Build, 2,1 milyar dolar yatırım aldı"
+title: "Re:Build, 2,1 Milyar Dolar Yatırım Aldı"
 description: "Massachusetts merkezli üretim hızlandırıcısı Re:Build, General Catalyst ve JPMorganChase liderliğinde 2,1 milyar dolar yatırım topladı."
 date: 2026-10-28T00:21:02+03:00
 category: yatirimlar

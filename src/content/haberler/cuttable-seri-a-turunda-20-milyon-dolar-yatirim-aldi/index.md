@@ -1,5 +1,5 @@
 ---
-title: "Cuttable, Seri A turunda 20 milyon dolar yatırım aldı"
+title: "Cuttable, Seri A Turunda 20 Milyon Dolar Yatırım Aldı"
 description: "Melbourne merkezli reklam teknolojisi girişimi Cuttable, yapay zekâ odaklı platform yenilemesiyle Seri A turunda 20 milyon dolar topladı."
 date: 2026-10-22T06:20:55+03:00
 category: yatirimlar

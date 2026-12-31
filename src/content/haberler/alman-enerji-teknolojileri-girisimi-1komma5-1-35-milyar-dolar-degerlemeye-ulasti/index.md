@@ -1,5 +1,5 @@
 ---
-title: "Alman enerji teknolojileri girişimi 1KOMMA5° 1,35 milyar dolar değerlemeye ulaştı"
+title: "Alman Enerji Teknolojileri Girişimi 1KOMMA5° 1,35 Milyar Dolar Değerlemeye Ulaştı"
 description: "Alman enerji teknolojileri girişimi 1KOMMA5°, son finansman turunda 1,35 milyar dolar değerlemeye ulaştı ve yapay zekâ odaklı enerji yönetimi için 100 milyon euro yatırım planlıyor."
 date: 2026-10-12T15:20:55+03:00
 category: girisimler

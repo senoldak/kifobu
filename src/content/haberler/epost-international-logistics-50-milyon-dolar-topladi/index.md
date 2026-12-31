@@ -1,5 +1,5 @@
 ---
-title: "EPOST International Logistics 50 milyon dolar topladı"
+title: "EPOST International Logistics 50 Milyon Dolar Topladı"
 description: "EPOST International Logistics, uluslararası büyüme ve ARZOON platformu için 50 milyon dolar finansman sağladı."
 date: 2026-12-10T18:20:56+03:00
 category: girisimler

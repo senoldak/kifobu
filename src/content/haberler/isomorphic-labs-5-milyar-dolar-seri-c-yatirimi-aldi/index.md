@@ -1,5 +1,5 @@
 ---
-title: "Isomorphic Labs, 5 milyar dolar Seri C yatırımı aldı"
+title: "Isomorphic Labs, 5 Milyar Dolar Seri C Yatırımı Aldı"
 description: "Yapay zekâ destekli biyoteknoloji girişimi Isomorphic Labs, 5 milyar dolarlık Seri C turunu Greenoaks ve Sequoia Capital liderliğinde tamamladı."
 date: 2026-11-17T16:20:54+03:00
 category: yatirimlar

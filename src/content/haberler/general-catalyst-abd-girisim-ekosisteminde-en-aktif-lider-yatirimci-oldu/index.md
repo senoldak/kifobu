@@ -1,5 +1,5 @@
 ---
-title: "General Catalyst, ABD girişim ekosisteminde en aktif lider yatırımcı oldu"
+title: "General Catalyst, ABD Girişim Ekosisteminde En Aktif Lider Yatırımcı Oldu"
 description: "ABD girişim sermayesi piyasasında liderlik edilen yatırım turları ve toplam hacim verileri, General Catalyst'in öne çıktığını gösteriyor."
 date: 2026-11-06T16:20:52+03:00
 category: analiz

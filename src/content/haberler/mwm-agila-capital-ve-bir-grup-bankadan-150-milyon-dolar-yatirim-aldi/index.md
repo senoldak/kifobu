@@ -1,5 +1,5 @@
 ---
-title: "MWM, Agila Capital ve bir grup bankadan 150 milyon dolar yatırım aldı"
+title: "MWM, Agila Capital ve Bir Grup Bankadan 150 Milyon Dolar Yatırım Aldı"
 description: "Paris merkezli uygulama yayıncısı MWM, Agila Capital ve bir grup bankadan 150 milyon dolar yatırım topladı."
 date: 2026-12-01T18:20:58+03:00
 category: yatirimlar

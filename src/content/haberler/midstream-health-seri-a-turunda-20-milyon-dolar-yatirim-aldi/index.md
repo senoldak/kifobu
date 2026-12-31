@@ -1,5 +1,5 @@
 ---
-title: "Midstream health, seri a turunda 20 milyon dolar yatırım aldı"
+title: "Midstream Health, Seri A Turunda 20 Milyon Dolar Yatırım Aldı"
 description: "Sağlık sistemleri için yapay zekâ tabanlı finansal operasyon platformu geliştiren Midstream Health, Valtruis liderliğinde 20 milyon dolar Seri A yatırımı topladı."
 date: 2026-10-30T20:21:00+03:00
 category: yatirimlar

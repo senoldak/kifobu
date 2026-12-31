@@ -1,5 +1,5 @@
 ---
-title: "e2vc Growth Fund, büyüme aşamasındaki girişimler için 150 milyon dolarlık fon kurdu"
+title: "e2vc Growth Fund, Büyüme Aşamasındaki Girişimler İçin 150 Milyon Dolarlık Fon Kurdu"
 description: "Erken aşama yatırımlarıyla tanınan e2vc, Seri A, B ve C aşamasındaki şirketler için 150 milyon dolar hedefli yeni bir girişim sermayesi fonu oluşturdu."
 date: 2026-11-04T16:20:54+03:00
 category: yatirimlar

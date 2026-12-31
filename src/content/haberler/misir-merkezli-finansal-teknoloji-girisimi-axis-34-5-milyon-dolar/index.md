@@ -1,5 +1,5 @@
 ---
-title: "Mısır merkezli finansal teknoloji girişimi Axis 34,5 milyon dolar topladı"
+title: "Mısır Merkezli Finansal Teknoloji Girişimi Axis 34,5 Milyon Dolar Topladı"
 description: "Dijital cüzdan ve ödeme çözümleri sunan Axis, Seri A turunda 34,5 milyon dolar alarak toplam fonunu 42,5 milyon dolara çıkardı."
 date: 2026-12-16T14:20:48+03:00
 category: yatirimlar

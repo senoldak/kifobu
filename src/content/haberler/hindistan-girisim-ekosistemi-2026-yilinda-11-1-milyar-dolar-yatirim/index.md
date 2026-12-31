@@ -1,5 +1,5 @@
 ---
-title: "Hindistan girişim ekosistemi 2026 yılında 11,1 milyar dolar yatırım aldı"
+title: "Hindistan Girişim Ekosistemi 2026 Yılında 11,1 Milyar Dolar Yatırım Aldı"
 description: "Hindistan'da girişim yatırımları 2026 yılında %8 artış göstererek son dört yılın en yüksek seviyesine ulaştı."
 date: 2026-12-30T16:20:51+03:00
 category: analiz

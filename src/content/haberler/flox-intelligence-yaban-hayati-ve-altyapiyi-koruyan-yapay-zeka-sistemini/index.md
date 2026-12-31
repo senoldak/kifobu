@@ -1,5 +1,5 @@
 ---
-title: "Flox Intelligence, yaban hayatı ve altyapıyı koruyan yapay zekâ sistemini büyütüyor"
+title: "Flox Intelligence, Yaban Hayatı ve Altyapıyı Koruyan Yapay Zekâ Sistemini Büyütüyor"
 description: "KTH Royal Institute of Technology çıkışlı Flox Intelligence, tren hatları ve havalimanlarında yaban hayatını uzaklaştıran yapay zekâ destekli uç cihazlar geliştiriyor."
 date: 2026-10-13T23:21:04+03:00
 category: girisimler

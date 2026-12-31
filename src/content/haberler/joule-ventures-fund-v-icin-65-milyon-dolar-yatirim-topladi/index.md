@@ -1,5 +1,5 @@
 ---
-title: "Joule Ventures, Fund V için 65 milyon dolar yatırım topladı"
+title: "Joule Ventures, Fund V İçin 65 Milyon Dolar Yatırım Topladı"
 description: "ABD merkezli tohum aşaması fonu Joule Ventures, İsrailli kurucuları desteklemek amacıyla 65 milyon dolarlık beşinci fonunu kapattı."
 date: 2026-12-02T18:20:59+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Lok Capital, beşinci fonunun ilk kapanışında 130 milyon dolardan fazla taahhüt topladı"
+title: "Lok Capital, Beşinci Fonunun İlk Kapanışında 130 Milyon Dolardan Fazla Taahhüt Topladı"
 description: "Lok Capital, Hindistan odaklı yeni fonu için ilk kapanışı gerçekleştirerek finansal hizmetler ve iklim odaklı alanlara yatırım yapmayı hedefliyor."
 date: 2026-11-30T06:20:51+03:00
 category: yatirimlar

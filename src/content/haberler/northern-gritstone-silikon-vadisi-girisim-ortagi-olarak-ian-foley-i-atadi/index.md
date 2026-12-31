@@ -1,5 +1,5 @@
 ---
-title: "Northern Gritstone, Silikon Vadisi girişim ortağı olarak Ian Foley'i atadı"
+title: "Northern Gritstone, Silikon Vadisi Girişim Ortağı Olarak Ian Foley'i Atadı"
 description: "Northern Gritstone, portföyündeki şirketlerin ABD pazarına erişimini ve ticari ortaklıklarını güçlendirmek amacıyla Silikon Vadisi merkezli bir girişim ortağı görevlendirdi."
 date: 2026-12-03T12:20:59+03:00
 category: girisimler

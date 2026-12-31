@@ -1,5 +1,5 @@
 ---
-title: "Riverlane, Seri D turunda 140 milyon dolar yatırım aldı"
+title: "Riverlane, Seri D Turunda 140 Milyon Dolar Yatırım Aldı"
 description: "Kuantum hata düzeltme teknolojileri geliştiren Riverlane, Planet First Partners liderliğinde gerçekleştirilen Seri D turunda 140 milyon dolar yatırım alarak değerlemesini 1,2 milyar doların üzerine çıkardı."
 date: 2026-11-30T16:21:00+03:00
 category: yatirimlar

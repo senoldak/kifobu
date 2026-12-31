@@ -1,5 +1,5 @@
 ---
-title: "Avrupa FinTech sektörü 2026'nın üçüncü çeyreğinde 2,4 milyar dolar topladı"
+title: "Avrupa FinTech Sektörü 2026'nın Üçüncü Çeyreğinde 2,4 Milyar Dolar Topladı"
 description: "Avrupa FinTech girişimleri 2026'nın üçüncü çeyreğinde gerçekleşen 172 anlaşmada toplam 2,4 milyar dolar yatırım alarak finansman hacmini geçen yılın aynı dönemine göre %20 artırdı."
 date: 2026-12-11T12:20:49+03:00
 category: analiz

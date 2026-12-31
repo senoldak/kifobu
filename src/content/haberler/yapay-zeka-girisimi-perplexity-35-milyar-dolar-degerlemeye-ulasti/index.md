@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ girişimi Perplexity 35 milyar dolar değerlemeye ulaştı"
+title: "Yapay Zekâ Girişimi Perplexity 35 Milyar Dolar Değerlemeye Ulaştı"
 description: "Perplexity, gelirini yıllık bazda 4,5 kat artırırken kurumsal odaklı yapay zekâ ajanlarına geçişini hızlandırdı."
 date: 2026-12-20T08:20:52+03:00
 category: girisimler

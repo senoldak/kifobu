@@ -2,7 +2,7 @@
 date: 2026-12-17T08:00:00+03:00
 yaziTuru: analiz
 uretim: yazi-isleri
-title: "Beş yılın sonunda yeni işletmelerin yarısından azı aynı kimlikle ayakta"
+title: "Beş Yılın Sonunda Yeni İşletmelerin Yarısından Azı Aynı Kimlikle Ayakta"
 description: "2019 yılında doğan işletmelerin %80,63'ü bir yıl, %41,27'si beş yıl sonra aynı kimlikle faaldi; 2021 yılında doğanlarda birinci yıl oranı Avrupa Birliği'nde %81,17, Türkiye'de %75,25."
 category: girisimler
 why_matters: "Yeni işletmelerin kısa sürede kapandığı kanısı, hangi süre için ve hangi tanımla sorulduğuna göre bir yerde tutuyor, bir yerde tutmuyor; resmî seri bu ayrımı rakamla gösteriyor."
@@ -21,7 +21,7 @@ Bir kuşak, aynı takvim yılında doğan işletmelerin tümüdür. Eurostat her
 
 Veri, Eurostat'ın işletme demografisi tablosundan (bd_size). Tablo, her doğum yılındaki işletmeleri beş yıl boyunca izliyor ve aynı kimlikle faal kalanların payını veriyor. Bu pay, kapanmayla tam olarak aynı şey değil; bu ayrım yazının sonunda ayrı bir bölümde.
 
-## Soruyu ikiye bölmek: İlk yıl ve ilk yıllar
+## Soruyu İkiye Bölmek: İlk Yıl ve İlk Yıllar
 
 2019 yılında doğan işletmeler en geniş izleme penceresine sahip son kuşak: hem birinci, hem üçüncü, hem beşinci yıl değerleri var. Birinci yıl sonunda %80,63, üçüncü yıl sonunda %54,89, beşinci yıl sonunda %41,27 faaldi.
 
@@ -35,7 +35,7 @@ Sayılara çevirince tablo daha somut. 2019 yılında doğan işletmelerden 176.
 
 ![Kare grafik: Her yüz işletmeden yaklaşık altmışı beşinci yıl sonunda aynı kimlikle görünmüyor: Durum: Faal: %41,3, Kayıtta aynı kimlikle yok: %58,7.](./graf-2.svg)
 *Doğum yılı 2019 olan işletmelerin beşinci yıl sonundaki durumu. Kaynak: Eurostat.*
-## Kuşaktan kuşağa dar bir aralıkta kalan oranlar
+## Kuşaktan Kuşağa Dar Bir Aralıkta Kalan Oranlar
 
 Tek bir kuşağa bakarak genel bir sonuca varmak yanıltıcı olabilir; bu yüzden 2011 yılından 2019 yılına dokuz kuşağı yan yana koyuyoruz. Sonuç dar bir aralıkta: birinci yıl oranı %80,58 ile %81,79 arasında, üçüncü yıl oranı %53,22 ile %54,89 arasında, beşinci yıl oranı %39,32 ile %41,27 arasında kaldı. Dokuz kuşağın ortalamaları sırasıyla %80,95, %53,82 ve %40,25.
 
@@ -43,7 +43,7 @@ Dokuz kuşak içindeki oynama dar: birinci yılda en yüksek ile en düşük de�
 
 ![Çizgi grafik: Dokuz kuşakta hayatta kalma oranları dar bir aralıkta kaldı: Birinci yıl: 2011 yılında %80,90, 2012 yılında %80,70, 2013 yılında %81,21, 2014 yılında %81,39, 2015 yılında %80,69, 2016 yılında %81,79, 2017 yılında %80,58, 2018 yılında %80,67, 2019 yılında %80,63; Üçüncü yıl: 2011 yılında %53,81, 2012 yılında %53,68, 2013 yılında %53,70, 2014 yılında %53,63, 2015 yılında %53,22, 2016 yılında %54,30, 2017 yılında %53,87, 2018 yılında %53,30, 2019 yılında %54,89; Beşinci yıl: 2011 yılında %40,87, 2012 yılında %39,72, 2013 yılında %39,78, 2014 yılında %39,63, 2015 yılında %39,32, 2016 yılında %39,97, 2017 yılında %40,76, 2018 yılında %40,90, 2019 yılında %41,27.](./graf-3.svg)
 *Doğum yılına göre hayatta kalma oranı, 2011–2019 kuşakları. Kaynak: Eurostat.*
-## 2020 yılından sonra doğan kuşaklar
+## 2020 Yılından Sonra Doğan Kuşaklar
 
 Bu dar aralık 2020 yılından sonra bozuluyor. 2020 yılında doğanlarda birinci yıl oranı %78,31, 2021 yılında doğanlarda %75,25, 2022 yılında doğanlarda %75,23 oldu; 2023 yılında doğanlarda %78,30'a çıktı. 2022 yılı kuşağının birinci yıl oranı, önceki dokuz kuşağın en düşüğünün (%80,58) 5,35 puan altında. Düşüşün büyüklüğü dikkat çekici: 5,35 puan, dokuz kuşağın birinci yıldaki bütün oynama aralığından (1,21 puan) çok daha büyük. Yani bu, olağan yıllık dalgalanmaya sığmıyor; ayrı bir hareket olarak okunmalı, ama sebebi bu tablodan okunmuyor. Üçüncü yılda da aynı yön var: 2021 yılında doğanlarda %49,25, önceki dokuz kuşağın en düşüğünün (%53,22) 3,97 puan altında.
 
@@ -51,7 +51,7 @@ Son kuşakta toparlanma var, ama tam değil: 2023 yılında doğanlarda birinci 
 
 Dikkat edilecek bir nokta: 2019 yılından sonra doğanlar için beşinci yıl değeri henüz yok. Üçüncü yıl oranı 2021 yılı kuşağı için, beşinci yıl oranı ise 2019 yılı kuşağı için son gözlem.
 
-## Avrupa Birliği ile yan yana
+## Avrupa Birliği ile Yan Yana
 
 Avrupa Birliği düzeyinde aynı gösterge yalnızca 2021 yılında doğan kuşaktan itibaren yayımlanıyor: birinci yıl için 2021 yılında, 2022 yılında ve 2023 yılında doğanlar, üçüncü yıl için yalnızca 2021 yılında doğanlar. 2021 yılında doğanlarda birinci yıl oranı Avrupa Birliği'nde %81,17, Türkiye'de %75,25; fark 5,92 puan. 2022 yılında doğanlarda %81,04 ve %75,23 (5,81 puan), 2023 yılında doğanlarda %80,52 ve %78,30 (2,22 puan). Üçüncü yıl oranı 2021 yılında doğanlarda %57,18 ile %49,25; fark 7,93 puan.
 
@@ -61,7 +61,7 @@ Avrupa Birliği değeri yirmi yedi ülkenin birleşik göstergesi; arkasında ü
 *Hayatta kalma oranı: Avrupa Birliği ve Türkiye, doğum yılına göre. Kaynak: Eurostat.*
 Karşılaştırma sınırlı; bir de bileşim farkı var. Bu yazıda yalnızca toplam sınıf karşılaştırıldı, çalışan sınıfına göre Avrupa Birliği karşılaştırması yapılmadı. İşletme bileşimi iki bölgede farklıysa, fark rakamının bir kısmı bileşimden gelebilir. Bunun yanında: Avrupa Birliği serisi üç kuşak, Türkiye serisi on üç kuşak. Bu yüzden iki seriyi yan yana okurken ortak dönemle yetiniyoruz.
 
-## Çalışan sayısına göre ayrışma
+## Çalışan Sayısına Göre Ayrışma
 
 Aynı beş yıllık oran, işletmenin doğduğu yıldaki çalışan sayısına göre ciddi biçimde ayrışıyor. Dokuz kuşağın ortalaması çalışanı olmayan işletmelerde %36,32, bir ila dört çalışanlı işletmelerde %47,49, beş ila dokuz çalışanlı işletmelerde %52,61, on ve daha çok çalışanlı işletmelerde %49,13. Çalışanı olmayanlarla on ve üzeri çalışanlılar arasındaki fark 12,80 puan.
 
@@ -73,13 +73,13 @@ Dikkat çeken ayrıntı, beş ila dokuz çalışanlı sınıfın on ve üzeri s�
 *Beşinci yıl hayatta kalma oranı, işletmenin doğum yılındaki çalışan sınıfına göre, 2011–2019 kuşakları. Kaynak: Eurostat.*
 Çalışanı olmayan işletmeler kuşağın büyük çoğunluğu: 2019 yılında doğanların %64,9'u bu sınıfta. Bu ağırlık, genel beşinci yıl oranını (%41,27) çalışanı olmayan sınıfın oranına (%36,00) doğru çekiyor; çalışan sınıfını ayrı görmeden bütün işletmeler için tek bir oran söylemek, bu farkı gizler.
 
-## Ayakta kalanlar nasıl büyüyor?
+## Ayakta Kalanlar Nasıl Büyüyor?
 
 Hayatta kalma oranı yalnızca kaç işletmenin kaldığını söylüyor; kalanların ne yaptığını başka bir gösterge veriyor. 2019 yılında doğan ve beşinci yıl sonunda hâlâ faal olan işletmelerde çalışan sayısı, doğum yılındaki çalışan sayısına göre %144,04 arttı. Birinci yıl sonunda bu artış %54,02, üçüncü yıl sonunda %95,95 idi.
 
 Mutlak sayılarla: bu işletmelerde beşinci yıl sonunda 816.246 kişi çalışıyordu; aynı işletmelerde doğum yılında 334.477 kişi çalışıyordu. Çalışan sayısına işletme sahipleri de dahil. Bu rakam kalan işletmelerin ortalamada büyüdüğünü gösteriyor, ama eksilen işletmelerin çalışanlarını hesaba katmıyor. Kuşağın tümünün istihdam seyrini bu üç rakamdan çıkaramayız.
 
-## Karşı okuma: Kanı tamamen yanlış mı?
+## Karşı Okuma: Kanı Tamamen Yanlış mı?
 
 Rakamlar kanıyı ikiye bölse de bir kısmını doğruluyor. Beşinci yılın sonunda her yüz işletmeden yaklaşık altmışı aynı kimlikle görünmüyorsa, çoğu ilk yıllarda eksilir cümlesi beş yıllık ufukta tutuyor. Yalnızca ilk yıl için söylenen cümle tutmuyor: ilk yılda eksilen beşte bir.
 
@@ -87,7 +87,7 @@ Başka bir karşı okuma, oranın düşüklüğünü kötü bir işaret saymanı
 
 Özetle ilk yıl için geçerli olmayan "çoğu kapanır" kanısı, beş yıllık ufukta karşılık buluyor. Oranlar dokuz kuşak boyunca dar bir aralıkta seyrederken 2020 sonrası kuşaklarda birinci yıl değeri daha düşük çıktı; Avrupa Birliği ortalaması Türkiye'nin üzerinde kalsa da Türkiye üye ülkeler arasındaki aralığın içinde yer alıyor; çalışanı olmayan işletmeler ise genel oranı aşağı çeken sınıf. Bu bulgular hayatta kalmanın nedenlerini açıklamıyor; yalnızca eksilmenin nerede, hangi kuşakta ve hangi ölçekte yoğunlaştığını gösteriyor.
 
-## Hayatta kalmama neyi ölçmüyor?
+## Hayatta Kalmama Neyi Ölçmüyor?
 
 Eurostat'ın tanımına göre bir işletme, doğum yılından sonra da aynı kayıt numarasıyla görünüyorsa hayatta kalmış sayılıyor; faaliyeti, büyüklüğü, sahibi ya da yeri değişmiş olsa bile. Numara sürmüyorsa, örneğin işletme başka bir işletmeyle birleşmişse, hayatta kalmış sayılmıyor, ama aynı zamanda kapanmış da sayılmıyor: Eurostat'ın ölüm tanımı birleşme ve devralma kaynaklı çıkışları ölüm saymıyor.
 
@@ -97,7 +97,7 @@ Dolayısıyla hayatta kalmama oranı, kapanma oranından yüksek ya da ona eşit
 
 Üçüncü sınır, ufuk. Veri beş yıl izliyor. Beşinci yıldan sonra ne olduğu bu tablodan bilinmiyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Kaynak, Eurostat bd_size tablosu, Türkiye ve Avrupa Birliği, yıllık. Hayatta kalma oranları (ENT_SRVLR_BRTH_CHB_PC) bir doğum yılındaki işletmelerin, birkaç yıl sonra hâlâ faal olanlarının payıdır. Çalışan sınıfı, işletmenin doğum yılındaki çalışan sayısına göre belirlenir. Değerler 23 Ekim 2026 tarihinde çekildi.
 

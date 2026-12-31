@@ -1,5 +1,5 @@
 ---
-title: "BugBiome, 2,5 milyon sterlin toplam finansman elde etti"
+title: "BugBiome, 2,5 Milyon Sterlin Toplam Finansman Elde Etti"
 description: "İngiltere merkezli tarım teknolojileri girişimi BugBiome, tohum turu ve hibeler dahil olmak üzere toplam 2,5 milyon sterlin finansman sağladı."
 date: 2026-11-30T16:21:00+03:00
 category: yatirimlar

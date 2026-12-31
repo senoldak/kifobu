@@ -1,5 +1,5 @@
 ---
-title: "Formal, Seri A turunda 35 milyon dolar yatırım aldı"
+title: "Formal, Seri A Turunda 35 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ odaklı siber güvenlik girişimi Formal, Andreessen Horowitz liderliğinde gerçekleşen Seri A yatırım turunda 35 milyon dolar fon sağladı."
 date: 2026-12-09T00:20:50+03:00
 category: yatirimlar

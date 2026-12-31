@@ -1,5 +1,5 @@
 ---
-title: "Colossal Biosciences, soyu tükenen türler için GenoMorph yapay zekâ platformunu duyurdu"
+title: "Colossal Biosciences, Soyu Tükenen Türler İçin GenoMorph Yapay Zekâ Platformunu Duyurdu"
 description: "Nesli tükenen türleri hayata döndürme çalışmalarıyla bilinen Colossal Biosciences, sınırlı gen verisiyle gen düzenleme süreçlerini hızlandırmayı amaçlayan GenoMorph adlı yapay zekâ platformunu tanıttı."
 date: 2026-10-15T01:21:06+03:00
 category: yapay-zeka

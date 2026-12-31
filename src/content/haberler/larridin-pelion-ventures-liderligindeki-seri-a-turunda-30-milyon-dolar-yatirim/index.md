@@ -1,5 +1,5 @@
 ---
-title: "Larridin, Pelion Ventures liderliğindeki Seri A turunda 30 milyon dolar yatırım aldı"
+title: "Larridin, Pelion Ventures Liderliğindeki Seri A Turunda 30 Milyon Dolar Yatırım Aldı"
 description: "Yapay zeka ölçüm ve istihbarat platformu Larridin, Seri A finansman turunda 30 milyon dolar yatırım alarak toplam fonunu 47 milyon dolara çıkardı."
 date: 2026-11-04T18:20:56+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Solvera tohum öncesi turda 6,3 milyon dolar yatırım aldı"
+title: "Solvera Tohum Öncesi Turda 6,3 Milyon Dolar Yatırım Aldı"
 description: "Norveç merkezli yapay zekâ tabanlı mühendislik girişimi Solvera, Seedcamp liderliğinde düzenlenen tohum öncesi yatırım turunda 6,3 milyon dolar topladı."
 date: 2026-10-15T09:20:58+03:00
 category: yatirimlar

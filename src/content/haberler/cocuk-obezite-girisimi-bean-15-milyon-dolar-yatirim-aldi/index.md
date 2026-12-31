@@ -1,5 +1,5 @@
 ---
-title: "Çocuk obezite girişimi Bean 15 milyon dolar yatırım aldı"
+title: "Çocuk Obezite Girişimi Bean 15 Milyon Dolar Yatırım Aldı"
 description: "Çocuklar ve gençler için sanal obezite kliniği hizmeti sunan Bean, tohum yatırım turunda 15 milyon dolar topladı."
 date: 2026-12-17T20:20:51+03:00
 category: yatirimlar

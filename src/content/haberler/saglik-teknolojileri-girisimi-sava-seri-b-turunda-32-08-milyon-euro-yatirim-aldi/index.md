@@ -1,5 +1,5 @@
 ---
-title: "Sağlık teknolojileri girişimi Sava, Seri B turunda 32,08 milyon euro yatırım aldı"
+title: "Sağlık Teknolojileri Girişimi Sava, Seri B Turunda 32,08 Milyon Euro Yatırım Aldı"
 description: "Londra merkezli Sava Technologies, giyilebilir glikoz mikro sensörünü Avrupa'da pazara sunmak ve üretimini ölçeklendirmek amacıyla Ascensia liderliğinde Seri B turunda 32,08 milyon euro fon topladı."
 date: 2026-10-12T01:21:05+03:00
 category: yatirimlar

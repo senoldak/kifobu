@@ -1,5 +1,5 @@
 ---
-title: "Oyster Therapeutics, Seri A-2 turunda 60 milyon dolar yatırım aldı"
+title: "Oyster Therapeutics, Seri A-2 Turunda 60 Milyon Dolar Yatırım Aldı"
 description: "Londra merkezli biyoteknoloji girişimi Oyster Therapeutics, Alzheimer ve nörodejeneratif hastalıklar üzerine geliştirdiği ilaç platformu için 60 milyon dolar fon sağladı."
 date: 2026-11-10T12:20:54+03:00
 category: yatirimlar

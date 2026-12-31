@@ -3,7 +3,7 @@ date: 2026-12-28T08:00:00+03:00
 yaziTuru: aciklayici
 kjede: {"runder":{"dil":1,"grafik":1,"redaksiyon":1,"yazim":1},"kontrollert":70,"hentet":0}
 uretim: yazi-isleri
-title: "Kitle fonlaması platformları listesinden çıkışta fon iade edilir"
+title: "Kitle Fonlaması Platformları Listesinden Çıkışta Fon İade Edilir"
 description: "Listeden çıkan platformda süren kampanyalar sonlanmış sayılıyor, toplanan para emanet yetkilisi eliyle yatırımcıya dönüyor. Platform 1 yıl boyunca yeniden başvuramıyor."
 category: platformlar
 why_matters: "SPK bülteni çıkış kararını tek cümleyle duyuruyor. Kararın yatırımcı, fonlanan şirket ve platform için sonuçları Kitle Fonlaması Tebliği'nin ayrı maddelerinde yer alıyor."
@@ -16,13 +16,13 @@ key_points:
 
 Bir kitle fonlaması platformu Sermaye Piyasası Kurulu (SPK) listesinden çıktığında süren kampanyaları sonlanmış sayılıyor ve toplanan para, varsa getirisiyle birlikte yatırımcılara iade ediliyor. Platform da listeye dönmek için karar tarihinden itibaren 1 yıl boyunca başvuramıyor. Kitle Fonlaması Tebliği'nin bu hükümleri, SPK'nın 22 Aralık 2026 tarihli bülteninde çıkma talebini olumlu karşıladığı Tohum Kitle Fonlama Platformu AŞ için de geçerli.
 
-## Yetki kararın bildirildiği gün bitiyor
+## Yetki Kararın Bildirildiği Gün Bitiyor
 
 Liste, SPK'nın kitle fonlamasına aracılık etmesini uygun gördüğü platformları gösteriyor. Çıkış kararı platforma bildirildiği tarihte hem aracılık yetkisi hem de elektronik ortamda hizmet verme yetkisi sona eriyor. Tebliğ bu noktada bildirim tarihini esas alıyor, bültenin yayımlandığı günü değil.
 
 Tohum'la ilgili karar metninde talebin gerekçesi ve platformda süren kampanya olup olmadığı yer almıyor.
 
-## Süren kampanyada para emanet yetkilisinden dönüyor
+## Süren Kampanyada Para Emanet Yetkilisinden Dönüyor
 
 Tebliğ'e göre listeden çıkan platformdaki “kampanya süreçleri sonlanmış sayılır”. Toplanan fonu yatırımcıya geri veren taraf platform değil; iadeyi emanet yetkilisi yapıyor. Bu görevi üstlenen İstanbul Takas ve Saklama Bankası ya da başka bir portföy saklayıcısı, parayı şirkete aktarılana ya da yatırımcıya iade edilene kadar bloke tutuyor. Hesap platform adına açılıyor ve [fon bu bloke hesapta bekliyor](/haber/paya-dayali-kitle-fonlamasi-nasil-isler/).
 
@@ -30,20 +30,20 @@ Tebliğ'e göre listeden çıkan platformdaki “kampanya süreçleri sonlanmı�
 
 Paya dayalı modelde, yani yatırımcının parası karşılığında şirketten pay aldığı türde, kampanya süreci para toplama günleriyle sınırlı değil. Süreç, sermaye artırımı yapılıp paylar yatırımcıların hesabına aktarıldıktan ve bloke fon şirkete verildikten sonra sona eriyor. Yani hedefin tutması süreci tek başına bitirmiyor; olağan bitiş için fonun şirkete geçmesi de gerekiyor.
 
-## Fonlanmış şirketin açıklamaları nerede yayımlanıyor?
+## Fonlanmış Şirketin Açıklamaları Nerede Yayımlanıyor?
 
 Daha önce tamamlanmış bir kampanyada para şirkete geçmiş, yatırımcı da ortak olmuş durumda. Payların kaydı Merkezi Kayıt Kuruluşu'nda (MKK) hak sahibi bazında tutuluyor, platformda değil.
 
 Tebliğ, platform listeden çıkarıldığında yapılacak açıklamalar için fonlanan şirketin tescil edilen internet sitesini gösteriyor. [Bir kampanyanın işleyişinde](/haber/paya-dayali-kitle-fonlamasi-nedir-kampanya-nasil-isler/) fon toplama talebinin duyurulduğu yer ise platformun internet sitesi.
 
-## Platform şirketinin önünde iki yol var
+## Platform Şirketinin Önünde İki Yol Var
 
 Listeden çıkan şirket kapanmak zorunda değil. Kararın bildirilmesinden sonra en geç 3 ay içinde ya sona erme kararı alması ya da esas sözleşmesini kitle fonlamasını kapsamayacak biçimde değiştirmesi gerekiyor. İkinci yolda ticaret unvanı da değişikliğe dahil ve değişikliğin yayımlandığı Türkiye Ticaret Sicili Gazetesi, ilandan sonraki 10 iş günü içinde SPK'ya gönderiliyor.
 
 ![Tablo: Listeden çıkan platform bir yıl boyunca yeniden başvuramıyor: Süre: Yeniden başvuru yasağı: 1, Sona erme ya da sözleşme değişikliği: 3, Gazetenin Kurula gönderilmesi: 10.](./graf-1.svg)
 *Listeden çıkan platform için Kitle Fonlaması Tebliği'ndeki süreler. Kaynak: SPK.*
 
-## Talep üzerine çıkışla resen çıkarma nerede ayrılıyor?
+## Talep Üzerine Çıkışla Resen Çıkarma Nerede Ayrılıyor?
 
 İki çıkış yolu da, yani talep üzerine çıkış da resen çıkarma da, yatırımcı açısından aynı sonucu veriyor; fark platformun ortaklarında ortaya çıkıyor. Resen çıkarma, Kurulun platformun başvurusu olmadan karar vermesi demek. Listeye alınma şartlarını verilen sürede yeniden sağlayamayan ya da listeye girdikten sonra 6 ay içinde faaliyete geçmeyen platform resen çıkarılıyor. Tebliğ'e aykırı eylemi tespit edilen platform için ise bu, Kurulun verebileceği kararlardan biri.
 
@@ -56,7 +56,7 @@ Listeden çıkan şirket kapanmak zorunda değil. Kararın bildirilmesinden sonr
 
 *Platformun yeniden başvuru yasağı karar tarihinden, 3 aylık süre kararın bildirilmesinden itibaren işler. Kaynak: SPK, Kitle Fonlaması Tebliği.*
 
-## Listeden bugüne kadar kimler çıktı?
+## Listeden Bugüne Kadar Kimler Çıktı?
 
 SPK'nın 2021 yılının başından bu yana yayımladığı bültenlerde listeden çıkışa ilişkin 5 karar var; bunların 2'si 2026'da yayımlandı. Global Menkul Değerler ve Tohum hakkındaki 2 kararda çıkma talebinin olumlu karşılandığı açıkça yazıyor.
 
@@ -75,7 +75,7 @@ Tohum listeye 5 Aralık 2024'te alınmıştı. SPK'nın liste sayfası 23 Aralı
 ![Çubuk grafik: Tohum çıkınca SPK listesi bir platform eksiliyor: Platform sayısı: Listede kalan: 17, Çıkan: Tohum: 1.](./graf-2.svg)
 *Platform sayısı, SPK listesi ve Kurul Bülteni kararı. Kaynak: SPK.*
 
-## Rakamlar neyi ölçüyor?
+## Rakamlar Neyi Ölçüyor?
 
 Süreler Tebliğ'in yürürlükteki metninden geliyor; Tohum'un bu adımlardan hangisini tamamladığını göstermiyor. SPK listesindeki satırlara dayanan platform sayısı, platformların kampanya sayısı ya da topladığı tutar hakkında bilgi vermiyor. Bülten kararları da yalnız listeden çıkışı kaydediyor.
 

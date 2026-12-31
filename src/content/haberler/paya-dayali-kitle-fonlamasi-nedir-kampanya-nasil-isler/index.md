@@ -3,7 +3,7 @@ date: 2026-11-30T08:00:00+03:00
 yaziTuru: referans
 kjede: {"runder":{"arastirma":1,"redaksiyon":3,"yazim":1},"kontrollert":136,"hentet":0}
 uretim: yazi-isleri
-title: "Paya dayalı kitle fonlaması nedir, bir kampanya nasıl işler"
+title: "Paya Dayalı Kitle Fonlaması Nedir, Bir Kampanya Nasıl İşler"
 description: "Kampanya en çok 60 gün sürer, yatırımcı ödeme emrinden sonra 48 saat içinde cayabilir. Hedef toplanamazsa bloke tutulan para, varsa nemasıyla, yatırımcıya iade edilir."
 category: analiz
 why_matters: "Kitle Fonlaması Tebliği yatırımcının parasının kampanya boyunca nerede tutulduğunu, hangi durumda şirkete aktarıldığını ve hangi durumda geri döndüğünü ayrı maddelerde düzenler. Kurulun Mayıs 2026 tarihli listesindeki 18 platformun tamamı paya dayalı kitle fonlaması faaliyet türüyle yer alıyor."
@@ -16,7 +16,7 @@ key_points:
 
 Paya dayalı kitle fonlaması, Sermaye Piyasası Kurulu (SPK) Kitle Fonlaması Tebliği'ne göre pay karşılığında platformlar aracılığıyla halktan para toplanmasıdır. Bir kampanya en çok 60 gün sürer, yatırımcı ödeme emrinden sonra 48 saat içinde cayabilir ve nitelikli yatırımcı sayılmayan bir kişinin paya dayalı kitle fonlamasındaki yıllık yatırım sınırı 2026 yılı için 500.000 TL'dir. Toplanan para kampanya boyunca emanet yetkilisinde bloke tutulur; hedef toplanamazsa bu para, varsa nemasıyla, yatırımcılara iade edilir.
 
-## Paya dayalı kitle fonlaması nedir?
+## Paya Dayalı Kitle Fonlaması Nedir?
 
 Kitle Fonlaması Tebliği 27 Ekim 2021'de Resmî Gazete'de yayımlandı. Tebliğ kitle fonlamasını, bir projenin ihtiyaç duyduğu fonu sağlamak için Kurulun belirlediği esaslar içinde ve sermaye piyasası kanununun yatırımcı tazmini hükümlerine tabi olmadan platformlar aracılığıyla halktan para toplanması olarak tanımlar. Paya dayalı modelde yatırımcının karşılığında aldığı şey paydır. Tebliğe göre pay, fonlanan şirketin sermayesini temsil eden ve sahibine ortaklık hakkı veren menkul kıymettir.
 
@@ -31,17 +31,17 @@ Kurulun listesi, kitle fonlamasına aracılık etmesi Kurulca uygun görülen pl
 
 Mayıs 2026 tarihli Kurul listesinde 18 platform var. Listenin faaliyet türü sütununda 18 satırın tamamı paya dayalı kitle fonlaması yazıyor; borçlanmaya dayalı faaliyet türüyle listelenen satır yok.
 
-## Kampanya adım adım nasıl ilerler?
+## Kampanya Adım Adım Nasıl İlerler?
 
 Süreç, girişimci ya da girişim şirketi bir platforma pay karşılığında fon toplama talebiyle başvurduğu anda başlar. Bu süreç tamamlanmadan aynı girişimci ya da şirket paya veya borçlanmaya dayalı yeni bir kampanya süreci başlatamaz. Aynı proje için paya dayalı kampanya sürerken borçlanmaya dayalı kampanya yürütülebilir; ikisinden birinde hedef toplanamazsa öteki de sonlandırılır.
 
-### Bilgi formu ve kampanya sayfası
+### Bilgi Formu ve Kampanya Sayfası
 
 Girişimci ya da girişim şirketi bir bilgi formu hazırlar. Formun standartlarını Kurul belirler ve platformun yatırım komitesi formu onaylar. Formda şirketin artırım öncesi sermayesinin nominal değeri, yatırımcılara verilecek payların nominal değeri ve beher payın satış fiyatı yer almak zorundadır. Paylardan doğan ortaklık hakları ve varsa imtiyazlar da formda açıkça yazılır; nitelikli yatırımcılar dışında yatırımcılara verilecek paylar arasında imtiyaz farkı yaratılamaz.
 
 Onaylı bilgi formunun kampanya sayfasında yayımlandığı gün kampanya süresi başlar; bu süre 60 günü geçemez. Kampanya sayfası yalnız platform üyelerine açıktır. Yatırım yapmak için platforma elektronik ortamda üye olmak zorunludur. Platform üyelik sırasında kişinin bu yatırımların risklerini anlayacak bilgi ve tecrübeye sahip olduğunu, yatırımının tümünü kaybedebileceğini ve payların devir imkânının kısıtlı olabileceğini anladığını tespit eder; uygun görülmeyen kişinin başvurusunu reddeder. Platform, her yatırımcının fon sağlama talebini iletmeden önce bilgi formunu okuduğunu da tespit etmek zorundadır.
 
-### Para kampanya boyunca nerede durur?
+### Para Kampanya Boyunca Nerede Durur?
 
 Yatırımcı talebini platforma iletirken ödeme emrini de kimlik bilgileriyle uyumlu bir ödeme aracıyla verir. Platform talepleri kampanya boyunca anlık olarak Merkezi Kayıt Kuruluşu'na (MKK) ve emanet yetkilisine iletir. Para, emanet yetkilisi nezdinde platform adına açılan hesapta bloke edilir.
 
@@ -49,7 +49,7 @@ Emanet yetkilisi, toplanan fonu şirkete aktarılana ya da yatırımcılara iade
 
 Yatırımcı, ödeme emrini verdiği andan itibaren 48 saat içinde gerekçe göstermeden cayabilir. Cayma bildirimi platform üzerinden emanet yetkilisine ulaştıktan sonraki iş günü içinde emanet yetkilisi iade işlemlerini yapar.
 
-### Hedefe ulaşılırsa
+### Hedefe Ulaşılırsa
 
 Şirket, bilgi formunda açıklamak şartıyla talep ettiği tutarın en çok %20'si kadar ek fon toplayabilir. Ek satış dahil hedef süre bitmeden toplanırsa, bütün yatırımcıların cayma süresi dolmuş olmak şartıyla kampanya erken sonlandırılabilir. Hedefin üzerinde toplanan kısım, bilgi formunda yazılı usule göre platformun belirlediği dağıtım listesiyle, yatırımcılar arasında eşitsizlik yaratmadan iade edilir.
 
@@ -59,7 +59,7 @@ Fon yalnız sermaye artırımıyla çıkarılan paylar karşılığında şirket
 
 Kampanya sürecinin başladığı tarihte şirkette önemli etkiye sahip olacak ortaklar, sonraki 3 yıl boyunca paylarını devredemez. Miras, mal rejimi ve cebri icra yoluyla devirler, nitelikli yatırımcılara ve bu ortakların kendi aralarındaki devirler bu yasağın dışındadır.
 
-### Hedefe ulaşılamazsa
+### Hedefe Ulaşılamazsa
 
 Süre ya da bütün yatırımcıların cayma süresi dolduğunda hedef toplanmamışsa, platform sürenin bitimini izleyen iş günü içinde emanet yetkilisine bildirim yapar. Emanet yetkilisi bloke tutarları ve varsa nemasını bu bildirimi izleyen iş günü içinde yatırımcılara iade eder ve kampanya süreci sona erer. Platform Kurul listesinden çıkarılırsa, o platformda süren kampanyalar sonlanmış sayılır ve toplanan fonlar nemasıyla birlikte iade edilir.
 
@@ -80,7 +80,7 @@ Platform, fonlama gerçekleşsin ya da gerçekleşmesin, her kampanyanın sonucu
 
 *Kampanya adımlarındaki süreler. Kaynak: Kitle Fonlaması Tebliği.*
 
-## Yatırımcıyı hangi sınırlar bağlar?
+## Yatırımcıyı Hangi Sınırlar Bağlar?
 
 Nitelikli yatırımcı sayılmayan gerçek kişi, 2026'da paya dayalı kitle fonlamasına bir takvim yılında en çok 500.000 TL yatırabilir. Yatırımcı yıllık net gelirini platforma beyan ederse sınır, gelirinin %10'u olarak uygulanabilir; bu tutar 2026 yılında 2.000.000 TL'yi aşamaz. Gelir beyanındaki üst tutar, yıllık sınırın 4 katı. Sınırın kontrolünü, platformların her üye için MKK'ya ilettiği en son beyana bakarak MKK yapar.
 
@@ -106,13 +106,13 @@ Terim, kampanyanın başarılı sayılmasında da rol oynar. Kurul bülteni bu e
 
 Borçlanmaya dayalı modelde sınır proje başınadır: nitelikli yatırımcı sayılmayan gerçek kişi bir projeye 2026'da en çok 200.000 TL yatırabilir. Sınır 2021 yılında 20.000 TL idi; 2026 yılı tutarı bunun 10 katı.
 
-## Neden tutarlar her yıl değişiyor?
+## Neden Tutarlar Her Yıl Değişiyor?
 
 Kitle Fonlaması Tebliği'ne göre tebliğdeki tutarlar her yıl, Hazine ve Maliye Bakanlığının bir önceki yıl için ilan ettiği yeniden değerleme oranı dikkate alınarak yeniden belirlenebilir. Kurul bülteni 2026 yılı için yeniden değerleme oranını %25,49 olarak veriyor.
 
 Yıllık yatırım sınırı 2021 yılında 50.000 TL idi, 2026 yılında 500.000 TL'ye çıktı; bu ilk tutarın 10 katı. Gelir beyanındaki üst tutar da aynı dönemde 200.000 TL'den 2.000.000 TL'ye yükseldi ve 10 katına çıktı. Artış her yıl aynı oranda olmadı. Yıllık sınır 2022'de %36,2, 2023'te %120,3, 2024'te %66,7, 2025'te %60 ve 2026'da %25 arttı.
 
-## Rakamlar neyi ölçüyor?
+## Rakamlar Neyi Ölçüyor?
 
 Bu sayfadaki tutarlar tebliğin ve Kurul bültenlerinin koyduğu sınırlar ve eşiklerdir. Kaç kampanyanın fon topladığını, ne kadar para toplandığını ya da fonlanan şirketlerin değerini göstermezler. Kurul listesindeki 18 platform da yalnız faaliyet izni olan kuruluşların sayısıdır; bu platformların kaç kampanya yürüttüğünü söylemez.
 

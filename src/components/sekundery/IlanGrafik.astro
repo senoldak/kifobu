@@ -29,7 +29,7 @@ const tarihYaz = (t: string) => new Date(`${t}T12:00:00`).toLocaleDateString('tr
 <section class="ig" data-ig>
   <div class="ig-ust">
     <div>
-      <h2>İlan fiyatlarının seyri</h2>
+      <h2>İlan Fiyatlarının Seyri</h2>
       <p class="ig-alt">Günlük · <span data-ig-birim>TL</span> · {new Date(`${seri[0].tarih}T12:00:00`).toLocaleDateString('tr-TR', { month: 'long', year: 'numeric' })} başından bu yana</p>
     </div>
     <div class="ig-dugmeler" data-ig-js hidden>
@@ -51,7 +51,7 @@ const tarihYaz = (t: string) => new Date(`${t}T12:00:00`).toLocaleDateString('tr
   </div>
   <p class="ig-ipucu" data-ig-js hidden>Fare tekerleği ya da iki parmakla yakınlaştırın; üzerine gelince o günün değerleri yukarıda görünür. Başlıklara tıklayınca seri açılıp kapanır. Kesik çizgiler: dağıtım fiyatı ve İTO enflasyonuna göre fiyat.{donemler.length > 0 && ' Açık şeritler ilan dönemleridir; "Dönem ortalaması" çizgileri her dönemdeki en düşük ve medyan satış ilanlarının ortalamasıdır.'}</p>
   <details class="ig-tablo">
-    <summary>Rakamları göster</summary>
+    <summary>Rakamları Göster</summary>
     <div class="ig-tablo-kap">
       <table>
         <thead><tr><th scope="col">Tarih</th><th scope="col">ENDU</th><th scope="col">Medyan satış</th><th scope="col">ENYU</th><th scope="col">Medyan alış</th></tr></thead>
@@ -152,7 +152,7 @@ const tarihYaz = (t: string) => new Date(`${t}T12:00:00`).toLocaleDateString('tr
       dagitimP = cevirSabit(V.dagitim, 'bas', para);
       const ito = cevirSabit(V.itoEnf, 'son', para);
       if (ana && dagitimP != null) cizgiler.push(ana.createPriceLine({ price: dagitimP, color: '#e8b40c', lineWidth: 2, lineStyle: 2, axisLabelVisible: true, title: 'Dağıtım' }));
-      if (ana && ito != null) cizgiler.push(ana.createPriceLine({ price: ito, color: '#b07d00', lineWidth: 1, lineStyle: 1, axisLabelVisible: true, title: 'İTO enf.' }));
+      if (ana && ito != null) cizgiler.push(ana.createPriceLine({ price: ito, color: '#b07d00', lineWidth: 1, lineStyle: 1, axisLabelVisible: true, title: 'İTO Enf.' }));
       g.applyOptions({ localization: { locale: 'tr-TR', priceFormatter: (n: number) => fy(n), dateFormat: 'dd MMM yyyy' } });
       const etiket = kok.querySelector('[data-ig-birim]');
       if (etiket) etiket.textContent = BIRIM[para];

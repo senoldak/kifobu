@@ -1,5 +1,5 @@
 ---
-title: "Seawolf Therapeutics, 100 milyon dolar yatırım aldı ve Sanofi ile iş birliği yaptı"
+title: "Seawolf Therapeutics, 100 Milyon Dolar Yatırım Aldı ve Sanofi ile İş Birliği Yaptı"
 description: "San Diego merkezli biyoteknoloji şirketi Seawolf Therapeutics, 100 milyon dolar finansman sağladığını ve Sanofi ile 1,2 milyar dolarlık anlaşma imzaladığını açıkladı."
 date: 2026-11-16T16:20:51+03:00
 category: yatirimlar

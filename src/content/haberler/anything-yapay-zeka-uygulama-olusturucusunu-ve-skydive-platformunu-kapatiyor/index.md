@@ -1,5 +1,5 @@
 ---
-title: "Anything, yapay zekâ uygulama oluşturucusunu ve Skydive platformunu kapatıyor"
+title: "Anything, Yapay Zekâ Uygulama Oluşturucusunu ve Skydive Platformunu Kapatıyor"
 description: "San Francisco merkezli vibe-coding girişimi Anything, yapay zekâ destekli uygulama oluşturucusunu kapatma kararı aldı."
 date: 2026-12-07T06:20:49+03:00
 category: girisimler

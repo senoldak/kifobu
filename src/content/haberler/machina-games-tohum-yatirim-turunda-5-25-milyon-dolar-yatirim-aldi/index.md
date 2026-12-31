@@ -1,5 +1,5 @@
 ---
-title: "Machina Games, tohum yatırım turunda 5,25 milyon dolar yatırım aldı"
+title: "Machina Games, Tohum Yatırım Turunda 5,25 Milyon Dolar Yatırım Aldı"
 description: "Mobil bulmaca oyunu stüdyosu Machina Games, e2vc, Arcadia Gaming Partners ve Play Ventures'ın katıldığı tohum yatırım turunda 5,25 milyon dolar kaynak sağladı."
 date: 2026-12-04T14:20:55+03:00
 category: yatirimlar

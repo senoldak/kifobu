@@ -1,5 +1,5 @@
 ---
-title: "Suprema, süper iletken bant üretimi için 25 milyon avro yatırım aldı"
+title: "Suprema, Süper İletken Bant Üretimi İçin 25 Milyon Avro Yatırım Aldı"
 description: "İtalya merkezli derin teknoloji girişimi Suprema, yüksek sıcaklıklı süper iletken bant üretimini ölçeklendirmek amacıyla Vsquared ve Balderton liderliğinde 25 milyon avro tohum yatırım topladı."
 date: 2026-12-03T12:20:59+03:00
 category: yatirimlar

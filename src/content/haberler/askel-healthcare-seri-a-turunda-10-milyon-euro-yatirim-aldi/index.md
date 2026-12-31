@@ -1,5 +1,5 @@
 ---
-title: "Askel Healthcare, Seri A turunda 10 milyon euro yatırım aldı"
+title: "Askel Healthcare, Seri A Turunda 10 Milyon Euro Yatırım Aldı"
 description: "Finlandiya merkezli medikal teknoloji girişimi Askel Healthcare, diz kıkırdağı implantı geliştirmek amacıyla yürüttüğü Seri A yatırım turunu 10 milyon euro ile tamamladı."
 date: 2026-12-03T10:20:52+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Nanopath, Seri B turunda 25 milyon dolar yatırım aldı"
+title: "Nanopath, Seri B Turunda 25 Milyon Dolar Yatırım Aldı"
 description: "Kadın sağlığı odaklı moleküler tanı teknolojileri geliştiren Nanopath, 25 milyon dolarlık Seri B yatırım turunu tamamladı."
 date: 2026-11-11T22:20:51+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Avustralyalı sekiz girişim, yeni finansman turlarında toplam 111,2 milyon dolar aldı"
+title: "Avustralyalı Sekiz Girişim, Yeni Finansman Turlarında Toplam 111,2 Milyon Dolar Aldı"
 description: "Avustralya merkezli sekiz girişim, yeni finansman turlarında toplu hâlde 111,2 milyon doların üzerinde yatırım topladı."
 date: 2026-11-30T00:20:48+03:00
 category: yatirimlar

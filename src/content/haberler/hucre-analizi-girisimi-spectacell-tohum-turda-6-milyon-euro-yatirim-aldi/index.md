@@ -1,5 +1,5 @@
 ---
-title: "Hücre analizi girişimi SpectaCell, tohum turda 6 milyon euro yatırım aldı"
+title: "Hücre Analizi Girişimi SpectaCell, Tohum Turda 6 Milyon Euro Yatırım Aldı"
 description: "Yeni nesil hücre terapisi analitiği üzerine çalışan SpectaCell, tohum turda 6 milyon euro yatırım aldı."
 date: 2026-10-11T23:19:01+03:00
 category: yatirimlar

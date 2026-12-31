@@ -1,5 +1,5 @@
 ---
-title: "Cohere, Seri E turunda 4,5 milyar euro hedefleyen finansman başlattı"
+title: "Cohere, Seri E Turunda 4,5 Milyar Euro Hedefleyen Finansman Başlattı"
 description: "Kanadalı yapay zekâ girişimi Cohere, Schwarz Group liderliğinde 22,9 milyar euro değerlemeyle Seri E finansman turunun ilk kapanışını duyurdu."
 date: 2026-10-30T00:21:01+03:00
 category: yatirimlar

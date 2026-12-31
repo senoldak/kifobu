@@ -1,5 +1,5 @@
 ---
-title: "Collective, yeni finansman turunda 100 milyon dolar yatırım aldı"
+title: "Collective, Yeni Finansman Turunda 100 Milyon Dolar Yatırım Aldı"
 description: "Serbest çalışan işletme sahipleri için finansal platform sunan Collective, 100 milyon dolar tutarında yeni yatırım elde etti."
 date: 2026-10-30T18:21:00+03:00
 category: yatirimlar

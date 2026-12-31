@@ -1,5 +1,5 @@
 ---
-title: "Perciv AI, Hollanda merkezli Destinus tarafından satın alındı"
+title: "Perciv AI, Hollanda Merkezli Destinus Tarafından Satın Alındı"
 description: "Vinci Girişim Sermayesi portföyünde yer alan Perciv AI, Hollanda merkezli Destinus’a satıldı"
 date: 2026-10-26T14:20:59+03:00
 category: girisimler

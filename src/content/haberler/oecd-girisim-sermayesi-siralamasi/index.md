@@ -2,7 +2,7 @@
 date: 2026-11-02T08:00:00+03:00
 yaziTuru: analiz
 uretim: yazi-isleri
-title: "OECD'nin girişim sermayesi tablosunda Türkiye yok, KOBİ kredisinde ise ortalamanın altında"
+title: "OECD'nin Girişim Sermayesi Tablosunda Türkiye Yok, KOBİ Kredisinde İse Ortalamanın Altında"
 description: "OECD'nin 2024 girişim sermayesi GSYH oranı tablosunda 27 ülke yer alırken Türkiye bulunmuyor; Türkiye'nin yer aldığı KOBİ kredisi payı ölçüsünde ise oran grup ortalamasının altında."
 category: yatirimlar
 why_matters: "Bir ülkenin uluslararası sıralamadaki yeri, yalnızca hangi verinin yayımlandığı ölçüde anlamlıdır; Türkiye'nin girişim sermayesi tablosunda olmaması, sıralamanın altında olduğu anlamına gelmiyor."
@@ -19,7 +19,7 @@ Burada iki ayrı OECD veri setini yan yana inceliyoruz. İlki, girişim sermayes
 
 Karşılaştırma grubumuz Avrupa'daki OECD üyeleri (Türkiye dahil), ABD ve Kanada'dan oluşuyor; aktarılan sıralamalar ve ortalamalar yalnızca bu gruba ait. 2024 yılı girişim sermayesi tablosunda bu gruptan 27 ülke yer alırken Türkiye listede bulunmuyor. Türkiye'nin yer aldığı KOBİ kredisi tablosunda ise oran grup ortalamasının altında kalıyor. Bu iki bulgu Türkiye'nin girişim finansmanı hakkında bir değer yargısı üretmiyor; yalnızca iki ölçünün neyi gösterip neyi gösteremediğini ayırıyor.
 
-## Tablonun ilk satırları
+## Tablonun İlk Satırları
 
 Girişim sermayesi tarafında OECD'nin *Venture capital investments (market statistics)* veri seti, yatırımları ülke ve yıl bazında yayımlıyor. 2024 yılı sütununda grubun 27 ülkesi için GSYH'ye oranlı değer var.
 
@@ -29,7 +29,7 @@ Grubun başında ABD var: girişim sermayesi yatırımı GSYH'nin %0,53'üne den
 *Girişim sermayesi yatırımı, GSYH'ye oranı, yüzde, grubun ilk on ülkesi. Kaynak: OECD.*
 27 ülkenin oranlarının sade ortalaması %0,086. Ortalamanın üstünde kalan ülkeler Fransa'ya (%0,089) kadar uzanıyor; Belçika (%0,084), Almanya (%0,067), İspanya (%0,059) ve İrlanda (%0,058) ortalamanın altında. Tablonun alt ucunda Slovenya (%0,008), Çekya (%0,007) ve Letonya (%0,005) duruyor. Ortalama listenin tepesindeki ABD'ye duyarlı olduğundan, çoğu ülke ortalamanın altında kalıyor; tipik bir ülkenin nerede durduğunu ortalamadan çok tablonun orta satırları anlatıyor.
 
-## Oranın bir yılda ve on yedi yılda değişimi
+## Oranın Bir Yılda ve On Yedi Yılda Değişimi
 
 Bir ülkenin oranının bir yılda ne kadar oynayabildiğini Lüksemburg örneği gösteriyor. Lüksemburg'un oranı 2022 yılında GSYH'nin %0,278'i idi; 2023'te %0,040'a indi, 2024'te %0,020 oldu. Aynı ülkenin ardışık üç yılı arasındaki bu fark, tek bir yılın sıralamasının ülkenin kalıcı konumunu anlatmayabileceğini düşündürüyor.
 
@@ -39,7 +39,7 @@ Aynı veri seti 2007 yılında başlıyor. Hem 2007 yılında hem 2024 yılında
 
 2024 yılında tablo değişmiş. ABD'nin oranı %0,53'e çıkmış. İsveç'in oranı %0,11 ile neredeyse aynı kalmış; Norveç'in oranı %0,047'ye, Portekiz'in oranı %0,026'ya inmiş. Estonya'nın oranı ise %0,20'ye yükselerek ilk beşe girmiş. Yani sıralamanın tepesi sabit kalırken orta ve alt bölümünde ülkeler yer değiştirmiş. Bu yer değiştirmelerin sebebini veri söylemiyor; yalnızca bir ülkenin 2024 yılında aldığı satırın, on yedi yıl önceki satırından çıkarılamayacağını gösteriyor.
 
-## Toplamın içinde: yatırımın aşamaları
+## Toplamın İçinde: Yatırımın Aşamaları
 
 Veri seti toplamı üç aşamaya ayırıyor: tohum, başlangıç ve sonraki aşama. Toplam sıralaması bu aşamaların ağırlığını gizliyor. ABD'de 2024 yılında toplamın %11,7'si tohum, %34,5'i başlangıç, %53,8'i sonraki aşama yatırımlarından oluşuyor.
 
@@ -47,7 +47,7 @@ Veri seti toplamı üç aşamaya ayırıyor: tohum, başlangıç ve sonraki aşa
 *ABD, girişim sermayesi yatırımının aşamalara göre payı, yüzde. Kaynak: OECD.*
 Aşama payları ülkeler arasında ayrışıyor. Sonraki aşamanın payı Fransa'da %60,8, Birleşik Krallık'ta %55,3, Almanya'da %50,8. Estonya'da %40,3, Kanada'da %35,9, İsveç'te %25,5. Tohum aşamasının payı Kanada'da %12,5, ABD'de %11,7, İsveç'te %11,3, Fransa'da %9,1, Birleşik Krallık'ta ve Estonya'da %8,1, Almanya'da %6,7. Yani tohum aşamasının payı bu yedi ülkede %6,7 ile %12,5 arasında kalıyor; sonraki aşamanın payı ise %25,5 ile %60,8 arasında geniş bir aralığa yayılıyor. Aynı toplam oranın arkasında farklı bir bileşim durabiliyor. Bu veri bileşimin nedenini söylemiyor; yalnızca iki ülkenin aynı toplam oranına farklı yollarla ulaşabileceğini gösteriyor.
 
-## Türkiye bu tabloda nerede
+## Türkiye Bu Tabloda Nerede
 
 Türkiye, 2024 yılı sütununda GSYH oranı verilen 27 ülke arasında değil. Bu yazının eriştiği açıklamalarda bunun nedeni belirtilmiyor ve biz de bir neden tahmin etmiyoruz.
 
@@ -55,7 +55,7 @@ Eksikliğin ne anlama geldiği önemli. Türkiye'nin değeri düşük olduğu i�
 
 Karnenin Türkiye bölümünde girişim ve özel sermaye yatırımları için liralık tutarlara dayanan ayrı bir anlatım var. Karnenin veri setinde de Türkiye için girişim sermayesi liralık tutar ve büyüme oranı olarak yer alıyor; GSYH oranı olarak yer almıyor. Bu yüzden o tutarlar yukarıdaki sıralamaya eklenemiyor. Bu yazı da onları sıralamaya sokmuyor: kapsamı ve ölçüsü ayrı iki seri aynı çubuğa konulursa birbirine uymayan iki ölçü karıştırılmış olur.
 
-## Türkiye'nin göründüğü ölçü: KOBİ kredisi payı
+## Türkiye'nin Göründüğü Ölçü: KOBİ Kredisi Payı
 
 Karne, ülkelerin KOBİ'lere verilen kredilerin toplam işletme kredileri içindeki payını yayımlıyor. Türkiye'de bu pay 2023 yılında %35,7, 2024 yılında %35,2 olarak kayıtlı; yıllık fark 0,5 puan. 2024 yılı sütununda bu ölçü grubun 22 ülkesi için var ve sade ortalaması %48,9. Türkiye'nin değeri bu ortalamanın 13,7 puan altında.
 
@@ -67,13 +67,13 @@ Sıralamanın bu ölçüsünde Türkiye'nin çevresindeki ülkeler şöyle: İrl
 *KOBİ kredilerinin toplam işletme kredisi içindeki payı, yüzde. Kaynak: OECD.*
 Türkiye bölümü aynı karneden iki olguyu daha aktarıyor. Birincisi, 2023–2024 döneminde yeni KOBİ kredilerinin %33,6 artması. İkincisi, 2024 yılında KOBİ kredi stokunun GSYH içindeki payında −2,2 puanlık değişimle Türkiye'nin pay düşüşünün en büyük olduğu ülkeler arasında anılması. OECD bu ikinci sıralamada Türkiye'nin yanında Peru ve Portekiz'i anıyor. İki olgu aynı bölümde yan yana duruyor; bu yazı aralarında bir bağ kurmuyor. Profil ayrıca Nisan 2025 itibarıyla KOBİ kredi stokunun bir önceki yılın aynı dönemine göre %33,2 artarak 4.917,1 milyar TL'ye ulaştığını, bu stokun %80,7'sinin liralı kredilerden, %57,5'inin orta ve uzun vadeli kredilerden oluştuğunu yazıyor. Bunlar da OECD'nin aktardığı değerler; biz yeniden hesaplamadık ve enflasyonla arındırmadık.
 
-## İki ölçüyü yan yana koymak
+## İki Ölçüyü Yan Yana Koymak
 
 Oranı yüksek ülkelerin KOBİ kredisi payına bakınca tek yönlü bir ilişki görünmüyor. Girişim sermayesi tablosunun ilk on satırındaki ülkelerden KOBİ kredisi payı bulunan altısına bakıyoruz: Estonya'da pay %17,1, Kanada'da %11,8, Hollanda'da %32,0, Birleşik Krallık'ta %33,3, Fransa'da %39,4, İsviçre'de %77,5. Üst sıralara girmiş bu altı ülke arasında hem çok düşük hem çok yüksek KOBİ kredisi payları var.
 
 Bu sıralama bir ilişki kurmuyor. Yalnızca, girişim sermayesinin öne çıktığı ülkelerde KOBİ kredisinin payının düşük ya da yüksek olabildiğini gösteriyor. Dolayısıyla girişim sermayesi güçlü olan ülkenin KOBİ kredisine daha az yaslandığı ya da ikisinin birlikte arttığı türünden bir okumayı bu veri taşımıyor. Kredi payı ayrıca KOBİ'lerin toplam krediden ne kadar pay aldığını söylüyor; girişimcilerin bu kredilere ne kadar eriştiğini ya da ne kadar başvurduğunu söylemiyor.
 
-## Bir yıl sonra: 2025 yılı sütunu
+## Bir Yıl Sonra: 2025 Yılı Sütunu
 
 2025 yılı için girişim sermayesi oranı grubun 27 ülkesinde de yayımlanmış. Sekiz ülkeye bakıldığında dördünde oran bir önceki yıla göre artmış, dördünde azalmış. ABD'nin oranı %0,53'ten %0,62'ye, Estonya'nın oranı %0,20'den %0,34'e çıkmış. Kanada'da oran %0,20'den %0,18'e, Almanya'da %0,067'den %0,055'e inmiş.
 
@@ -81,13 +81,13 @@ Bu sıralama bir ilişki kurmuyor. Yalnızca, girişim sermayesinin öne çıkt�
 *Girişim sermayesi yatırımı, GSYH'ye oranı, yüzde. Kaynak: OECD.*
 Tablonun yıldan yıla kapsamının değişebilmesi, sıralamanın eksik satırlarla yorumlanması gerektiğini hatırlatıyor. 2025 yılı sütununda da Türkiye yok.
 
-## Sıralamanın okunamayan yanları
+## Sıralamanın Okunamayan Yanları
 
 İki tablo arasındaki karşılaştırmanın sınırları var. Öncelikle girişim sermayesinde 27, KOBİ kredisi payında ise 22 ülke bulunuyor ve aynı ülkeler iki listede birebir eşleşmiyor. Ayrıca KOBİ tanımları ve faiz hesaplama yöntemleri ülkeden ülkeye değişebiliyor; Türkiye bölümünde de KOBİ ölçütlerinin Resmî Gazete'de yayımlanan bir yönetmelikle güncellendiği not ediliyor. İki göstergenin ortak bir paydası yok: biri GSYH'ye, diğeri toplam işletme kredisine oranlandığı için tek bir finansman endeksine indirgenemiyor.
 
 Karşılaştırma grubu Avrupa'daki OECD üyeleri, ABD ve Kanada ile sınırlı; Avustralya, Japonya, Güney Kore ve Yeni Zelanda gibi diğer OECD üyeleri kapsam dışında. Girişim sermayesi tablosunda Türkiye'nin bulunmayışı ise bir veri boşluğu; bu boşluğu tahminle ya da farklı bir kaynaktan türetilmiş rakamlarla doldurmuyoruz.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Karşılaştırma grubunu baştan, adıyla tanımladık: Avrupa'daki OECD üyeleri (Türkiye dahil), ABD ve Kanada. OECD'nin *Venture capital investments (market statistics)* veri setinden bu gruptaki ülkelerin toplam girişim sermayesi yatırımının GSYH'ye oranını (2024 yılında ve 2025 yılında) çektik; aşama dağılımı için aynı veri setinin tohum, başlangıç ve sonraki aşama satırlarını kullandık. Ortalama, 2024 yılı için değeri bulunan 27 ülkenin sade aritmetik ortalamasıdır; ülkeler büyüklüklerine göre ağırlıklandırılmadı. Aşama payları, aşama tutarının aynı ülkenin toplam oranına bölünmesidir.
 

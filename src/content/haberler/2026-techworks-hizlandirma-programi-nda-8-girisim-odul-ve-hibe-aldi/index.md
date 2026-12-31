@@ -1,5 +1,5 @@
 ---
-title: "2026 Techworks Hızlandırma Programı'nda 8 girişim ödül ve hibe aldı"
+title: "2026 Techworks Hızlandırma Programı'nda 8 Girişim Ödül ve Hibe Aldı"
 description: "26 Kasım tarihinde düzenlenen Demo Day etkinliğiyle tamamlanan 2026 Techworks Hızlandırma Programı'nda, sekiz teknoloji girişimine toplam 2,25 milyon TL ödül ve hibe desteği sağlandı."
 date: 2026-12-02T14:20:51+03:00
 category: girisimler

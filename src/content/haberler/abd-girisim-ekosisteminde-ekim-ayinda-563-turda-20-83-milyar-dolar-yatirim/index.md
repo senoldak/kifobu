@@ -1,5 +1,5 @@
 ---
-title: "ABD girişim ekosisteminde ekim ayında 563 turda 20,83 milyar dolar yatırım yapıldı"
+title: "ABD Girişim Ekosisteminde Ekim Ayında 563 Turda 20,83 Milyar Dolar Yatırım Yapıldı"
 description: "ABD genelinde girişimler ekim ayında 563 yatırım turunda 20,83 milyar dolar topladı. Yapay zekâ ve donanım yatırımları öne çıkarken, dört tur 1 milyar doların üzerinde gerçekleşti."
 date: 2026-11-04T20:20:53+03:00
 category: analiz

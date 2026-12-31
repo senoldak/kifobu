@@ -1,5 +1,5 @@
 ---
-title: "Sparxity, Seri A turunda 90 milyon dolar toplam fon büyüklüğüne ulaştı"
+title: "Sparxity, Seri A Turunda 90 Milyon Dolar Toplam Fon Büyüklüğüne Ulaştı"
 description: "Dresden merkezli yapay zekâ çipi girişimi Sparxity, ICM HPQC Fund liderliğinde tamamlanan Seri A turuyla birlikte toplam fon miktarını 90 milyon dolara çıkardı."
 date: 2026-11-10T16:20:50+03:00
 category: yatirimlar

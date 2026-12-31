@@ -1,5 +1,5 @@
 ---
-title: "Coframe, Seri A turunda 25 milyon dolar yatırım aldı"
+title: "Coframe, Seri A Turunda 25 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ tabanlı web sitesi ve reklam optimizasyon platformu Coframe, toplamda 35 milyon dolarlık fonlamaya ulaştı."
 date: 2026-11-10T00:20:50+03:00
 category: yatirimlar

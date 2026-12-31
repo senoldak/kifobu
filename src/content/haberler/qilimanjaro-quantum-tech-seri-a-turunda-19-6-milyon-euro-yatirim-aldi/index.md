@@ -1,5 +1,5 @@
 ---
-title: "Qilimanjaro Quantum Tech Seri A turunda 19,6 milyon euro yatırım aldı"
+title: "Qilimanjaro Quantum Tech Seri A Turunda 19,6 Milyon Euro Yatırım Aldı"
 description: "İspanyol kuantum teknolojileri girişimi Qilimanjaro Quantum Tech, Indra Group ve SETT önderliğindeki Seri A yatırım turunun ilk kapanışını 19,6 milyon euro ile yaptı."
 date: 2026-10-14T13:20:20+03:00
 category: yatirimlar

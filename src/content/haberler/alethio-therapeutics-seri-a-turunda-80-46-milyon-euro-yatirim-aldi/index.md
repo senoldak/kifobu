@@ -1,5 +1,5 @@
 ---
-title: "Alethio Therapeutics, Seri A turunda 80,46 milyon euro yatırım aldı"
+title: "Alethio Therapeutics, Seri A Turunda 80,46 Milyon Euro Yatırım Aldı"
 description: "Oxford Üniversitesi çıkışlı biyoteknoloji girişimi Alethio Therapeutics, kan kanseri tedavileri geliştirmek için Seri A yatırım turunu tamamladı."
 date: 2026-11-07T14:20:52+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Liminary, Adobe tarafından satın alındı"
+title: "Liminary, Adobe Tarafından Satın Alındı"
 description: "Yapay zekâ odaklı hafıza sistemi geliştiren Liminary, Adobe bünyesine katıldı. Satın almanın finansal detayları açıklanmadı."
 date: 2026-12-08T22:20:50+03:00
 category: girisimler

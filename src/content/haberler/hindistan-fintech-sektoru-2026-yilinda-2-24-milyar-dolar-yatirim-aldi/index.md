@@ -1,5 +1,5 @@
 ---
-title: "Hindistan fintech sektörü 2026 yılında 2,24 milyar dolar yatırım aldı"
+title: "Hindistan Fintech Sektörü 2026 Yılında 2,24 Milyar Dolar Yatırım Aldı"
 description: "Hindistan merkezli fintech girişimleri 2026 yılında 2,24 milyar dolar yatırım topladı. Borç verme teknolojileri, yatırımcıların en çok ilgi gösterdiği alan olarak öne çıktı."
 date: 2026-12-31T10:20:57+03:00
 category: analiz

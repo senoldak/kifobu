@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ altyapı şirketi Zo Computer Seri A turunda 20 milyon dolar topladı"
+title: "Yapay Zekâ Altyapı Şirketi Zo Computer Seri A Turunda 20 Milyon Dolar Topladı"
 description: "Yapay zekâ altyapı girişimi Zo Computer, otonom yazılımlar için geliştirdiği Zo Cloud platformunu büyütmek amacıyla Decibel liderliğinde yatırım aldı."
 date: 2026-12-15T08:20:48+03:00
 category: yatirimlar

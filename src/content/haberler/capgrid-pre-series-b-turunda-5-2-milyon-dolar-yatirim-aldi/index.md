@@ -1,5 +1,5 @@
 ---
-title: "CapGrid, Pre-Series B turunda 5,2 milyon dolar yatırım aldı"
+title: "CapGrid, Pre-Series B Turunda 5,2 Milyon Dolar Yatırım Aldı"
 description: "Delhi merkezli B2B üretim girişimi CapGrid, Pre-Series B turunda 500 milyon rupi yatırım topladı."
 date: 2026-10-31T18:21:06+03:00
 category: yatirimlar

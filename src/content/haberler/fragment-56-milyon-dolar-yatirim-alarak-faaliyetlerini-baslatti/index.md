@@ -1,5 +1,5 @@
 ---
-title: "Fragment, 56 milyon dolar yatırım alarak faaliyetlerini başlattı"
+title: "Fragment, 56 Milyon Dolar Yatırım Alarak Faaliyetlerini Başlattı"
 description: "San Francisco merkezli yapay zekâ girişimi Fragment, Seri A ve tohum yatırım turlarında toplam 56 milyon dolar fon sağlayarak gizlilik modundan çıktı."
 date: 2026-10-28T16:21:01+03:00
 category: yatirimlar

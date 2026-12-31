@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ optimizasyon girişimi NetRanks 1,2 milyon dolar topladı"
+title: "Yapay Zekâ Optimizasyon Girişimi NetRanks 1,2 Milyon Dolar Topladı"
 description: "Üretken yapay zekâ araçlarında markaların görünürlüğünü analiz eden NetRanks, tohum yatırım turunda 1,2 milyon dolar fon sağladı. Girişim, kaynağı ABD pazarındaki büyüme hedefleri için kullanacak."
 date: 2026-12-28T18:20:59+03:00
 category: yatirimlar

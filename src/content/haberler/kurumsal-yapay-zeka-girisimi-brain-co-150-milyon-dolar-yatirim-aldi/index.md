@@ -1,5 +1,5 @@
 ---
-title: "Kurumsal yapay zekâ girişimi Brain Co. 150 milyon dolar yatırım aldı"
+title: "Kurumsal Yapay Zekâ Girişimi Brain Co. 150 Milyon Dolar Yatırım Aldı"
 description: "Seri B turunda 150 milyon dolar toplayan Brain Co., değerlemesini 1 milyar dolara çıkardı. Şirket, büyük kurumların yapay zekâ süreçlerini yönetmelerini sağlayan platformunu geliştirmek için bu kaynağı kullanacak."
 date: 2026-12-17T14:20:49+03:00
 category: yatirimlar

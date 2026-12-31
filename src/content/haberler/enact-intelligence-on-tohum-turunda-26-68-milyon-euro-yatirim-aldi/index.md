@@ -1,5 +1,5 @@
 ---
-title: "Enact Intelligence, ön tohum turunda 26,68 milyon euro yatırım aldı"
+title: "Enact Intelligence, Ön Tohum Turunda 26,68 Milyon Euro Yatırım Aldı"
 description: "Zürih merkezli fiziksel yapay zekâ girişimi Enact Intelligence, redalpine, Notion Capital ve firstminute capital yatırımıyla 26,68 milyon euro ön tohum finansmanıyla gizliliğini sonlandırdı."
 date: 2026-10-22T10:20:56+03:00
 category: yatirimlar

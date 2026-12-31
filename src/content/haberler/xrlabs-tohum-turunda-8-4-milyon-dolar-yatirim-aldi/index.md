@@ -1,5 +1,5 @@
 ---
-title: "Xrlabs, tohum turunda 8,4 milyon dolar yatırım aldı"
+title: "Xrlabs, Tohum Turunda 8,4 Milyon Dolar Yatırım Aldı"
 description: "Londra merkezli sağlık teknolojileri girişimi XRlabs, ameliyathane içi platformunu geliştirmek üzere 8,4 milyon dolar tohum yatırımı topladı."
 date: 2026-10-19T20:20:58+03:00
 category: yatirimlar

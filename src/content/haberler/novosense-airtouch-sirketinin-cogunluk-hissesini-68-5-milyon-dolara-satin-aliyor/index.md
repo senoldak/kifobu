@@ -1,5 +1,5 @@
 ---
-title: "Novosense, AirTouch şirketinin çoğunluk hissesini 68,5 milyon dolara satın alıyor"
+title: "Novosense, AirTouch Şirketinin Çoğunluk Hissesini 68,5 Milyon Dolara Satın Alıyor"
 description: "Yonga üreticisi Novosense, radar teknolojileri geliştiren AirTouch Intelligent Technology'nin %78,152 hissesini yaklaşık 68,5 milyon dolar nakit bedelle bünyesine katmayı planlıyor."
 date: 2026-11-18T22:20:55+03:00
 category: girisimler

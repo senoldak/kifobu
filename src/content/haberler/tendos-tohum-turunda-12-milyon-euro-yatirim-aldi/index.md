@@ -1,5 +1,5 @@
 ---
-title: "Tendos, tohum turunda 12 milyon euro yatırım aldı"
+title: "Tendos, Tohum Turunda 12 Milyon Euro Yatırım Aldı"
 description: "Münih merkezli yapay zekâ girişimi Tendos, yapı malzemeleri üreticilerinin satış süreçlerini otomatikleştirmek amacıyla gerçekleştirdiği tohum yatırım turunu 12 milyon euro ile tamamladı."
 date: 2026-10-27T12:21:00+03:00
 category: yatirimlar

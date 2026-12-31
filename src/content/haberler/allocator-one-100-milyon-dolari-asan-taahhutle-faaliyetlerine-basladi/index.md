@@ -1,5 +1,5 @@
 ---
-title: "Allocator One, 100 milyon doları aşan taahhütle faaliyetlerine başladı"
+title: "Allocator One, 100 Milyon Doları Aşan Taahhütle Faaliyetlerine Başladı"
 description: "Girişim sermayesi fonlarına odaklanan Allocator One, Anchor Fund I ile hedefini %23 oranında aşarak 100 milyon doların üzerinde sermaye topladı."
 date: 2026-11-19T22:20:51+03:00
 category: yatirimlar

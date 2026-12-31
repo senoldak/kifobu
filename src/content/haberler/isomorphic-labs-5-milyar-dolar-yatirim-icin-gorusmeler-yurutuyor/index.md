@@ -1,5 +1,5 @@
 ---
-title: "Isomorphic Labs, 5 milyar dolar yatırım için görüşmeler yürütüyor"
+title: "Isomorphic Labs, 5 Milyar Dolar Yatırım İçin Görüşmeler Yürütüyor"
 description: "Google DeepMind çıkışlı yapay zekâ ilaç keşif girişimi Isomorphic Labs, 50 milyar dolar değerlemeyle 5 milyar dolar yeni yatırım turuna hazırlanıyor."
 date: 2026-11-05T10:20:51+03:00
 category: yatirimlar

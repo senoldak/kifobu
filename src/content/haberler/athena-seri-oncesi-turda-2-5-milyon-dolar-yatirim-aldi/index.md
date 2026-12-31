@@ -1,5 +1,5 @@
 ---
-title: "Athena, seri öncesi turda 2,5 milyon dolar yatırım aldı"
+title: "Athena, Seri Öncesi Turda 2,5 Milyon Dolar Yatırım Aldı"
 description: "Legora eski çalışanları tarafından kurulan yapay zekâ tabanlı hukuk girişimi Athena, a16z Speedrun liderliğinde 2,5 milyon dolar yatırım topladı."
 date: 2026-11-03T16:20:58+03:00
 category: yatirimlar

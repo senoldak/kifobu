@@ -1,5 +1,5 @@
 ---
-title: "Amazon'dan Google Play Store destekli yeni Alexa tablet serisi"
+title: "Amazon'dan Google Play Store Destekli Yeni Alexa Tablet Serisi"
 description: "Amazon, Fire OS işletim sistemini geride bırakarak Android ve Google Play Store destekli üç yeni Alexa tablet modelini tanıttı."
 date: 2026-10-11T04:01:33+03:00
 category: donanim

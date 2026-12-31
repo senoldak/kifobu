@@ -1,5 +1,5 @@
 ---
-title: "Ramp, 70 milyar dolar değerlemeyle 1 milyar doların üzerinde yatırım için görüşmelere başladı"
+title: "Ramp, 70 Milyar Dolar Değerlemeyle 1 Milyar Doların Üzerinde Yatırım İçin Görüşmelere Başladı"
 description: "Fintek girişimi Ramp, 70 milyar doların üzerinde değerlemeyle en az 1 milyar dolar yatırım toplamak için erken aşama görüşmeler yürütüyor."
 date: 2026-11-18T16:20:49+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Daytona, Seri B turunda 60 milyon dolar yatırım alarak değerlemesini 1 milyar dolara çıkardı"
+title: "Daytona, Seri B Turunda 60 Milyon Dolar Yatırım Alarak Değerlemesini 1 Milyar Dolara Çıkardı"
 description: "Yapay zekâ ajanları için bulut altyapısı geliştiren Daytona, Seri B turunda 60 milyon dolar yatırım alarak 1 milyar dolar değerlemeye ulaştı."
 date: 2026-10-20T18:20:57+03:00
 category: yatirimlar

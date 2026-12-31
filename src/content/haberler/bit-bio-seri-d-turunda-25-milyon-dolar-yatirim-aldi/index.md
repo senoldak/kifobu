@@ -1,5 +1,5 @@
 ---
-title: "bit.bio, Seri D turunda 25 milyon dolar yatırım aldı"
+title: "bit.bio, Seri D Turunda 25 Milyon Dolar Yatırım Aldı"
 description: "İnsan hücresi programlama girişimi bit.bio, Seri D yatırım turunu 25 milyon dolar ile tamamladı. Şirket, kaynağı hücre modeli portföyünü genişletmek için kullanacak."
 date: 2026-11-05T16:21:04+03:00
 category: yatirimlar

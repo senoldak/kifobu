@@ -1,5 +1,5 @@
 ---
-title: "Vetaion, 5,7 milyon avro pre-seed yatırım toplayarak kontrol panosu üretimini otomatikleştirecek"
+title: "Vetaion, 5,7 Milyon Avro Pre-Seed Yatırım Toplayarak Kontrol Panosu Üretimini Otomatikleştirecek"
 description: "Almanya merkezli girişim Vetaion, özel elektrik kontrol panosu üretimini yapay zekâ ve robotik teknolojilerle otomatikleştirmek amacıyla 5,7 milyon avro tutarında pre-seed yatırım aldı."
 date: 2026-11-22T06:20:51+03:00
 category: yatirimlar

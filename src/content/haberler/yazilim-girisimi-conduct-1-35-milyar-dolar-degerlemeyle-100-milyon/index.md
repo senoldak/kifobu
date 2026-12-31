@@ -1,5 +1,5 @@
 ---
-title: "Yazılım girişimi Conduct 1,35 milyar dolar değerlemeyle 100 milyon dolar topladı"
+title: "Yazılım Girişimi Conduct 1,35 Milyar Dolar Değerlemeyle 100 Milyon Dolar Topladı"
 description: "Eski Palantir yöneticileri tarafından kurulan yapay zekâ tabanlı yazılım girişimi Conduct, Iconiq liderliğindeki yatırım turunda değerlemesini 1,35 milyar dolara taşıdı."
 date: 2026-12-10T16:20:49+03:00
 category: yatirimlar

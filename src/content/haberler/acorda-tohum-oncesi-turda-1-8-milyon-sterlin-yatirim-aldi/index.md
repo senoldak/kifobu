@@ -1,5 +1,5 @@
 ---
-title: "Acorda, tohum öncesi turda 1,8 milyon sterlin yatırım aldı"
+title: "Acorda, Tohum Öncesi Turda 1,8 Milyon Sterlin Yatırım Aldı"
 description: "Londra merkezli fintech girişimi Acorda, ödeme sağlayıcılarının dolandırıcılığı önlemesine yardımcı olmak amacıyla Concept Ventures liderliğinde yatırım aldı."
 date: 2026-11-24T06:20:52+03:00
 category: yatirimlar

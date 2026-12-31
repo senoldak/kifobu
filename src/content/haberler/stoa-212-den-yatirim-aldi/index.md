@@ -1,5 +1,5 @@
 ---
-title: "Stoa, 212'den yatırım aldı"
+title: "Stoa, 212'den Yatırım Aldı"
 description: "Yapay zeka donanımları platformu Stoa, 212'nin katılımıyla yatırım aldığını duyurdu."
 date: 2026-11-04T12:20:52+03:00
 category: yatirimlar

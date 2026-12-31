@@ -1,5 +1,5 @@
 ---
-title: "Just Climate, 540 milyon dolar büyüklüğündeki doğal iklim çözümleri fonunu kapattı"
+title: "Just Climate, 540 Milyon Dolar Büyüklüğündeki Doğal İklim Çözümleri Fonunu Kapattı"
 description: "Just Climate, gıda sistemleri, su yönetimi ve arazi kullanımı alanlarına odaklanan 540 milyon dolarlık yeni fonunu tamamladı."
 date: 2026-11-17T08:20:49+03:00
 category: yatirimlar

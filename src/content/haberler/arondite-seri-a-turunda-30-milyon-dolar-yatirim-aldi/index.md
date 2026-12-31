@@ -1,5 +1,5 @@
 ---
-title: "Arondite, Seri A turunda 30 milyon dolar yatırım aldı"
+title: "Arondite, Seri A Turunda 30 Milyon Dolar Yatırım Aldı"
 description: "Askeri insansız sistemler ve sensörler için yazılım geliştiren Birleşik Krallık merkezli Arondite, HV Capital liderliğindeki Seri A turunda 30 milyon dolar topladı."
 date: 2026-12-07T23:20:52+03:00
 category: yatirimlar

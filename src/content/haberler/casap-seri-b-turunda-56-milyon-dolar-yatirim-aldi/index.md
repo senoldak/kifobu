@@ -1,5 +1,5 @@
 ---
-title: "Casap, Seri B turunda 56 milyon dolar yatırım aldı"
+title: "Casap, Seri B Turunda 56 Milyon Dolar Yatırım Aldı"
 description: "Finansal hizmetler için yapay zekâ platformu geliştiren Casap, Base10 Partners liderliğinde 56 milyon dolar Seri B yatırım topladı."
 date: 2026-11-02T08:21:00+03:00
 category: yatirimlar

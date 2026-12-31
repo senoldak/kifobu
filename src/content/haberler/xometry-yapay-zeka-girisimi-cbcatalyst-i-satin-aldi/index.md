@@ -1,5 +1,5 @@
 ---
-title: "Xometry, yapay zekâ girişimi CBCatalyst'i satın aldı"
+title: "Xometry, Yapay Zekâ Girişimi CBCatalyst'i Satın Aldı"
 description: "ABD merkezli üretim pazaryeri Xometry, Hindistan merkezli yapay zekâ girişimi CBCatalyst'i satın alarak teknoloji kadrosunu ve üretim ağını genişletmeyi hedefliyor."
 date: 2026-12-09T00:20:50+03:00
 category: girisimler

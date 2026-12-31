@@ -1,5 +1,5 @@
 ---
-title: "Afrika merkezli girişim fonları yeni kaynaklara ve çıkış stratejilerine yöneliyor"
+title: "Afrika Merkezli Girişim Fonları Yeni Kaynaklara ve Çıkış Stratejilerine Yöneliyor"
 description: "Afrika odaklı yatırımcılar, geleneksel kaynakların daraldığı dönemde bankalar ve bireysel yatırımcılara yönelirken, yatırımcılarına nakit dönüşü sağlamak için çıkış süreçlerini bizzat yönetiyor."
 date: 2026-11-16T18:20:55+03:00
 category: analiz

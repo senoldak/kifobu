@@ -2,7 +2,7 @@
 date: 2026-12-24T08:00:00+03:00
 yaziTuru: analiz
 uretim: yazi-isleri
-title: "İnovasyon karnesinde Türkiye'nin puanı arttı ama 31. sıradaki yeri değişmedi"
+title: "İnovasyon Karnesinde Türkiye'nin Puanı Arttı Ama 31. Sıradaki Yeri Değişmedi"
 description: "Kırk ülkelik inovasyon karnesinde Türkiye 2019'dan bu yana puanını artırsa da sırası değişmedi; komşu satırlarda ise hareketlilik yaşandı."
 category: "analiz"
 why_matters: "Sıralamalar, hem bir ülkenin kendi ilerlemesini hem de diğer ülkelerin hareketini tek bir sayıya sıkıştırır. Sıra ile puanı birbirinden ayırmak, gerçekte neyin değişip neyin sabit kaldığını gösterir."
@@ -22,7 +22,7 @@ Veri tabanı 2019 yılına kadar uzanıyor ve Türkiye o yıl da 31. sıradaydı
 
 Bu analizde sıralamanın neyi gösterip neyi gizlediğini inceliyoruz. Önce karnenin nasıl okunduğuna, ardından Türkiye ve komşu ülkelerin satırlarındaki değişime, son olarak da alt boyutlardaki harekete bakıyoruz. Amacımız sıralamayı yorumlamak değil, Komisyon'un yayımladığı rakamları yan yana koymak.
 
-## Karnenin nasıl okunduğu
+## Karnenin Nasıl Okunduğu
 
 Karne, Avrupa Komisyonu'nun yayımladığı yıllık bir yenilik ölçümü. Amacı ülkelerin yenilik performansını ortak bir ölçekte karşılaştırmak; bu yüzden yalnızca patent ya da Ar-Ge harcamasına bakmıyor, insan kaynağından dış ticarete kadar geniş bir gösterge kümesini tek bir endekste topluyor. Özet yenilik endeksi, otuz iki göstergenin normalleştirilmiş puanlarının bileşiminden hesaplanıyor; göstergeler dört ana başlıkta toplanıyor: çerçeve koşulları, yatırımlar, yenilik faaliyetleri ve etkiler. Komisyon veri tabanını iki biçimde sunuyor. Birincisinde her yılın puanı o yılın AB değerine göre veriliyor: AB her yıl 100 puan. İkincisinde bütün yıllar AB'nin ilk yıldaki değerine göre veriliyor: AB ilk yılda 100 puan, sonraki yıllarda AB'nin kendi ilerlemesi kadar yükseliyor.
 
@@ -32,7 +32,7 @@ Tablodaki kırk ülkenin yirmi yedisi AB üyesi, on üçü komşu ülke. Komşu 
 
 Komisyon ülkeleri ayrıca dört gruba ayırıyor. Veri tabanındaki gruplamaya göre Türkiye, ilk yıldan son yıla her yıl gelişen yenilikçiler grubunda yer alıyor.
 
-## Türkiye'nin satırı: sekiz yıl, bir basamaklık oynama
+## Türkiye'nin Satırı: Sekiz Yıl, Bir Basamaklık Oynama
 
 Aşağıdaki tablo Türkiye'nin AB'ye göre endeksini ve kırk ülke içindeki sırasını yıl yıl veriyor.
 
@@ -56,7 +56,7 @@ Hesabımızda sıra, aynı yılın endeks değerine göre kırk ülkenin büyük
 ![Sütun grafik: Türkiye'nin sırası altı yılda aynı kaldı, iki yılda bir basamak geriledi: Sıra: 2019 yılında 31, 2020 yılında 32, 2021 yılında 31, 2022 yılında 32, 2023 yılında 31, 2024 yılında 31, 2025 yılında 31, 2026 yılında 31.](./graf-2.svg)
 *Özet endekse göre ülke sırası. Kaynak: Avrupa Komisyonu (İnovasyon Karnesi).*
 
-## Komşu satırlar: kim yer değiştirdi
+## Komşu Satırlar: Kim Yer Değiştirdi
 
 Aynı dönemde çevresindeki ülkelerin puanları da değişti. İlk yılda Türkiye'nin hemen üstünde Polonya (56,5 puan) vardı; Sırbistan (59,4 puan) ve Slovakya (59,6 puan) onun da üstündeydi. Son yılda Polonya 65,2 puana çıkarak 8,7 puan artırdı ve 3 basamak yükseldi: 30. sıradan 27. sıraya. Slovakya 62,3 puana, Sırbistan 60,4 puana çıktı. Letonya ise 61,9 puandan 61,05 puana indi; 27. sıradan 29. sıraya, yani 2 sıra geriledi.
 
@@ -69,7 +69,7 @@ Tablonun tepesinde ve dibinde ölçek daha geniş. Son yılda İsviçre 141,3 pu
 ![Eğim grafiği: Polonya Türkiye'nin üstünde yükseldi, Letonya geriledi: İlk yıl: Polonya: 56,5, Slovakya: 59,6, Letonya: 61,9, Sırbistan: 59,4, Türkiye: 50,9, Bulgaristan: 50,0, Karadağ: 46,7, Romanya: 38,5; Son yıl: Polonya: 65,2, Slovakya: 62,3, Letonya: 61,1, Sırbistan: 60,4, Türkiye: 56,9, Bulgaristan: 48,9, Karadağ: 44,7, Romanya: 41,8.](./graf-3.svg)
 *Özet yenilik endeksi, AB'nin aynı yıldaki değeri yüz kabul edilerek. Kaynak: Avrupa Komisyonu (İnovasyon Karnesi).*
 
-## Endeks yükseldi, sıra yerinde: iki ölçü
+## Endeks Yükseldi, Sıra Yerinde: İki Ölçü
 
 Veriyi AB'nin ilk yıldaki değerine göre okuyunca fark ortaya çıkıyor. Bu ölçekte Türkiye 50,9 puandan 63,5 puana çıktı; artış 12,6 puan. AB aynı sürede 100 puandan 111,6 puana çıktı; artış 11,6 puan. Yani Türkiye'nin kendi ilerlemesi, AB'nin ilerlemesinden 1,0 puan fazla.
 
@@ -95,7 +95,7 @@ Bu ölçekte seri her yıl yükseliyor; önceki tablodaki 2022 yılı düşüş�
 ![Çizgi grafik: Türkiye'nin endeksi iki ölçekte de son üç yılda yükseldi: AB'nin ilk yıl değerine göre: 2019 yılında 50,9, 2020 yılında 51,4, 2021 yılında 52,7, 2022 yılında 54,6, 2023 yılında 54,9, 2024 yılında 61,5, 2025 yılında 61,9, 2026 yılında 63,5; Her yılın AB değerine göre: 2019 yılında 50,9, 2020 yılında 51,2, 2021 yılında 51,6, 2022 yılında 51,3, 2023 yılında 51,0, 2024 yılında 56,2, 2025 yılında 56,3, 2026 yılında 56,9.](./graf-4.svg)
 *Özet yenilik endeksi. Kaynak: Avrupa Komisyonu (İnovasyon Karnesi).*
 
-## Boyutlar: nerede hareket var
+## Boyutlar: Nerede Hareket Var
 
 Özet endeksin altında on iki boyut var. Veri tabanında Türkiye'nin boyut puanları AB'nin ilk yıldaki değerine göre yayımlanıyor. Altı boyut yedi yılda farklı büyüklüklerde arttı. Finans ve destek boyutu 55,9 puandan 93,3 puana çıktı; artış 37,4 puan. İnsan kaynakları boyutu 49,1 puandan 69,0 puana çıktı; artış 19,9 puan. Bilişim teknolojilerine yatırım boyutu 21,2 puandan 41,2 puana, yenilik yapanlar boyutu 66,6 puandan 84,2 puana çıktı; artışlar sırasıyla 20,0 ve 17,6 puan.
 
@@ -108,7 +108,7 @@ Boyut puanlarını okurken ölçeği hatırlamak gerekiyor: 100 puan, AB'nin ilk
 ![Çubuk grafik: Puan artışı finans ve destek boyutunda en büyük, dijitalleşmede en küçük: Artış: Finans ve destek: 37,42, Bilişim yatırımı: 20,00, İnsan kaynakları: 19,87, Yenilik yapanlar: 17,58, Fikri varlıklar: 1,12, Dijitalleşme: 0,24.](./graf-5.svg)
 *Yedi yıllık puan artışı. Kaynak: Avrupa Komisyonu (İnovasyon Karnesi).*
 
-## Karşı okuma: sıra, ölçeği saklıyor
+## Karşı Okuma: Sıra, Ölçeği Saklıyor
 
 Sıranın değişmemesi ilerlemenin olmadığı anlamına gelmiyor. Türkiye'nin AB'ye göre endeksi 6,0 puan arttı.
 
@@ -120,7 +120,7 @@ Beşinci okuma, puan ile sıranın ters yönde hareket edebilmesi. Türkiye 2022
 
 Dördüncü bir okuma, mesafe ile sıra arasındaki ilişkiyle ilgili. Türkiye ile Sırbistan arasındaki 3,5 puanlık fark, Türkiye ile Bulgaristan arasındaki 8,1 puanlık farkın yarısından az. Dolayısıyla iki komşudan biriyle arada küçük bir hareket bile sırayı oynatabilir, diğeriyle oynatmaz. Sıra bu asimetriyi göstermiyor; puan gösteriyor.
 
-## Ölçümün sınırları: yeniden hesaplama ve eksik göstergeler
+## Ölçümün Sınırları: Yeniden Hesaplama ve Eksik Göstergeler
 
 Karnenin veri tabanı her yıl yeniden hesaplanıyor. Yukarıdaki puanlar ve sıralar, 2026 yılı baskısındaki göstergelerle ve yöntemle yeniden hesaplanmış değerler; önceki yıllarda yayımlanmış baskıların sıra ve puanlarıyla birebir aynı olmayabilir. Biz yalnız 2026 yılı veri tabanındaki sekiz yılı kullandık.
 
@@ -128,7 +128,7 @@ Karnenin veri tabanı her yıl yeniden hesaplanıyor. Yukarıdaki puanlar ve sı
 
 Üçüncü sınır, ölçeklemenin kendisi. Endeksler sıfır ile bir arasına normalleştirilmiş puanlar üzerinden kuruluyor; uç değerler ve çarpıklık düzeltiliyor. Bu yüzden farklı yıllar ya da farklı baskılar arasındaki küçük puan farkları ölçüm gürültüsünden ayırt edilemeyebilir.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Rakamlar Komisyon'un 2026 yılı baskısında yayımladığı AB ve komşu ülkeler veri tabanından alındı. Her ülke için özet endeksi, boyut puanlarını ve iki göstergeyi iki biçimde okuduk: her yılın AB değerine göre ve AB'nin ilk yıldaki değerine göre.
 

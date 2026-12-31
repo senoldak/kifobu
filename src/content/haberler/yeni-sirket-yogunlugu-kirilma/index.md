@@ -2,7 +2,7 @@
 date: 2026-11-05T08:00:00+03:00
 yaziTuru: analiz
 uretim: yazi-isleri
-title: "2012’de dibi gören yeni şirket yoğunluğu, 2022’de zirveye çıktı"
+title: "2012’de Dibi Gören Yeni Şirket Yoğunluğu, 2022’de Zirveye Çıktı"
 description: "Dünya Bankası'nın 19 yıllık serisinde 2012'deki sert düşüşün ardından iki ayrı düzey öne çıkıyor; 2024'teki yoğunluk hâlâ 2019'un %30,9 üzerinde."
 category: girisimler
 why_matters: "Yeni şirket sayısını nüfusa oranlayıp yıl yıl izlemek, geçici sapmalarla kalıcı düzey değişikliklerini birbirinden ayırmayı sağlar."
@@ -22,13 +22,13 @@ Yoğunluk göstergesi, yeni kayıtları çalışma çağındaki nüfusa bölerek
 ![Çizgi grafik: Yeni şirket yoğunluğu 2012 yılında en düşük değere indi, sonra basamak basamak yükseldi: Türkiye: 2006 yılında 1,17, 2007 yılında 1,23, 2008 yılında 1,09, 2009 yılında 0,97, 2010 yılında 1,10, 2011 yılında 1,15, 2012 yılında 0,84, 2013 yılında 1,02, 2014 yılında 1,16, 2015 yılında 1,26, 2016 yılında 1,19, 2017 yılında 1,36, 2018 yılında 1,54, 2019 yılında 1,51, 2020 yılında 1,78, 2021 yılında 1,94, 2022 yılında 2,46, 2023 yılında 2,21, 2024 yılında 1,98.](./graf-1.svg)
 *Çalışma çağındaki nüfus başına yeni limited şirket kaydı, binde. Kaynak: Dünya Bankası.*
 
-## 2006–2011: Dar bir bantta seyir
+## 2006–2011: Dar Bir Bantta Seyir
 
 İlk altı yıllık dönem 2006'da 1,17 ile başlıyor, 2007'de 1,23 ile dönemin zirvesine çıkıyor. Ardından iki yıl üst üste düşüş geliyor: 2008'de 1,09 (%11,77 azalış) ve 2009'da 0,97 (%10,76 azalış). 2007'den 2009'a toplam gerileme %21,3. Bu iki yıl, küresel finans krizinin (2008) takvimine denk düşse de seri bu eşzamanlılığın ötesinde bir neden sunmuyor.
 
 Toparlanma ise gecikmedi. Yoğunluk 2010'da %13,94 artışla 1,10'a, 2011'de %4,12 artışla 1,15'e yükseldi. Altı yıl boyunca değer ne 0,97'nin altına indi ne de 1,23'ün üzerine çıktı. Dönemin aritmetik ortalaması 1,12. Yıllık dalgalanmalara karşın 2006–2011, yoğunluğun belirli bir bant etrafında dolaştığı bir dönem olarak öne çıkıyor.
 
-## 2012: Tek yılda dörtte birden fazla düşüş
+## 2012: Tek Yılda Dörtte Birden Fazla Düşüş
 
 2012'de değer 0,84'e indi. Bir önceki yıla göre %27,35'lik bu gerileme, serinin en sert yıllık düşüşü. İlginç bir simetri de var: serinin en büyük yıllık artışı olan 2022'deki %27,01'lik sıçrama, bu düşüşle neredeyse aynı büyüklükte.
 
@@ -39,13 +39,13 @@ Oysa 2009'daki düşüşte tablo farklıydı. 2007'de görülen 1,23 seviyesi an
 ![Çubuk grafik: En büyük düşüş 2012 yılında, en büyük artış 2022 yılında görüldü: Yıllık değişim: 2007 yılında %5,33, 2008 yılında %−11,77, 2009 yılında %−10,76, 2010 yılında %13,94, 2011 yılında %4,12, 2012 yılında %−27,35, 2013 yılında %21,69, 2014 yılında %13,73, 2015 yılında %9,44, 2016 yılında %−5,79, 2017 yılında %13,93, 2018 yılında %13,54, 2019 yılında %−2,06, 2020 yılında %18,10, 2021 yılında %8,55, 2022 yılında %27,01, 2023 yılında %−10,13, 2024 yılında %−10,51.](./graf-2.svg)
 *Yoğunluğun bir önceki yıla göre değişimi. Kaynak: Dünya Bankası.*
 
-## 2013–2019: Basamaklı bir tırmanış
+## 2013–2019: Basamaklı Bir Tırmanış
 
 2013–2019 arasında seri 1,02'den 1,51'e tırmandı. Bu yükseliş kesintisiz değildi: 2015'te 1,26'ya çıkan yoğunluk 2016'da %5,79 azalışla 1,19'a indi; ardından 2017'de 1,36'ya (%13,93 artış) ve 2018'de 1,54'e (%13,54 artış) yükseldi, 2019'da ise %2,06'lık hafif bir geri çekilmeyle 1,51 oldu.
 
 Yedi yılın ortalaması 1,29; yani 2006–2011 ortalamasının %15,5 üzerinde. 2012'yi tek yıllık bir sapma kabul edip bu dönemi 2013'ten başlatmak bir hesap tercihi. 2012'deki 0,84'ten 2019'daki 1,51'e uzanan yedi yılda toplam artış %80,8'e, yıllık bileşik büyüme hızı ise %8,8'e ulaştı. Aradaki düşüşler sınırlı kaldı ve seri her seferinde bir önceki düzeyin üzerine çıktı.
 
-## 2020–2022: Yeni düzeye çıkış
+## 2020–2022: Yeni Düzeye Çıkış
 
 2020'de seri %18,1 artışla 1,78'e sıçradı. 2021'de %8,55 artarak 1,94'e, 2022'de ise %27,01 artarak 2,46'ya ulaştı. Pandemi yıllarında (2020–2021) gerilemek yerine yükselen bu seyir, yine yalnızca takvim çakışması olarak okunabiliyor; veri yükselişin nedenini açıklamıyor.
 
@@ -54,7 +54,7 @@ Yedi yılın ortalaması 1,29; yani 2006–2011 ortalamasının %15,5 üzerinde.
 ![Sütun grafik: Dönem ortalaması her dönemde bir öncekinin üzerinde: Dönem ortalaması: 2006–2011: 1,12, 2013–2019: 1,29, 2020–2024: 2,07.](./graf-3.svg)
 *Çalışma çağındaki nüfus başına yeni limited şirket kaydı, dönem ortalaması, binde. Kaynak: Dünya Bankası.*
 
-## İki geçişin büyüklüğü
+## İki Geçişin Büyüklüğü
 
 Dönem ortalamaları iki sıçramayı aynı ölçekte yansıtmıyor. İlk geçişte (2006–2011'den 2013–2019'a) ortalama %15,5 artarken, ikinci geçişte (2013–2019'dan 2020–2024'e) %60,5 yükseldi. Üstelik aralıklara bakıldığında fark daha da belirginleşiyor.
 
@@ -64,7 +64,7 @@ Dönem ortalamaları iki sıçramayı aynı ölçekte yansıtmıyor. İlk geçi�
 
 Yıllık hareketlerin dağılımı da dalgalanmanın boyutunu gösteriyor. 18 yıllık değişimin 11'i artış, 7'si azalış yönünde. Artış yıllarının ortalaması %13,58, tüm değişimlerin düz ortalaması ise %3,95. Bu ortalamanın 2006–2024 arası yıllık bileşik hızdan (%2,97) yüksek olması, yıllar arasındaki iniş çıkışların birbirini kısmen dengelediğini ortaya koyuyor.
 
-## 2023–2024: İki yıl üst üste düşüş
+## 2023–2024: İki Yıl Üst Üste Düşüş
 
 Zirvenin ardından seri iki yıl arka arkaya geriledi: 2023'te 2,21 (%10,13 azalış) ve 2024'te 1,98 (%10,51 azalış). 2022'den 2024'e toplam düşüş %19,6.
 
@@ -75,13 +75,13 @@ Ancak bu geri çekilme başlangıç noktasına dönüş anlamına gelmiyor. 2024
 
 İki yıl üst üste düşüş seride ilk kez yaşanmıyor. 2008–2009 döneminde de yoğunluk iki yıl art arda gerilemiş ve toplamda %21,3 düşmüştü; 2022–2024 arasındaki %19,6'lık düşüşle aradaki fark yalnızca 1,7 puan. Ancak benzerlik sadece yüzde büyüklüğüyle sınırlı: ilk düşüş 1,23'ten 0,97'ye, ikincisi 2,46'dan 1,98'e indi. İlk düşüşün ardından 2010 ve 2011'de peş peşe artışlar gelmişti, fakat ikinci düşüşün sonrasını bugünkü veriyle öngörmek mümkün değil.
 
-## Kırılma mı, dalgalanma mı?
+## Kırılma mı, Dalgalanma mı?
 
 Buradaki dönem bölünmesi tek olası okuma değil. 19 gözlemlik bir seride resmî bir kırılma testi yapmak için yeterli veri bulunmadığından böyle bir test uygulanmadı. Veride yıllık değişimin mutlak değerce %20'yi aştığı yalnızca üç yıl var: 2012'deki %27,35 azalış, 2013'teki %21,69 artış ve 2022'deki %27,01 artış. İlk ikisi art arda ve zıt yönlü.
 
 Aynı mantık 2022'ye uygulandığında farklı bir okuma ortaya çıkıyor: 2022 de tıpkı 2012 gibi tek yıllık bir sapma olabilir. Bu açıdan bakıldığında, 2020'de başlayan basamak 2021'deki 1,94 seviyesine oturmuş, 2022 ise geçici bir tepe olarak kalmış görünüyor. 2024'teki 1,98'in 2021'deki 1,94'ün yalnızca 0,04 üzerinde olması da bu okumayı destekliyor. Diğer okuma ise 2022'yi basamağın parçası sayıp 2023–2024'ü o basamaktan inişin başlangıcı olarak görüyor. İki yorumu kesin olarak ayıracak olan, henüz elimizde olmayan sonraki yılların verileri.
 
-## Serinin göremediği şirketler
+## Serinin Göremediği Şirketler
 
 Dünya Bankası'nın tanımı, takvim yılında yeni kaydedilen sınırlı sorumlu şirketleri sayıp çalışma çağındaki nüfusa oranlıyor. Dolayısıyla şahıs işletmeleri gibi sınırlı sorumlu olmayan işletmeler bu seride yer almıyor.
 
@@ -91,7 +91,7 @@ Bin kişi başına 1,98, 2024 yılında çalışma çağındaki her bin kişiye 
 
 Seri 2006'dan başladığı için 2005 ve öncesine ait veri yok. Bu nedenle 2012'deki düşüşü ya da 2020 sonrası basamağı daha uzun bir geçmişle kıyaslamak mümkün değil. Türkiye'de toplam kaç yeni işletmenin doğduğu sorusu da bu seriyle yanıtlanamıyor; işletme doğumlarını farklı bir tanımla sayan ayrı resmî ölçüler bulunuyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Veriler Dünya Bankası'nın yeni işletme yoğunluğu göstergesinden (IC.BUS.NDNS.ZS), Türkiye için 2006–2024 dönemini kapsayacak şekilde 23 Ekim 2026 tarihinde çekildi. 2005 öncesi ve 2025 yılı için veri bulunmuyor.
 

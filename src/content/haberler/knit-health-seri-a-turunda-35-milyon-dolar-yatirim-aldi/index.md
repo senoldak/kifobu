@@ -1,5 +1,5 @@
 ---
-title: "Knit Health, Seri A turunda 35 milyon dolar yatırım aldı"
+title: "Knit Health, Seri A Turunda 35 Milyon Dolar Yatırım Aldı"
 description: "Knit Health, sağlık verilerini analiz ederek klinik kararları optimize eden yapay zekâ modeli Med-BEAM'i geliştirmek için 35 milyon dolar fon sağladı."
 date: 2026-11-17T00:20:51+03:00
 category: yatirimlar

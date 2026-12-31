@@ -1,5 +1,5 @@
 ---
-title: "Onodrim, Seri A turunda 268,01 milyon euro yatırım alarak unicorn statüsüne ulaştı"
+title: "Onodrim, Seri A Turunda 268,01 Milyon Euro Yatırım Alarak Unicorn Statüsüne Ulaştı"
 description: "Hollanda merkezli savunma ve sanayi teknolojileri platformu Onodrim, Lux Capital liderliğinde yapılan Seri A turunda 268,01 milyon euro yatırım alarak 1,16 milyar euro değerlemeye ulaştı."
 date: 2026-11-09T20:20:54+03:00
 category: yatirimlar

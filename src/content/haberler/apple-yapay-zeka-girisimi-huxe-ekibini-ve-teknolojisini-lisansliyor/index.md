@@ -1,5 +1,5 @@
 ---
-title: "Apple, yapay zekâ girişimi Huxe ekibini ve teknolojisini lisanslıyor"
+title: "Apple, Yapay Zekâ Girişimi Huxe Ekibini ve Teknolojisini Lisanslıyor"
 description: "Apple, faaliyetlerini sonlandıran yapay zekâ ve ses odaklı girişim Huxe ile işe alım ve teknoloji lisanslama anlaşması imzaladı."
 date: 2026-10-11T23:19:01+03:00
 category: yapay-zeka

@@ -1,5 +1,5 @@
 ---
-title: "Endüstriyel enerji yönetimi girişimi BEO 44 milyon euro yatırım aldı"
+title: "Endüstriyel Enerji Yönetimi Girişimi BEO 44 Milyon Euro Yatırım Aldı"
 description: "Endüstriyel tesisler için batarya depolama ve enerji yönetimi çözümleri sunan BEO, Seri A turunda 44 milyon euro yatırım topladı. Şirket, bu kaynağı teknoloji geliştirmek ve Avrupa genelinde büyümek için kullanacak."
 date: 2026-12-16T16:20:58+03:00
 category: yatirimlar

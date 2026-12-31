@@ -1,5 +1,5 @@
 ---
-title: "RapidCanvas, Seri B turunda 29 milyon dolar yatırım aldı"
+title: "RapidCanvas, Seri B Turunda 29 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ odaklı girişim RapidCanvas, Vertex Ventures SEA & India liderliğinde düzenlenen Seri B turunda 29 milyon dolar yatırım topladı."
 date: 2026-10-17T20:20:55+03:00
 category: yatirimlar

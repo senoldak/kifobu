@@ -1,5 +1,5 @@
 ---
-title: "Avrupalı yapay zekâ altyapı şirketi Nebius erken aşama laboratuvarlarla anlaştı"
+title: "Avrupalı Yapay Zekâ Altyapı Şirketi Nebius Erken Aşama Laboratuvarlarla Anlaştı"
 description: "Avrupa merkezli yapay zekâ altyapı sağlayıcısı Nebius, ülkedeki erken aşama yapay zekâ laboratuvarlarıyla iş birliği anlaşmaları imzaladığını duyurdu."
 date: 2026-10-15T15:21:00+03:00
 category: yapay-zeka

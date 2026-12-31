@@ -1,5 +1,5 @@
 ---
-title: "Mettle Capital 335 milyon dolar büyüklüğünde ilk fonunu kurdu"
+title: "Mettle Capital 335 Milyon Dolar Büyüklüğünde İlk Fonunu Kurdu"
 description: "Peak XV Partners'ın eski yöneticileri Ashish Agrawal, Ishaan Mittal ve Tejeshwi Sharma tarafından kurulan Mettle Capital, erken aşama girişimleri desteklemek üzere 335 milyon dolarlık ilk fonunu duyurdu."
 date: 2026-12-16T10:20:53+03:00
 category: yatirimlar

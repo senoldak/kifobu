@@ -1,5 +1,5 @@
 ---
-title: "Apple, iPhone 18 Pro Max için AT&T operatör güncellemesi yayınladı"
+title: "Apple, iPhone 18 Pro Max İçin AT&T Operatör Güncellemesi Yayınladı"
 description: "Apple, iOS 27.2 beta sürümünü kullanan AT&T abonesi iPhone 18 Pro Max kullanıcıları için acil bir operatör güncellemesi yayınladı."
 date: 2026-10-11T04:01:33+03:00
 category: donanim

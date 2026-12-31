@@ -1,5 +1,5 @@
 ---
-title: "Mosqitter sivrisinek tuzaklarını yapay zekâ ağına dönüştürüyor"
+title: "Mosqitter Sivrisinek Tuzaklarını Yapay Zekâ Ağına Dönüştürüyor"
 description: "Pennsylvania merkezli girişim Mosqitter, sivrisinek tuzaklarını yapay zekâ destekli bir ağa dönüştürmeyi hedefliyor."
 date: 2026-10-14T21:20:18+03:00
 category: girisimler

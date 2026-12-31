@@ -1,5 +1,5 @@
 ---
-title: "ID Finance, Plazo uygulaması için 545 milyon euro yatırım aldı"
+title: "ID Finance, Plazo Uygulaması İçin 545 Milyon Euro Yatırım Aldı"
 description: "Barselona merkezli ID Finance, borç ve özkaynak finansmanından oluşan 545 milyon euroluk yatırımla Plazo uygulamasını büyütecek."
 date: 2026-10-13T09:20:26+03:00
 category: yatirimlar

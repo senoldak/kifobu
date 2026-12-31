@@ -1,5 +1,5 @@
 ---
-title: "Variational, Seri B turunda 110 milyon dolar yatırım aldı"
+title: "Variational, Seri B Turunda 110 Milyon Dolar Yatırım Aldı"
 description: "On-chain türev ticaret altyapısı geliştiren Variational, 1,5 milyar dolar değerlemeyle Seri B yatırım turunu tamamladı."
 date: 2026-11-19T18:20:55+03:00
 category: yatirimlar

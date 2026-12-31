@@ -1,5 +1,5 @@
 ---
-title: "Redalpine, 250 milyon dolar büyüklüğündeki sekizinci fonunu kapattı"
+title: "Redalpine, 250 Milyon Dolar Büyüklüğündeki Sekizinci Fonunu Kapattı"
 description: "Zürih merkezli risk sermayesi şirketi Redalpine, yaklaşık 20 girişime yatırım yapmayı hedeflediği yeni fonunu tamamladı."
 date: 2026-11-10T10:20:47+03:00
 category: yatirimlar

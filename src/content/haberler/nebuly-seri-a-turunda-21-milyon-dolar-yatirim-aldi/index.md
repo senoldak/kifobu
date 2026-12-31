@@ -1,5 +1,5 @@
 ---
-title: "Nebuly, Seri A turunda 21 milyon dolar yatırım aldı"
+title: "Nebuly, Seri A Turunda 21 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ araçlarının ticari etkisini ölçümleyen Nebuly, Planven liderliğindeki turda 21 milyon dolar topladı."
 date: 2026-11-14T20:21:01+03:00
 category: yatirimlar

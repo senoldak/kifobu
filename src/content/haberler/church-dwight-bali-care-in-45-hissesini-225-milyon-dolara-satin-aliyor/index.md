@@ -1,5 +1,5 @@
 ---
-title: "Church & Dwight, Bali Care'in %45 hissesini 225 milyon dolara satın alıyor"
+title: "Church & Dwight, Bali Care'in %45 Hissesini 225 Milyon Dolara Satın Alıyor"
 description: "ABD'li tüketici ürünleri şirketi Church & Dwight, Avusturyalı güzellik şirketi Bali Care'in %45 hissesini yaklaşık 225 milyon dolara satın almak üzere anlaştı."
 date: 2026-11-16T16:20:51+03:00
 category: girisimler

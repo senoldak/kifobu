@@ -1,5 +1,5 @@
 ---
-title: "SpaceX düşük frekans lisanslarıyla Starlink Mobile için adım attı"
+title: "SpaceX Düşük Frekans Lisanslarıyla Starlink Mobile İçin Adım Attı"
 description: "SpaceX, hücresel kapsama alanını genişletmek amacıyla düşük frekanslı lisanslar alarak Starlink Mobile ile mobil operatör pazarında yer almaya hazırlanıyor."
 date: 2026-10-11T03:06:03+03:00
 category: gundem

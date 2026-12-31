@@ -1,5 +1,5 @@
 ---
-title: "İstanbul Kalkınma Ajansı raporu, donanım girişimlerinin %88'inin yatırım bulmakta zorlandığını ortaya koydu"
+title: "İstanbul Kalkınma Ajansı Raporu, Donanım Girişimlerinin %88'inin Yatırım Bulmakta Zorlandığını Ortaya Koydu"
 description: "İstanbul Kalkınma Ajansı'nın hazırladığı rapora göre Türkiye'de aktif donanım girişimleri bulunuyor ve bu şirketlerin büyük kısmı yatırım sürecinde engellerle karşılaşıyor"
 date: 2026-12-02T20:20:52+03:00
 category: analiz

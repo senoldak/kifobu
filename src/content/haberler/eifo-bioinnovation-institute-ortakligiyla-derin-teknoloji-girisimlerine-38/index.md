@@ -1,5 +1,5 @@
 ---
-title: "EIFO, BioInnovation Institute ortaklığıyla derin teknoloji girişimlerine 38 milyon dolar ayırdı"
+title: "EIFO, BioInnovation Institute Ortaklığıyla Derin Teknoloji Girişimlerine 38 Milyon Dolar Ayırdı"
 description: "Danimarka'nın devlet destekli yatırımcısı EIFO, BioInnovation Institute ile kurduğu yeni ortaklık kapsamında önümüzdeki üç yılda 50'den fazla derin teknoloji girişimini desteklemek için 38 milyon dolar taahhüt etti."
 date: 2026-11-30T14:20:52+03:00
 category: girisimler

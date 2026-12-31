@@ -1,5 +1,5 @@
 ---
-title: "Holo tohum turda 5 milyon euro yatırım aldı"
+title: "Holo Tohum Turda 5 Milyon Euro Yatırım Aldı"
 description: "Yapay zekâ tabanlı pazarlama platformu Holo, Market One Capital liderliğinde yapılan tohum yatırım turunda 5 milyon euro topladı."
 date: 2026-10-15T11:20:50+03:00
 category: yatirimlar

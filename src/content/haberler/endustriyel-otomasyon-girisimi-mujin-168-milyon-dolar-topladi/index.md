@@ -1,5 +1,5 @@
 ---
-title: "Endüstriyel otomasyon girişimi Mujin 168 milyon dolar topladı"
+title: "Endüstriyel Otomasyon Girişimi Mujin 168 Milyon Dolar Topladı"
 description: "Tokyo merkezli endüstriyel otomasyon girişimi Mujin, Seri D yatırım turunun ek finansmanında 168 milyon dolar topladı."
 date: 2026-12-23T00:20:59+03:00
 category: yatirimlar

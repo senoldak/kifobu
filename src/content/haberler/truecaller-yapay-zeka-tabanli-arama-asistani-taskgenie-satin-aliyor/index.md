@@ -1,5 +1,5 @@
 ---
-title: "Truecaller, yapay zekâ tabanlı arama asistanı TaskGenie'yi satın alıyor"
+title: "Truecaller, Yapay Zekâ Tabanlı Arama Asistanı TaskGenie'yi Satın Alıyor"
 description: "İsveç merkezli arayan kimlik platformu Truecaller, yapay zekâ destekli arama asistanı hiRobin'i geliştiren TaskGenie'yi bünyesine katıyor."
 date: 2026-12-18T14:20:56+03:00
 category: girisimler

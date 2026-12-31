@@ -1,5 +1,5 @@
 ---
-title: "Afrika'da iklim teknolojileri girişimleri 688 milyon dolar yatırım aldı"
+title: "Afrika'da İklim Teknolojileri Girişimleri 688 Milyon Dolar Yatırım Aldı"
 description: "Afrika'da 2026'nın ilk yarısında iklim teknolojileri girişimleri, fintech sektörünü geride bırakarak en büyük yatırım kategorisi haline geldi."
 date: 2026-12-18T14:20:56+03:00
 category: analiz

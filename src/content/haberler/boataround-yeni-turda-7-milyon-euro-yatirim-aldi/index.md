@@ -1,5 +1,5 @@
 ---
-title: "Boataround, yeni turda 7 milyon euro yatırım aldı"
+title: "Boataround, Yeni Turda 7 Milyon Euro Yatırım Aldı"
 description: "Yatırım turunu tamamlayan tekne kiralama platformu Boataround, Reflex Capital ve Crowdberry'den 7 milyon euro finansman sağladı."
 date: 2026-11-24T06:20:52+03:00
 category: yatirimlar

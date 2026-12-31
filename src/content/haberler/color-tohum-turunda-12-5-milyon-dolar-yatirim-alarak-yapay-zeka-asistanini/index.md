@@ -1,5 +1,5 @@
 ---
-title: "Color, tohum turunda 12,5 milyon dolar yatırım alarak yapay zekâ asistanını tanıttı"
+title: "Color, Tohum Turunda 12,5 Milyon Dolar Yatırım Alarak Yapay Zekâ Asistanını Tanıttı"
 description: "Günlük işleri yönetmek için geliştirilen yapay zekâ asistanı Color, NFX liderliğindeki tohum yatırım turunda bugüne kadar 12,5 milyon dolar topladı"
 date: 2026-12-07T23:20:52+03:00
 category: yatirimlar

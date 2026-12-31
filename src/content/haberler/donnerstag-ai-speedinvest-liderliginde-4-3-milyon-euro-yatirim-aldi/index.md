@@ -1,5 +1,5 @@
 ---
-title: "Donnerstag.ai, Speedinvest liderliğinde 4,3 milyon euro yatırım aldı"
+title: "Donnerstag.ai, Speedinvest Liderliğinde 4,3 Milyon Euro Yatırım Aldı"
 description: "İyzico'nun kurucusu Barbaros Özbuğutu'nun yeni yapay zeka girişimi Donnerstag.ai, yatırım turunu tamamladı."
 date: 2026-11-04T10:20:53+03:00
 category: yatirimlar

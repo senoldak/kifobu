@@ -1,5 +1,5 @@
 ---
-title: "Loftyinc Capital, erken aşama girişimler için 60 milyon dolarlık fon kapattı"
+title: "Loftyinc Capital, Erken Aşama Girişimler İçin 60 Milyon Dolarlık Fon Kapattı"
 description: "Afrika odaklı girişim sermayesi fonu Loftyinc Capital, Alpha adını verdiği fonunu 60 milyon dolarla kapattı."
 date: 2026-12-01T10:20:54+03:00
 category: yatirimlar

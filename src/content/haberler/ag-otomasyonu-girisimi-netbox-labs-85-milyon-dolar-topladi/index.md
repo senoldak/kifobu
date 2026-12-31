@@ -1,5 +1,5 @@
 ---
-title: "Ağ otomasyonu girişimi NetBox Labs 85 milyon dolar topladı"
+title: "Ağ Otomasyonu Girişimi NetBox Labs 85 Milyon Dolar Topladı"
 description: "Altyapı istihbaratı yazılımları geliştiren NetBox Labs, Lead Edge Capital liderliğindeki Seri C turunda 85 milyon doların üzerinde finansman sağladı."
 date: 2026-12-14T18:20:59+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Uzay teknolojisi girişimi iSEE 11 milyon eurodan fazla tohum yatırım topladı"
+title: "Uzay Teknolojisi Girişimi iSEE 11 Milyon Eurodan Fazla Tohum Yatırım Topladı"
 description: "Avusturyalı girişim iSEE, yörüngedeki diğer uyduları izleyen teknolojisini geliştirmek ve ekiplerini büyütmek amacıyla 11 milyon euroyu aşan tohum yatırım turunu tamamladı."
 date: 2026-12-15T14:20:48+03:00
 category: yatirimlar

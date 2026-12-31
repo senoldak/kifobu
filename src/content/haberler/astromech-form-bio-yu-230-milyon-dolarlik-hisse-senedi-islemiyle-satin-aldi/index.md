@@ -1,5 +1,5 @@
 ---
-title: "Astromech, Form Bio'yu 230 milyon dolarlık hisse senedi işlemiyle satın aldı"
+title: "Astromech, Form Bio'yu 230 Milyon Dolarlık Hisse Senedi İşlemiyle Satın Aldı"
 description: "Astromech, genetik tıp tasarımı ve üretim optimizasyonu yazılımları geliştiren Form Bio'yu 230 milyon dolarlık hisse senedi işlemiyle bünyesine kattı."
 date: 2026-11-18T22:20:55+03:00
 category: girisimler

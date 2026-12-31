@@ -1,5 +1,5 @@
 ---
-title: "SuperMe, Seri A turunda 20 milyon dolar yatırım aldı"
+title: "SuperMe, Seri A Turunda 20 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ destekli uzmanlık platformu SuperMe, Forerunner liderliğinde gerçekleştirilen Seri A yatırım turunda 20 milyon dolar topladı."
 date: 2026-11-02T06:20:58+03:00
 category: yatirimlar

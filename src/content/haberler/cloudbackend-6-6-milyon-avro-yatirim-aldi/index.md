@@ -1,5 +1,5 @@
 ---
-title: "CloudBackend, 6,6 milyon avro yatırım aldı"
+title: "CloudBackend, 6,6 Milyon Avro Yatırım Aldı"
 description: "İsveç merkezli yapay zekâ bulut altyapısı girişimi CloudBackend, Carl-Henric Svanberg'in aile ofisinin liderlik ettiği turda 6,6 milyon avro finansman sağladı."
 date: 2026-11-18T10:20:47+03:00
 category: yatirimlar

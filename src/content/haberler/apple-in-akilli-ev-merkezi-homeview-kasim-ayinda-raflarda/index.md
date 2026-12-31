@@ -1,5 +1,5 @@
 ---
-title: "Apple'ın akıllı ev merkezi HomeView kasım ayında raflarda"
+title: "Apple'ın Akıllı Ev Merkezi HomeView Kasım Ayında Raflarda"
 description: "Apple'ın Siri odaklı yeni akıllı ev merkezi HomeView'ün kasım ayında satışa çıkması ve şirketin etkinlikte tanıtılması bekleniyor."
 date: 2026-10-11T20:01:55+03:00
 category: donanim

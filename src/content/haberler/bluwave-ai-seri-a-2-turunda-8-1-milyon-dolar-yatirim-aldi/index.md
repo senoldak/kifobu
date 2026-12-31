@@ -1,5 +1,5 @@
 ---
-title: "BluWave-ai, Seri A-2 turunda 8,1 milyon dolar yatırım aldı"
+title: "BluWave-Ai, Seri A-2 Turunda 8,1 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ tabanlı enerji yönetimi yazılımları geliştiren BluWave-ai, uluslararası büyüme ve operasyonel genişleme hedefleri doğrultusunda 8,1 milyon dolar finansman sağladı."
 date: 2026-11-16T22:20:53+03:00
 category: yatirimlar

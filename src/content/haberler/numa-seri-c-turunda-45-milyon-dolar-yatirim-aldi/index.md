@@ -1,5 +1,5 @@
 ---
-title: "Numa, Seri C turunda 45 milyon dolar yatırım aldı"
+title: "Numa, Seri C Turunda 45 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ tabanlı bayi operasyon platformu Numa, Blue Cloud Ventures liderliğinde gerçekleştirdiği Seri C turunda 45 milyon dolar yatırım topladı."
 date: 2026-11-17T00:20:51+03:00
 category: yatirimlar

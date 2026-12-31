@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ arama optimizasyonu girişimi Otterly.AI çoğunluk hissesini devretti"
+title: "Yapay Zekâ Arama Optimizasyonu Girişimi Otterly.AI Çoğunluk Hissesini Devretti"
 description: "Avusturya merkezli yapay zekâ arama optimizasyonu (GEO) girişimi Otterly.AI, Belçikalı teknoloji grubu team.blue tarafından satın alındı."
 date: 2026-12-17T12:20:50+03:00
 category: girisimler

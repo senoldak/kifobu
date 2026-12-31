@@ -1,5 +1,5 @@
 ---
-title: "Method Security, Seri B turunda 140 milyon dolar yatırım aldı"
+title: "Method Security, Seri B Turunda 140 Milyon Dolar Yatırım Aldı"
 description: "Siber güvenlik girişimi Method Security, Seri B turunda 140 milyon dolar yatırım alarak değerlemesini 1,4 milyar dolara yükseltti"
 date: 2026-12-07T00:21:03+03:00
 category: yatirimlar

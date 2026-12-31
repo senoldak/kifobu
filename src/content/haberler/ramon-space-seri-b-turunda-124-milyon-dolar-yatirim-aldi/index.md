@@ -1,5 +1,5 @@
 ---
-title: "Ramon.Space, Seri B turunda 124 milyon dolar yatırım aldı"
+title: "Ramon.Space, Seri B Turunda 124 Milyon Dolar Yatırım Aldı"
 description: "Uzay tabanlı bilişim altyapıları geliştiren Ramon.Space, Seri B yatırım turunda 124 milyon dolar kaynak sağladı. Şirket, bu sermayeyi üretim kapasitesini artırmak ve küresel pazarlara açılmak için kullanacak."
 date: 2026-11-18T16:20:49+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Disruptive, en az 10 şirkete yatırım yapmak üzere 10 milyar dolarlık fon kurdu"
+title: "Disruptive, En Az 10 Şirkete Yatırım Yapmak Üzere 10 Milyar Dolarlık Fon Kurdu"
 description: "Dallas merkezli yatırım firması Disruptive, yapay zekâ ve savunma sektörlerindeki geç aşama şirketlere odaklanmak amacıyla 10 milyar dolarlık yeni bir fon oluşturduğunu duyurdu."
 date: 2026-10-27T22:21:10+03:00
 category: yatirimlar

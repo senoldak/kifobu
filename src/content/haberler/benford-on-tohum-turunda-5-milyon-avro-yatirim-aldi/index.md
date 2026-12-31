@@ -1,5 +1,5 @@
 ---
-title: "Benford, ön tohum turunda 5 milyon avro yatırım aldı"
+title: "Benford, Ön Tohum Turunda 5 Milyon Avro Yatırım Aldı"
 description: "Norveç merkezli denetim girişimi Benford, firstminute capital, Global Founders Capital ve Sondo liderliğindeki ön tohum turunda 5 milyon avro topladı."
 date: 2026-10-19T14:20:56+03:00
 category: yatirimlar

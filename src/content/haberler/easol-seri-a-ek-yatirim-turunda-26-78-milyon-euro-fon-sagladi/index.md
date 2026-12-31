@@ -1,5 +1,5 @@
 ---
-title: "Easol, Seri A ek yatırım turunda 26,78 milyon euro fon sağladı"
+title: "Easol, Seri A Ek Yatırım Turunda 26,78 Milyon Euro Fon Sağladı"
 description: "Londra merkezli deneyim ticareti platformu Easol, 26,78 milyon euro tutarında Seri A ek yatırım turunu tamamladı."
 date: 2026-10-30T12:20:57+03:00
 category: yatirimlar

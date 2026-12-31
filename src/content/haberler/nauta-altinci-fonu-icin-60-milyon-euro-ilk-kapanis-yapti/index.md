@@ -1,5 +1,5 @@
 ---
-title: "Nauta, altıncı fonu için 60 milyon euro ilk kapanış yaptı"
+title: "Nauta, Altıncı Fonu İçin 60 Milyon Euro İlk Kapanış Yaptı"
 description: "Risk sermayesi şirketi Nauta, B2B yazılım ve derin teknoloji girişimlerine odaklanan altıncı fonunun ilk kapanışını 60 milyon euro ile tamamladı."
 date: 2026-10-15T09:20:58+03:00
 category: yatirimlar

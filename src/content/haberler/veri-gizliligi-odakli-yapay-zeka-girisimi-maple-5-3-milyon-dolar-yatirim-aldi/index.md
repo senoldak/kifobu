@@ -1,5 +1,5 @@
 ---
-title: "Veri gizliliği odaklı yapay zekâ girişimi Maple 5,3 milyon dolar yatırım aldı"
+title: "Veri Gizliliği Odaklı Yapay Zekâ Girişimi Maple 5,3 Milyon Dolar Yatırım Aldı"
 description: "ABD merkezli yapay zekâ girişimi Maple, EPIC Ventures liderliğinde gerçekleşen tohum yatırım turunda 5,3 milyon dolar fon sağladı."
 date: 2026-11-25T12:20:57+03:00
 category: yatirimlar

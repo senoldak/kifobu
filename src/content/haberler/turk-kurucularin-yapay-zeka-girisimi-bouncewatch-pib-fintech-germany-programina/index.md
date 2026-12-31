@@ -1,5 +1,5 @@
 ---
-title: "Türk kurucuların yapay zeka girişimi BounceWatch, PIB FinTech Germany programına seçildi"
+title: "Türk Kurucuların Yapay Zeka Girişimi BounceWatch, PIB FinTech Germany Programına Seçildi"
 description: "Cem Otkun ve Sedat Yusuf Ergüneş'in kurduğu Amsterdam merkezli BounceWatch, Almanya pazarına açılmayı hedefleyen PIB FinTech Germany programına kabul edildi."
 date: 2026-10-14T15:21:01+03:00
 category: girisimler

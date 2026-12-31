@@ -1,5 +1,5 @@
 ---
-title: "Tıbbi robotik girişimi Polarity Surgical 10,5 milyon dolar topladı"
+title: "Tıbbi Robotik Girişimi Polarity Surgical 10,5 Milyon Dolar Topladı"
 description: "Menlo Park merkezli Polarity Surgical, canlı MRI kılavuzluğunda cerrahi robotik teknolojisini geliştirmek için tohum turunda yatırım aldı."
 date: 2026-12-17T06:21:10+03:00
 category: yatirimlar

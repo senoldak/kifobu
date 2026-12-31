@@ -1,5 +1,5 @@
 ---
-title: "FlyerFT, Primus Capital liderliğindeki yatırım turunda 45 milyon dolar aldı"
+title: "FlyerFT, Primus Capital Liderliğindeki Yatırım Turunda 45 Milyon Dolar Aldı"
 description: "Servet yönetimi teknolojileri sunan FlyerFT, yapay zekâ büyümesini hızlandırmak amacıyla Primus Capital'den 45 milyon dolar yatırım aldı."
 date: 2026-12-01T18:20:58+03:00
 category: yatirimlar

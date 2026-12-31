@@ -1,5 +1,5 @@
 ---
-title: "Ascension Capital, erken aşama teknoloji girişimleri için 30 milyon dolarlık fonun ilk kapanışını gerçekleştirdi"
+title: "Ascension Capital, Erken Aşama Teknoloji Girişimleri İçin 30 Milyon Dolarlık Fonun İlk Kapanışını Gerçekleştirdi"
 description: "ACET Capital ortaklarının kurduğu Ascension Capital, erken aşama girişimler için oluşturduğu fonun ilk kapanışını 30 milyon dolarla tamamladı."
 date: 2026-11-26T12:20:51+03:00
 category: yatirimlar

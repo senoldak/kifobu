@@ -1,5 +1,5 @@
 ---
-title: "Ses platformu Podimo mevcut yatırımcılarından 31 milyon euro topladı"
+title: "Ses Platformu Podimo Mevcut Yatırımcılarından 31 Milyon Euro Topladı"
 description: "Kopenhag merkezli podcast ve sesli kitap platformu Podimo, mevcut yatırımcılarının katılımıyla 31 milyon euro ek finansman sağladı."
 date: 2026-12-16T12:20:49+03:00
 category: yatirimlar

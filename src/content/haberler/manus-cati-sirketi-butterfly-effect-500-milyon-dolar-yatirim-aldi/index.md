@@ -1,5 +1,5 @@
 ---
-title: "Manus çatı şirketi Butterfly Effect 500 milyon dolar yatırım aldı"
+title: "Manus Çatı Şirketi Butterfly Effect 500 Milyon Dolar Yatırım Aldı"
 description: "Meta anlaşmasının iptalinin ardından bağımsız faaliyetlerine dönen Manus'un çatı şirketi Butterfly Effect, Boyu Capital ve IDG Capital liderliğinde 500 milyon dolardan fazla yatırım aldı."
 date: 2026-10-11T00:44:18+03:00
 category: yatirimlar

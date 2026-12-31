@@ -1,5 +1,5 @@
 ---
-title: "Freshworks, yapay zeka odaklı olay tespiti sağlayan Robusta'yı satın aldı"
+title: "Freshworks, Yapay Zeka Odaklı Olay Tespiti Sağlayan Robusta'yı Satın Aldı"
 description: "Freshworks, teknoloji ekiplerinin kesintileri araştırmasına ve kök nedenleri belirlemesine yardımcı olan Robusta'yı bünyesine kattı."
 date: 2026-10-31T18:21:06+03:00
 category: girisimler

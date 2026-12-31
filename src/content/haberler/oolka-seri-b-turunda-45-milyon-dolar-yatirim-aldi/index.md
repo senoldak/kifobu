@@ -1,5 +1,5 @@
 ---
-title: "Oolka, Seri B turunda 45 milyon dolar yatırım aldı"
+title: "Oolka, Seri B Turunda 45 Milyon Dolar Yatırım Aldı"
 description: "Kişisel finans girişimi Oolka, yapay zekâ tabanlı hizmetlerini genişletmek ve ekibini büyütmek amacıyla düzenlenen Seri B yatırım turunda 45 milyon dolar topladı."
 date: 2026-12-10T08:21:02+03:00
 category: yatirimlar

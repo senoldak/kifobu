@@ -1,5 +1,5 @@
 ---
-title: "Anthropic'ten Claude için yeni kullanım kuralı: Kötü davranmak yasaklandı"
+title: "Anthropic'ten Claude İçin Yeni Kullanım Kuralı: Kötü Davranmak Yasaklandı"
 description: "Claude'un geliştiricisi Anthropic, kullanıcı politikalarında güncellemeye giderek yapay zekâ modellerine yönelik sürekli ve gereksiz kötü muameleyi yasakladı."
 date: 2026-10-11T00:44:18+03:00
 category: gundem

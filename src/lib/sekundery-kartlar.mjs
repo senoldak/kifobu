@@ -84,7 +84,7 @@ export function kartVerileri() {
   const tutarlar = S.map((s) => ({ s, y: (s.satis?.tutar ?? 0) + (s.alis?.tutar ?? 0) })).filter((x) => x.y > 0);
 
   const ozet = {
-    id: 'kart-ozet', baslik: 'Yayındaki pay ilanları', alt: 'İlan dönemi ve günün toplamları',
+    id: 'kart-ozet', baslik: 'Yayındaki Pay İlanları', alt: 'İlan dönemi ve günün toplamları',
     sayim: [{ t: sayi(ilanli.length), sayi: true }, { t: ' pay grubunda ' }, { t: sayi(satisN), sayi: true, renk: 'a' }, { t: ' satış, ' }, { t: sayi(alisN), sayi: true, renk: 'e' }, { t: ' alış ilanı' }],
     bilgiler: [
       acik ? { ad: 'İlan dönemi', deger: `${aralik(acik)} · açık` } : { ad: 'İlan dönemi', deger: 'şu an kapalı' },
@@ -103,23 +103,23 @@ export function kartVerileri() {
 
   const kartlar = [
     ilanli.length && ozet,
-    dag.length && { id: 'kart-dagitim', baslik: 'Dağıtım fiyatına göre', alt: 'En düşük satış ilanının dağıtım fiyatına göre farkı',
+    dag.length && { id: 'kart-dagitim', baslik: 'Dağıtım Fiyatına Göre', alt: 'En düşük satış ilanının dağıtım fiyatına göre farkı',
       sayim: artiEksi(dag), seri: seriYap(dag), dipnot: BES },
-    ito.length && { id: 'kart-ito', baslik: 'İTO enflasyonuna göre', alt: 'En düşük satış ilanının, İTO enflasyonu eklenmiş dağıtım fiyatına göre farkı',
+    ito.length && { id: 'kart-ito', baslik: 'İTO Enflasyonuna Göre', alt: 'En düşük satış ilanının, İTO enflasyonu eklenmiş dağıtım fiyatına göre farkı',
       sayim: artiEksi(ito), seri: seriYap(ito), dipnot: BES },
-    usd.length && { id: 'kart-doviz', baslik: 'Dövize ve altına göre', alt: 'Dağıtımın üstündeki pay grubu sayısı; karolar dolar cinsinden',
+    usd.length && { id: 'kart-doviz', baslik: 'Dövize ve Altına Göre', alt: 'Dağıtımın üstündeki pay grubu sayısı; karolar dolar cinsinden',
       sayim: [{ t: 'Dolarda ' }, { t: ustSay(usd), sayi: true, renk: 'a' }, { t: ', avroda ' }, { t: ustSay(eur), sayi: true, renk: 'a' }, { t: ', altında ' }, { t: ustSay(xau), sayi: true, renk: 'a' }, { t: ` / ${usd.length}` }],
       seri: seriYap(usd), dipnot: 'Avro ve altın cinsinden sıralama kifobu.com/sekundery sayfasında.' },
-    kap.length && kk.donem && { id: 'kart-kapanis', baslik: 'Geçen kapanışa göre', alt: `${uzunTarih(kk.donem.acilis)} – ${uzunTarih(kk.donem.kapanis)} dönemi kapanışı ile bugün`,
+    kap.length && kk.donem && { id: 'kart-kapanis', baslik: 'Geçen Kapanışa Göre', alt: `${uzunTarih(kk.donem.acilis)} – ${uzunTarih(kk.donem.kapanis)} dönemi kapanışı ile bugün`,
       sayim: [{ t: String(kk.yukselen.length), sayi: true, renk: 'a' }, { t: ' yüksek, ' }, { t: String(kk.dusen.length), sayi: true, renk: 'e' }, { t: ` düşük, ${kk.ayni} değişmeyen` }],
       seri: seriYap(kap), dipnot: BES },
     geriKart('ay1', 'Bir ay önceye göre'),
     geriKart('ay3', 'Üç ay önceye göre'),
     geriKart('yil', 'Bir yıl önceye göre'),
-    taraf.length && { id: 'kart-taraf', baslik: 'Satış ve alış ilanı farkı', alt: 'En düşük satış ile en yüksek alış ilanı arasındaki fark',
+    taraf.length && { id: 'kart-taraf', baslik: 'Satış ve Alış İlanı Farkı', alt: 'En düşük satış ile en yüksek alış ilanı arasındaki fark',
       sayim: [{ t: String(taraf.length), sayi: true }, { t: ' pay grubunda medyan fark ' }, { t: yz2(ortaTaraf), sayi: true }],
       seri: seriYap(taraf, yz2), tekYon: true, dipnot: 'Sıra farkı en genişten en dara. ' + BES },
-    tutarlar.length && { id: 'kart-tutar', baslik: 'Bütün ilanlarda satış ve alış', alt: 'Yayındaki ilanların toplam tutarı, pay grubuna göre',
+    tutarlar.length && { id: 'kart-tutar', baslik: 'Bütün İlanlarda Satış ve Alış', alt: 'Yayındaki ilanların toplam tutarı, pay grubuna göre',
       sayim: [{ t: sayi(satisN), sayi: true, renk: 'a' }, { t: ' satış, ' }, { t: sayi(alisN), sayi: true, renk: 'e' }, { t: ' alış ilanı' }],
       cubuk: { sol: `Satış ${yz1(pay)} · ${mn(satisT)}`, sag: `Alış ${yz1(1 - pay)} · ${mn(alisT)}`, oran: pay },
       seri: seriYap(tutarlar, mn), tekYon: true, dipnot: BES },

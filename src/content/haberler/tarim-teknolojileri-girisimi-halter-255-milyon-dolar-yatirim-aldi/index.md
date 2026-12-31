@@ -1,5 +1,5 @@
 ---
-title: "Tarım teknolojileri girişimi Halter 255 milyon dolar yatırım aldı"
+title: "Tarım Teknolojileri Girişimi Halter 255 Milyon Dolar Yatırım Aldı"
 description: "Yeni Zelanda merkezli Halter, Blackbird liderliğinde tamamlanan F serisi turda 5,3 milyar dolar değerlemeye ulaştı."
 date: 2026-12-16T16:20:58+03:00
 category: yatirimlar

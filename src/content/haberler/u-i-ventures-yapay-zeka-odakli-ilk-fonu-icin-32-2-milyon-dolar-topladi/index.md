@@ -1,5 +1,5 @@
 ---
-title: "U&I Ventures, yapay zekâ odaklı ilk fonu için 32,2 milyon dolar topladı"
+title: "U&I Ventures, Yapay Zekâ Odaklı İlk Fonu İçin 32,2 Milyon Dolar Topladı"
 description: "San Francisco merkezli girişim sermayesi fonu U&I Ventures, yapay zekâ ve kurumsal altyapı girişimlerine yatırım yapmak üzere 32,2 milyon dolarlık ilk fonunu kapattı."
 date: 2026-10-30T18:21:00+03:00
 category: yatirimlar

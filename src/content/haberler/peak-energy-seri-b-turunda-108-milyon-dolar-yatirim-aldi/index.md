@@ -1,5 +1,5 @@
 ---
-title: "Peak Energy, Seri B turunda 108 milyon dolar yatırım aldı"
+title: "Peak Energy, Seri B Turunda 108 Milyon Dolar Yatırım Aldı"
 description: "Enerji depolama sistemleri geliştiren Peak Energy, aşırı talep gören Seri B turunda 108 milyon dolar topladı."
 date: 2026-10-22T00:20:56+03:00
 category: yatirimlar

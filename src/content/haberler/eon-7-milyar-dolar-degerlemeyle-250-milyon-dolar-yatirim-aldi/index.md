@@ -1,5 +1,5 @@
 ---
-title: "Eon, 7 milyar dolar değerlemeyle 250 milyon dolar yatırım aldı"
+title: "Eon, 7 Milyar Dolar Değerlemeyle 250 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ odaklı veri yedekleme ve kurtarma girişimi Eon, Georgian liderliğinde yapılan yatırım turunda 250 milyon dolar topladı"
 date: 2026-12-02T00:20:49+03:00
 category: yatirimlar

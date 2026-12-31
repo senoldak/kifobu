@@ -2,7 +2,7 @@
 date: 2026-12-03T08:00:00+03:00
 yaziTuru: analiz
 uretim: yazi-isleri
-title: "Dijital On Yıl hedeflerinde Türkiye, AB ortalamasının gerisinde"
+title: "Dijital On Yıl Hedeflerinde Türkiye, AB Ortalamasının Gerisinde"
 description: "Dijital On Yıl hedeflerinin iki işletme ayağında Türkiye ve AB'nin Eurostat verisindeki payları, hedefe oranları ve puan farkları."
 category: "analiz"
 why_matters: "Bir hedefe olan mesafe tek bir rakamla anlatıldığında ölçümün ayrıntısı kaybolur; bu analiz hedefe uzaklığı hem puan hem oran olarak, gerçekleşen payları ise ölçü sürümüyle birlikte ortaya koyuyor."
@@ -24,7 +24,7 @@ Bu iki rakam birlikte okununca bir şey söylüyor, ayrı ayrı okununca başka 
 
 Aşağıda önce hedeflerin tam olarak ne söylediğine, sonra Türkiye ve AB değerlerine, en sonda da bu karşılaştırmanın nerede sınırlandığına bakıyoruz. Yazı hedefleri değerlendirmiyor; yalnız hedef, gerçekleşen ve aradaki farkı rakam olarak veriyor.
 
-## Hedefler neyi söylüyor?
+## Hedefler Neyi Söylüyor?
 
 Hedefler, Avrupa Parlamentosu ile Avrupa Birliği Konseyi'nin Aralık 2022 tarihli Dijital On Yıl Politika Programı kararında yer alıyor. Karar, AB kurumları ile üye ülkelerin 2030 yılına kadar birlikte ulaşmaya çalışacağı hedefleri sayıyor. İşletmelerin dijital dönüşümüyle ilgili üç hedeften ikisi bu yazının konusu: işletmelerin en az %75'inin bulut hizmeti, büyük veri ya da yapay zekâdan birini ya da birkaçını benimsemesi ve KOBİ'lerin %90'dan fazlasının en az temel dijital yoğunluğa ulaşması.
 
@@ -32,7 +32,7 @@ Karar, dijital yoğunluğu bir işletmeye, kullandığı teknolojilerin sayısı
 
 Hedef değerleri bu yazıda Aralık 2022 tarihli karardaki değerlerdir. Karar, hedeflerin ve tanımların Komisyon tarafından gözden geçirilmesini öngörüyor; gözden geçirme sonucunda hedef değerleri değişirse bu karşılaştırma da değişir.
 
-## KOBİ'lerde temel dijital yoğunluk
+## KOBİ'lerde Temel Dijital Yoğunluk
 
 Eurostat'ın serisinde Türkiye için tek bir gözlem var: 2025 yılında 10–249 çalışanlı işletmelerin %42,7'si en az temel dijital yoğunluğa ulaşmış. Aynı yıl AB ortalaması %71,4. İki değer arasında 28,7 puan var; Türkiye'nin değeri AB değerinin %59,8'i.
 
@@ -43,7 +43,7 @@ AB içinde dağılım geniş. Finlandiya %94,04 ve Danimarka %92,45 ile 2025 yı
 ![Halter grafik: İki işletme göstergesinde de Türkiye'nin payı AB'nin altında: AB: KOBİ'ler: %71,4, Bulut, YZ, veri: %63,2; Türkiye: KOBİ'ler: %42,7, Bulut, YZ, veri: %29,0.](./graf-2.svg)
 *İşletme payı, yüzde. Kaynak: Eurostat.*
 
-## Büyüklük sınıfına göre fark
+## Büyüklük Sınıfına Göre Fark
 
 Büyüklük sınıfları ayrı bakılınca fark tek bir sayıdan daha değişken. 10–49 çalışanlı işletmelerde Türkiye'de oran %39,97, AB'de %68,85; fark 28,9 puan. 50–249 çalışanlı işletmelerde Türkiye %58,51, AB %86,67; fark 28,2 puan. 250 ve üzeri çalışanlı işletmelerde ise Türkiye %85,11, AB %96,39; fark 11,3 puan.
 
@@ -56,7 +56,7 @@ Her sınıfın hedefle ilişkisi de farklı. AB'de büyük işletmelerin değeri
 ![Halter grafik: Fark, işletme küçüldükçe açılıyor: AB: Küçük: %68,9, Orta: %86,7, Büyük: %96,4; Türkiye: Küçük: %40,0, Orta: %58,5, Büyük: %85,1.](./graf-3.svg)
 *En az temel dijital yoğunluktaki işletme payı. Kaynak: Eurostat.*
 
-## Aynı mesafe, üç ölçüyle
+## Aynı Mesafe, Üç Ölçüyle
 
 KOBİ dijital yoğunluğunda Türkiye'nin konumunu üç farklı biçimde söylemek mümkün. Hedef ile değer arasındaki fark 47,3 puan; bu, hedefe ulaşmak için kaç puan gerektiğini söylüyor. Değerin hedefe oranı %47,4; bu, hedefin ne kadarına ulaşıldığını söylüyor. Türkiye'nin AB değerine oranı %59,8; bu, AB ortalamasının neresinde durulduğunu söylüyor. Üç rakam aynı veriden çıkıyor, ama üçü aynı şeyi söylemiyor.
 
@@ -64,7 +64,7 @@ KOBİ dijital yoğunluğunda Türkiye'nin konumunu üç farklı biçimde söylem
 
 Bileşik göstergede de aynı ayrım geçerli: Türkiye hedefin 46,1 puan gerisinde, AB 11,8 puan; Türkiye'nin AB değerine oranı %45,8. Bu oran KOBİ dijital yoğunluğundaki %59,8'den düşük. Yani iki hedefte aynı ülke, AB'ye göre farklı mesafelerde duruyor.
 
-## İkinci hedef: bulut, yapay zekâ ve veri analitiği
+## İkinci Hedef: Bulut, Yapay Zekâ ve Veri Analitiği
 
 İkinci göstergede Eurostat, işletmelerin yapay zekâ kullanıp kullanmadığına, orta ya da ileri düzey ücretli bulut hizmeti alıp almadığına ve veri analitiği yapıp yapmadığına bakıyor; üçünden en az birini yapan işletmeleri sayıyor. Kapsam 10 ve üzeri çalışanlı işletmeler.
 
@@ -75,7 +75,7 @@ Bileşik göstergede de aynı ayrım geçerli: Türkiye hedefin 46,1 puan gerisi
 ![Eğim grafiği: Romanya Türkiye'den ayrıştı, Macaristan geriledi: İlk ölçüm: AB: %54,7, Danimarka: %77,4, Almanya: %58,0, Polonya: %51,8, Macaristan: %65,6, Romanya: %28,7, Bulgaristan: %29,3, Türkiye: %25,5; Son ölçüm: AB: %63,2, Danimarka: %82,3, Almanya: %63,2, Polonya: %52,7, Macaristan: %59,7, Romanya: %43,6, Bulgaristan: %34,6, Türkiye: %29,0.](./graf-4.svg)
 *Yapay zekâ, orta/ileri bulut ya da veri analitiği kullanan işletme payı. Kaynak: Eurostat.*
 
-## Yapay zekâ: oran ve puan aynı hikâyeyi anlatmıyor
+## Yapay Zekâ: Oran ve Puan Aynı Hikâyeyi Anlatmıyor
 
 Bileşik göstergenin içinde yapay zekâ en az yayılmış alan. 2025 yılında yapay zekâ teknolojisi kullanan işletme payı Türkiye'de %7,41, AB'de %19,95. Fark 12,5 puan; Türkiye'nin değeri AB değerinin %37,1'i. Orta ya da ileri düzey bulut hizmetinde Türkiye %17,95, AB %46,69; oran %38,5. Böylece Türkiye'nin AB değerine oranı KOBİ dijital yoğunluğunda %59,8 iken yapay zekâda %37,1.
 
@@ -87,7 +87,7 @@ Bileşik göstergenin içinde yapay zekâ en az yayılmış alan. 2025 yılında
 ![Çubuk grafik: Türkiye'nin AB değerine oranı en düşük yapay zekâda: Oran: KOBİ dijital yoğunluğu: %59,8, Bulut, YZ, veri: %45,8, Yapay zekâ: %37,1, Orta/ileri bulut: %38,5.](./graf-6.svg)
 *Türkiye değerinin AB değerine oranı. Kaynak: Eurostat.*
 
-## Karşı okuma: hedef Türkiye'nin hedefi değil
+## Karşı Okuma: Hedef Türkiye'nin Hedefi Değil
 
 Bu hedefler Birlik işletmeleri için konmuş. Bu eşiklerin Türkiye için resmî bir karşılığı bu yazıda ele alınmıyor; Eurostat Türkiye'yi karşılaştırma için kapsıyor, hedefin muhatabı olarak değil. Bu yüzden Türkiye için hesapladığımız hedefe oran, bir yükümlülüğe uzaklığı değil, AB'nin kendine koyduğu çıtaya göre konumu gösteriyor.
 
@@ -97,13 +97,13 @@ Bir başka okuma ölçünün belirlenmesiyle ilgili. Aynı veri hedefin kendisin
 
 Dördüncü okuma ölçünün zamanıyla ilgili. Türkiye'nin değeri 2025 yılında, AB'nin resmî değeri 2024 yılında ölçüldü; aynı ölçü için bile bir yıl fark var. Türkiye'nin dördüncü sürüm değeri yayımlanmadan resmî sürümle bire bir karşılaştırma yapılamıyor. Bu yüzden yazıdaki tüm Türkiye hesapları, üçüncü sürümün değeriyle kurulmuş yaklaşık bir konumu gösteriyor; tam bir hedef mesafesi değil.
 
-## Ölçümün sınırları: sürüm, sıklık ve kapsam
+## Ölçümün Sınırları: Sürüm, Sıklık ve Kapsam
 
 Karşılaştırmayı sınırlayan beş teknik nokta bulunuyor. İlk olarak dijital yoğunluk endeksinin sürümü farklılaşıyor: Eurostat 2022 ve 2024 verilerini dördüncü sürümle; 2021, 2023 ve 2025 verilerini üçüncü sürümle yayımlıyor. AB'nin resmî raporlamasında dördüncü sürüm kullanılıyor. Türkiye için yalnızca 2025 yılında üçüncü sürüm ölçümü bulunduğundan, Türkiye'yi AB'nin üçüncü sürüm değeriyle (%71,4) karşılaştırdık; hedefe oran hesabında da Türkiye'nin üçüncü sürüm değeri hedefe bölündü. İki sürüm doğrudan karşılaştırılamayacağı için Türkiye'nin dördüncü sürüm değerinin hedefe oranı farklı çıkabilir.
 
 İkinci olarak ölçüm iki yılda bir sürüm değiştirerek yapılıyor ve Türkiye için tek gözlem noktası olduğundan bir zaman serisi kurulamıyor. Üçüncü olarak bileşik gösterge Eurostat'ın kendi hesabı olduğu için hedefteki ifadeyle bire bir örtüşmeyebilir; hedef üç alanı ayrı sayarken Eurostat bulutta yalnızca orta ve ileri düzey hizmetleri kapsıyor. Dördüncü olarak veriler işletme anketlerine dayandığından küçük farklar örnekleme hatasından kaynaklanabilir. Son olarak yazıdaki oranlar gösterildikleri basamağa yuvarlanmıştır; 47,3 puan ile %47,4 birbirinin yuvarlaması değil, biri hedef ile değerin farkını diğeri değerin hedefe oranını ifade eden iki ayrı ölçüdür.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Rakamlar Eurostat'ın yayımladığı üç veri tablosundan alındı: dijital yoğunluk, yapay zekâ ve bulut hizmeti kullanımı. Hedef değerleri Dijital On Yıl Politika Programı kararının metninden alındı. Her değeri API'den çektikten sonra ayrı bir istekle yeniden çekip karşılaştırdık.
 

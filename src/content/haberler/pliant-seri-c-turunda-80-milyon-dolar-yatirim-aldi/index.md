@@ -1,5 +1,5 @@
 ---
-title: "Pliant, Seri C turunda 80 milyon dolar yatırım aldı"
+title: "Pliant, Seri C Turunda 80 Milyon Dolar Yatırım Aldı"
 description: "Berlin merkezli fintech girişimi Pliant, Seaya Nova ve Speedinvest liderliğinde gerçekleştirilen Seri C turunda 80 milyon dolar yatırım topladı."
 date: 2026-11-04T18:20:56+03:00
 category: yatirimlar

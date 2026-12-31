@@ -1,5 +1,5 @@
 ---
-title: "Cult.fit, 9,5 milyar rupi tutarında halka arz için onay aldı"
+title: "Cult.fit, 9,5 Milyar Rupi Tutarında Halka Arz İçin Onay Aldı"
 description: "Hindistan merkezli spor salonu zinciri Cult.fit, piyasa düzenleyicisi SEBI'den halka arz onayı aldı."
 date: 2026-10-17T18:36:52+03:00
 category: girisimler

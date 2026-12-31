@@ -2,7 +2,7 @@
 date: 2026-12-10T08:00:00+03:00
 yaziTuru: analiz
 uretim: yazi-isleri
-title: "Küresel faizler ile Türkiye'ye doğrudan yatırım girişleri aynı yönde gitmiyor"
+title: "Küresel Faizler ile Türkiye'ye Doğrudan Yatırım Girişleri Aynı Yönde Gitmiyor"
 description: "Türkiye'ye doğrudan yatırım girişleri 2022'de arttı, 2023'te geriledi, 2024–2025 döneminde yeniden yükseldi. ECB ve Fed faizleriyle yan yana konduğunda iki seri arasında tek yönlü bir ilişki görünmüyor."
 category: yatirimlar
 why_matters: "Küresel faiz kararları ile Türkiye'ye gelen doğrudan yatırım aynı dönemde okunduğunda doğrudan bir nedensellik varmış gibi algılanabilir; bu analiz iki serinin hangi yıllarda paralel, hangi yıllarda ters yönde hareket ettiğini ortaya koyuyor."
@@ -19,7 +19,7 @@ Tabloyu zamanda geriye ve ileriye uzatınca çıkan şey bir ilişki değil, dal
 
 Doğrudan yatırım, yurt dışı yerleşiğin bir işletmede kalıcı pay ya da kontrol edinmesidir. Türkiye Cumhuriyet Merkez Bankası (TCMB) ödemeler dengesinde bunu net yükümlülük oluşumu adıyla yayımlıyor; yani yurt dışı yerleşiklerin Türkiye'de oluşturduğu doğrudan yatırım yükümlülüklerinin net artışı. Aşağıda giriş derken bu seriyi kastediyoruz.
 
-## 2005–2009: yüksek faizden düşük faize
+## 2005–2009: Yüksek Faizden Düşük Faize
 
 Seri 2005 yılında 10,0 milyar dolarla başlıyor. 2006 yılında 20,2 milyar dolara, 2007 yılında 22,0 milyar dolara çıktı. Bu yıllarda ABD'de gecelik faiz %4 civarındaydı: 2005'te %4,16, 2006'da %5,24, 2007'de %4,24. Girişler ve faiz birlikte yüksekti. Dönemin en yüksek girişi 2007 yılında görüldü, en düşüğü 2009 yılında. Yani aynı beş yıl, birbirinden çok farklı giriş düzeyleri taşıyor.
 
@@ -27,7 +27,7 @@ Seri 2005 yılında 10,0 milyar dolarla başlıyor. 2006 yılında 20,2 milyar d
 
 ![Çizgi grafik: Doğrudan yatırım girişleri 2023 yılında azaldı: Giriş: 2005 yılında 10,0 milyar dolar, 2006 yılında 20,2 milyar dolar, 2007 yılında 22,0 milyar dolar, 2008 yılında 19,9 milyar dolar, 2009 yılında 8,6 milyar dolar, 2010 yılında 9,1 milyar dolar, 2011 yılında 16,2 milyar dolar, 2012 yılında 13,7 milyar dolar, 2013 yılında 13,6 milyar dolar, 2014 yılında 13,3 milyar dolar, 2015 yılında 19,3 milyar dolar, 2016 yılında 13,8 milyar dolar, 2017 yılında 11,2 milyar dolar, 2018 yılında 12,5 milyar dolar, 2019 yılında 9,5 milyar dolar, 2020 yılında 7,5 milyar dolar, 2021 yılında 12,9 milyar dolar, 2022 yılında 14,8 milyar dolar, 2023 yılında 10,6 milyar dolar, 2024 yılında 11,7 milyar dolar, 2025 yılında 12,9 milyar dolar.](./graf-1.svg)
 *Doğrudan yatırımlar, net yükümlülük oluşumu, yıllık toplam. Kaynak: TCMB.*
-## 2010–2021: faizin sıfıra yakın olduğu yıllar
+## 2010–2021: Faizin Sıfıra Yakın Olduğu Yıllar
 
 ABD'de gecelik faiz 2010–2015 yıllarında %0,07 ile %0,24 arasında seyretti. Girişler bu yıllarda geniş bir aralıkta oynadı: 2010 yılında 9,1 milyar dolar, 2011 yılında 16,2 milyar dolar, 2015 yılında 19,3 milyar dolar. Faiz değişmezken giriş tarafında büyük bir salınım vardı.
 
@@ -37,7 +37,7 @@ Faiz 2016–2018 yıllarında yükselmeye başladı: ABD'de %0,54, %1,30, %2,27.
 *Gecelik faiz, yıllık ortalama, yüzde. Kaynak: OECD.*
 Sıfıra yakın faiz yıllarında dikkat çeken şey, girişlerin oynaklığı. Aynı düşük faiz düzeyinde 2020 yılında seri en düşük değerini aldı (7,5 milyar dolar), 2015 yılında ise en yüksek değerlerinden birini (19,3 milyar dolar). Aynı faiz iki çok farklı giriş düzeyinin yanında durdu.
 
-## 2022–2023: iki merkez bankasında faiz artışı
+## 2022–2023: İki Merkez Bankasında Faiz Artışı
 
 2022 yılında ABD'de gecelik faiz %4,10'a çıktı, 2023 yılında %5,33 oldu. Euro bölgesinde aynı faiz 2021 yılında %−0,58 iken 2022 yılında %1,50'ye, 2023 yılında %3,90'a çıktı. ECB'nin mevduat kolaylığı faizi 18 Eylül 2019'dan beri %−0,5'teydi; 27 Temmuz 2022'de %0'a, 20 Eylül 2023'te %4,00'e çıktı: bir yıl iki ay içinde 4 puan artış.
 
@@ -47,7 +47,7 @@ Girişler bu dönemde iki aşamalı hareket etti. 2022 yılında %14,6 arttı: 1
 
 ![Çubuk grafik: Doğrudan yatırım girişleri 2022 yılında arttı, 2023 yılında azaldı: Değişim: 2022 yılı: %14,6, 2023 yılı: %−28,1, 2024 yılı: %9,8, 2025 yılı: %10,8.](./graf-3.svg)
 *Doğrudan yatırım girişlerinde yıllık değişim, yüzde. Kaynak: TCMB.*
-## 2024–2026: faiz inerken ve yeniden yükselirken
+## 2024–2026: Faiz İnerken ve Yeniden Yükselirken
 
 2024 yılında ABD'de gecelik faiz ortalama %4,33'e, 2025 yılında %3,64'e indi. Euro bölgesinde aynı faiz %3,10 ve %1,93 oldu. ECB'nin mevduat kolaylığı faizi 12 Haziran 2024'te %3,75'e, 11 Haziran 2025'te %2,00'e indi. Girişler 2024 yılında %9,8 arttı (11,7 milyar dolar), 2025 yılında %10,8 arttı (12,9 milyar dolar). Bu iki yılın sonunda giriş, 2021 yılında görülen düzeye döndü: 2021–2025 aralığında değişim yalnızca %0,2.
 
@@ -55,19 +55,19 @@ Girişler bu dönemde iki aşamalı hareket etti. 2022 yılında %14,6 arttı: 1
 *Doğrudan yatırımlar, net yükümlülük oluşumu. Kaynak: TCMB.*
 ECB 2026 yılında faizi iki kez yukarı çekti: 17 Haziran 2026'da %2,25'e, 16 Eylül 2026'da %2,50'ye. Aynı yılın ilk sekiz ayında Türkiye'ye doğrudan yatırım girişi 6,8 milyar dolar oldu; 2025 yılında aynı sekiz ayda 10,6 milyar dolardı. Bir önceki yılın aynı dönemine göre %35,2 azaldı. Bu tam bir yıllık veri değil; aylar ilerledikçe değişebilir. Aylık değerler 2026 yılında 0,3 milyar dolar ile 1,4 milyar dolar arasında, 2025 yılında 0,3 milyar dolar ile 2,6 milyar dolar arasında kaldı. Yılın geri kalanı hakkında bir şey söylemiyoruz.
 
-## Yıl yıl yönlere bakınca
+## Yıl Yıl Yönlere Bakınca
 
 Yıllık seriyi sadeleştirmenin bir yolu, her yıl için iki yönü karşılaştırmak: ABD faizi bir önceki yıla göre arttı mı azaldı mı, giriş arttı mı azaldı mı? 2006–2025 yıllarının yirmisi için bu karşılaştırmayı yaptık. Dört olası birleşimin her biri tam beşer yılda görüldü. Faiz arttığında giriş beş yılda arttı, beş yılda azaldı. Faiz azaldığında giriş beş yılda arttı, beş yılda azaldı.
 
 Bu eşit dağılım, yönler arasında tutarlı bir ilişki olmadığını gösteriyor; ama bu, ilişki olmadığını kanıtlamıyor. Yön karşılaştırması büyüklüğü hesaba katmıyor: faizin neredeyse hiç değişmediği bir yıl ile dört puan yükseldiği bir yıl aynı kutuya giriyor. Bir yıllık gecikmeler de dışarıda kalıyor.
 
-## Gruplara ayırınca
+## Gruplara Ayırınca
 
 Faizin yüksek olduğu yıllarla düşük olduğu yılların girişlerini iki gruba ayırarak karşılaştırdık. ABD gecelik faizinin en yüksek olduğu altı yıl var: 2005–2007 ve 2022–2024. Bu yıllarda faizin ortalaması %4,57, girişlerin ortalaması 14,9 milyar dolar. Faizin en düşük olduğu on yıl var: 2008–2015 ve 2020–2021. Bu yıllarda faizin ortalaması %0,13, girişlerin ortalaması 13,4 milyar dolar. İki grup arasındaki fark 1,5 milyar dolar ve yüksek faiz grubunda daha yüksek.
 
 Bu fark, yüksek faizin girişleri artırdığı anlamına gelmez. Yüksek faiz grubunda 2006–2007 yılları gibi serinin en yüksek girişleri var; düşük faiz grubunda ise 2009 yılı ve 2020 yılı gibi en düşükleri. Grupları sıralamayla biz seçtik; farklı bir ayırma ölçütüyle fark değişir. Orta düzeydeki faiz yılları bu hesabın dışında kaldı: 2016–2019 yıllarıyla 2025 yılı iki gruba girmiyor.
 
-## Ayrı okumalar ve ölçeğin sınırı
+## Ayrı Okumalar ve Ölçeğin Sınırı
 
 Ölçtüğümüz yalnızca üç seri var: Türkiye'ye doğrudan yatırım girişi, ABD'nin gecelik faizi ve euro bölgesinin gecelik faizi. İki faiz serisi de aynı yönde hareket etti ama aynı düzeyde değil: 2023 yılında euro bölgesinin gecelik faizi ABD'ninkinden 1,4 puan düşüktü. Başka serilerle karşılaştırma yapmadık; Türkiye'nin kendi faizi, döviz kuru ya da sektörel veriler bu yazının kapsamı dışında. İki seriyi yan yana koymak, aralarında bir ilişki olduğunu ya da olmadığını göstermiyor.
 
@@ -75,7 +75,7 @@ Giriş serisi yıldan yıla geniş oynuyor. Serinin en yüksek yılı 2007 (22,0
 
 İkincisi, karşılaştırma ölçeği. Yıllık ortalama faiz ile yıllık toplam giriş yan yana konunca, yıl içindeki dalgalanmalar silinir. ABD'de faiz 2022 yılında yıl içinde hızla çıktı; yıllık ortalama bu hareketi tek rakama sıkıştırıyor. Aynı şekilde girişin yıl içindeki aylık seyri de yıllık toplamda görünmüyor. Aylık giriş verisi var, ama faiz tarafında aynı sıklıkta ve aynı tanımda seri kullanmadığımız için ay ay bir karşılaştırma kurmadık.
 
-## Ölçümün sınırları
+## Ölçümün Sınırları
 
 Seri, yurt dışı yerleşiklerin Türkiye'deki doğrudan yatırım yükümlülüklerinin net artışıdır; ödemeler dengesi ilkelerine göre hesaplanır ve zamanla revize edilebilir. Dolar cinsindendir ve enflasyondan arındırılmamıştır; 2005 yılında kullanılan dolar ile 2025 yılında kullanılan dolar aynı satın alma gücünde değildir. Yıllık toplam, aylık değerlerin toplamıdır; ay içi zamanlama farkları yıl sınırında kayabilir.
 
@@ -83,7 +83,7 @@ Kullandığımız faiz, OECD'nin gecelik faiz serisinin yıllık ortalamasıdır
 
 Son olarak, giriş serisi yatırımın hangi ülkeden geldiğini söylemiyor. Euro bölgesinden ya da ABD'den gelen yatırımın payını göstermediği için ECB ve Fed faizleriyle Türkiye'ye gelen yatırım arasında doğrudan bir yatırımcı–faiz eşleşmesi kurulamaz.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 TCMB'nin Elektronik Veri Dağıtım Sistemi'nden (EVDS) TP.ODANA6.Q15 serisini (doğrudan yatırımlar, net yükümlülük oluşumu) 2005–2025 yılları için yıllık toplam olarak çektik; 2025–2026 yıllarının ilk sekiz ayı için aylık değerleri toplayarak karşılaştırdık. Yüzde değişimler iki yılın değerleri arasındadır ve bir ondalığa yuvarlanmıştır. Faiz grupları, ABD gecelik faizinin yıllık ortalamasına göre en yüksek altı ve en düşük on yılı kapsar; ayırma ölçütü bizimdir. Grup ortalamaları sade ortalamadır. Yön karşılaştırması, her yıl için ABD faizinin ve girişin bir önceki yıla göre işaretine dayanır. Faiz farkının ve giriş farkının işareti iki ayrı sütunda, yalnızca artış ya da azalış olarak alındı; büyüklük hesaba katılmadı. İşareti sıfır olan bir yıl çıkmadığı için hiçbir yıl dışarıda bırakılmadı.
 

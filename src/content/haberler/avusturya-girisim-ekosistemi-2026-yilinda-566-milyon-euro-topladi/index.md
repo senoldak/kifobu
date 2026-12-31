@@ -1,5 +1,5 @@
 ---
-title: "Avusturya girişim ekosistemi 2026 yılında 566 milyon euro topladı"
+title: "Avusturya Girişim Ekosistemi 2026 Yılında 566 Milyon Euro Topladı"
 description: "Avusturya'daki girişimler 2026 yılında finansman hacmini iki katından fazla artırarak 566 milyon euroya ulaştırdı ve dört yıllık düşüş trendini sonlandırdı."
 date: 2026-12-28T08:20:54+03:00
 category: analiz

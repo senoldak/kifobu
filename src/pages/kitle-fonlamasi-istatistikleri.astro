@@ -14,7 +14,7 @@ const G = genel as any;
 const Y = yatirimci as any;
 const K = G.kartlar;
 const S = G.seriler;
-const baslik = 'Kitle fonlaması istatistikleri';
+const baslik = 'Kitle Fonlaması İstatistikleri';
 const aciklama = 'Türkiye\'de paya dayalı kitle fonlamasının resmî istatistikleri: fonlanan tutar, yatırımcı, kayıtlı girişim şirketi ve proje sayıları, yatırımcıların yaş, cinsiyet ve il dağılımı. Kaynak: MKK.';
 const adimlar = [{ ad: 'Anasayfa', url: '/' }, { ad: baslik, url: '/kitle-fonlamasi-istatistikleri/' }];
 
@@ -81,7 +81,7 @@ const veriTarihi = uzunTarih(G.veri_tarihi);
     </dl>
 
     <section>
-      <h2>Kampanyaların sonucu</h2>
+      <h2>Kampanyaların Sonucu</h2>
       <p class="kfs-bolum-alt">Fonlaması tamamlanan ve tamamlanamayan projeler, sistemin başından beri.</p>
       <div class="kfs-kutu">
         <dl class="kfs-uc">
@@ -99,7 +99,7 @@ const veriTarihi = uzunTarih(G.veri_tarihi);
     </section>
 
     <section>
-      <h2>Şu an fon toplayanlar</h2>
+      <h2>Şu An Fon Toplayanlar</h2>
       <p class="kfs-bolum-alt">Fonlama süreci devam eden projeler; değerler haftalık kesim gününe aittir.</p>
       <div class="kfs-uclu">
         <dl class="kfs-kutu"><dt>Fon toplayan proje</dt><dd>{sayi(K.suren_proje.son)}</dd></dl>
@@ -117,7 +117,7 @@ const veriTarihi = uzunTarih(G.veri_tarihi);
     </section>
 
     <section>
-      <h2>Zaman içinde</h2>
+      <h2>Zaman İçinde</h2>
       <p class="kfs-bolum-alt">Aylık değerler (ayın ilk günü). Kaynakta olmayan aylar grafikte boşluk olarak kalır.</p>
       {[
         { id: 'fon', h: 'Başarıyla fonlanan toplam tutar', alt: 'Birikimli', para: true, not: '2023 yılına ait değer kaynakta yok; grafikte boşluk olarak görünür.' },
@@ -150,7 +150,7 @@ const veriTarihi = uzunTarih(G.veri_tarihi);
     </section>
 
     <section>
-      <h2>Yatırımcılar kim?</h2>
+      <h2>Yatırımcılar Kim?</h2>
       <p class="kfs-bolum-alt">Kayıtlı girişim şirketlerindeki yatırımcıların dağılımı. Bir il seçerseniz o ilin dağılımı görünür; haritadan ya da tablodan da seçebilirsiniz.</p>
       <div class="kfs-profil-ust">
         <label for="kfs-yer">Yer</label>
@@ -175,7 +175,7 @@ const veriTarihi = uzunTarih(G.veri_tarihi);
     </section>
 
     <section>
-      <h2>İllere göre</h2>
+      <h2>İllere Göre</h2>
       <p class="kfs-bolum-alt">Türkiye'de ikamet eden yatırımcıların illere dağılımı. Dairenin büyüklüğü yatırımcı sayısıyla orantılı.</p>
       <div class="kfs-harita-kap">
         <div class="kfs-kutu">

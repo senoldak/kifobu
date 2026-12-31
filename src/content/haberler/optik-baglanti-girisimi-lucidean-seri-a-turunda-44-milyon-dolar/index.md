@@ -1,5 +1,5 @@
 ---
-title: "Optik bağlantı girişimi Lucidean Seri A turunda 44 milyon dolar topladı"
+title: "Optik Bağlantı Girişimi Lucidean Seri A Turunda 44 Milyon Dolar Topladı"
 description: "Yapay zekâ veri merkezleri için optik bağlantı teknolojileri geliştiren Lucidean, Socratic Partners liderliğinde gerçekleştirilen Seri A turunda 44 milyon dolar yatırım aldı."
 date: 2026-12-10T16:20:49+03:00
 category: yatirimlar

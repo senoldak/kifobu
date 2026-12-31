@@ -1,5 +1,5 @@
 ---
-title: "ParkMundo tohum turda 2,3 milyon euro yatırım aldı"
+title: "ParkMundo Tohum Turda 2,3 Milyon Euro Yatırım Aldı"
 description: "Seyahat teknolojileri girişimi ParkMundo, havalimanı otopark pazar yerini ve B2B dağıtım platformunu büyütmek amacıyla ilk dış yatırımını aldı."
 date: 2026-10-13T11:20:34+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Finite State, Seri C turunda 27 milyon dolar yatırım aldı"
+title: "Finite State, Seri C Turunda 27 Milyon Dolar Yatırım Aldı"
 description: "Ürün güvenliği alanında faaliyet gösteren Finite State, yapay zekâ tabanlı platformunu ve küresel operasyonlarını büyütmek amacıyla Seri C turunda 27 milyon dolar yatırım topladı."
 date: 2026-11-10T16:20:50+03:00
 category: yatirimlar

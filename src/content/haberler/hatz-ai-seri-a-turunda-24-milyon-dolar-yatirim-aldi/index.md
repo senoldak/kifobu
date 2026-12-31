@@ -1,5 +1,5 @@
 ---
-title: "Hatz AI, Seri A turunda 24 milyon dolar yatırım aldı"
+title: "Hatz AI, Seri A Turunda 24 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ altyapı sağlayıcısı Hatz AI, Nadia Partners öncülüğündeki Seri A turunda 24 milyon dolar yatırım topladı."
 date: 2026-11-13T00:20:53+03:00
 category: yatirimlar

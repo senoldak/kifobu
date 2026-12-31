@@ -3,7 +3,7 @@ date: 2026-12-28T08:00:00+03:00
 yaziTuru: aciklayici
 kjede: {"runder":{"arastirma":1,"grafik":1,"redaksiyon":2},"kontrollert":132,"hentet":0}
 uretim: yazi-isleri
-title: "Girişim doğum ve ölüm oranı: Türkiye Avrupa'da üst sıralarda"
+title: "Girişim Doğum ve Ölüm Oranı: Türkiye Avrupa'da Üst Sıralarda"
 description: "Türkiye'de 2023'te faal girişimlerin %15,45'i o yıl doğdu, %12,37'si kapandı; iki oran da AB ortalamasının (%10,5 ve %8,07) üstünde. Doğum oranı Eurostat'a göre 2024'te %15,84'e çıktı, TÜİK'e göre 2025'te %15,8'den %15,3'e geriledi."
 category: analiz
 why_matters: "Doğum ve ölüm oranı, girişim nüfusunun ne kadar hızlı yenilendiğini gösterir. Eurostat'ın tablosu Türkiye'nin oranlarını Avrupa ülkelerininkiyle birlikte verdiği için Türkiye'nin bu ülkeler arasındaki yeri de görülebiliyor."
@@ -16,7 +16,7 @@ key_points:
 
 Türkiye'de girişim doğum ve ölüm oranı Avrupa ülkelerinin çoğundakinden yüksek. Eurostat'ın iş demografisi tablosuna göre 2023'te Türkiye'de faal girişimlerin %15,45'i o yıl doğdu, %12,37'si kapandı; Avrupa Birliği (AB) ortalaması aynı yıl doğumda %10,5, ölümde %8,07'ydi. Bu oranlarla Türkiye, tablodaki ülkeler arasında doğum oranında dördüncü, ölüm oranında üçüncü sırada.
 
-## Doğum oranında Türkiye kaçıncı sırada?
+## Doğum Oranında Türkiye Kaçıncı Sırada?
 
 2023'te doğum oranı Türkiye'dekinden yüksek yalnız üç ülke vardı: Litvanya (%19,63), Malta (%17,13) ve Portekiz (%16,82). AB ortalamasını 4,95 puan aşan Türkiye'nin hemen altında Estonya (%14,26) ve Fransa (%14,13) yer aldı.
 
@@ -29,7 +29,7 @@ Sıralamanın öbür ucunda Avusturya (%6,23) ve Danimarka (%7,26) duruyor; oran
 
 2025'te ise doğum oranı geriledi: Türkiye İstatistik Kurumu'nun (TÜİK) 16 Aralık 2026 tarihli bültenine göre oran 2024'te %15,8 iken %15,3'e indi. TÜİK bülteni ile Eurostat tablosu, ekonomik faaliyet sınıflaması NACE'nin farklı sürümlerine göre hazırlandı; bu nedenle iki kaynağın oranları arasında puan farkı hesaplanmadı. Eurostat tablosunda 2025 yılı bulunmadığından Avrupa sıralaması 2024'te kalıyor.
 
-## Ölüm oranında Türkiye kaçıncı sırada?
+## Ölüm Oranında Türkiye Kaçıncı Sırada?
 
 Kapanan girişimlerin payında da Türkiye 2023'te %12,37 ile üst sıralardaydı ve AB ortalamasını 4,3 puan aştı. Önünde yalnız Litvanya (%12,6) ve Portekiz (%12,58) vardı; Malta (%11,23) ve Estonya (%11,22) arkadan geldi.
 
@@ -40,7 +40,7 @@ Eurostat tablosunda 2023'te ölüm oranının doğum oranını geçtiği tek ül
 ![Halter grafik: Listedeki ülkelerden yalnız Danimarka’da ölüm oranı doğum oranını geçti: Ölüm oranı: Türkiye: %12,37, AB ortalaması: %8,07, Litvanya: %12,60, Portekiz: %12,58, Malta: %11,23, Fransa: %10,38, Almanya: %7,91, Danimarka: %8,37; Doğum oranı: Türkiye: %15,45, AB ortalaması: %10,50, Litvanya: %19,63, Portekiz: %16,82, Malta: %17,13, Fransa: %14,13, Almanya: %8,43, Danimarka: %7,26.](./graf-2.svg)
 *Faal girişimlere oran, yüzde, 2023. Kaynak: Eurostat.*
 
-## Doğum ile ölüm arasındaki fark nasıl değişti?
+## Doğum ile Ölüm Arasındaki Fark Nasıl Değişti?
 
 İki oran arasındaki fark, yıl içinde doğan ve kapanan girişimlerin dengesini faal girişimlere oranla gösteriyor. Türkiye'de bu fark AB'dekinden geniş, ama 2021–2023 döneminde daraldı:
 
@@ -57,7 +57,7 @@ Eurostat tablosunda 2023'te ölüm oranının doğum oranını geçtiği tek ül
 
 Farkın Türkiye'de 4,51 puandan 3,08 puana inmesinde iki hareket birlikte görülüyor: doğum oranı 2021'deki %16,44'ten 2023'te %15,45'e geriledi, ölüm oranı aynı dönemde %11,93'ten %12,37'ye yükseldi. Doğanların payı düşerken kapananların payının Türkiye'de neden arttığını Eurostat'ın tablosu açıklamıyor.
 
-## Türkiye'nin oranları uzun dönemde nasıl seyretti?
+## Türkiye'nin Oranları Uzun Dönemde Nasıl Seyretti?
 
 Türkiye'nin 2015'te %13,09 olan doğum oranı 2019 yılında %13,03'tü; ardından 2020'de %14,73'e, 2021'de %16,44'e çıktı. 2024'teki %15,84'lük oran, 2019'un 2,81 puan üstünde.
 
@@ -66,7 +66,7 @@ Türkiye'nin 2015'te %13,09 olan doğum oranı 2019 yılında %13,03'tü; ardın
 ![Çubuk grafik: İki oranın da bulunduğu yıllarda doğum oranı ölüm oranının üstünde: Doğum oranı: 2015 yılında %13,09, 2016 yılında %13,06, 2017 yılında %14,13, 2018 yılında %13,73, 2019 yılında %13,03, 2020 yılında %14,73, 2021 yılında %16,44, 2022 yılında %16,35, 2023 yılında %15,45, 2024 yılında %15,84; Ölüm oranı: 2015 yılında %11,42, 2016 yılında %11,16, 2017 yılında %11,92, 2018 yılında %11,46, 2019 yılında %12,11, 2020 yılında %12,42, 2021 yılında %11,93, 2022 yılında %12,90, 2023 yılında %12,37.](./graf-3.svg)
 *Faal girişimlere oran, yüzde; karşılaştırma 2015–2023 dönemi. Kaynak: Eurostat.*
 
-## Rakamlar neyi ölçüyor?
+## Rakamlar Neyi Ölçüyor?
 
 Eurostat tablosunun tanımına göre doğum oranı, doğan girişim sayısının faal girişim sayısına yüzde oranı; ölüm oranı da kapanan girişimlerin faal girişimlere oranı. Rakamlar kaç girişim doğduğunu ya da kapandığını değil, bunların faal girişimler içindeki payını söyler.
 

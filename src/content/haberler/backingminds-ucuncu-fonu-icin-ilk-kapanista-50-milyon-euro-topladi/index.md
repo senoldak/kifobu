@@ -1,5 +1,5 @@
 ---
-title: "BackingMinds, üçüncü fonu için ilk kapanışta 50 milyon euro topladı"
+title: "BackingMinds, Üçüncü Fonu İçin İlk Kapanışta 50 Milyon Euro Topladı"
 description: "İsveç merkezli girişim sermayesi şirketi BackingMinds, üçüncü fonu BackingMinds Invest III için European Investment Fund katkısıyla 50 milyon euro topladı."
 date: 2026-10-21T18:21:01+03:00
 category: yatirimlar

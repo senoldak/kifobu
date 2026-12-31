@@ -1,5 +1,5 @@
 ---
-title: "Begin capital, derin teknoloji odaklı 100 milyon dolarlık ikinci fonunu kurdu"
+title: "Begin Capital, Derin Teknoloji Odaklı 100 Milyon Dolarlık İkinci Fonunu Kurdu"
 description: "Begin Capital, yapay zekâ altyapısı ve derin teknoloji girişimlerini desteklemek amacıyla 100 milyon dolar büyüklüğünde ikinci fonunu duyurdu."
 date: 2026-10-28T14:21:00+03:00
 category: yatirimlar

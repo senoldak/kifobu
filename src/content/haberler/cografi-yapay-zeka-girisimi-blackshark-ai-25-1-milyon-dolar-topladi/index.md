@@ -1,5 +1,5 @@
 ---
-title: "Coğrafi yapay zekâ girişimi Blackshark.ai 25,1 milyon dolar topladı"
+title: "Coğrafi Yapay Zekâ Girişimi Blackshark.ai 25,1 Milyon Dolar Topladı"
 description: "Graz merkezli Blackshark.ai, ABD'de kurduğu yeni şirket aracılığıyla 25,1 milyon dolar değerinde hisse satışı gerçekleştirdi."
 date: 2026-12-15T22:21:04+03:00
 category: yatirimlar

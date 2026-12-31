@@ -1,5 +1,5 @@
 ---
-title: "Europa Fusion, Daniel Ek'in desteğiyle füzyon santrali geliştirmek üzere kuruldu"
+title: "Europa Fusion, Daniel Ek'in Desteğiyle Füzyon Santrali Geliştirmek Üzere Kuruldu"
 description: "Spotify kurucusu Daniel Ek, yapay zekâ araştırmacısı Nantas Nardelli tarafından İngiltere'de kurulan füzyon enerjisi girişimi Europa Fusion'a destek veriyor."
 date: 2026-11-21T00:20:48+03:00
 category: yatirimlar

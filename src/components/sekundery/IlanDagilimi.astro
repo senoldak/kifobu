@@ -27,7 +27,7 @@ const teklifSay = tk(satis) != null || tk(alis) != null ? { s: tk(satis) ?? 0, a
 {var_ && (
   <section class="id" aria-labelledby="id-baslik">
     <div class="id-bas">
-      <h2 id="id-baslik">İlanların dağılımı</h2>
+      <h2 id="id-baslik">İlanların Dağılımı</h2>
       <p>Yayında olan {sayi((o.satis?.ilan ?? 0) + (o.alis?.ilan ?? 0))} ilanın özeti; tek tek ilan gösterilmez.{teklifSay != null && ` Tekliflere açık: ${[o.satis && `satışta ${sayi(teklifSay.s)}`, o.alis && `alışta ${sayi(teklifSay.a)}`].filter(Boolean).join(', ')} ilan.`}{(s.satis?.yeni != null || s.alis?.yeni != null) && ` Bugün yayına giren: ${sayi((s.satis?.yeni ?? 0) + (s.alis?.yeni ?? 0))} ilan.`}{s.satis?.yasMedyan != null && ` Satış ilanlarının yayında kalma süresi medyanı ${sayi(s.satis.yasMedyan)} gün.`}</p>
     </div>
 

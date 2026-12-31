@@ -1,5 +1,5 @@
 ---
-title: "White Circle, Seri A turunda 500 milyon dolar değerlemeyle 60 milyon dolar yatırım aldı"
+title: "White Circle, Seri A Turunda 500 Milyon Dolar Değerlemeyle 60 Milyon Dolar Yatırım Aldı"
 description: "Paris merkezli yapay zekâ güvenlik şirketi White Circle, DST Global Partners liderliğinde gerçekleşen Seri A yatırım turunda 60 milyon dolar fon sağladı."
 date: 2026-12-08T16:20:51+03:00
 category: yatirimlar

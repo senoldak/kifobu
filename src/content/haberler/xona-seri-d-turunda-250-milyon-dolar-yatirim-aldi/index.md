@@ -1,5 +1,5 @@
 ---
-title: "Xona, Seri D turunda 250 milyon dolar yatırım aldı"
+title: "Xona, Seri D Turunda 250 Milyon Dolar Yatırım Aldı"
 description: "Ticari uydu navigasyon altyapısı geliştiren Xona, Future Ventures liderliğinde gerçekleştirdiği Seri D turunda 250 milyon dolar yatırım topladı."
 date: 2026-10-23T00:20:59+03:00
 category: yatirimlar

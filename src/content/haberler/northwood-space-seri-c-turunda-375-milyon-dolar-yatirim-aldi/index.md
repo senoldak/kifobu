@@ -1,5 +1,5 @@
 ---
-title: "Northwood Space, Seri C turunda 375 milyon dolar yatırım aldı"
+title: "Northwood Space, Seri C Turunda 375 Milyon Dolar Yatırım Aldı"
 description: "Uydu yer istasyonları ağı kuran Amerikan girişim Northwood Space, 375 milyon dolar Seri C yatırımıyla değerlemesini 2 milyar dolara çıkardı."
 date: 2026-11-03T10:21:07+03:00
 category: yatirimlar

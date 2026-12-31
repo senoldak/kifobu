@@ -1,5 +1,5 @@
 ---
-title: "Pretxt, yapay zekâ ajanlarını denetleme platformu için 5 milyon dolar yatırım aldı"
+title: "Pretxt, Yapay Zekâ Ajanlarını Denetleme Platformu İçin 5 Milyon Dolar Yatırım Aldı"
 description: "Pretxt, yapay zekâ ajanlarının iş süreçlerindeki davranışlarını denetleyen kurumsal teknoloji platformu için tohum turunda 5 milyon dolar yatırım topladı."
 date: 2026-11-17T20:20:54+03:00
 category: yatirimlar

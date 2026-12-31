@@ -1,5 +1,5 @@
 ---
-title: "Hypersonica, Seri B turunda 100 milyon euro yatırım aldı"
+title: "Hypersonica, Seri B Turunda 100 Milyon Euro Yatırım Aldı"
 description: "İngiltere ve Almanya merkezli savunma girişimi Hypersonica, Seri B turunda 100 milyon euro yatırım topladı."
 date: 2026-11-03T22:21:03+03:00
 category: yatirimlar

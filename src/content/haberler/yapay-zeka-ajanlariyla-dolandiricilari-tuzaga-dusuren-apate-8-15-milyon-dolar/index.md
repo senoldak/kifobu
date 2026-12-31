@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ ajanlarıyla dolandırıcıları tuzağa düşüren Apate 8,15 milyon dolar aldı"
+title: "Yapay Zekâ Ajanlarıyla Dolandırıcıları Tuzağa Düşüren Apate 8,15 Milyon Dolar Aldı"
 description: "Sydney merkezli yapay zekâ girişimi Apate, dolandırıcılarla iletişime geçerek istihbarat toplayan ajanları için ağustos ayında tohum turunda 8,15 milyon dolar yatırım aldı."
 date: 2026-10-14T21:20:18+03:00
 category: yatirimlar

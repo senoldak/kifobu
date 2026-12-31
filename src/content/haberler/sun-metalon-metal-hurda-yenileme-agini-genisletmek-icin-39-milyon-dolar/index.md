@@ -1,5 +1,5 @@
 ---
-title: "Sun Metalon, metal hurda yenileme ağını genişletmek için 39 milyon dolar finansman sağladı"
+title: "Sun Metalon, Metal Hurda Yenileme Ağını Genişletmek İçin 39 Milyon Dolar Finansman Sağladı"
 description: "Sun Metalon, Amerika Birleşik Devletleri ve Japonya'daki operasyonlarını büyütmek amacıyla özkaynak finansmanı, borç ve devlet desteğinden oluşan 39 milyon dolarlık bir paket elde etti."
 date: 2026-12-05T08:21:02+03:00
 category: girisimler

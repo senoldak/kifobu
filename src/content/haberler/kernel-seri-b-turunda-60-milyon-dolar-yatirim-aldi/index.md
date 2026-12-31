@@ -1,5 +1,5 @@
 ---
-title: "KERNEL, Seri B turunda 60 milyon dolar yatırım aldı"
+title: "KERNEL, Seri B Turunda 60 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ ajan altyapısı sunan KERNEL, Lightspeed Venture Partners liderliğinde gerçekleştirilen Seri B turunda 600 milyon dolar değerleme üzerinden 60 milyon dolar yatırım topladı."
 date: 2026-12-03T00:20:55+03:00
 category: yatirimlar

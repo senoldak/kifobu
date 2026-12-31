@@ -1,5 +1,5 @@
 ---
-title: "Altyapı inşaat teknolojileri girişimi AI Clearing 32 milyon dolar topladı"
+title: "Altyapı İnşaat Teknolojileri Girişimi AI Clearing 32 Milyon Dolar Topladı"
 description: "İnşaat projelerinin ilerleyişini yapay zekâ ile takip eden AI Clearing, Seri B turunda 32 milyon dolar fon topladı."
 date: 2026-12-16T16:20:58+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Worker.ai, sesli yapay zekâ girişimi DeltaGen'i satın aldı"
+title: "Worker.ai, Sesli Yapay Zekâ Girişimi DeltaGen'i Satın Aldı"
 description: "Küçük işletmelere yönelik yapay zekâ tabanlı işletim sistemi sunan Worker.ai, Çekya merkezli DeltaGen girişimini bünyesine katarak Prag'daki mühendislik ekibini büyütmeyi planlıyor."
 date: 2026-11-12T16:20:55+03:00
 category: girisimler

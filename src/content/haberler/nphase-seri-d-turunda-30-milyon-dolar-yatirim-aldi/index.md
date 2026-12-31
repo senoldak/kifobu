@@ -1,5 +1,5 @@
 ---
-title: "nPhase, Seri D turunda 30 milyon dolar yatırım aldı"
+title: "nPhase, Seri D Turunda 30 Milyon Dolar Yatırım Aldı"
 description: "Klinik veri platformu nPhase, Viking Global Investors liderliğinde gerçekleştirilen Seri D turunda 30 milyon dolar yatırım topladı."
 date: 2026-11-04T00:21:07+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Sumary, 25 milyon dolar tohum yatırımı aldı"
+title: "Sumary, 25 Milyon Dolar Tohum Yatırımı Aldı"
 description: "Yapay zeka tabanlı muhasebe işletim sistemi Sumary, Singular liderliğinde 25 milyon dolar tohum yatırımı aldı."
 date: 2026-11-10T16:20:50+03:00
 category: yatirimlar

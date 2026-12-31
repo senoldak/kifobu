@@ -1,5 +1,5 @@
 ---
-title: "Robotik girişimi Reflection Robotics 12 milyon dolar yatırım aldı"
+title: "Robotik Girişimi Reflection Robotics 12 Milyon Dolar Yatırım Aldı"
 description: "Eski Nvidia ve Meta araştırmacıları tarafından kurulan Reflection Robotics, fabrikalardaki hassas montaj işlerini tek bir insan gösterisiyle öğrenen RM-1 modelini tanıttı ve 12 milyon dolar tohum yatırım aldığını açıkladı."
 date: 2026-12-11T20:20:52+03:00
 category: yatirimlar

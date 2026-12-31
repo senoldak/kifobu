@@ -1,5 +1,5 @@
 ---
-title: "Avrupa girişim ekosistemi temsilcileri EU Inc teklifinin geri çekilmesini istedi"
+title: "Avrupa Girişim Ekosistemi Temsilcileri EU Inc Teklifinin Geri Çekilmesini İstedi"
 description: "Startups for Europe ve EU-INC girişimi, Avrupa Birliği şirket statüsü teklifinin mevcut haliyle amacına hizmet etmediğini belirterek geri çekme çağrısında bulundu."
 date: 2026-11-19T16:20:59+03:00
 category: mevzuat

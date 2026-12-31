@@ -2,7 +2,7 @@
 date: 2026-11-23T08:00:00+03:00
 yaziTuru: analiz
 uretim: yazi-isleri
-title: "Türkiye'deki Ar-Ge harcamasının yarısından fazlası iki bölgede toplanıyor"
+title: "Türkiye'deki Ar-Ge Harcamasının Yarısından Fazlası İki Bölgede Toplanıyor"
 description: "Kişi başına Ar-Ge harcamasında Ankara, Türkiye ortalamasının 4,09 katına çıkarken en alttaki bölge ortalamanın 0,12 katında kalıyor. 2021–2024 arasında İstanbul'un payı artış gösterdi."
 category: analiz
 why_matters: "Ar-Ge harcamasının bölgelere dağılımı, ülke ortalamasının arkasındaki keskin farkları ve yoğunlaşmanın hangi ölçüde ne kadar belirginleştiğini ortaya koyuyor."
@@ -21,7 +21,7 @@ Yazı, Türkiye’nin 26 istatistiki bölgesinin hepsine bakıyor ve üç şey s
 
 ![Pay grafiği: İstanbul ve Ankara, Ar-Ge harcamasının yarısından fazlasını yapıyor: Pay: İstanbul (TR10): %33,36, Ankara (TR51): %27,82, Kocaeli bölgesi (TR42): %9,37, Bursa bölgesi (TR41): %4,85, İzmir (TR31): %4,29, Diğer bölgeler: %20,30.](./graf-1.svg)
 *Bölgenin Türkiye Ar-Ge harcamasındaki payı, yüzde; 2024 yılı. Kaynak: Eurostat.*
-## İki bölge, toplamın yarısından fazlası
+## İki Bölge, Toplamın Yarısından Fazlası
 
 Ar-Ge harcamasının bölgelere dağılımı eşit olmaktan çok uzak. İstanbul %33,36, Ankara %27,82 paya sahip. Üçüncü sırada TR42 var (Kocaeli, Sakarya, Düzce, Bolu, Yalova): %9,37. Ardından TR41 (Bursa, Eskişehir, Bilecik) %4,85 ve İzmir (TR31) %4,29 geliyor. İlk beş bölgenin toplamı %79,70; geri kalan bölgelerin toplamı %20,30. Tutar olarak bu, İstanbul’da 217,46 milyar TL, Ankara’da 181,31 milyar TL, TR42’de 61,09 milyar TL, TR41’de 31,64 milyar TL ve İzmir’de 27,97 milyar TL demek.
 
@@ -29,7 +29,7 @@ Payı en düşük üç bölge birbirine yakın: TR82 (Kastamonu, Çankırı, Sin
 
 Tek başına bu karşılaştırma eksik kalıyor, çünkü bölgeler eşit büyüklükte değil. İstanbul, Ankara ve İzmir tek ilden oluşuyor; TR42 beş ilden, TR41 üç ilden. Toplam harcama büyük bir bölgenin büyüklüğünü de taşıyor. Bu yüzden ikinci ölçüye, kişi başına harcamaya bakmak gerekiyor.
 
-## Kişi başına bakınca sıra değişiyor
+## Kişi Başına Bakınca Sıra Değişiyor
 
 Kişi başına Ar-Ge harcamasında Ankara ilk sırada ve fark büyük. 2024 yılında Ankara’da 878,25 euro, TR42’de 404,98 euro, İstanbul’da 390,46 euro. Ardından TR41 (204,10 euro) ve İzmir (175,53 euro) geliyor. Türkiye ortalaması 214,63 euro. Yani yalnızca üç bölge ortalamanın üzerinde: Ankara, TR42 ve İstanbul.
 
@@ -43,7 +43,7 @@ Sıranın öbür ucunda TRC3 (24,79 euro), TRC2 (Şanlıurfa, Diyarbakır; 31,83
 
 ![Çubuk grafik: Kişi başına Ar-Ge harcaması Ankara’da Türkiye ortalamasının dört katından fazla: Kişi başına harcama: Ankara (TR51): 878, Kocaeli bölgesi (TR42): 405, İstanbul (TR10): 390, Bursa bölgesi (TR41): 204, İzmir (TR31): 176, Türkiye: 215, Gaziantep bölgesi (TRC1): 51, Van bölgesi (TRB2): 45, Hatay bölgesi (TR63): 36, Şanlıurfa bölgesi (TRC2): 32, Mardin bölgesi (TRC3): 25.](./graf-2.svg)
 *Kişi başına Ar-Ge harcaması; ilk beş bölge, Türkiye ortalaması ve son beş bölge; 2024 yılı. Kaynak: Eurostat.*
-## Nüfus payı ile harcama payı
+## Nüfus Payı ile Harcama Payı
 
 Toplam harcama ile kişi başına harcamayı birbirine bağlamanın bir yolu var: her bölgenin nüfus payını harcama payıyla karşılaştırmak. Eurostat’ın nüfus verisine göre 1 Ocak 2024 itibarıyla İstanbul Türkiye nüfusunun %18,34’ünü, Ankara %6,80’ini barındırıyor. Harcama payları ise %33,36 ve %27,82. İki bölgenin toplam nüfus payı %25,14, harcama payı %61,18; aradaki fark 36,04 puan.
 
@@ -62,7 +62,7 @@ Tablo üç grup gösteriyor. İstanbul, Ankara ve TR42’de harcama payı nüfus
 
 ![Halter grafik: İstanbul ve Ankara’nın harcama payı nüfus paylarının çok üzerinde, diğer bölgelerinki altında: Nüfus payı: İstanbul (TR10): %18,34, Ankara (TR51): %6,80, Kocaeli bölgesi (TR42): %4,97, Bursa bölgesi (TR41): %5,10, İzmir (TR31): %5,25, Diğer bölgeler: %59,54; Harcama payı: İstanbul (TR10): %33,36, Ankara (TR51): %27,82, Kocaeli bölgesi (TR42): %9,37, Bursa bölgesi (TR41): %4,85, İzmir (TR31): %4,29, Diğer bölgeler: %20,30.](./graf-3.svg)
 *Bölgenin Türkiye nüfusundaki ve Ar-Ge harcamasındaki payı, yüzde; 2024 yılı. Kaynak: Eurostat.*
-## Üç yılda yoğunlaşma arttı mı?
+## Üç Yılda Yoğunlaşma Arttı mı?
 
 Bölgesel Ar-Ge tablosunda veri 2021 yılında başlıyor; bu yüzden karşılaştırma üç yıllık: 2021–2024. Tablo, ilk beş bölgenin ve diğer bölgelerin payını gösteriyor.
 
@@ -83,7 +83,7 @@ Ama artış düz bir çizgi değil. İki bölgenin birleşik payı 2021 yılınd
 
 ![Eğim grafiği: İstanbul’un payı üç yılda arttı, Ankara’nın ve diğer bölgelerin payı geriledi: 2021 yılı: İstanbul: %29,69, Ankara: %28,17, Kocaeli bölgesi: %9,17, Bursa bölgesi: %5,90, İzmir: %4,11, Diğer bölgeler: %22,96; 2024 yılı: İstanbul: %33,36, Ankara: %27,82, Kocaeli bölgesi: %9,37, Bursa bölgesi: %4,85, İzmir: %4,29, Diğer bölgeler: %20,30.](./graf-4.svg)
 *Bölgenin Türkiye Ar-Ge harcamasındaki payı, yüzde. Kaynak: Eurostat.*
-## Harcamayı kim yapıyor?
+## Harcamayı Kim Yapıyor?
 
 Eurostat Ar-Ge harcamasını yürütücü sektöre göre de ayırıyor: işletme sektörü, yükseköğretim sektörü ve kamu kurumları sektörü. Bölgelerin harcama bileşimi birbirinden farklı.
 
@@ -105,7 +105,7 @@ Eurostat bölgesel personel değerlerini tahmin işaretiyle (“e”) yayımlıy
 
 ![Çubuk grafik: Personel başına Ar-Ge harcaması gösterilen bölgeler arasında Ankara’da en yüksek: Personel başına harcama: Ankara (TR51): 2,85 milyon TL, Kocaeli bölgesi (TR42): 2,14 milyon TL, Türkiye: 2,10 milyon TL, İstanbul (TR10): 2,01 milyon TL, Bursa bölgesi (TR41): 1,89 milyon TL, İzmir (TR31): 1,61 milyon TL.](./graf-5.svg)
 *Tam zaman eşdeğer Ar-Ge personeli başına harcama; ilk beş bölge ve Türkiye; 2024 yılı. Kaynak: Eurostat.*
-## GSYH’ye oran ve dört ölçünün özeti
+## GSYH’ye Oran ve Dört Ölçünün Özeti
 
 Üçüncü ölçü, bölgenin Ar-Ge harcamasının kendi gayrisafi yurt içi hasılasına (GSYH) oranı. Türkiye’de bu oran 2021 yılında %1,37, 2024 yılında %1,46. Ankara’da 2021 yılında %4,30, 2024 yılında %3,88; yani 0,42 puan düştü, ama oran yine Türkiye ortalamasından %165,75 yüksek. İstanbul’da %1,37’den %1,67’ye, TR42’de %1,94’ten %2,21’e çıktı. TR41’de %1,47’den %1,38’e indi; İzmir’de %0,90’dan %1,09’a çıktı.
 
@@ -117,7 +117,7 @@ Dört ölçüye birlikte bakınca Ankara aynı yerde duruyor: toplam harcamada i
 
 Yoğunlaşma dört ölçüde de görünüyor, ama genişliği ölçüye göre değişiyor. Harcama payının %61,18 olduğu iki bölgede nüfus payı %25,14; kişi başına oran Ankara’da Türkiye ortalamasının 4,09 katı; GSYH’ye oran Ankara’da %3,88, Türkiye’de %1,46.
 
-## Ortalamanın ve payın başka okunuşları
+## Ortalamanın ve Payın Başka Okunuşları
 
 Veriyi yorumlarken dört noktayı göz önünde bulundurmak gerekiyor:
 
@@ -129,13 +129,13 @@ Veriyi yorumlarken dört noktayı göz önünde bulundurmak gerekiyor:
 
 Son olarak harcamanın nerede kaydedildiği belirsiz. Tablo, bölge paylarının harcamanın fiilen yapıldığı yere göre mi yoksa harcamayı yapan kurumun merkezine göre mi hesaplandığını göstermiyor.
 
-## Ölçüm sınırları
+## Ölçüm Sınırları
 
 Birkaç sınır var. Bölgesel Ar-Ge verisi bu tabloda yalnızca 2021 yılından itibaren yayımlanıyor; daha uzun bir seri olmadığı için on yıllık bir eğilimden söz edilemez. Bölgesel personel değerleri tahmin işaretli. Üç yıllık fark (2021–2024) bir eğilim değil, iki yıl arasındaki net değişimi gösteriyor; arada iniş çıkış olabiliyor ve olmuş.
 
 Bir sınır daha: bölgeler birden çok ilden oluşabiliyor. Uzun adlı bölgelerde (örneğin TR42) tek bir ilin payı ayrı görünmüyor. Bu yüzden bu yazıda tek bir ile ait pay rakamı yok; yalnızca bölgelerin payı var.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Veri, Eurostat’ın bölgesel Ar-Ge harcaması (rd_e_gerdreg) ve bölgesel Ar-Ge personeli (rd_p_persreg) tablolarından çekildi. Harcama, ulusal para (milyon TL) cinsinden alındı; bölge payları, bölge harcamasının Türkiye toplamına bölünmesiyle bulundu. Kişi başına euro, GSYH oranı ve sektör payları Eurostat’ın kendi göstergeleridir; biz bu üçünü yeniden hesaplamadık. Personel başına harcama, bölgenin harcamasının aynı bölgenin tam zaman eşdeğer personeline bölünmesiyle, iki ondalığa yuvarlanarak hesaplandı.
 

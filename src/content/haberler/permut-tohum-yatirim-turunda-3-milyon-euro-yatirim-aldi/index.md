@@ -1,5 +1,5 @@
 ---
-title: "Permut, tohum yatırım turunda 3 milyon euro yatırım aldı"
+title: "Permut, Tohum Yatırım Turunda 3 Milyon Euro Yatırım Aldı"
 description: "Barselona merkezli yapay zekâ girişimi Permut, e-ticaret markalarına yönelik geliştirdiği yapay zekâ asistanlarını büyütmek amacıyla 3 milyon euro tutarında tohum yatırımı topladı."
 date: 2026-11-25T10:20:56+03:00
 category: yatirimlar

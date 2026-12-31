@@ -1,5 +1,5 @@
 ---
-title: "Kalshi 1 milyar dolar yatırımla değerlemesini 40 milyar dolara çıkardı"
+title: "Kalshi 1 Milyar Dolar Yatırımla Değerlemesini 40 Milyar Dolara Çıkardı"
 description: "New York merkezli etkinlik sözleşmeleri borsası Kalshi, Sequoia ve Wellington liderliğindeki yatırım turunda 1 milyar dolar sermaye topladı."
 date: 2026-10-29T18:21:00+03:00
 category: yatirimlar

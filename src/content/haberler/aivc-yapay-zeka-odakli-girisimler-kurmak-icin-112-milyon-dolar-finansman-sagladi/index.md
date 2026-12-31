@@ -1,5 +1,5 @@
 ---
-title: "AIVC, yapay zekâ odaklı girişimler kurmak için 112 milyon dolar finansman sağladı"
+title: "AIVC, Yapay Zekâ Odaklı Girişimler Kurmak İçin 112 Milyon Dolar Finansman Sağladı"
 description: "Yapay zekâ odaklı AIVC, gizlilik modundan çıkarak 112 milyon dolarlık stratejik destek elde ettiğini duyurdu."
 date: 2026-11-24T06:20:52+03:00
 category: yatirimlar

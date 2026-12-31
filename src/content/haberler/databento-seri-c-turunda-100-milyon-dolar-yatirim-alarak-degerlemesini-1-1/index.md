@@ -1,5 +1,5 @@
 ---
-title: "Databento, Seri C turunda 100 milyon dolar yatırım alarak değerlemesini 1,1 milyar dolara çıkardı"
+title: "Databento, Seri C Turunda 100 Milyon Dolar Yatırım Alarak Değerlemesini 1,1 Milyar Dolara Çıkardı"
 description: "Finansal piyasa verileri platformu Databento, Seri C yatırım turunda 100 milyon dolar fon topladı. Şirket, bu yatırımla birlikte 1,1 milyar dolar değerlemeye ulaştı."
 date: 2026-11-13T00:20:53+03:00
 category: yatirimlar

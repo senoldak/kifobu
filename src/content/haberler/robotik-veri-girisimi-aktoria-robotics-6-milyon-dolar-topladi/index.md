@@ -1,5 +1,5 @@
 ---
-title: "Robotik veri girişimi Aktoria Robotics 6 milyon dolar topladı"
+title: "Robotik Veri Girişimi Aktoria Robotics 6 Milyon Dolar Topladı"
 description: "Robotik sistemlerin eğitimi için gerçek dünya verisi toplayan Aktoria Robotics, tohum yatırım turunda 6 milyon dolar fon aldı."
 date: 2026-12-15T22:21:04+03:00
 category: yatirimlar

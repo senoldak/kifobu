@@ -1,5 +1,5 @@
 ---
-title: "Bercan Kılıç'ın kurduğu microagi altı ayda 100 milyon dolar ARR'ı aştı"
+title: "Bercan Kılıç'ın Kurduğu Microagi Altı Ayda 100 Milyon Dolar ARR'ı Aştı"
 description: "Yaz aylarında büyük bir tohum turu yapan yapay zekâ girişimi microagi, ilk ürününün lansmanından bu yana geçen kısa sürede önemli bir gelir eşiğini geride bıraktı."
 date: 2026-10-13T01:20:26+03:00
 category: yapay-zeka

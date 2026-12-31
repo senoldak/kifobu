@@ -1,5 +1,5 @@
 ---
-title: "Tıbbi teknoloji girişimi Nyra Medical, seri B turunda 77 milyon dolar topladı"
+title: "Tıbbi Teknoloji Girişimi Nyra Medical, Seri B Turunda 77 Milyon Dolar Topladı"
 description: "Klinik aşamadaki tıbbi teknoloji şirketi Nyra Medical, mitral kapak onarım teknolojisini geliştirmek üzere gerçekleştirdiği Seri B finansman turunu 77 milyon dolarla tamamladı."
 date: 2026-12-16T06:20:49+03:00
 category: yatirimlar

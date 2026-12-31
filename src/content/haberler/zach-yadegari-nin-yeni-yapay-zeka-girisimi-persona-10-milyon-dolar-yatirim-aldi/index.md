@@ -1,5 +1,5 @@
 ---
-title: "Zach Yadegari'nin yeni yapay zekâ girişimi Persona 10 milyon dolar yatırım aldı"
+title: "Zach Yadegari'nin Yeni Yapay Zekâ Girişimi Persona 10 Milyon Dolar Yatırım Aldı"
 description: "Cal AI'ın kurucularından Zach Yadegari'nin yeni yapay zekâ girişimi Persona, kişisel yapay zekâ asistanı ve giyilebilir bilekliği için yatırım topladı."
 date: 2026-10-11T23:19:01+03:00
 category: yatirimlar

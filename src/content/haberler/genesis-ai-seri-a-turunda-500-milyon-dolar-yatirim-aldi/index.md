@@ -1,5 +1,5 @@
 ---
-title: "Genesis AI, Seri A turunda 500 milyon dolar yatırım aldı"
+title: "Genesis AI, Seri A Turunda 500 Milyon Dolar Yatırım Aldı"
 description: "Genesis AI, 3,5 milyar dolar değerleme üzerinden aldığı 500 milyon dolarlık Seri A yatırımıyla genel amaçlı robotu Eno'nun üretimini ve kullanım alanlarını genişletmeyi hedefliyor."
 date: 2026-11-17T22:20:54+03:00
 category: yatirimlar

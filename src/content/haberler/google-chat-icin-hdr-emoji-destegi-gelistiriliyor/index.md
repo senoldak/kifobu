@@ -1,5 +1,5 @@
 ---
-title: "Google Chat için HDR emoji desteği geliştiriliyor"
+title: "Google Chat İçin HDR Emoji Desteği Geliştiriliyor"
 description: "Gmail uygulamasının kodlarında ortaya çıkan ipuçlarına göre Google, Chat uygulamasına HDR emoji desteği getirmeye hazırlanıyor."
 date: 2026-10-11T04:01:33+03:00
 category: gundem

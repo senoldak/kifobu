@@ -1,5 +1,5 @@
 ---
-title: "Fractile, Seri C turunda 577 milyon sterlin yatırım aldı"
+title: "Fractile, Seri C Turunda 577 Milyon Sterlin Yatırım Aldı"
 description: "Londra merkezli çip girişimi Fractile, resmi kayıtlara göre eylül ayından bu yana yürüttüğü Seri C turunda 577 milyon sterlin topladı."
 date: 2026-10-30T10:20:58+03:00
 category: yatirimlar

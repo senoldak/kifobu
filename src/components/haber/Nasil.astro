@@ -54,7 +54,7 @@ const ajan = (id: string) => AJANLAR[id as keyof typeof AJANLAR];
       <summary>
         <span class="isaret" aria-hidden="true" set:html={tohumIsaretiSvg({ boyut: 120, kucuk: true })} />
         <span class="sum">
-          <span class="bas">{sahip || dizi ? 'Bu yazı nasıl hazırlandı' : 'Bu haber nasıl hazırlandı'}</span>
+          <span class="bas">{sahip || dizi ? 'Bu Yazı Nasıl Hazırlandı' : 'Bu Haber Nasıl Hazırlandı'}</span>
           <span class="kisa">{kisa}</span>
           {olgu.length > 0 && (
             <span class="olgu">

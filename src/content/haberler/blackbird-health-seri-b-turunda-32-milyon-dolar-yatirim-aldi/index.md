@@ -1,5 +1,5 @@
 ---
-title: "Blackbird Health, Seri B turunda 32 milyon dolar yatırım aldı"
+title: "Blackbird Health, Seri B Turunda 32 Milyon Dolar Yatırım Aldı"
 description: "Çocuk ve ergenlere yönelik ruh sağlığı hizmetleri sunan Blackbird Health, Seri B turunda 32 milyon dolar yatırım topladı."
 date: 2026-12-04T16:20:49+03:00
 category: yatirimlar

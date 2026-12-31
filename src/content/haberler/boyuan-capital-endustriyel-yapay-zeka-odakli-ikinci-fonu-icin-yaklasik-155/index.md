@@ -1,5 +1,5 @@
 ---
-title: "Boyuan Capital, endüstriyel yapay zekâ odaklı ikinci fonu için yaklaşık 155 milyon dolar topladı"
+title: "Boyuan Capital, Endüstriyel Yapay Zekâ Odaklı İkinci Fonu İçin Yaklaşık 155 Milyon Dolar Topladı"
 description: "Boyuan Capital, endüstriyel yapay zekâ ve gelişmiş üretim teknolojilerine odaklanan 1,1 milyar RMB tutarındaki ikinci fonunun kapanışını gerçekleştirdi."
 date: 2026-11-17T20:20:54+03:00
 category: yatirimlar

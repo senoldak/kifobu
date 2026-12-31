@@ -1,5 +1,5 @@
 ---
-title: "Anthropic'ten girişimlere 45 bin dolara varan teknoloji desteği"
+title: "Anthropic'ten Girişimlere 45 Bin Dolara Varan Teknoloji Desteği"
 description: "Anthropic, Claude Startups programı kapsamında girişimcilere farklı teknoloji araçlarında toplam 45 bin dolara varan ücretsiz kullanım, kredi ve indirim avantajları sunuyor."
 date: 2026-10-12T01:21:05+03:00
 category: girisimler

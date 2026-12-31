@@ -1,5 +1,5 @@
 ---
-title: "OOAK, tohum turunda 3,7 milyon dolar yatırım aldı"
+title: "OOAK, Tohum Turunda 3,7 Milyon Dolar Yatırım Aldı"
 description: "Paris ve San Francisco merkezli veri girişimi OOAK, tohum turunda 3,7 milyon dolar yatırım alarak yıllık 100 milyon dolar gelir oranını aştığını açıkladı."
 date: 2026-12-02T08:20:49+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Mistral AI, Seri D turunda Deutsche Telekom'dan 100 milyon euro yatırım aldı"
+title: "Mistral AI, Seri D Turunda Deutsche Telekom'dan 100 Milyon Euro Yatırım Aldı"
 description: "Deutsche Telekom'un yatırım kolu T.Capital, Avrupa merkezli yapay zekâ girişimi Mistral AI'ın Seri D turuna 100 milyon euro aktardı."
 date: 2026-11-19T12:20:49+03:00
 category: yatirimlar

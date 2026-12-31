@@ -1,5 +1,5 @@
 ---
-title: "South East Angels, Regional Angels Programme kapsamında 2 milyon sterlin yatırım aldı"
+title: "South East Angels, Regional Angels Programme Kapsamında 2 Milyon Sterlin Yatırım Aldı"
 description: "British Business Bank, Regional Angels Programme dahilinde South East Angels'a 2 milyon sterlin tutarında kaynak aktaracağını açıkladı."
 date: 2026-11-04T12:20:52+03:00
 category: yatirimlar

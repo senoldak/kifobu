@@ -1,5 +1,5 @@
 ---
-title: "The Fourth Law ve Odd Systems'den termal sensör girişimi"
+title: "The Fourth Law ve Odd Systems'den Termal Sensör Girişimi"
 description: "The Fourth Law ve Odd Systems, termal sensör üretim kapasitesini artırmak amacıyla Project Foundation girişimini başlattı."
 date: 2026-10-11T23:19:01+03:00
 category: girisimler

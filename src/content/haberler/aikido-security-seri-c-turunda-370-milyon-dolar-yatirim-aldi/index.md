@@ -1,5 +1,5 @@
 ---
-title: "Aikido Security, Seri C turunda 370 milyon dolar yatırım aldı"
+title: "Aikido Security, Seri C Turunda 370 Milyon Dolar Yatırım Aldı"
 description: "Belçika merkezli siber güvenlik girişimi Aikido Security, değerlemesini 4 milyar dolara çıkardığı Seri C turunda 370 milyon dolar topladı."
 date: 2026-12-04T00:20:54+03:00
 category: yatirimlar

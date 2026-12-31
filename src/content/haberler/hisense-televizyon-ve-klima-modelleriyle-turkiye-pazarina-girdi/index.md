@@ -1,5 +1,5 @@
 ---
-title: "Hisense televizyon ve klima modelleriyle Türkiye pazarına girdi"
+title: "Hisense Televizyon ve Klima Modelleriyle Türkiye Pazarına Girdi"
 description: "Tüketici elektroniği üreticisi Hisense, İstanbul'da düzenlediği etkinlikle Türkiye pazarına giriş yaptığını duyurdu."
 date: 2026-10-11T00:39:23+03:00
 category: gundem

@@ -1,5 +1,5 @@
 ---
-title: "Linq, AI temsilcileri altyapısını geliştirmek için 90 milyon dolar yatırım aldı"
+title: "Linq, AI Temsilcileri Altyapısını Geliştirmek İçin 90 Milyon Dolar Yatırım Aldı"
 description: "Müşteri odaklı AI temsilcileri için altyapı platformu sunan Linq, Andreessen Horowitz liderliğinde düzenlenen finansman turunda 90 milyon dolar kaynak sağladı."
 date: 2026-11-19T22:20:51+03:00
 category: yatirimlar

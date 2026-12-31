@@ -1,5 +1,5 @@
 ---
-title: "Robotik girişimi microagi, yetenek yönetimi şirketi Atlas Venture Partners'ı satın aldı"
+title: "Robotik Girişimi Microagi, Yetenek Yönetimi Şirketi Atlas Venture Partners'ı Satın Aldı"
 description: "Bercan Kılıç tarafından kurulan microagi, Avrupa ve ABD merkezli danışmanlık firması Atlas Venture Partners'ı bünyesine kattı."
 date: 2026-12-04T12:20:50+03:00
 category: girisimler

@@ -1,5 +1,5 @@
 ---
-title: "Trustly, 60 milyon dolar yatırım aldı"
+title: "Trustly, 60 Milyon Dolar Yatırım Aldı"
 description: "İsveç merkezli açık bankacılık girişimi Trustly, mevcut hissedarlarının katılımıyla 60 milyon dolar tutarında yeni bir finansman turunu tamamladı."
 date: 2026-11-24T22:20:49+03:00
 category: yatirimlar

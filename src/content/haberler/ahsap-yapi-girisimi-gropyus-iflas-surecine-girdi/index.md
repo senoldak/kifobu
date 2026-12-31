@@ -1,5 +1,5 @@
 ---
-title: "Ahşap yapı girişimi Gropyus iflas sürecine girdi"
+title: "Ahşap Yapı Girişimi Gropyus İflas Sürecine Girdi"
 description: "Viyana merkezli Gropyus, 440 milyon euroyu aşan finansmana rağmen 50 milyon euroluk nakit ihtiyacını karşılayamayarak iflas başvurusunda bulunma kararı aldı."
 date: 2026-12-30T20:20:54+03:00
 category: girisimler

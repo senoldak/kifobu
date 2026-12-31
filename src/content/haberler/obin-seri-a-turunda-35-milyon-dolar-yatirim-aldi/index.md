@@ -1,5 +1,5 @@
 ---
-title: "Obin, Seri A turunda 35 milyon dolar yatırım aldı"
+title: "Obin, Seri A Turunda 35 Milyon Dolar Yatırım Aldı"
 description: "Finansal kuruluşlar için yapay zekâ ajanları geliştiren Obin, Seri A ve önceki turları kapsayan süreçte 35 milyon dolar yatırım topladı."
 date: 2026-12-08T22:20:50+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Donanım girişimi BVIO 22 milyon dolar topladı"
+title: "Donanım Girişimi BVIO 22 Milyon Dolar Topladı"
 description: "Hong Kong merkezli BVIO Technology, bilgisayarlara entegre çalışan yapay zekâ cihazı Violoop X'in üretimi için 22 milyon dolar topladı."
 date: 2026-12-15T22:21:04+03:00
 category: yatirimlar

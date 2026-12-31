@@ -1,5 +1,5 @@
 ---
-title: "Windward Bio, Nasdaq halka arzında 225 milyon dolar gelir elde etti"
+title: "Windward Bio, Nasdaq Halka Arzında 225 Milyon Dolar Gelir Elde Etti"
 description: "İsviçre merkezli biyoteknoloji şirketi Windward Bio, hisse başına 17 dolar fiyatla yaptığı halka arzda 225 milyon dolar gelir sağladı ve ilk işlem gününü 1,69 milyar dolar piyasa değeriyle tamamladı."
 date: 2026-11-16T18:20:55+03:00
 category: girisimler

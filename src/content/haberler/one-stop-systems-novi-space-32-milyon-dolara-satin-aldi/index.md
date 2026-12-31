@@ -1,5 +1,5 @@
 ---
-title: "One Stop Systems, Novi Space'i 32 milyon dolara satın aldı"
+title: "One Stop Systems, Novi Space'i 32 Milyon Dolara Satın Aldı"
 description: "One Stop Systems, uzay teknolojileri geliştiren Novi Space'i 32 milyon dolar karşılığında satın alarak yapay zekâ çözümlerini yörüngeye taşıyor."
 date: 2026-12-15T20:20:50+03:00
 category: girisimler

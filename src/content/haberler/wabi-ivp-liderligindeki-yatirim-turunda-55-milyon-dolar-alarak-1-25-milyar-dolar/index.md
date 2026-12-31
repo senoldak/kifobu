@@ -1,5 +1,5 @@
 ---
-title: "Wabi, IVP liderliğindeki yatırım turunda 55 milyon dolar alarak 1,25 milyar dolar değerlemeye ulaştı"
+title: "Wabi, IVP Liderliğindeki Yatırım Turunda 55 Milyon Dolar Alarak 1,25 Milyar Dolar Değerlemeye Ulaştı"
 description: "Replika'nın kurucusunun yeni girişimi Wabi, yapay zekâ mesajlaşma uygulamasını geliştirmek ve büyümek üzere 55 milyon dolar yatırım topladı."
 date: 2026-10-30T12:20:57+03:00
 category: yatirimlar

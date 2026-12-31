@@ -1,5 +1,5 @@
 ---
-title: "Girişim ekosistemi fonları 2026 yılında 10,2 milyar dolara ulaştı"
+title: "Girişim Ekosistemi Fonları 2026 Yılında 10,2 Milyar Dolara Ulaştı"
 description: "2026 yılında kurulan veya fon toplama eşiklerine ulaşan 60 fonun toplam büyüklüğü 10,2 milyar doları bulurken, yapay zekâ ve derin teknoloji öne çıkan alanlar oldu"
 date: 2026-12-08T10:20:49+03:00
 category: analiz

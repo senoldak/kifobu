@@ -1,5 +1,5 @@
 ---
-title: "Light Frame, tohum turunda 5,1 milyon dolar yatırım aldı"
+title: "Light Frame, Tohum Turunda 5,1 Milyon Dolar Yatırım Aldı"
 description: "Özel bankacılık yazılımları sunan Light Frame, Fortino Ventures liderliğindeki aşırı talep gören tohum turunda 5,1 milyon dolar topladı."
 date: 2026-11-11T00:20:49+03:00
 category: yatirimlar

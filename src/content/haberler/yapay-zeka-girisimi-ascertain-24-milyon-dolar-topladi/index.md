@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ girişimi Ascertain 24 milyon dolar topladı"
+title: "Yapay Zekâ Girişimi Ascertain 24 Milyon Dolar Topladı"
 description: "Ascertain, Deerfield Management, Alive VC ve Atlas Health Venture'dan 24 milyon dolar yatırım aldı."
 date: 2026-12-11T00:20:55+03:00
 category: yatirimlar

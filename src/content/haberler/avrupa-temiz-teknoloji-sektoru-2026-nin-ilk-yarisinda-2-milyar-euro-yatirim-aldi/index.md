@@ -1,5 +1,5 @@
 ---
-title: "Avrupa temiz teknoloji sektörü 2026'nın ilk yarısında 2 milyar euro yatırım aldı"
+title: "Avrupa Temiz Teknoloji Sektörü 2026'nın İlk Yarısında 2 Milyar Euro Yatırım Aldı"
 description: "Avrupa genelinde temiz teknoloji girişimleri, 2026'nın ilk altı ayında yaklaşık 2 milyar euro finansman sağladı; İsveç, yeşil çelik üretimine yönelik büyük yatırımlarla lider konumda yer aldı."
 date: 2026-12-04T18:20:59+03:00
 category: analiz

@@ -1,5 +1,5 @@
 ---
-title: "Fotonik test girişimi Havuja Solutions 3 milyon euro yatırım aldı"
+title: "Fotonik Test Girişimi Havuja Solutions 3 Milyon Euro Yatırım Aldı"
 description: "Tampere merkezli derin teknoloji girişimi Havuja Solutions, fotonik bileşenlerin üretim test süreçlerini otomatize eden Runko platformunu ölçeklendirmek için tohum turunda 3 milyon euro topladı."
 date: 2026-12-16T18:21:11+03:00
 category: yatirimlar

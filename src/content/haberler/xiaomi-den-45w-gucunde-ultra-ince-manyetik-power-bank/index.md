@@ -1,5 +1,5 @@
 ---
-title: "Xiaomi'den 45W gücünde ultra ince manyetik power bank"
+title: "Xiaomi'den 45W Gücünde Ultra İnce Manyetik Power Bank"
 description: "Xiaomi, 10.000 mAh kapasiteye sahip yeni taşınabilir şarj cihazını tanıttı. Alüminyum gövdesi ve ince tasarımıyla öne çıkan model, silikon-karbon batarya teknolojisi kullanıyor."
 date: 2026-10-11T19:25:12+03:00
 category: donanim

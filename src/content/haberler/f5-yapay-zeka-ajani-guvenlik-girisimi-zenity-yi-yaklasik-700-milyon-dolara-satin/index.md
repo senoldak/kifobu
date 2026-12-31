@@ -1,5 +1,5 @@
 ---
-title: "F5, yapay zekâ ajanı güvenlik girişimi Zenity'yi yaklaşık 700 milyon dolara satın alıyor"
+title: "F5, Yapay Zekâ Ajanı Güvenlik Girişimi Zenity'yi Yaklaşık 700 Milyon Dolara Satın Alıyor"
 description: "F5, yapay zekâ ajanlarının güvenliğini sağlayan Zenity'yi yaklaşık 700 milyon dolar karşılığında satın almak için anlaşmaya vardı."
 date: 2026-12-06T08:20:55+03:00
 category: girisimler

@@ -1,5 +1,5 @@
 ---
-title: "Innovation X Advisors, 1 milyar dolar hedefli savunma teknolojileri fonu kurdu"
+title: "Innovation X Advisors, 1 Milyar Dolar Hedefli Savunma Teknolojileri Fonu Kurdu"
 description: "Innovation X Advisors, yazılım, otonomi ve yapay zekâ odaklı geç aşama savunma teknolojileri için 1 milyar dolar hedefli yeni fonunu duyurdu."
 date: 2026-12-02T00:20:49+03:00
 category: yatirimlar

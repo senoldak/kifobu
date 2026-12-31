@@ -1,5 +1,5 @@
 ---
-title: "Solink, 100 milyon doların üzerinde yatırım aldı"
+title: "Solink, 100 Milyon Doların Üzerinde Yatırım Aldı"
 description: "Yapay zekâ destekli görsel zeka girişimi Solink, Vertu Capital liderliğindeki yatırım turunda 100 milyon doların üzerinde fon sağladı."
 date: 2026-10-29T16:21:02+03:00
 category: yatirimlar

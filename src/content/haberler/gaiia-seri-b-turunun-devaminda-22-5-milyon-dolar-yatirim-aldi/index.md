@@ -1,5 +1,5 @@
 ---
-title: "Gaiia, Seri B turunun devamında 22,5 milyon dolar yatırım aldı"
+title: "Gaiia, Seri B Turunun Devamında 22,5 Milyon Dolar Yatırım Aldı"
 description: "Telekom yazılımı girişimi Gaiia, Seri B turunun ek yatırımıyla 22,5 milyon dolar topladı ve toplam finansmanını yaklaşık 88,5 milyon dolara çıkırdı."
 date: 2026-12-01T18:20:58+03:00
 category: yatirimlar

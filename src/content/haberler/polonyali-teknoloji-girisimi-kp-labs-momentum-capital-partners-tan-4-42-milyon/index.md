@@ -1,5 +1,5 @@
 ---
-title: "Polonyalı teknoloji girişimi KP Labs, Momentum Capital Partners'tan 4,42 milyon euro yatırım aldı"
+title: "Polonyalı Teknoloji Girişimi KP Labs, Momentum Capital Partners'tan 4,42 Milyon Euro Yatırım Aldı"
 description: "Uydu verilerinin yörüngede yapay zekayla işlenmesine yönelik çözümler geliştiren KP Labs, yeni finansmanla ar-ge çalışmalarını ve donanım seri üretimine geçiş süreçlerini hızlandıracak."
 date: 2026-10-14T15:21:01+03:00
 category: yatirimlar

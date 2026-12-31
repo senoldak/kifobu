@@ -1,5 +1,5 @@
 ---
-title: "Shekel Mobility, 40 milyon dolar finansman sağladı"
+title: "Shekel Mobility, 40 Milyon Dolar Finansman Sağladı"
 description: "Afrika'da otomotiv bayilerine finansal altyapı sunan Shekel Mobility, SixPoint Capital ve finans kurumlarından toplam 40 milyon dolar finansman temin etti."
 date: 2026-12-07T16:20:49+03:00
 category: yatirimlar

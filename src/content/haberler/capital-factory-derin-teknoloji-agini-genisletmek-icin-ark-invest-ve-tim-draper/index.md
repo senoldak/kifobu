@@ -1,5 +1,5 @@
 ---
-title: "Capital Factory, derin teknoloji ağını genişletmek için ARK Invest ve Tim Draper ile ortaklık kurdu"
+title: "Capital Factory, Derin Teknoloji Ağını Genişletmek İçin ARK Invest ve Tim Draper ile Ortaklık Kurdu"
 description: "Capital Factory, derin teknoloji alanındaki girişimleri desteklemek amacıyla ARK Invest ve Tim Draper'ı All Access 2027 programına dahil etti."
 date: 2026-10-30T20:21:00+03:00
 category: girisimler

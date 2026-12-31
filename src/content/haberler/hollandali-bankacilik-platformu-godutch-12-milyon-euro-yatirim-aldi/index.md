@@ -1,5 +1,5 @@
 ---
-title: "Hollandalı bankacılık platformu GoDutch 12 milyon euro yatırım aldı"
+title: "Hollandalı Bankacılık Platformu GoDutch 12 Milyon Euro Yatırım Aldı"
 description: "Girişimciler için bankacılık çözümleri sunan GoDutch, Seri A turunda 12 milyon euro yatırım topladı. Şirket, bu kaynağı kendi ödeme altyapısını geliştirmek ve Avrupa pazarına açılmak için kullanacak."
 date: 2026-12-18T14:20:56+03:00
 category: yatirimlar

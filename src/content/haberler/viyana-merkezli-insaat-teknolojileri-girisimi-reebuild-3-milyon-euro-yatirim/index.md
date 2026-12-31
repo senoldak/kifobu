@@ -1,5 +1,5 @@
 ---
-title: "Viyana merkezli inşaat teknolojileri girişimi reebuild 3 milyon euro yatırım aldı"
+title: "Viyana Merkezli İnşaat Teknolojileri Girişimi Reebuild 3 Milyon Euro Yatırım Aldı"
 description: "Yapay zekâ tabanlı finansal otomasyon platformu sunan reebuild, tohum yatırım turunda 3 milyon euro fon topladı."
 date: 2026-10-13T11:20:34+03:00
 category: yatirimlar

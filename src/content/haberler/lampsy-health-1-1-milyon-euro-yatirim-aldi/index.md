@@ -1,5 +1,5 @@
 ---
-title: "Lampsy Health, 1,1 milyon euro yatırım aldı"
+title: "Lampsy Health, 1,1 Milyon Euro Yatırım Aldı"
 description: "Portekiz merkezli sağlık girişimi Lampsy Health, epilepsi nöbetlerini uykuda tespit eden akıllı lamba ürününün Avrupa ve Birleşik Krallık'ta ticari olarak dağıtılması amacıyla 1,1 milyon euro yatırım topladı."
 date: 2026-11-27T14:20:53+03:00
 category: yatirimlar

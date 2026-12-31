@@ -25,7 +25,7 @@ export function getStaticPaths() {
 const { k } = Astro.props as { k: string };
 const s = satir(k);
 const gecmis = seri(k);
-const baslik = `${s.kod} ${s.grup} pay ilanları`;
+const baslik = `${s.kod} ${s.grup} Pay İlanları`;
 const aciklama = `${s.kod} ${s.grup} payına verilen satış ve alış ilanları, en düşük ve medyan fiyat geçmişi.`;
 const adimlar = [{ ad: 'Anasayfa', url: '/' }, { ad: 'Sekundery', url: '/sekundery/' }, { ad: `${s.kod} ${s.grup}`, url: `/sekundery/${k.toLowerCase()}/` }];
 const tarihYaz = (t: string) => new Date(`${t}T12:00:00`).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });

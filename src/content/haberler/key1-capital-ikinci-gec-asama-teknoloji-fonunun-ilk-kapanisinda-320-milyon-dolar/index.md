@@ -1,5 +1,5 @@
 ---
-title: "Key1 Capital, ikinci geç aşama teknoloji fonunun ilk kapanışında 320 milyon dolar topladı"
+title: "Key1 Capital, İkinci Geç Aşama Teknoloji Fonunun İlk Kapanışında 320 Milyon Dolar Topladı"
 description: "Tel Aviv merkezli Key1 Capital, ikinci geç aşama teknoloji fonunun ilk kapanışında 320 milyon dolar kaynak sağladı."
 date: 2026-11-30T18:20:51+03:00
 category: yatirimlar

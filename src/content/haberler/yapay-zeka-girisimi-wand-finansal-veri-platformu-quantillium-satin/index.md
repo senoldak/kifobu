@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ girişimi Wand finansal veri platformu Quantillium'u satın aldı"
+title: "Yapay Zekâ Girişimi Wand Finansal Veri Platformu Quantillium'u Satın Aldı"
 description: "Otonom yapay zekâ sistemleri üreten Wand, küresel finansal veri altyapısına sahip Quantillium'u bünyesine kattı."
 date: 2026-12-30T14:20:54+03:00
 category: girisimler

@@ -1,5 +1,5 @@
 ---
-title: "Ultra, Seri A turunda 50 milyon dolar yatırım aldı"
+title: "Ultra, Seri A Turunda 50 Milyon Dolar Yatırım Aldı"
 description: "Endüstriyel yapay zekâ ve robotik alanında faaliyet gösteren Ultra, Framework Ventures liderliğinde 50 milyon dolar yatırım topladı."
 date: 2026-10-27T20:21:02+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "IntelliProve, 2,7 milyon euro tohum yatırım aldı"
+title: "IntelliProve, 2,7 Milyon Euro Tohum Yatırım Aldı"
 description: "Belçika merkezli sağlık teknolojileri girişimi IntelliProve, standart kameraları sağlık sensörüne dönüştüren yazılımı için Miles Ahead liderliğinde yatırım turunu tamamladı."
 date: 2026-11-19T08:20:52+03:00
 category: yatirimlar

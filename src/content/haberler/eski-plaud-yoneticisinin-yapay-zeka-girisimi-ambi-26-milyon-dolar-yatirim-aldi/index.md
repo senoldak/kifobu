@@ -1,5 +1,5 @@
 ---
-title: "Eski Plaud yöneticisinin yapay zekâ girişimi Ambi 26 milyon dolar yatırım aldı"
+title: "Eski Plaud Yöneticisinin Yapay Zekâ Girişimi Ambi 26 Milyon Dolar Yatırım Aldı"
 description: "Arka planda sürekli dinleme yaparak gerçek zamanlı içgörüler sunmayı hedefleyen yapay zekâ uygulaması Ambi, birden fazla turda 26 milyon dolar topladı."
 date: 2026-10-12T17:21:58+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Clicksy tasfiye edildi, kitle fonlaması yatırımcılarına ödeme yapılmadı"
+title: "Clicksy Tasfiye Edildi, Kitle Fonlaması Yatırımcılarına Ödeme Yapılmadı"
 description: "2022'de kitle fonlamasıyla 675 yatırımcıdan 3,06 milyon TL toplayan Clicksy Yazılım'ın tasfiyesi bitti, şirket ticaret sicilinden silindi. Pay sahiplerine dağıtılacak bir şey kalmadı."
 date: 2026-11-19T12:41:00+03:00
 category: girisimler
@@ -18,7 +18,7 @@ Kitle fonlamasıyla 2022'de 675 yatırımcıdan para toplayan Clicksy Yazılım 
 
 Şirketin sicil kaydı, 30 Eylül 2026'daki genel kurul kararıyla silindi. İstanbul Ticaret Sicili Müdürlüğü terkini 5 Ekim'de tescil etti, ilan ertesi gün Türkiye Ticaret Sicili Gazetesi'nde çıktı.
 
-## Bankada 557 lira kaldı
+## Bankada 557 Lira Kaldı
 
 Mali müşavir onaylı 5 Ekim 2026 tarihli kapanış bilançosuna göre şirketin tek varlığı bankadaki 557,48 TL. Karşısında 538.986,73 TL kısa vadeli borç duruyor: 445.986,73 TL'si ortaklara, 93.000 TL'si vergi ve fonlara. Özkaynaklar eksi 538.429,25 TL'ye inmiş.
 
@@ -28,7 +28,7 @@ Son dönem 9 Nisan ile 5 Ekim 2026 arasını kapsıyor ve gelir tablosunda brüt
 
 Şirket, tasfiye sırasında alacaklılara bildirim ve ilanları yaptığını, bulduğu borçları ödediğini söylüyor. Gelir İdaresi Başkanlığı Dijital Vergi Dairesi de 20 Ekim 2026 tarihli yazısında şirketin vadesi geçmiş borcu olmadığını bildirdi.
 
-## 2022'de 675 yatırımcı
+## 2022'de 675 Yatırımcı
 
 Clicksy, "Clicksy Fotoğraflarına Hayat Ver!" adlı kampanyasıyla 29 Ağustos 2022'de Fonbulucu'da yatırımcı karşısına çıktı. 28 Ekim'e kadar açık kalan kampanya 2,9 milyon TL hedefliyordu. 675 yatırımcı 3.061.347 TL yatırdı, bunların 127'si nitelikli yatırımcıydı.
 

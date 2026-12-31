@@ -1,5 +1,5 @@
 ---
-title: "Omen AI, Aquatic Labs'ı 16 milyon dolara satın aldı"
+title: "Omen AI, Aquatic Labs'ı 16 Milyon Dolara Satın Aldı"
 description: "Yapay zekâ veri merkezleri için sıvı izleme teknolojileri geliştiren Omen AI, Aquatic Labs'ı 16 milyon dolar karşılığında bünyesine kattı."
 date: 2026-11-04T20:20:53+03:00
 category: girisimler

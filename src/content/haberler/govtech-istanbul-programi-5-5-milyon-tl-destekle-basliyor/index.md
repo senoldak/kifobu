@@ -1,5 +1,5 @@
 ---
-title: "GovTech İstanbul programı 5,5 milyon TL destekle başlıyor"
+title: "GovTech İstanbul Programı 5,5 Milyon TL Destekle Başlıyor"
 description: "Sanayi ve Teknoloji Bakanlığı koordinasyonunda hayata geçirilen GovTech İstanbul Destek Programı, yerli teknoloji girişimlerine 5,5 milyon TL'ye kadar geri ödemesiz hibe sağlayacak."
 date: 2026-10-15T11:20:50+03:00
 category: girisimler

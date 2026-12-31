@@ -1,5 +1,5 @@
 ---
-title: "fal, 16 milyar dolar değerleme üzerinden 1,3 milyar dolar yatırım aldı"
+title: "Fal, 16 Milyar Dolar Değerleme Üzerinden 1,3 Milyar Dolar Yatırım Aldı"
 description: "Türk kurucuların yapay zekâ altyapı girişimi fal, Bessemer Venture Partners liderliğinde 1,3 milyar dolar yatırım topladı."
 date: 2026-11-03T22:21:03+03:00
 category: yatirimlar

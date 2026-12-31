@@ -1,5 +1,5 @@
 ---
-title: "Inovia Capital, altıncı erken aşama girişim sermayesi fonu için 200 milyon dolar topladı"
+title: "Inovia Capital, Altıncı Erken Aşama Girişim Sermayesi Fonu İçin 200 Milyon Dolar Topladı"
 description: "Kanadalı teknoloji yatırımcısı Inovia Capital, 325 milyon dolar hedefli erken aşama fonunun ilk kapanışını 200 milyon dolarla tamamladı."
 date: 2026-10-20T00:20:55+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Hyphenate, Seri A turunda 45 milyon dolar yatırım aldı"
+title: "Hyphenate, Seri A Turunda 45 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ tabanlı finans otomasyonu sunan Hyphenate, Nexus Venture Partners liderliğinde gerçekleştirilen Seri A turunda 45 milyon dolar yatırım topladı."
 date: 2026-10-27T18:21:02+03:00
 category: yatirimlar

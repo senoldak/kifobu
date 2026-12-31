@@ -3,7 +3,7 @@ date: 2026-12-28T08:00:00+03:00
 yaziTuru: referans
 kjede: {"runder":{},"kontrollert":84,"hentet":0}
 uretim: yazi-isleri
-title: "Kitle fonlaması platformu nasıl kurulur: önce izin, sonra liste"
+title: "Kitle Fonlaması Platformu Nasıl Kurulur: Önce İzin, Sonra Liste"
 description: "2026'da kuruluş ve listeye alınma için aranan asgari sermaye 15.000.000 TL, Tebliğ'deki ilk tutarın 15 katı. SPK tablosundaki 18 platformun hepsinin faaliyet türü paya dayalı kitle fonlaması."
 category: platformlar
 why_matters: "Kitle fonlaması kampanyası ancak SPK listesindeki bir platformda yürüyebiliyor. Platformdan beklenen sermaye, yönetim ve altyapı şartları, yatırımcının para yatırdığı aracının hangi denetimden geçtiğini gösteriyor."
@@ -18,7 +18,7 @@ Bir şirket kitle fonlaması platformu olmak için Sermaye Piyasası Kurulu'ndan
 
 Kurallar Kitle Fonlaması Tebliği'nden geliyor. Tebliğ 27 Ekim 2021'de Resmî Gazete'de yayımlandı; platformların kitle fonlaması yapabilmesi için “Kurul tarafından listeye alınmaları zorunludur”. Platform yalnız bu işi yapabiliyor: Tebliğ'e göre platformlar münhasıran paya ve/veya borçlanmaya dayalı kitle fonlaması faaliyeti yürütüyor. Bu faaliyetin kampanya tarafı, yani bir kampanyanın baştan sona yürüyüşü, [paya dayalı kitle fonlamasının nasıl işlediği](/haber/paya-dayali-kitle-fonlamasi-nasil-isler/) yazısında anlatılıyor.
 
-## Kuruluş izni için hangi şartlar aranıyor?
+## Kuruluş İzni İçin Hangi Şartlar Aranıyor?
 
 Tebliğ'in SPK Mevzuat Sistemi'ndeki metnine göre kuruluşuna izin verilecek şirket anonim ortaklık olmalı; paylarının tamamı nama yazılı olmalı ve ticaret unvanında “Kitle Fonlama Platformu” ibaresi bulunmalı. Esas sözleşmedeki işletme konusu yalnız kitle fonlamasına aracılık olarak yazılıyor. Sermayenin tamamen nakden ödenmiş olması, sermayenin de özsermayenin de asgari tutarın altına düşmemesi gerekiyor; yönetim kurulu ise en az 3 kişiden oluşuyor.
 
@@ -26,7 +26,7 @@ Kurucular, esas sözleşmeyi ve kişisel şartları taşıdıklarını gösteren
 
 Yönetim kurulu için bir şart daha var: en az bir üye, [bireysel katılım yatırımcısı lisansı](/haber/melek-yatirimci-nedir-lisans-ve-yatirim-ayri-seyrediyor/) sahibi olmalı. Kalkınma ve yatırım bankaları, katılım bankaları ve geniş yetkili aracı kurumlar bu şarttan muaf.
 
-## Listeye alınmak için ne gerekiyor?
+## Listeye Alınmak İçin Ne Gerekiyor?
 
 Kuruluş izni faaliyete başlamak için yetmiyor. Şirket, izni aldıktan sonra 6 ay içinde Tebliğ'in ekinde sayılan belgelerle listeye alınmak üzere başvurmazsa listeye alınma hakkı düşüyor.
 
@@ -40,7 +40,7 @@ Aynı kurumlar kendileri platform olmak istediğinde şart listesi kısalıyor. 
 
 Süre listeye girdikten sonra da işliyor. Platform listeye alındıktan sonra 6 ay içinde kampanya sürecini fiilen yürütebilecek biçimde faaliyete geçmezse Kurul onu resen listeden çıkarıyor. Şartlardan birini kaybeden platform bunu 2 iş günü içinde SPK'ya bildiriyor; Kurulun verdiği sürede şartı yeniden sağlayamazsa listeden çıkarılıyor. Listeden çıkarılan platform, karar tarihinden itibaren 1 yıl yeniden başvuramıyor.
 
-## Asgari sermaye 2026'da ne kadar?
+## Asgari Sermaye 2026'da Ne Kadar?
 
 Tebliğ metnindeki asgari sermaye 1.000.000 TL. Tebliğ, tutarların her yıl Hazine ve Maliye Bakanlığı'nın ilan ettiği yeniden değerleme oranı dikkate alınarak “yeniden belirlenebilir” olduğunu söylüyor. SPK'nın 31 Aralık 2025 tarihli bülteni, kuruluş ve listeye alınma için gerekli asgari sermayeyi 2024 yılı, 2025 yılı ve 2026 yılı için 15.000.000 TL olarak veriyor; bu tutar Tebliğ'deki ilk tutarın 15 katı. Aynı bülten 2026 yılı için yeniden değerleme oranını %25,49 olarak gösteriyor.
 
@@ -49,7 +49,7 @@ Tebliğ metnindeki asgari sermaye 1.000.000 TL. Tebliğ, tutarların her yıl Ha
 
 Tutarın ne zaman sağlanacağını Kurul'un 12 Ocak 2023 tarihli ilke kararı belirliyor: platformlar her yıl yeniden değerlenebilen asgari sermaye ve özsermaye şartlarını “ilgili yılın en geç altıncı ayının sonuna kadar sağlamak zorunda” tutuluyor. Yeni listeye alınan platform için Tebliğ bir geçiş süresi tanıyor: asgari özsermaye şartı, listeye alınmayı takip eden 2 yıl boyunca yarısı oranında uygulanıyor. Kurul gerekli gördüğünde mesleki sorumluluk sigortasını da zorunlu tutabiliyor.
 
-## Listedeki platformlar hangi yıl listeye alındı?
+## Listedeki Platformlar Hangi Yıl Listeye Alındı?
 
 SPK'nın listeye alınan platformlar tablosu 18 platformu tek bir düz liste olarak veriyor. Tablodaki listeye alınma tarihleri yıllara göre şöyle dağılıyor:
 
@@ -74,11 +74,11 @@ Listede unvanında “Kitle Fonlama Platformu” geçen şirketlerin yanında Va
 
 Faaliyet raporlarındaki yıl sonu sayıları bu tablodan farklı. SPK'nın 2025 yılı faaliyet raporuna göre listeye alınan platform sayısı 2025 yıl sonunda 19'du. Kurul, 18 Ocak 2024'te listeye aldığı Dinamik Yatırım Menkul Değerler AŞ'nin listeden çıkarılmasına 29 Nisan 2026'da karar verdi; bu şirket bugünkü tabloda yer almıyor.
 
-## Neden 2023 yılında platform sayısı arttı?
+## Neden 2023 Yılında Platform Sayısı Arttı?
 
 SPK'nın 2023 yılı idare faaliyet raporuna göre platform sayısı 2022 yılında 8 iken 2023 yılı sonunda 14'e çıktı; artış 6 platform. Rapor bunu iki nedene bağlıyor: “Kitle fonlaması modelinin ülkemizdeki bilinirliliğinin artması ve girişimcilere alternatif bir finansman imkânı sunması”. Rapora göre bu nedenlerle “2023 yılı sonu itibariyle öngörülen hedefe (15) yakın sayıda yeni platform” listeye alındı. Bugünkü SPK tablosunda listeye alınma tarihi 2023 yılı olan 5 satır var; raporun 6 platformluk artışı ise 2023 yıl sonunda listede olan bütün platformları sayıyor.
 
-## Rakamlar neyi ölçüyor?
+## Rakamlar Neyi Ölçüyor?
 
 Yıllara göre dağılım, bugün listede kalan platformların listeye alınma tarihlerinden çıkıyor. Listeye alınıp sonradan çıkarılan platformlar bu sayılarda yok; faaliyet raporlarındaki yıl sonu sayıları ise o tarihte listede olan bütün platformları sayıyor. İki kaynak bu yüzden farklı rakam verebiliyor.
 

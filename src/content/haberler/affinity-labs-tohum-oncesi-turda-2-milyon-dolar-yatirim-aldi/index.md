@@ -1,5 +1,5 @@
 ---
-title: "Affinity Labs tohum öncesi turda 2 milyon dolar yatırım aldı"
+title: "Affinity Labs Tohum Öncesi Turda 2 Milyon Dolar Yatırım Aldı"
 description: "İçerik üreticileriyle yapay zekâ destekli yazılım markaları geliştiren Affinity Labs, tohum öncesi yatırım turunda 2 milyon dolar topladı."
 date: 2026-10-14T09:20:24+03:00
 category: yatirimlar

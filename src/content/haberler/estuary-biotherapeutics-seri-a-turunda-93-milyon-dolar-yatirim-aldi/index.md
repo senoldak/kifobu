@@ -1,5 +1,5 @@
 ---
-title: "Estuary Biotherapeutics, Seri A turunda 93 milyon dolar yatırım aldı"
+title: "Estuary Biotherapeutics, Seri A Turunda 93 Milyon Dolar Yatırım Aldı"
 description: "Biyoteknoloji girişimi Estuary Biotherapeutics, böbrek hastalıklarına yönelik gen tedavileri geliştirmek için toplam 103 milyon dolar taahhüt edilen finansman sağladı."
 date: 2026-10-17T20:20:55+03:00
 category: yatirimlar

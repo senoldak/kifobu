@@ -1,5 +1,5 @@
 ---
-title: "Caffree, 6 milyon dolar yatırım aldı"
+title: "Caffree, 6 Milyon Dolar Yatırım Aldı"
 description: "Kahvedeki kafeini enzimatik yöntemle dönüştüren biyoteknoloji girişimi Caffree, 6 milyon dolarlık yatırım turunu tamamladı."
 date: 2026-12-09T18:20:51+03:00
 category: yatirimlar

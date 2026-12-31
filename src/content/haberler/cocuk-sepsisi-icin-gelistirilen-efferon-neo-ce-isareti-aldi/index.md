@@ -1,5 +1,5 @@
 ---
-title: "Çocuk sepsisi için geliştirilen Efferon NEO CE işareti aldı"
+title: "Çocuk Sepsisi İçin Geliştirilen Efferon NEO CE İşareti Aldı"
 description: "Çocuklarda sepsis tedavisinde organ yetmezliği oranlarını düşürmeyi amaçlayan Efferon, geliştirdiği cihazla Avrupa'da CE işareti aldı."
 date: 2026-10-11T23:19:01+03:00
 category: girisimler

@@ -1,5 +1,5 @@
 ---
-title: "Zap Surgical, Catalio Capital Management liderliğinde 36 milyon dolar yatırım aldı"
+title: "Zap Surgical, Catalio Capital Management Liderliğinde 36 Milyon Dolar Yatırım Aldı"
 description: "Catalio Capital Management liderliğinde 36 milyon dolar finansman sağlayan ZAP Surgical, bu kaynağı küresel büyüme ve üretim kapasitesini artırmak için kullanacak."
 date: 2026-10-19T22:20:57+03:00
 category: yatirimlar

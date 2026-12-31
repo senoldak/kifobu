@@ -1,5 +1,5 @@
 ---
-title: "Igel, Vitruvian Partners'tan aldığı yatırımla 1 milyar dolar değerlemeye ulaştı"
+title: "Igel, Vitruvian Partners'tan Aldığı Yatırımla 1 Milyar Dolar Değerlemeye Ulaştı"
 description: "Uç nokta güvenlik yazılımı şirketi IGEL, Vitruvian Partners'tan aldığı stratejik yatırımın ardından 1 milyar doların üzerinde bir değerlemeye ulaştı."
 date: 2026-11-19T22:20:51+03:00
 category: yatirimlar

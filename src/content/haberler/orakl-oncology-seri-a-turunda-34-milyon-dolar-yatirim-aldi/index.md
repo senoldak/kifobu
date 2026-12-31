@@ -1,5 +1,5 @@
 ---
-title: "Orakl Oncology, Seri A turunda 34 milyon dolar yatırım aldı"
+title: "Orakl Oncology, Seri A Turunda 34 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ destekli kanser ilacı keşif platformu Orakl Oncology, Seri A yatırım turunda 34 milyon dolar fon sağladı."
 date: 2026-11-14T18:20:49+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Baseten, Seri G turunda 3 milyar dolar yatırım aldı"
+title: "Baseten, Seri G Turunda 3 Milyar Dolar Yatırım Aldı"
 description: "Yapay zekâ altyapı girişimi Baseten, iki dilimde gerçekleştirdiği Seri G turunda 3 milyar dolar yatırım toplayarak değerlemesini 30 milyar dolara taşıdı."
 date: 2026-12-04T06:20:52+03:00
 category: yatirimlar

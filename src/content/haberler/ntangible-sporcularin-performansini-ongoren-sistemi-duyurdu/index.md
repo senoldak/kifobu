@@ -1,5 +1,5 @@
 ---
-title: "Ntangible, sporcuların performansını öngören sistemi duyurdu"
+title: "Ntangible, Sporcuların Performansını Öngören Sistemi Duyurdu"
 description: "Ntangible, sporcuların baskı altındaki zihinsel dayanıklılığını ölçen değerlendirme sistemini tanıttı."
 date: 2026-10-14T17:21:05+03:00
 category: girisimler

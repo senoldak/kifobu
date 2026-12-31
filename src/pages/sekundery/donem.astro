@@ -11,7 +11,7 @@ import { yuzdeYaz, degisim } from '../../lib/sekundery.mjs';
 import { kurBul, paraYaz } from '../../lib/sekundery-kur.mjs';
 import { tamUnvan } from '../../lib/sekundery-virman.mjs';
 
-const baslik = 'Dönem karşılaştırması';
+const baslik = 'Dönem Karşılaştırması';
 const aciklama = "Pay gruplarının en düşük satış ilanı: son ilan dönemlerinin ortalamaları, geçen kapanış ve bugün.";
 const adimlar = [{ ad: 'Anasayfa', url: '/' }, { ad: 'Sekundery', url: '/sekundery/' }, { ad: 'Dönem karşılaştırması', url: '/sekundery/donem/' }];
 
@@ -65,7 +65,7 @@ const say = (alan: 'kapanisa', p: Para, y: string) => satirlar.filter((x) => yon
     <SekunderyMenu etkin="donem" />
     <header class="dk-bas">
       <p class="dk-etiket">SEKUNDERY · DÖNEMLER</p>
-      <h1>Dönem karşılaştırması</h1>
+      <h1>Dönem Karşılaştırması</h1>
       <p class="dk-spot">
         Her pay grubunun en düşük satış ilanı: son ilan dönemlerindeki günlük değerlerin ortalaması, geçen dönemin
         kapanışı ve bugün. Değişim, bugünkü ilanın geçen kapanışa göre farkıdır.
@@ -132,7 +132,7 @@ const say = (alan: 'kapanisa', p: Para, y: string) => satirlar.filter((x) => yon
 
     <section class="dk-tam" aria-labelledby="dk-tam-baslik" data-seri="endu">
       <div class="dk-tam-bas">
-        <h2 id="dk-tam-baslik">Bütün dönemler</h2>
+        <h2 id="dk-tam-baslik">Bütün Dönemler</h2>
         <div class="dk-seri" role="group" aria-label="Hangi ilan fiyatı">
           <button type="button" data-dk-seri="endu" aria-pressed="true">En düşük satış</button>
           <button type="button" data-dk-seri="med" aria-pressed="false">Medyan satış</button>

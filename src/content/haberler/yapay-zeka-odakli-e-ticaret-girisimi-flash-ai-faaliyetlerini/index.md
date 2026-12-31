@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ odaklı e-ticaret girişimi Flash AI faaliyetlerini sonlandırıyor"
+title: "Yapay Zekâ Odaklı E-Ticaret Girişimi Flash AI Faaliyetlerini Sonlandırıyor"
 description: "Blume Ventures destekli girişim Flash AI, yeni sermaye bulamayarak bu ay kapanma kararı aldı."
 date: 2026-12-21T08:20:53+03:00
 category: girisimler

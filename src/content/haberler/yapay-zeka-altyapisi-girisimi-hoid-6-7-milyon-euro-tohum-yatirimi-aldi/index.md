@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ altyapısı girişimi Hoid 6,7 milyon euro tohum yatırımı aldı"
+title: "Yapay Zekâ Altyapısı Girişimi Hoid 6,7 Milyon Euro Tohum Yatırımı Aldı"
 description: "San Francisco ve Belgrad merkezli Hoid, Inovo.vc liderliğinde gerçekleşen tohum yatırım turunda 6,7 milyon euro fon topladı."
 date: 2026-12-08T22:20:50+03:00
 category: yatirimlar

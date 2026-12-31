@@ -1,5 +1,5 @@
 ---
-title: "XpertDox Seri A turunda 20 milyon dolar yatırım aldı"
+title: "XpertDox Seri A Turunda 20 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ destekli tıbbi kodlama çözümleri sunan XpertDox, Savant Growth liderliğindeki finansman turunda 20 milyon dolar sermaye sağladı."
 date: 2026-11-11T16:20:54+03:00
 category: yatirimlar

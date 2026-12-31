@@ -1,5 +1,5 @@
 ---
-title: "Superhuman, yapay zekâ tabanlı görev yöneticisi Hoop'u satın aldı"
+title: "Superhuman, Yapay Zekâ Tabanlı Görev Yöneticisi Hoop'u Satın Aldı"
 description: "Superhuman, Trello'nun eski yöneticileri tarafından kurulan yapay zekâ tabanlı görev yönetimi girişimi Hoop'u bünyesine kattı."
 date: 2026-12-02T00:20:49+03:00
 category: girisimler

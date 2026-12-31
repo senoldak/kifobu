@@ -1,5 +1,5 @@
 ---
-title: "New York ekosistemi ekim ayında 54 turda 4,94 milyar dolar yatırım aldı"
+title: "New York Ekosistemi Ekim Ayında 54 Turda 4,94 Milyar Dolar Yatırım Aldı"
 description: "New York merkezli girişimler ekim ayında 4,94 milyar dolar yatırım toplarken, Ramp'ın 1,85 milyar dolarlık Seri G turu şehir tarihinin en büyük yatırım hamlesi oldu."
 date: 2026-11-02T20:21:00+03:00
 category: analiz

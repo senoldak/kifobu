@@ -1,5 +1,5 @@
 ---
-title: "Siber risk yönetimi girişimi Converge Seri B turunda 25 milyon dolar topladı"
+title: "Siber Risk Yönetimi Girişimi Converge Seri B Turunda 25 Milyon Dolar Topladı"
 description: "New York merkezli siber sigorta girişimi Converge, yapay zekâ tabanlı underwriting modelini ölçeklendirmek amacıyla Seri B turunda 25 milyon dolar yatırım aldı."
 date: 2026-12-17T00:20:54+03:00
 category: yatirimlar

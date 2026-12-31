@@ -1,5 +1,5 @@
 ---
-title: "British Business Bank'tan fonlara 180 milyon sterlinlik yatırım"
+title: "British Business Bank'tan Fonlara 180 Milyon Sterlinlik Yatırım"
 description: "British Business Bank, yapay zekâ ve derin teknoloji odaklı altı fona toplam 180 milyon sterlin yatırım yapacağını duyurdu."
 date: 2026-10-15T13:20:53+03:00
 category: yatirimlar

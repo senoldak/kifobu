@@ -1,5 +1,5 @@
 ---
-title: "Savunma teknolojileri girişimleri 2026 yılında 38,6 milyar dolar yatırım aldı"
+title: "Savunma Teknolojileri Girişimleri 2026 Yılında 38,6 Milyar Dolar Yatırım Aldı"
 description: "Askeri, ulusal güvenlik ve kolluk kuvvetleri alanında faaliyet gösteren girişimler, 2026 yılında yatırımcılardan 38,6 milyar dolar fon sağladı."
 date: 2026-12-10T22:20:51+03:00
 category: analiz

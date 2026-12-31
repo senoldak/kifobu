@@ -1,5 +1,5 @@
 ---
-title: "Sentra, Capital One Ventures liderliğinde 150 milyon dolar yatırım aldı"
+title: "Sentra, Capital One Ventures Liderliğinde 150 Milyon Dolar Yatırım Aldı"
 description: "Bulut veri güvenliği girişimi Sentra, Capital One Ventures liderliğindeki yatırım turunda 150 milyon dolar topladı."
 date: 2026-11-04T16:20:54+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Stream, 18 ay içinde halka arz gerçekleştirmeyi hedefliyor"
+title: "Stream, 18 Ay İçinde Halka Arz Gerçekleştirmeyi Hedefliyor"
 description: "Londra merkezli finansal teknoloji girişimi Stream, 18 ay içinde halka arz yapmayı planlıyor ve Londra borsasını güçlü bir ihtimal olarak değerlendiriyor."
 date: 2026-11-18T00:20:58+03:00
 category: girisimler

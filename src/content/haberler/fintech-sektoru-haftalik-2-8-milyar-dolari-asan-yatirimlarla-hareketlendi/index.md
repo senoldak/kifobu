@@ -1,5 +1,5 @@
 ---
-title: "FinTech sektörü haftalık 2,8 milyar doları aşan yatırımlarla hareketlendi"
+title: "FinTech Sektörü Haftalık 2,8 Milyar Doları Aşan Yatırımlarla Hareketlendi"
 description: "Küresel fintech sektörü, Ramp'in 1,85 milyar dolarlık yatırımı öncülüğünde haftalık 2,8 milyar doları aşan fonlama hacmine ulaştı."
 date: 2026-10-17T18:36:52+03:00
 category: analiz

@@ -1,5 +1,5 @@
 ---
-title: "Beacon Software, Seri C turunda 50 milyon dolar yatırım aldı"
+title: "Beacon Software, Seri C Turunda 50 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ odaklı holding şirketi Beacon Software, Seri C yatırım turunu 50 milyon dolar ek sermaye ile 425 milyon dolara çıkardı."
 date: 2026-11-05T22:20:52+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Real Ventures, Antifragile Fund I için 45 milyon dolar yatırım topladı"
+title: "Real Ventures, Antifragile Fund I İçin 45 Milyon Dolar Yatırım Topladı"
 description: "Kanada merkezli risk sermayesi şirketi Real Ventures, altıncı fonunun ilk kapanışını gerçekleştirirken amiral gemisi hızlandırma programı FounderFuel'i yeniden başlattığını duyurdu."
 date: 2026-11-25T16:20:53+03:00
 category: yatirimlar

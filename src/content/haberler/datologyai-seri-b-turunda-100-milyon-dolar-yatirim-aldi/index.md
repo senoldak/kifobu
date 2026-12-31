@@ -1,5 +1,5 @@
 ---
-title: "DatologyAI, Seri B turunda 100 milyon dolar yatırım aldı"
+title: "DatologyAI, Seri B Turunda 100 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ veri yönetimi girişimi DatologyAI, Bain Capital Ventures ve New Enterprise Associates liderliğinde gerçekleştirilen Seri B turunda 100 milyon dolar yatırım toplayarak 1 milyar dolar değerlemeye ulaştı."
 date: 2026-12-07T16:20:49+03:00
 category: yatirimlar

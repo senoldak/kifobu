@@ -1,5 +1,5 @@
 ---
-title: "Microbiotica, Seri C turunda 36 milyon sterlin yatırım aldı"
+title: "Microbiotica, Seri C Turunda 36 Milyon Sterlin Yatırım Aldı"
 description: "İngiltere merkezli biyofarma girişimi Microbiotica, Seri C finansman turunun ilk kapanışında 36 milyon sterlin yatırım topladı."
 date: 2026-10-17T20:20:55+03:00
 category: yatirimlar

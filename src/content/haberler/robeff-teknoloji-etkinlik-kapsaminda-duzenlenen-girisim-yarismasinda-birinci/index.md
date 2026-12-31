@@ -1,5 +1,5 @@
 ---
-title: "Robeff Teknoloji, etkinlik kapsamında düzenlenen girişim yarışmasında birinci oldu"
+title: "Robeff Teknoloji, Etkinlik Kapsamında Düzenlenen Girişim Yarışmasında Birinci Oldu"
 description: "Girişimcilik ekosisteminin projelerini buluşturan etkinlikte Robeff Teknoloji birinciliği elde ederken, Derbent ikinci ve Aleron Light üçüncü sırada yer aldı."
 date: 2026-10-21T20:20:58+03:00
 category: girisimler

@@ -1,5 +1,5 @@
 ---
-title: "Ollygarden, telemetry kalitesi için 4 milyon dolar yatırım aldı"
+title: "Ollygarden, Telemetry Kalitesi İçin 4 Milyon Dolar Yatırım Aldı"
 description: "Yazılım sistemlerinin veri kalitesini artıran girişim OllyGarden, Next Frontier Capital ve Grand Ventures öncülüğünde 4 milyon dolar yatırım topladı."
 date: 2026-10-12T01:21:05+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Stuut, Seri B turunda 52,5 milyon dolar yatırım aldı"
+title: "Stuut, Seri B Turunda 52,5 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ tabanlı finans otomasyonu sunan Stuut, on ay arayla Seri B turunda 52,5 milyon dolar yatırım topladı."
 date: 2026-10-17T20:20:55+03:00
 category: yatirimlar

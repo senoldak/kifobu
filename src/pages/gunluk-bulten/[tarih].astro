@@ -70,12 +70,12 @@ const jsonLd = sayfaLd({
     k && (
       <section class="bolum bolum-ilk" aria-labelledby="gun-kampanyalar">
         <div class="bolum-bas">
-          <h2 class="bolum-baslik" id="gun-kampanyalar">Kampanyalar · 18:00 kaydı</h2>
+          <h2 class="bolum-baslik" id="gun-kampanyalar">Kampanyalar · 18:00 Kaydı</h2>
           <a href="/kampanya/">Bütün kampanyalar</a>
         </div>
         <div class="tablo-kap">
           <table class="veri-tablo">
-            <caption class="sr-only">{tarihAd} kampanya kaydı</caption>
+            <caption class="sr-only">{tarihAd} Kampanya Kaydı</caption>
             <thead>
               <tr>
                 <th scope="col">Girişim</th>
@@ -113,7 +113,7 @@ const jsonLd = sayfaLd({
         {k.platformlar.length > 0 && (
           <div class="tablo-kap">
             <table class="veri-tablo">
-              <caption class="sr-only">{tarihAd} platform dağılımı</caption>
+              <caption class="sr-only">{tarihAd} Platform Dağılımı</caption>
               <thead>
                 <tr>
                   <th scope="col">Platform</th>
@@ -147,7 +147,7 @@ const jsonLd = sayfaLd({
     g.bultenler.length > 0 && (
       <section class="bolum" aria-labelledby="gun-bultenler">
         <div class="bolum-bas">
-          <h2 class="bolum-baslik" id="gun-bultenler">Bülten yazıları</h2>
+          <h2 class="bolum-baslik" id="gun-bultenler">Bülten Yazıları</h2>
         </div>
         <div class="satir-izgara">
           {g.bultenler.map((h) => (
@@ -162,7 +162,7 @@ const jsonLd = sayfaLd({
     g.haberler.length > 0 && (
       <section class="bolum" aria-labelledby="gun-haberler">
         <div class="bolum-bas">
-          <h2 class="bolum-baslik" id="gun-haberler">{tarihAd} haberleri</h2>
+          <h2 class="bolum-baslik" id="gun-haberler">{tarihAd} Haberleri</h2>
         </div>
         <div class="satir-izgara">
           {g.haberler.map((h) => (

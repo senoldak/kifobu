@@ -1,5 +1,5 @@
 ---
-title: "Sovereign AI Fund 120 milyon sterlin ek kaynak aldı"
+title: "Sovereign AI Fund 120 Milyon Sterlin Ek Kaynak Aldı"
 description: "Birleşik Krallık Sovereign AI Fund ve tedarik programı için 120 milyon sterlinlik ek finansman açıkladı."
 date: 2026-10-26T20:21:02+03:00
 category: yatirimlar

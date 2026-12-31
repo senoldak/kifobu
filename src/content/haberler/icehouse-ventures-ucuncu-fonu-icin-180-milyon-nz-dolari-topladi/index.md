@@ -1,5 +1,5 @@
 ---
-title: "Icehouse Ventures, üçüncü fonu için 180 milyon NZ doları topladı"
+title: "Icehouse Ventures, Üçüncü Fonu İçin 180 Milyon NZ Doları Topladı"
 description: "Girişim sermayesi fonu Icehouse Ventures, 150 milyon NZ doları hedefiyle başlattığı üçüncü büyüme fonunda 180 milyon NZ dolarına ulaştı."
 date: 2026-10-20T06:20:54+03:00
 category: yatirimlar

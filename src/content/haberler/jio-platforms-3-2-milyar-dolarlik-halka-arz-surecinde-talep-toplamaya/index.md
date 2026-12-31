@@ -1,5 +1,5 @@
 ---
-title: "Jio Platforms, 3,2 milyar dolarlık halka arz sürecinde talep toplamaya başladığını duyurdu"
+title: "Jio Platforms, 3,2 Milyar Dolarlık Halka Arz Sürecinde Talep Toplamaya Başladığını Duyurdu"
 description: "Meta ve Google'ın hissedarı olduğu Jio Platforms, halka arzı için kurumsal yatırımcılardan talep toplamaya başladı."
 date: 2026-10-19T10:20:55+03:00
 category: girisimler

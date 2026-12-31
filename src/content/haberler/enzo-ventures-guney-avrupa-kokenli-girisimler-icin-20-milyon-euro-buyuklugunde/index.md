@@ -1,5 +1,5 @@
 ---
-title: "Enzo Ventures, Güney Avrupa kökenli girişimler için 20 milyon euro büyüklüğünde ikinci fonunu kapattı"
+title: "Enzo Ventures, Güney Avrupa Kökenli Girişimler İçin 20 Milyon Euro Büyüklüğünde İkinci Fonunu Kapattı"
 description: "Barselona merkezli Enzo Ventures, Güney Avrupa kökenli tohum öncesi aşamadaki girişimcileri desteklemek amacıyla 20 milyon euro değerindeki ikinci fonunu duyurdu."
 date: 2026-10-19T12:20:57+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ girişimi Noeri, 110 milyon dolar yatırım aldı"
+title: "Yapay Zekâ Girişimi Noeri, 110 Milyon Dolar Yatırım Aldı"
 description: "Menlo Ventures liderliğinde gerçekleşen yatırım turuna Madrona, Kindred Ventures, Wing Venture Capital ve NEA gibi şirketler katıldı."
 date: 2026-11-16T22:20:53+03:00
 category: yatirimlar

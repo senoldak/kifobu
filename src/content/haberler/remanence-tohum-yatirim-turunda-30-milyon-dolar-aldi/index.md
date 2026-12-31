@@ -1,5 +1,5 @@
 ---
-title: "Remanence, tohum yatırım turunda 30 milyon dolar aldı"
+title: "Remanence, Tohum Yatırım Turunda 30 Milyon Dolar Aldı"
 description: "Paris merkezli yapay zekâ girişimi Remanence, işletmelerin kendi özelleştirilmiş modellerini geliştirmelerine olanak tanıyan teknolojisi için 30 milyon dolar tohum yatırımı topladı."
 date: 2026-11-18T00:20:58+03:00
 category: yatirimlar

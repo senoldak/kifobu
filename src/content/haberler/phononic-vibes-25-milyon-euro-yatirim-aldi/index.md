@@ -1,5 +1,5 @@
 ---
-title: "Phononic Vibes, 25 milyon euro yatırım aldı"
+title: "Phononic Vibes, 25 Milyon Euro Yatırım Aldı"
 description: "Milano merkezli gürültü ve titreşim yönetimi girişimi Phononic Vibes, Jolt Capital liderliğinde 25 milyon euro finansman sağladı."
 date: 2026-10-23T16:21:07+03:00
 category: yatirimlar

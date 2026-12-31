@@ -1,5 +1,5 @@
 ---
-title: "SpaceX Nvidia çipi alımı için 40 milyar dolar borçlanmaya hazırlanıyor"
+title: "SpaceX Nvidia Çipi Alımı İçin 40 Milyar Dolar Borçlanmaya Hazırlanıyor"
 description: "SpaceX, yapay zekâ çip yatırımlarını finanse etmek amacıyla 40 milyar dolarlık kredi ve tahvil görüşmeleri yürütüyor."
 date: 2026-10-12T01:21:05+03:00
 category: yatirimlar

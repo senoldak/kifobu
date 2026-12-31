@@ -1,5 +1,5 @@
 ---
-title: "Klarent tohum turda 7,13 milyon euro yatırım aldı"
+title: "Klarent Tohum Turda 7,13 Milyon Euro Yatırım Aldı"
 description: "Zürih merkezli otonom yazılım test girişimi Klarent, Mosaic Ventures liderliğinde yapılan tohum yatırım turunda 7,13 milyon euro fon topladı."
 date: 2026-10-12T01:21:05+03:00
 category: yatirimlar

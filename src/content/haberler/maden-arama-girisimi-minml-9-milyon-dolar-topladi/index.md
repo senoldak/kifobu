@@ -1,5 +1,5 @@
 ---
-title: "Maden arama girişimi MINML 9 milyon dolar topladı"
+title: "Maden Arama Girişimi MINML 9 Milyon Dolar Topladı"
 description: "Yapay zekâ tabanlı maden arama girişimi MINML, tohum turunda 9 milyon dolar yatırım topladı."
 date: 2026-12-10T18:20:56+03:00
 category: yatirimlar

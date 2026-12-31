@@ -3,7 +3,7 @@ date: 2026-12-10T08:00:00+03:00
 yaziTuru: referans
 kjede: {"runder":{"redaksiyon":1},"kontrollert":131,"hentet":0}
 uretim: yazi-isleri
-title: "Melek yatırımcı nedir: lisans ve yatırım ayrı seyrediyor"
+title: "Melek Yatırımcı Nedir: Lisans ve Yatırım Ayrı Seyrediyor"
 description: "2013'ten bu yana, 11 Mayıs 2026'ya kadar 1.223 bireysel katılım yatırımcısı lisansı verildi, yatırım yapan BKY sayısı 332'de kaldı. Sonuçlanan 115 yatırımın toplamı 139,88 milyon TL."
 category: analiz
 why_matters: "Verilen lisans sayısı melek yatırım faaliyetini ölçmüyor; Hazine ve Maliye Bakanlığı verisinde lisans, yatırım, yatırım yapan BKY ve yatırım alan şirket ayrı sayılar. Vergi indiriminin koşulları ve her yıl güncellenen tutarlar, sistemin kimin için ve hangi sınırlarla işlediğini gösteriyor."
@@ -18,7 +18,7 @@ Bireysel Katılım Sermayesi Hakkında Yönetmelik, bireysel katılım yatırım
 
 Lisans, devletin vergi desteğine açılan kapıdır, yatırımın kendisi değildir; lisans ve yatırım rakamları yıllar içinde farklı yönlere de gidebiliyor: yıllık lisans sayısı 2023'te verilen 158'den 2025'te verilen 83'e inerken sonuçlanan yatırımların tutarı 2024'te 12,58 milyon TL'den 2025'te 37,37 milyon TL'ye çıktı.
 
-## Melek yatırımcı kimdir?
+## Melek Yatırımcı Kimdir?
 
 Yönetmelik'in tanımı, kişisel varlıklarını ya da tecrübe ve birikimlerini “başlangıç veya büyüme aşamasındaki şirketlere aktaran gerçek kişileri” BKY sayıyor. Yönetmelik 1 Ocak 2025'te yürürlüğe girdi; yürürlük maddesi “Bu Yönetmelik 1/1/2025 tarihinde yürürlüğe girer.” diyor.
 
@@ -26,7 +26,7 @@ BKY lisansı, Bakanlığın belirlediği ölçütleri karşılayan BKY'lere veri
 
 Lisans başvurusu için aracı bir ağ gerekiyor: Yönetmelik, BKY'lerin vergi desteğinden yararlanmak için lisans ve yatırım başvurularını “Bakanlık tarafından akredite edilmiş ağlar üzerinden” yapmasını şart koşuyor. 2013'ten bu yana 30 ağ akredite edildi, 11 Mayıs 2026 itibarıyla 15'i aktif; ağların akreditasyon süresi de lisanslarınki gibi 5 yıl.
 
-## Kim lisans alabilir?
+## Kim Lisans Alabilir?
 
 Gelir ve servet için alt sınır, Yönetmelik'in lisans alma ölçütleri arasında yer alıyor; HMB'nin Mayıs 2026 tarihli eğitim sunumu da bu sınırları aktarıyor. Tablodaki asgari yatırım tutarı ise bir yatırım kuralı: Yönetmelik'e göre her bir girişim şirketinde alınan hisselerin bedeli bu tutardan az olamaz.
 
@@ -40,7 +40,7 @@ Gelir ve servet için alt sınır, Yönetmelik'in lisans alma ölçütleri aras�
 
 Sunumdaki lisans ölçütlerinden biri de üst düzey yöneticilik, yani cirosu 100 milyon TL'nin üstündeki bir şirkette son beş yıl içinde iki yıl genel müdür yardımcısı ya da üstü olarak çalışmış olmak. Yatırım tarafında ise alt sınır var, üst sınır yok: sunuma göre yatırımlarda üst limit bulunmuyor.
 
-## Vergi indirimi nasıl işler?
+## Vergi İndirimi Nasıl İşler?
 
 Sunuma göre BKY'nin girişim şirketinden aldığı hisselerin tutarının %75'i, hisselerin alındığı dönemde yıllık beyannameye konu kazanç ve iratlardan indiriliyor. Oran, projesi son beş yıl içinde Sanayi ve Teknoloji Bakanlığı, Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (TÜBİTAK) ya da Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı (KOSGEB) tarafından desteklenmiş şirkete iştirak eden BKY için %100. İndirimin yıllık bir tavanı da var; sunumdaki ifadeyle “Yıllık vergi indirim tutarı 2.500.000 TL’yi aşamaz.”
 
@@ -48,7 +48,7 @@ Sunuma göre BKY'nin girişim şirketinden aldığı hisselerin tutarının %75'
 
 Tablodaki tutarlar her yıl değişiyor. Yönetmelik'e göre tutarlar “her yıl bir önceki yıla ilişkin olarak 213 sayılı Kanun uyarınca tespit ve ilan edilen yeniden değerleme oranı kadar artırılır.” 2026 için bu oran %25,49; gelir ölçütü, servet ölçütü ve asgari yatırım tutarı 2025'teki tutarlarına göre aynı oranda, %25,49 arttı. 2026 yılı tutarları Yönetmelik metninde değil, HMB'nin ayrı yayımladığı güncel tutarlar belgesinde.
 
-## Lisans ile yatırım aynı şey değil
+## Lisans ile Yatırım Aynı Şey Değil
 
 Verilen lisans sayısı, lisans sahiplerinin yatırım yaptığını göstermiyor. 2013'ten bu yana, 11 Mayıs 2026'ya kadar yatırım yapan BKY sayısı verilen lisans sayısının %27,15'i kadar; aynı dönemde verilen 1.223 lisansın 592'si, yani toplamın %48,41'i, 11 Mayıs 2026 itibarıyla aktif.
 
@@ -61,7 +61,7 @@ Yıllık seriler de ayrı seyrediyor: lisans sayısı 2013'te verilen 155'ten 20
 
 Sonuçlanan yatırım sayısı ise 2024'te gerçekleşen 19'dan 2025'te gerçekleşen 24'e çıktı (%26,32 artış). Kaynak, lisans sayısındaki düşüşün ve yatırımlardaki artışın nedenini açıklamıyor.
 
-## Para hangi yıllarda yoğunlaştı?
+## Para Hangi Yıllarda Yoğunlaştı?
 
 2025'te sonuçlanan yatırımların tutarı 37,37 milyon TL; 2024'teki 12,58 milyon TL'ye göre artış %197,09. 2026'da ise 11 Mayıs'a kadar sonuçlanan yatırımların tutarı 57,16 milyon TL.
 
@@ -91,7 +91,7 @@ Son iki dönemde, 2025'te ve 2026'da (11 Mayıs'a kadar) sonuçlanan yatırımla
 
 Girişime ortak olmanın başka yolları sitede ayrı anlatıldı: [paya dayalı kitle fonlamasında paranın kampanya boyunca nerede beklediği](/haber/paya-dayali-kitle-fonlamasi-nasil-isler/), [girişim sermayesi yatırım fonlarının nasıl kurulduğu](/haber/gsyf-nedir-portfoy-yonetim-sirketinin-kurdugu-sureli-fon/) ve [girişim sermayesi yatırım ortaklıklarının portföy kuralları](/haber/gsyo-nedir-girisim-sermayesi-yatirim-ortakligi/).
 
-## Rakamlar neyi ölçüyor?
+## Rakamlar Neyi Ölçüyor?
 
 Verilen lisans sayısı, BKY lisanslarının adedidir; kaç kişiye lisans verildiğini ve yatırım yapılıp yapılmadığını söylemez. Aktif lisans sayısı ise belirli bir günün fotoğrafıdır. Yatırım sayısı sonuçlanan işlemleri, yatırım yapan BKY sayısı bu işlemlere katılan kişileri, yatırım alan şirket sayısı da girişimleri sayar; bu rakamların her biri ayrı bir soruya cevap verir.
 

@@ -1,5 +1,5 @@
 ---
-title: "Augment, Seri B turunda 100 milyon dolar yatırım aldı"
+title: "Augment, Seri B Turunda 100 Milyon Dolar Yatırım Aldı"
 description: "Tedarik zinciri yapay zekâ girişimi Augment, Generation Investment Management liderliğinde gerçekleştirilen Seri B turunda 100 milyon dolar yatırım topladı."
 date: 2026-12-02T06:21:01+03:00
 category: yatirimlar

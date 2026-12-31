@@ -1,5 +1,5 @@
 ---
-title: "Focused Pupa tasfiyeye hazırlanıyor"
+title: "Focused Pupa Tasfiyeye Hazırlanıyor"
 description: "2022'de Fonangels'ta 208 yatırımcıdan 1,2 milyon TL toplayan Focused Pupa, tasfiye hazırlığına başladığını yatırımcılarına bildirdi. Uygulamanın satışı da değerlendirilecek."
 date: 2026-12-04T13:03:00+03:00
 category: girisimler
@@ -21,7 +21,7 @@ Kitle fonlamasıyla 2022'de 208 yatırımcıdan 1,2 milyon TL toplayan Focused P
 
 Bilgilendirmeye göre süreç, anonim şirketler için mevzuatın öngördüğü standart tasfiye prosedürüyle yürütülecek. Şirketin vergi ve SGK borcu bulunmuyor.
 
-## İş akitleri Nisan 2023'te sonlandırıldı
+## İş Akitleri Nisan 2023'te Sonlandırıldı
 
 Focused Pupa, öğrencilere yönelik bir odaklanma uygulaması. Fikir Mart 2020'de çıktı, uygulama Ekim 2021'de yayına girdi ve kısa sürede 340 binden fazla indirmeye ulaştı.
 
@@ -34,13 +34,13 @@ Focused Pupa, öğrencilere yönelik bir odaklanma uygulaması. Fikir Mart 2020'
 - Dış finansman ve yatırımcı arayışları sonuç vermedi.
 - Uygulamayı satma girişimleri de başarıya ulaşmadı.
 
-## Uygulamanın satışı değerlendirilecek
+## Uygulamanın Satışı Değerlendirilecek
 
 Şirket, 700 binden fazla kayıtlı kullanıcısı olan uygulamanın tasfiye sürecinde üçüncü taraflara satışını da değerlendireceğini, bu konudaki kararı ortaklarıyla paylaşacağını bildirdi.
 
 Genel kurul çağrıları, mali tablolar, alacaklılara çağrı ilanları ve tasfiye payı dağıtımı gibi adımlar yatırımcılara yazılı olarak bildirilecek. Kritik bir gelişme olmasa da üç ayda bir genel durum güncellemesi gönderilecek.
 
-## 2022'de 208 yatırımcı
+## 2022'de 208 Yatırımcı
 
 Focused Pupa, 20 Haziran 2022'de Fonangels'ta yatırımcı karşısına çıktı. 18 Ağustos'a kadar açık kalan kampanya 1,2 milyon TL hedefliyordu ve hedefin tamamı toplandı. Kampanyaya 208 yatırımcı katıldı, bunların 17'si nitelikli yatırımcıydı.
 

@@ -1,5 +1,5 @@
 ---
-title: "Sequoia Capital Stripe hisseleri için özel fon kuruyor"
+title: "Sequoia Capital Stripe Hisseleri İçin Özel Fon Kuruyor"
 description: "Sequoia Capital, ödeme teknolojileri girişimi Stripe'taki paylarını yönetmek ve yeni hisse alımları gerçekleştirmek amacıyla milyarlarca dolarlık özel bir fon oluşturuyor."
 date: 2026-12-15T22:21:04+03:00
 category: yatirimlar

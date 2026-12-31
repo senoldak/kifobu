@@ -1,5 +1,5 @@
 ---
-title: "Zero Industries, Tohum turunda 3,2 milyon euro yatırım aldı"
+title: "Zero Industries, Tohum Turunda 3,2 Milyon Euro Yatırım Aldı"
 description: "Polonya merkezli Expeditions'ın katıldığı Tohum turunda 3,2 milyon euro yatırım toplayan yapay zekâ ve savunma teknolojileri girişimi Zero Industries, GPS bağımlılığını ortadan kaldıran sistemler geliştiriyor."
 date: 2026-12-02T16:20:53+03:00
 category: yatirimlar

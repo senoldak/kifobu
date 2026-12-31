@@ -1,5 +1,5 @@
 ---
-title: "Hukuk teknolojileri girişimi Chariot, Seri A turunda 10 milyon dolar yatırım aldı"
+title: "Hukuk Teknolojileri Girişimi Chariot, Seri A Turunda 10 Milyon Dolar Yatırım Aldı"
 description: "Gizli ücretler ve iptal edilemeyen abonelikler gibi tüketici hak ihlallerinde toplu tahkim süreçlerini yöneten Chariot Claims, Silverton Partners liderliğinde yatırım aldı."
 date: 2026-10-15T15:21:00+03:00
 category: yatirimlar

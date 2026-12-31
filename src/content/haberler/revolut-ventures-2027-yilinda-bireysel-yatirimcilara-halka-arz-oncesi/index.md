@@ -1,5 +1,5 @@
 ---
-title: "Revolut Ventures, 2027 yılında bireysel yatırımcılara halka arz öncesi girişimlere erişim sağlayacak"
+title: "Revolut Ventures, 2027 Yılında Bireysel Yatırımcılara Halka Arz Öncesi Girişimlere Erişim Sağlayacak"
 description: "Dijital bankacılık platformu Revolut, bireysel yatırımcıların halka arz öncesi özel teknoloji şirketlerine yatırım yapabilmesi için Revolut Ventures adında yeni bir iştirak kurduğunu açıkladı."
 date: 2026-10-27T18:21:02+03:00
 category: platformlar

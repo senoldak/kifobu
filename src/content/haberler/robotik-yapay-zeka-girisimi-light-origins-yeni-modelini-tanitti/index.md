@@ -1,5 +1,5 @@
 ---
-title: "Robotik yapay zekâ girişimi Light Origins yeni modelini tanıttı"
+title: "Robotik Yapay Zekâ Girişimi Light Origins Yeni Modelini Tanıttı"
 description: "Eski OpenAI araştırmacısı Roger Jiang tarafından kurulan Light Origins, robotik sistemler için geliştirdiği LightManip-0 modelini duyurarak geliştiricilerin erişimine sundu."
 date: 2026-12-28T12:20:53+03:00
 category: girisimler

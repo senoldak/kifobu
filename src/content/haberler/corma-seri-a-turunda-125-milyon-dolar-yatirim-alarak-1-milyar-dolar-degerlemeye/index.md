@@ -1,5 +1,5 @@
 ---
-title: "Corma, Seri A turunda 125 milyon dolar yatırım alarak 1 milyar dolar değerlemeye ulaştı"
+title: "Corma, Seri A Turunda 125 Milyon Dolar Yatırım Alarak 1 Milyar Dolar Değerlemeye Ulaştı"
 description: "Savunma odaklı siber güvenlik girişimi Corma, Seri A yatırım turunda 125 milyon dolar alarak değerlemesini 1 milyar dolara çıkardı."
 date: 2026-11-17T18:20:56+03:00
 category: yatirimlar

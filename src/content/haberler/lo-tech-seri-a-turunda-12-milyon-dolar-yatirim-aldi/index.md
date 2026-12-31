@@ -1,5 +1,5 @@
 ---
-title: "Lo:tech, Seri A turunda 12 milyon dolar yatırım aldı"
+title: "Lo:tech, Seri A Turunda 12 Milyon Dolar Yatırım Aldı"
 description: "Londra merkezli yüksek frekanslı ticaret ve piyasa yapıcı girişim Lo:tech, Mmc liderliğinde yapılan Seri A turunda 12 milyon dolar yatırım topladı."
 date: 2026-11-02T18:20:58+03:00
 category: yatirimlar

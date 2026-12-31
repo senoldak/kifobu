@@ -1,5 +1,5 @@
 ---
-title: "Mirendil, Seri A turunda 1 milyar dolar yatırım aldı"
+title: "Mirendil, Seri A Turunda 1 Milyar Dolar Yatırım Aldı"
 description: "Yapay zekâ araştırma araçları geliştiren Mirendil, Kleiner Perkins ve Clearlake Capital liderliğinde 1 milyar dolar Seri A yatırım topladı."
 date: 2026-11-13T06:20:54+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Nvidia'dan Birleşik Krallık'taki araştırmacılara 250 milyon dolar değerinde hesaplama gücü desteği"
+title: "Nvidia'dan Birleşik Krallık'taki Araştırmacılara 250 Milyon Dolar Değerinde Hesaplama Gücü Desteği"
 description: "Nvidia, Birleşik Krallık'taki araştırmacılara beş yıl boyunca 250 milyon dolar değerinde hesaplama gücü sağlayacağını ve ülkedeki beş girişime yatırım yapmayı planladığını duyurdu."
 date: 2026-10-15T15:21:00+03:00
 category: yapay-zeka

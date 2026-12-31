@@ -1,5 +1,5 @@
 ---
-title: "Parkwalk ve Northern Gritstone yeni bir fon kurdu"
+title: "Parkwalk ve Northern Gritstone Yeni Bir Fon Kurdu"
 description: "Parkwalk ve Northern Gritstone, İngiltere'nin kuzeyindeki üniversite girişimlerini desteklemek amacıyla ikinci fonunu hayata geçirdi."
 date: 2026-12-10T20:20:51+03:00
 category: yatirimlar

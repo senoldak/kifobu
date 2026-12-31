@@ -1,5 +1,5 @@
 ---
-title: "Lovable Londra ofisini açtı ve 400 milyon dolar yatırım aldı"
+title: "Lovable Londra Ofisini Açtı ve 400 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ kodlama platformu Lovable, 400 milyon dolar yatırım almasının ardından Londra'daki ilk ofisini faaliyete geçirdi."
 date: 2026-10-29T14:21:00+03:00
 category: yatirimlar

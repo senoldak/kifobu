@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ altyapı girişimi Calcore 31 milyon euro topladı"
+title: "Yapay Zekâ Altyapı Girişimi Calcore 31 Milyon Euro Topladı"
 description: "Avrupa merkezli yapay zekâ altyapı şirketi Calcore, Serena ve Impala liderliğindeki tohum turda 31 milyon euro yatırım aldı."
 date: 2026-12-15T12:21:02+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Cygrid, ön tohum turunda 2,66 milyon euro yatırım aldı"
+title: "Cygrid, Ön Tohum Turunda 2,66 Milyon Euro Yatırım Aldı"
 description: "Berlin merkezli siber güvenlik girişimi Cygrid, yapay zekâ ajanlarının gizli verilere erişimini kontrol etmek amacıyla 2,66 milyon euro ön tohum yatırımı topladı."
 date: 2026-10-23T12:21:01+03:00
 category: yatirimlar

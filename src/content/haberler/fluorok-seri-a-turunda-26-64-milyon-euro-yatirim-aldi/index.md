@@ -1,5 +1,5 @@
 ---
-title: "FluoRok, Seri A turunda 26,64 milyon euro yatırım aldı"
+title: "FluoRok, Seri A Turunda 26,64 Milyon Euro Yatırım Aldı"
 description: "Kimyasal üretim süreçlerini daha güvenli hale getirmeyi hedefleyen Oxford çıkışlı FluoRok, Seri A yatırım turunu başarıyla tamamladı."
 date: 2026-11-05T10:20:51+03:00
 category: yatirimlar

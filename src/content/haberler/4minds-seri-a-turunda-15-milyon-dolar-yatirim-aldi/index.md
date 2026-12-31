@@ -1,5 +1,5 @@
 ---
-title: "4Minds, Seri A turunda 15 milyon dolar yatırım aldı"
+title: "4Minds, Seri A Turunda 15 Milyon Dolar Yatırım Aldı"
 description: "Dallas merkezli yapay zekâ girişimi 4Minds, Seri A yatırım turunda 15 milyon dolar fon topladı. Şirket, bu yatırımla birlikte değerlemesini 500 milyon dolara taşıdı."
 date: 2026-11-13T00:20:53+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Reflect Orbital, yeni yatırım turunda 73,5 milyon dolar aldı"
+title: "Reflect Orbital, Yeni Yatırım Turunda 73,5 Milyon Dolar Aldı"
 description: "Uzay tabanlı güneş ışığı teknolojisi geliştiren Reflect Orbital, yeni finansman turunda 73,5 milyon dolar topladı ve toplam yatırımını 100 milyon doların üzerine çıkardı."
 date: 2026-11-17T10:20:52+03:00
 category: yatirimlar

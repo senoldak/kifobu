@@ -1,5 +1,5 @@
 ---
-title: "Stimcardio, seri A turunda 30 milyon dolar yatırım aldı"
+title: "Stimcardio, Seri A Turunda 30 Milyon Dolar Yatırım Aldı"
 description: "StimCardio Medical, atriyal fibrilasyon tedavisine yönelik giyilebilir teknolojisini geliştirmek için çıktığı Seri A turunda 30 milyon dolar topladı."
 date: 2026-10-30T16:20:58+03:00
 category: yatirimlar

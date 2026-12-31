@@ -1,5 +1,5 @@
 ---
-title: "Concept, Tohum turunda 18 milyon dolar yatırım aldı"
+title: "Concept, Tohum Turunda 18 Milyon Dolar Yatırım Aldı"
 description: "Gizlilik sürecinden çıkan Concept, Andreessen Horowitz liderliğinde 18 milyon dolar tohum yatırımı alarak şirket önceliklerini öğrenen yapay zekâ ajanı Operator'ü tanıttı."
 date: 2026-12-08T22:20:50+03:00
 category: yatirimlar

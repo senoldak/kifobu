@@ -1,5 +1,5 @@
 ---
-title: "Industrial Next, fabrika robotlarının dakikalar içinde görev değiştirmesini sağlıyor"
+title: "Industrial Next, Fabrika Robotlarının Dakikalar İçinde Görev Değiştirmesini Sağlıyor"
 description: "Tesla ve Waymo eski çalışanları tarafından kurulan Industrial Next, yapay zeka destekli robotik istasyonlarıyla fabrika hatlarının haftalar yerine dakikalar içinde yeniden programlanmasını hedefliyor."
 date: 2026-10-14T03:20:19+03:00
 category: girisimler

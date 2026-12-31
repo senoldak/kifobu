@@ -1,5 +1,5 @@
 ---
-title: "Valeria, Tohum turunda 5,5 milyon euro yatırım aldı"
+title: "Valeria, Tohum Turunda 5,5 Milyon Euro Yatırım Aldı"
 description: "İnsan kaynakları ve bordro yönetimi platformu Valeria, BlackFin liderliğinde gerçekleşen Tohum turunda 5,5 milyon euro yatırım topladı."
 date: 2026-11-16T12:20:54+03:00
 category: yatirimlar

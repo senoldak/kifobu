@@ -1,5 +1,5 @@
 ---
-title: "Deetken Impact, Inclusive Climate Action Fund için 100 milyon dolar topladı"
+title: "Deetken Impact, Inclusive Climate Action Fund İçin 100 Milyon Dolar Topladı"
 description: "Deetken Impact, Inclusive Climate Action Fund fonunun ilk kapanışını 100 milyon dolar yatırımla tamamladı ve 300 milyon dolarlık nihai hedef için çalışmalarını sürdürüyor."
 date: 2026-10-28T18:21:02+03:00
 category: yatirimlar

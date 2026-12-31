@@ -1,5 +1,5 @@
 ---
-title: "MIT çıkışlı girişim LNK Energies dizel kamyonlar için hidrojen teknolojisi geliştirdi"
+title: "MIT Çıkışlı Girişim LNK Energies Dizel Kamyonlar İçin Hidrojen Teknolojisi Geliştirdi"
 description: "MIT tabanlı LNK Energies, ağır vasıta kamyonları dizelden hidrojene dönüştüren yeni bir teknoloji geliştirdi."
 date: 2026-10-13T23:21:04+03:00
 category: girisimler

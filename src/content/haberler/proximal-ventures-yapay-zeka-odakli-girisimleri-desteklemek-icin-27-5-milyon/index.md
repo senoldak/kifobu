@@ -1,5 +1,5 @@
 ---
-title: "Proximal Ventures, yapay zekâ odaklı girişimleri desteklemek için 27,5 milyon dolar fon topladı"
+title: "Proximal Ventures, Yapay Zekâ Odaklı Girişimleri Desteklemek İçin 27,5 Milyon Dolar Fon Topladı"
 description: "Eski SignalFire yatırımcısı Sahir Raoof tarafından kurulan Proximal Ventures, ilaç geliştirme süreçlerinde yapay zekâ kullanan erken aşama girişimlere yatırım yapmak üzere 27,5 milyon dolarlık ilk fonunu oluşturdu."
 date: 2026-11-11T00:20:49+03:00
 category: yatirimlar

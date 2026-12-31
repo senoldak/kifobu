@@ -1,5 +1,5 @@
 ---
-title: "Playbook, 8 milyon euro yatırım aldı"
+title: "Playbook, 8 Milyon Euro Yatırım Aldı"
 description: "Almanya merkezli yapay zekâ girişimi Playbook, Heal Capital liderliğinde gerçekleştirilen yatırım turunda 8 milyon euro fon topladı."
 date: 2026-11-24T06:20:52+03:00
 category: yatirimlar

@@ -113,7 +113,7 @@ const altinBugun = satirlar.find((s) => s.xau.kurBugun)?.xau.kurBugun ?? null;
       </dl>
       {satisPayGenel != null && (
         <div class="sk-serit-oran">
-          <p class="sk-serit-baslik">İlan tutarında satış ve alış</p>
+          <p class="sk-serit-baslik">İlan Tutarında Satış ve Alış</p>
           <div class="sk-serit-cubuk" role="img" aria-label={`Toplam ilan tutarının ${yz1(satisPayGenel)} kadarı satış ilanlarında`}>
             <svg class="sk-sc-s" width={`${satisPayGenel}%`} height="100%" aria-hidden="true"></svg><svg class="sk-sc-a" width={`${100 - satisPayGenel}%`} height="100%" aria-hidden="true"></svg>
           </div>
@@ -128,7 +128,7 @@ const altinBugun = satirlar.find((s) => s.xau.kurBugun)?.xau.kurBugun ?? null;
     {kk.donem && (
       <section class="sk-kk" aria-labelledby="sk-kk-baslik">
         <div class="sk-kk-bas">
-          <h2 id="sk-kk-baslik">Geçen kapanışa göre</h2>
+          <h2 id="sk-kk-baslik">Geçen Kapanışa Göre</h2>
           <p>
             Bugünkü en düşük satış ilanı, {donemYaz(kk.donem)} ilan döneminin kapanışındakiyle karşılaştırıldı.
             {kk.atlanan.length > 0 && ` ${kk.atlanan.map(donemYaz).join(', ')} dönemine ait veri olmadığı için bir önceki dönem kullanıldı.`}
@@ -174,7 +174,7 @@ const altinBugun = satirlar.find((s) => s.xau.kurBugun)?.xau.kurBugun ?? null;
     {dz.length > 0 && (
       <section class="sk-kk" aria-labelledby="sk-oz-baslik">
         <div class="sk-kk-bas">
-          <h2 id="sk-oz-baslik">Günün ilan özeti</h2>
+          <h2 id="sk-oz-baslik">Günün İlan Özeti</h2>
           <p>Son güncellemede yayında olan ilanlardan; tek tek ilan gösterilmez. Ayrıntısı her pay grubunun sayfasında "İlanların dağılımı" bölümünde; bütün pay grupları <a href="/sekundery/ilan-ozeti/">İlan özeti</a> sayfasında.</p>
         </div>
         <div class="sk-kk-iki">
@@ -213,7 +213,7 @@ const altinBugun = satirlar.find((s) => s.xau.kurBugun)?.xau.kurBugun ?? null;
       </section>
     )}
 
-    <h2 class="sk-ara-baslik">Bütün pay grupları</h2>
+    <h2 class="sk-ara-baslik">Bütün Pay Grupları</h2>
     <div class="sk-arac" data-sk-arac>
       <label class="sk-ara">
         <span class="gorunmez">Girişim ara</span>

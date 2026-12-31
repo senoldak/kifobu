@@ -1,5 +1,5 @@
 ---
-title: "Biyoteknoloji girişimi Oxford Medical Products 14 milyon sterlin yatırım aldı"
+title: "Biyoteknoloji Girişimi Oxford Medical Products 14 Milyon Sterlin Yatırım Aldı"
 description: "İlaçsız kilo verme hapı geliştiren Oxford Medical Products, Seri A turu ve destek fonlarıyla 14 milyon sterlinlik kaynağa ulaştı."
 date: 2026-12-14T22:21:03+03:00
 category: yatirimlar

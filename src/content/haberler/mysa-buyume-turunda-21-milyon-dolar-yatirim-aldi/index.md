@@ -1,5 +1,5 @@
 ---
-title: "Mysa, büyüme turunda 21 milyon dolar yatırım aldı"
+title: "Mysa, Büyüme Turunda 21 Milyon Dolar Yatırım Aldı"
 description: "Akıllı enerji teknolojileri girişimi Mysa, akıllı termostat satışlarında 1 milyon sınırını aşmasının ardından 21 milyon dolar büyüme sermayesi elde etti."
 date: 2026-12-04T20:20:51+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Aevius, sağlık verilerini işlenebilir kılmak için 22 milyon dolar yatırım aldı"
+title: "Aevius, Sağlık Verilerini İşlenebilir Kılmak İçin 22 Milyon Dolar Yatırım Aldı"
 description: "Sağlık verilerini klinik zekâya dönüştüren yapay zekâ girişimi Aevius, Insight Partners liderliğindeki yatırım turunda 22 milyon dolar fon sağladı."
 date: 2026-11-19T00:20:53+03:00
 category: yatirimlar

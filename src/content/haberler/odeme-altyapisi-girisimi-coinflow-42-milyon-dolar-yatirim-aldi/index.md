@@ -1,5 +1,5 @@
 ---
-title: "Ödeme altyapısı girişimi Coinflow 42 milyon dolar yatırım aldı"
+title: "Ödeme Altyapısı Girişimi Coinflow 42 Milyon Dolar Yatırım Aldı"
 description: "Küresel ödeme ağlarını birbirine bağlayan Coinflow, stratejik yatırım turunda 42 milyon dolar topladı ve toplam sermayesini 70 milyon doların üzerine çıkardı."
 date: 2026-12-16T22:20:51+03:00
 category: yatirimlar

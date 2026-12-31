@@ -1,5 +1,5 @@
 ---
-title: "ODAIA, Seri C turunda 15 milyon dolar yatırım aldı"
+title: "ODAIA, Seri C Turunda 15 Milyon Dolar Yatırım Aldı"
 description: "İlaç şirketlerine yönelik tahminleme odaklı ticari zekâ platformu geliştiren ODAIA, Seri C yatırım turunu 15 milyon dolar ile tamamladı."
 date: 2026-11-19T00:20:53+03:00
 category: yatirimlar

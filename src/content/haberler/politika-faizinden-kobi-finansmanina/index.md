@@ -2,7 +2,7 @@
 date: 2026-11-26T08:00:00+03:00
 yaziTuru: analiz
 uretim: yazi-isleri
-title: "Politika faizi KOBİ kredilerine nasıl yansıdı? 25 OECD ülkesinin karnesi"
+title: "Politika Faizi KOBİ Kredilerine Nasıl Yansıdı? 25 OECD Ülkesinin Karnesi"
 description: "OECD verileriyle politika faizi, KOBİ kredi faizi, yeni KOBİ kredisi ve girişim sermayesi hareketleri aynı dönem için yan yana."
 category: analiz
 why_matters: "Merkez bankası faiz kararlarının KOBİ finansmanına birebir ve aynı anda yansıyıp yansımadığını görmek için 25 ülkenin verisini yan yana koymak gerekiyor."
@@ -19,13 +19,13 @@ Peki aynı yıllarda diğer finansman göstergeleri nasıl hareket etti? OECD'ni
 
 Burada nedensellik iddiası OECD'nin belgesine ait; biz yalnızca rapordaki anlatımı aktarıp aynı veri setlerindeki rakamları yan yana getiriyoruz. Karşılaştırma grubumuz Avrupa'daki OECD üyeleri (Türkiye dahil), ABD ve Kanada'dan oluşuyor.
 
-## OECD'nin anlattığı bağlar
+## OECD'nin Anlattığı Bağlar
 
 KOBİ kredisi bölümünde karne, politika faizlerindeki düşüşün KOBİ kredisinin maliyetine yansımasını anlatıyor. Bölüm başlığında düşüşün “helped reduce the cost of credit to SMEs” dediği, ancak “rates remain higher compared to before the pandemic” yazdığı görülüyor. Aynı bölümde KOBİ borçlanma maliyetlerinin düştüğünü ve bunun “the easing of monetary policy has begun to trickle down to SMEs” anlamına gelebileceğini düşündürdüğünü belirtiyor. Yeni KOBİ kredisi için karne, 2024 yılında görülen artışı “In the context of declining policy interest rates and overall corporate credit growth” diye başlayan bir cümleyle veriyor.
 
 Girişim sermayesi bölümü ise 2022 yılı için şunu söylüyor: karne bu yılın “marked a reversal of this trend” dediği bir dönüş yılı olduğunu, enflasyon baskısı ve ardından gelen küresel faiz artışlarının yatırımcıları “redirected investors back into fixed-return assets” ifadesiyle sabit getirili varlıklara yönlendirdiğini ve piyasada “reduced liquidity in VC markets” sonucunu doğurduğunu yazıyor. Bunlar OECD'nin kendi cümleleri; biz bu anlatımı doğrulamıyor ve kendi sözümüzle yinelemiyoruz. Aşağıdaki dört adımda büyüklüklerin her birine bakıyoruz. Ölçüler farklı: birincisi yıllık ortalama gecelik faiz, ikincisi KOBİ'lere verilen kredilerin yıllık ortalama faizi, üçüncüsü yeni KOBİ kredisinin yıllık tutarı, dördüncüsü girişim sermayesi yatırımının GSYH'ye oranı. Dört ölçü de OECD veri setlerinden, yıllık sıklıkta alındı; bu yüzden yıl içindeki zamanlama farkları görünmüyor.
 
-## Birinci adım: politika faizi
+## Birinci Adım: Politika Faizi
 
 Gruptan euro bölgesi dışında kalan ve gecelik faizi ile KOBİ kredi faizi OECD verisinde bulunan sekiz ülkeyi ele aldık; euro bölgesi üyelerinin gecelik faizi ortak olduğu için onlara aşağıda ayrıca bakıyoruz. 2021 yılından 2023 yılına gecelik faiz hepsinde yükseldi. ABD'de %0,08'den %5,33'e, Birleşik Krallık'ta %0,11'den %5,19'a, Kanada'da %0,16'dan %5,02'ye çıktı. Macaristan'da %2,56'dan %11,22'ye çıkış, listenin en büyük hareketi.
 
@@ -46,7 +46,7 @@ Tablodaki sekiz ülkenin hepsinde politika faizi aynı iki yılda yükseldi. Aş
 
 ![Halter grafik: Gecelik faiz sekiz ülkenin sekizinde de 2021–2023 aralığında yükseldi: Gecelik faiz 2021 yılı: ABD: %0,08, Birleşik Krallık: %0,11, Kanada: %0,16, Polonya: %1,39, Macaristan: %2,56, Çekya: %3,02, Danimarka: %−0,41, İsviçre: %−0,90; Gecelik faiz 2023 yılı: ABD: %5,33, Birleşik Krallık: %5,19, Kanada: %5,02, Polonya: %5,54, Macaristan: %11,22, Çekya: %6,95, Danimarka: %3,71, İsviçre: %1,60.](./graf-1.svg)
 *Gecelik faiz ve KOBİ kredi faizi, yüzde, 2021 yılı ve 2023 yılı karşılaştırması. Kaynak: OECD.*
-## İkinci adım: KOBİ kredi faizi
+## İkinci Adım: KOBİ Kredi Faizi
 
 KOBİ kredi faizi de aynı iki yılda yükseldi. Gecelik faiz ile KOBİ faizi arasındaki artışları karşılaştırınca, ABD'de gecelik faiz 5,25 puan arttı, KOBİ faizi 2,93 puan arttı. Birleşik Krallık'ta gecelik faiz 5,08 puan, KOBİ faizi 4,56 puan arttı. Kanada'da 4,86 puana karşı 4,91 puan. Macaristan'da 8,66 puana karşı 11,80 puan arttı.
 
@@ -60,7 +60,7 @@ Tüm gruba bakınca resim şöyle: 25 ülkenin ortalama KOBİ faizi 2021 yılın
 
 ![Eğim grafiği: ABD'de KOBİ faizi iki yılda yükseldi: 2021 yılı: ABD: %3,13, Birleşik Krallık: %2,45, Kanada: %4,09, Polonya: %2,65, Macaristan: %3,53, Çekya: %3,23, Danimarka: %4,92, İsviçre: %1,74; 2023 yılı: ABD: %6,06, Birleşik Krallık: %7,01, Kanada: %9,00, Polonya: %8,26, Macaristan: %15,33, Çekya: %8,07, Danimarka: %8,97, İsviçre: %3,30.](./graf-3.svg)
 *KOBİ kredi faizi, yüzde, 2021 yılı ve 2023 yılı. Kaynak: OECD.*
-## Üçüncü adım: yeni KOBİ kredisi
+## Üçüncü Adım: Yeni KOBİ Kredisi
 
 Faiz yükselirken yeni KOBİ kredisi ne yaptı? OECD veri setindeki yeni KOBİ kredisi tutarlarına, ülkelerin kendi para biriminde ve cari fiyatla baktık. 2022–2024 yıllarının üçünde de değeri bulunan 20 ülkeden 12'sinde yeni kredi 2023 yılında bir önceki yıla göre azaldı, 8'inde arttı.
 
@@ -68,7 +68,7 @@ Karne kendi ülke kümesi için Scoreboard medyanını 2023 yılında %−9, 202
 
 Bu adım, ilk ikisi kadar tek yönlü değil: 20 ülkenin 8'inde yeni kredi 2023 yılında arttı. Rakamlar nominal ve ulusal para cinsinden olduğundan, enflasyon yüksek olan ülkelerde nominal artış gerçek kredi artışı anlamına gelmeyebilir.
 
-## Dördüncü adım: girişim sermayesi
+## Dördüncü Adım: Girişim Sermayesi
 
 Girişim sermayesi OECD'nin piyasa istatistiklerinde görünüyor. ABD'de girişim sermayesi yatırımı GSYH'nin %1,13'ünden %0,47'sine, yani %58 geriledi. 2021–2023 yıllarında değeri bulunan 27 ülkenin 23'ünde oran düştü.
 
@@ -76,7 +76,7 @@ Bu ölçünün 2022 yılında görülen hareketini OECD yukarıda alıntıladı�
 
 Dördüncü ölçünün doğrudan KOBİ kredisiyle ilgisi yok; ayrı bir finansman kanalı ve ayrı bir veri seti. OECD, KOBİ ve girişimci finansmanını aynı karnede ele alıyor.
 
-## Faizler inerken
+## Faizler İnerken
 
 Sekiz ülkenin 7'sinde gecelik faiz 2024 yılında 2023 yılına göre düştü; yalnızca Polonya'da arttı. Düşen yedi ülkenin 5'inde KOBİ faizi de düştü; 2'sinde (ABD ve Birleşik Krallık) gecelik faiz düşerken KOBİ faizi yükseldi.
 
@@ -88,19 +88,19 @@ Daha geniş grupta, 2023–2024 yıllarında KOBİ faizi bulunan 25 ülkenin 15'
 
 ![Rakam kutusu: Politika faizi düşen ülkelerin bir kısmında KOBİ faizi yükseldi: Ülke: KOBİ faizi de düşen: 5; Karşılaştırma: Gecelik faizi düşen: 7, KOBİ faizi yükselen: 2.](./graf-4.svg)
 *Gecelik faizi 2024 yılında düşen ülkelerden KOBİ faizi de düşenlerin sayısı. Kaynak: OECD.*
-## Türkiye için iki rakam
+## Türkiye İçin İki Rakam
 
 Türkiye için bu veri setinde adımların hepsi görünmüyor. Türkiye'nin KOBİ kredi faizi, bu yazının kullandığı veri setinde bulunmuyor. Türkiye bölümü iki rakam veriyor: politika faizi %8,5'ten %50'ye çıktı ve yeni KOBİ kredisi 2023–2024 döneminde %33,6 arttı. Karne bu iki rakamı aynı bölümde veriyor; biz aralarında bir bağ kurmuyoruz.
 
 OECD metni, yeni kredi artışının nominal mi gerçek mi olduğunu belirtmiyor ve bu yazı artışı enflasyondan arındırmadı. Bu yüzden iki rakamdan Türkiye hakkında bir hüküm çıkarmıyoruz.
 
-## Rakamların göstermediği şeyler
+## Rakamların Göstermediği Şeyler
 
 Faiz karşılaştırmasında önemli bir sınır var: karne, KOBİ faiz oranlarının ülkeler arasında farklı hesaplandığını ve ücretlerin faize dahil edilip edilmediğinin ülkeden ülkeye değiştiğini belirtiyor. Bu nedenle ülkeler arası faiz karşılaştırması sıralamadan çok genel yönü görmek açısından anlamlı. Ayrıca burada incelenen ölçüler yıllık ortalamalar; politika faizi de KOBİ faizi de yıl içinde değiştiği için yıllık ortalama yıl içi zamanlamayı göstermiyor.
 
 Analiz yalnızca faiz oranlarını, yeni KOBİ kredisi tutarını ve girişim sermayesi oranını kapsıyor; kredi talebi ya da teminat koşulları gibi unsurlar dışarıda bırakıldı. Karne, 17 ülkenin 10'unda teminat isteyen KOBİ payının arttığını yazıyor; bu da kredi koşullarının faiz dışındaki boyutuna işaret ediyor. Son olarak karşılaştırma grubunun Avrupa'daki OECD üyeleri, ABD ve Kanada ile sınırlı olduğunu, diğer OECD üyeleri ile üye olmayan ülkelerin kapsam dışında kaldığını hatırlatmak gerekir.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Karşılaştırma grubunu baştan, adıyla tanımladık: Avrupa'daki OECD üyeleri (Türkiye dahil), ABD ve Kanada. OECD'nin Financing SMEs and Entrepreneurs veri setinden bu gruptaki ülkelerin KOBİ kredi faizini (yıllık ortalama) ve yeni KOBİ kredisini, OECD'nin gecelik faiz serisinden yıllık ortalama gecelik faizleri çektik. Ülke ortalamaları sade ortalamadır. Faiz artışları, iki yılın yıllık ortalama değerleri arasındaki puan farkıdır. Sayımlar (kaç ülkede arttı, kaç ülkede azaldı) kanıt dosyasındaki ülke değerlerinin karşılaştırmasıdır.
 

@@ -1,5 +1,5 @@
 ---
-title: "İngiltere merkezli yapay zekâ girişimi Obsero tohum turda 1 milyon euro yatırım aldı"
+title: "İngiltere Merkezli Yapay Zekâ Girişimi Obsero Tohum Turda 1 Milyon Euro Yatırım Aldı"
 description: "Markaların yapay zekâ destekli aramalardaki görünürlüğünü artıran Obsero, SFC Capital liderliğinde tohum yatırım turunu tamamladı."
 date: 2026-10-13T23:21:04+03:00
 category: yatirimlar

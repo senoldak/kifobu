@@ -1,5 +1,5 @@
 ---
-title: "Peak Energy, Seri B finansmanını 157 milyon dolara ulaştırdı"
+title: "Peak Energy, Seri B Finansmanını 157 Milyon Dolara Ulaştırdı"
 description: "Sodyum iyon enerji depolama sistemleri geliştiren Peak Energy, 132 milyon dolar öz kaynak ve 25 milyon dolar borç finansmanı ile Seri B turunu genişletti."
 date: 2026-11-24T22:20:49+03:00
 category: yatirimlar

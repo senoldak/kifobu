@@ -1,5 +1,5 @@
 ---
-title: "Microsoft, Nvidia destekli yeni yapay zeka bilgisayarlarını tanıttı"
+title: "Microsoft, Nvidia Destekli Yeni Yapay Zeka Bilgisayarlarını Tanıttı"
 description: "Microsoft, Nvidia'nın RTX Spark çiplerini kullanan yeni Surface bilgisayarlarını ve Windows 11 için yapay zeka ajanlarına yönelik güvenlik özelliklerini duyurdu."
 date: 2026-10-11T10:01:45+03:00
 category: donanim

@@ -2,7 +2,7 @@
 date: 2026-12-07T08:00:00+03:00
 yaziTuru: analiz
 uretim: yazi-isleri
-title: "Türkiye'de Ar-Ge'nin finansmanında da yürütmesinde de başrol işletmelerin"
+title: "Türkiye'de Ar-Ge'nin Finansmanında da Yürütmesinde de Başrol İşletmelerin"
 description: "Türkiye'de Ar-Ge harcamasının yarısından fazlası işletmelerden geliyor ve işletmelerde yürütülüyor. Finansman ile yürütme payları birbirinden ayrılıyor; kamunun finansman payı yürütme payının oldukça üzerinde."
 category: analiz
 why_matters: "Ar-Ge harcamasını kimin finanse ettiği ile kimin yürüttüğü iki ayrı gösterge; bu analiz iki ölçüyü yan yana koyarak paranın sektörler arasındaki akışını ortaya koyuyor."
@@ -21,7 +21,7 @@ Bu yazı, yüz liralık bir Ar-Ge harcamasının izini sürüyor: finansman hang
 
 ![Pay grafiği: Ar-Ge harcamasının yarısından fazlası işletmelerden geliyor: Kaynak: İşletmeler: %53,82, Kamu: %30,37, Yükseköğretim: %12,91, Yurt dışı: %2,89.](./graf-1.svg)
 *Finansman kaynağının toplam harcamadaki payı, yüzde; 2024 yılı. Kaynak: Eurostat.*
-## Para kimden geliyor?
+## Para Kimden Geliyor?
 
 Kaynak tarafında beş sektör var. İşletmeler %53,82 ile ilk sırada. Kamu %30,37, yükseköğretim sektörü %12,91, yurt dışı %2,89. Kâr amacı gütmeyen özel kuruluşların payı %0,01; bu kadar küçük olduğu için yazının sonraki tablolarında yer almıyor.
 
@@ -31,7 +31,7 @@ Kamu payı, bütçeden doğrudan yapılan harcamayı ve üniversitelere verilen 
 
 Tutarlar da aynı sırayı veriyor. İşletmelerin finanse ettiği tutar 350,81 milyar TL, kamununki 197,99 milyar TL, yükseköğretimin 84,14 milyar TL, yurt dışının 18,81 milyar TL. Toplam 651,82 milyar TL.
 
-## Para kimin elinde harcanıyor?
+## Para Kimin Elinde Harcanıyor?
 
 Harcamayı yürüten sektörlere bakınca sıra farklı. İşletme sektörü %64,79 ile ilk sırada. Yükseköğretim %30,93, kamu kurumları %4,28. Kamu tarafında iki ölçü en çok ayrışıyor: kamu finansmanın %30,37’sini sağlıyor, harcamanın %4,28’ini kendi kurumlarında yürütüyor.
 
@@ -41,7 +41,7 @@ Tutar olarak işletme sektörü 422,31 milyar TL, yükseköğretim 201,62 milyar
 
 ![Pay grafiği: Ar-Ge harcamasını en çok işletmeler yürütüyor, kamu kurumlarının payı küçük: Yürütücü: İşletme sektörü: %64,79, Yükseköğretim: %30,93, Kamu kurumları: %4,28.](./graf-2.svg)
 *Yürütücü sektörün toplam harcamadaki payı, yüzde; 2024 yılı. Kaynak: Eurostat.*
-## Beş yol, toplamın neredeyse tamamı
+## Beş Yol, Toplamın Neredeyse Tamamı
 
 Kaynak ile yürütücü sektör bir matris oluşturuyor; matrisin her hücresi bir yol. Toplamın yüz liralık simgesi bu hücrelere dağıldığında beş yol payın büyük kısmını taşıyor. Birincisi, işletmelerin kendi kaynağıyla kendi bünyesinde harcadığı pay: %53,49. İkincisi, kamudan yükseköğretime giden pay: %17,29. Üçüncüsü, yükseköğretimin kendi kaynağıyla kendi bünyesinde harcadığı pay: %12,90. Dördüncüsü, kamudan işletmelere giden pay: %9,11. Beşincisi, yurt dışından işletmelere giden pay: %2,17. Bu beş yolun toplamı %94,96.
 
@@ -51,7 +51,7 @@ Yolların tutar karşılığı da var: kamudan yükseköğretime 112,70 milyar T
 
 ![Çubuk grafik: Beş yol, Ar-Ge harcamasının neredeyse tamamını taşıyor: Yol: İşletme → işletme: %53,49, Kamu → yükseköğretim: %17,29, Yükseköğretim → yükseköğretim: %12,90, Kamu → işletme: %9,11, Yurt dışı → işletme: %2,17.](./graf-3.svg)
 *Finansman kaynağı ve yürütücü sektör çiftinin toplam harcamadaki payı, yüzde; 2024 yılı. Kaynak: Eurostat.*
-## Kamunun finanse ettiği pay nerede yürütülüyor?
+## Kamunun Finanse Ettiği Pay Nerede Yürütülüyor?
 
 Kamunun finanse ettiği %30,37’lik payın büyük kısmı kendi kurumlarında kalmıyor. Yükseköğretimde %17,29, işletmelerde %9,11, kamu kurumlarında %3,97 harcanıyor. Yani kamu kaynaklı payın kamu kurumlarına dönen bölümü küçük; en büyük bölüm üniversitelere gidiyor.
 
@@ -69,7 +69,7 @@ Aynı akışı yürütücünün gözünden de okuyabiliriz. Aşağıdaki tablo, 
 
 Tablo üç ayrı tabloyu bir arada gösteriyor. İşletme sektörünün harcamasının %82,56’sı işletmelerin kendi kaynağından, %14,07’si kamudan. Yükseköğretimde harcamanın yarısından fazlası, %55,90’ı kamu kaynaklı; %41,70’i yükseköğretimin kendi kaynaklarından. Kamu kurumlarında %92,77 kamu kaynaklı. Üç sektörde de yurt dışı kaynaklı pay %1,96 ile %3,35 arasında.
 
-## Üç yürütücü, üç ayrı akış
+## Üç Yürütücü, Üç Ayrı Akış
 
 Yürütücü sektörlerin her biri, farklı bir kaynak bileşimiyle çalışıyor. Üçünü ayrı ayrı izlemek, toplam rakamın arkasındaki farkı gösteriyor.
 
@@ -83,7 +83,7 @@ Kamu kurumları 27,90 milyar TL harcadı. Bunun 25,88 milyar TL’si kamu kayna�
 
 Toparlarsak: yüz liralık simgenin yarısından fazlası işletmelerden çıkıp işletmelerde harcanıyor; kalan bölümün büyük kısmı kamudan üniversitelere ve işletmelere, üniversitelerin kendi kaynaklarından yine üniversitelere gidiyor. Kamu kurumlarında harcanan pay çok küçük. Bu tablo bir tercih ya da başarı ölçüsü değil, yalnızca akışın haritası: paranın hangi sektörden çıkıp hangisinde harcandığı.
 
-## Kaynaklar yer değiştirdi mi? On yıllık karşılaştırma
+## Kaynaklar Yer Değiştirdi mi? On Yıllık Karşılaştırma
 
 Paylar 2015 yılı ile 2024 yılı arasında karşılaştırıldı; tablonun daha eski yılları kaynakta kırılma işareti taşımadan sıçrıyor, bu yüzden başlangıcı 2015 yılı aldık. İşletmelerin finansman payı %44,11’den %53,82’ye çıktı; fark 9,71 puan. Kamunun payı %35,45’ten %30,37’ye indi; 5,07 puan düşüş. Yükseköğretimin payı %19,23’ten %12,91’e geriledi; 6,32 puan düşüş. Yurt dışının payı %1,18’den %2,89’a çıktı; 1,71 puan artış.
 
@@ -97,7 +97,7 @@ Kaynak ile yürütme arasındaki fark da iki yılda farklı bir seyir izledi. Ka
 *Finansman kaynağının toplam harcamadaki payı, yüzde. Kaynak: Eurostat.*
 ![Halter grafik: İşletme sektörünün yürütme payı arttı, yükseköğretiminki ve kamu kurumlarınınki geriledi: 2015 yılı: İşletme sektörü: %49,28, Yükseköğretim: %41,35, Kamu kurumları: %9,37; 2024 yılı: İşletme sektörü: %64,79, Yükseköğretim: %30,93, Kamu kurumları: %4,28.](./graf-6.svg)
 *Yürütücü sektörün toplam harcamadaki payı, yüzde. Kaynak: Eurostat.*
-## Paylar neyi söylemiyor?
+## Paylar Neyi Söylemiyor?
 
 Veriyi okurken dört noktayı gözden kaçırmamak gerekiyor:
 
@@ -109,7 +109,7 @@ Veriyi okurken dört noktayı gözden kaçırmamak gerekiyor:
 
 Son olarak yüzde puan ile yüzde değişimi birbirine karıştırmamak gerekiyor. Örneğin işletme payındaki 9,71 puanlık artış iki payın aritmetik farkını ifade ediyor, göreli büyüme oranını değil. Aynı puan farkı, küçük bir payda büyük, büyük bir payda ise daha sınırlı bir göreli değişime karşılık geliyor. Yurt dışı payındaki 1,71 puanlık artışın payı %1,18’den %2,89’a çıkarması göreli olarak iki kattan fazla büyümeye işaret etse de toplam içindeki yeri hâlâ küçük.
 
-## Ölçüm sınırları
+## Ölçüm Sınırları
 
 Eurostat’ın sektör tanımları tek tek kurum ya da şirket düzeyinde değil, sektör düzeyinde çalışıyor; bu yüzden hangi kurumun ne yaptığı bu tablodan okunamıyor. Yurt dışı kaynaklı pay, yurt dışındaki işletmeleri, uluslararası kuruluşları ve diğer kaynakları birlikte sayıyor.
 
@@ -121,7 +121,7 @@ Bu yazıdaki her pay üç ayrımla okunmalı: paydanın toplam harcama mı yoksa
 
 Son olarak, tüm payların toplamı yuvarlama nedeniyle tam yüzde yüz görünmeyebilir; kâr amacı gütmeyen özel kuruluşlar tabloya alınmadığı için satır toplamları da yüzde yüzün birkaç yüzde biri altında kalabiliyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Veri, Eurostat’ın Ar-Ge harcamasını yürütücü sektöre ve finansman kaynağına göre veren tablosundan (rd_e_gerdfund) ve yürütücü sektöre göre veren tablosundan (rd_e_gerdtot) çekildi. Tutarlar ulusal para (milyon TL) cinsindendir. Her pay, ilgili tutarın ilgili toplama bölünmesiyle bulundu: kaynak payları ve yürütme payları toplam harcamaya, tablodaki satır payları o satırın yürütücü sektörünün harcamasına bölündü. Yıllar arası farklar, iki yılın payları arasındaki yüzde puan farkıdır. Kaynak ile yürütme paylarının farkı da yüzde puandır. Her rakam, kaynak tablodan bu yazı hazırlanırken çekildi ve çekim tarihiyle kanıt dosyasına kaydedildi.
 

@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de girişimleri desteklemek için rekabet yasağı kuralları esnetiliyor"
+title: "İngiltere'de Girişimleri Desteklemek İçin Rekabet Yasağı Kuralları Esnetiliyor"
 description: "İngiltere'de yenilikçi girişimlerin işe alım süreçlerini kolaylaştırmak amacıyla çalışanların iş sözleşmelerindeki rekabet yasağı maddelerinde düzenlemeye gidilecek."
 date: 2026-10-11T23:19:01+03:00
 category: mevzuat

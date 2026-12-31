@@ -1,5 +1,5 @@
 ---
-title: "Savunma teknolojisi girişimi Raphe mPhibr 2,25 milyar dolar değerlemeye ulaştı"
+title: "Savunma Teknolojisi Girişimi Raphe mPhibr 2,25 Milyar Dolar Değerlemeye Ulaştı"
 description: "Seri C turunda 21,6 milyon dolar toplayan Raphe mPhibr, Hindistan'ın savunma teknolojileri alanındaki ilk unicorn'u oldu."
 date: 2026-12-11T14:20:51+03:00
 category: yatirimlar

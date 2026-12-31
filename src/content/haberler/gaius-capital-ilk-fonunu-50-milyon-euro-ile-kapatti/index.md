@@ -1,5 +1,5 @@
 ---
-title: "Gaius Capital, ilk fonunu 50 milyon euro ile kapattı"
+title: "Gaius Capital, İlk Fonunu 50 Milyon Euro ile Kapattı"
 description: "Berlin merkezli özel sermaye şirketi Gaius Capital, ilk fonu Gaius Nachfolgekapital I'i 50 milyon euro ile kapattı."
 date: 2026-10-12T09:20:54+03:00
 category: yatirimlar

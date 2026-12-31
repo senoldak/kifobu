@@ -1,5 +1,5 @@
 ---
-title: "Biyolojik ilaç maliyetlerini düşüren Silvia Bio, tohum turunda 3 milyon sterlin aldı"
+title: "Biyolojik İlaç Maliyetlerini Düşüren Silvia Bio, Tohum Turunda 3 Milyon Sterlin Aldı"
 description: "Sheffield Üniversitesi'nden doğan biyoteknoloji girişimi Silvia Bio, Northern Gritstone liderliğinde yaptığı tohum yatırım turunda 3 milyon sterlin fon topladı."
 date: 2026-10-15T09:20:58+03:00
 category: yatirimlar

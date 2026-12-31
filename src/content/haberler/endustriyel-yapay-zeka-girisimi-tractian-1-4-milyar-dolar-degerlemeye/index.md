@@ -1,5 +1,5 @@
 ---
-title: "Endüstriyel yapay zekâ girişimi Tractian 1,4 milyar dolar değerlemeye ulaştı"
+title: "Endüstriyel Yapay Zekâ Girişimi Tractian 1,4 Milyar Dolar Değerlemeye Ulaştı"
 description: "Fiziksel yapay zekâ platformu Tractian, Seri D turunun uzantısında Qatar Investment Authority'den yatırım alarak sermaye yapısını genişletti."
 date: 2026-12-22T22:20:54+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Tempus AI, Personalis'i 1,5 milyar dolar değerlemeyle satın aldı"
+title: "Tempus AI, Personalis'i 1,5 Milyar Dolar Değerlemeyle Satın Aldı"
 description: "Tempus AI, tümör odaklı minimal rezidüel hastalık testleri geliştiren Personalis'i yaklaşık 1,5 milyar dolarlık kurumsal değerleme üzerinden bünyesine kattı."
 date: 2026-12-08T00:20:49+03:00
 category: girisimler

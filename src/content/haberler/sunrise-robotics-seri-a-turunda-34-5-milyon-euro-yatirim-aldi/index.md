@@ -1,5 +1,5 @@
 ---
-title: "Sunrise Robotics, Seri A turunda 34,5 milyon euro yatırım aldı"
+title: "Sunrise Robotics, Seri A Turunda 34,5 Milyon Euro Yatırım Aldı"
 description: "Ljubljana merkezli endüstriyel robotik girişimi Sunrise Robotics, Atomico liderliğinde gerçekleşen Seri A yatırım turunda 34,5 milyon euro fon topladı."
 date: 2026-12-01T14:20:53+03:00
 category: yatirimlar

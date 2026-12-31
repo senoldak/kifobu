@@ -1,5 +1,5 @@
 ---
-title: "GALLOS Technologies 35 milyon sterlin topladı"
+title: "GALLOS Technologies 35 Milyon Sterlin Topladı"
 description: "British Business Bank, GALLOS Technologies şirketine 10 milyon sterlin yatırarak 35 milyon sterlinlik fonlama turuna katıldı."
 date: 2026-12-15T22:21:04+03:00
 category: yatirimlar

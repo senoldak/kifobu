@@ -1,5 +1,5 @@
 ---
-title: "Biyoteknoloji girişimi Priothera 90 milyon dolar yatırım aldı"
+title: "Biyoteknoloji Girişimi Priothera 90 Milyon Dolar Yatırım Aldı"
 description: "Priothera, lösemi tedavisinde kullanılan Mocravimod ilacının 3. faz klinik çalışmalarını tamamlamak amacıyla Seri B turunda 90 milyon dolar topladı."
 date: 2026-12-17T12:20:50+03:00
 category: yatirimlar

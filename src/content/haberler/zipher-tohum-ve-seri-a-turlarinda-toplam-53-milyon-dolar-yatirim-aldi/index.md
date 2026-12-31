@@ -1,5 +1,5 @@
 ---
-title: "Zipher, tohum ve Seri A turlarında toplam 53 milyon dolar yatırım aldı"
+title: "Zipher, Tohum ve Seri A Turlarında Toplam 53 Milyon Dolar Yatırım Aldı"
 description: "Bulut veri iş yüklerini otomatik yöneten Zipher, TLV Partners, Maor Investments ve Glilot Capital desteğiyle 53 milyon dolar yatırım topladı."
 date: 2026-11-26T00:21:10+03:00
 category: yatirimlar

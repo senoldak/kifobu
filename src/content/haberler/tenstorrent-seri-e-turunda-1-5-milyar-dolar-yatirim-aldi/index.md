@@ -1,5 +1,5 @@
 ---
-title: "Tenstorrent, Seri E turunda 1,5 milyar dolar yatırım aldı"
+title: "Tenstorrent, Seri E Turunda 1,5 Milyar Dolar Yatırım Aldı"
 description: "Kanada kökenli ve Amerika Birleşik Devletleri merkezli yapay zekâ altyapı girişimi Tenstorrent, 6,2 milyar dolar değerlemeyle 1,5 milyar dolar tutarında Seri E yatırım turunu kapattı."
 date: 2026-10-19T16:20:56+03:00
 category: yatirimlar

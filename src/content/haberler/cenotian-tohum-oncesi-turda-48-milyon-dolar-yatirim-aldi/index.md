@@ -1,5 +1,5 @@
 ---
-title: "Cenotian, Tohum öncesi turda 48 milyon dolar yatırım aldı"
+title: "Cenotian, Tohum Öncesi Turda 48 Milyon Dolar Yatırım Aldı"
 description: "Endüstriyel robotik alanında faaliyet gösteren Cenotian, Plural liderliğindeki Tohum öncesi turda öz sermaye ve borç karışımıyla 48 milyon dolar topladı."
 date: 2026-12-01T20:21:03+03:00
 category: yatirimlar

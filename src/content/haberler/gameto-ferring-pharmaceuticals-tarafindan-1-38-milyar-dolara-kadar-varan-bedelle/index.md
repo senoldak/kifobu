@@ -1,5 +1,5 @@
 ---
-title: "Gameto, Ferring Pharmaceuticals tarafından 1,38 milyar dolara kadar varan bedelle satın alınıyor"
+title: "Gameto, Ferring Pharmaceuticals Tarafından 1,38 Milyar Dolara Kadar Varan Bedelle Satın Alınıyor"
 description: "Kadın sağlığı odaklı biyoteknoloji girişimi Gameto, İsviçreli ilaç grubu Ferring Pharmaceuticals ile satın alma anlaşması imzaladı."
 date: 2026-10-28T00:21:02+03:00
 category: girisimler

@@ -1,5 +1,5 @@
 ---
-title: "Akıllı yüzük üreticisi Ultrahuman Abu Dhabi sağlık yetkilileriyle iş birliği yaptı"
+title: "Akıllı Yüzük Üreticisi Ultrahuman Abu Dhabi Sağlık Yetkilileriyle İş Birliği Yaptı"
 description: "Akıllı yüzükleriyle bilinen Ultrahuman, biyolojik yaş modelini geliştirmek ve doğrulamak için Abu Dhabi yetkilileriyle iki yıllık anlaşma imzaladı."
 date: 2026-10-12T17:21:58+03:00
 category: girisimler

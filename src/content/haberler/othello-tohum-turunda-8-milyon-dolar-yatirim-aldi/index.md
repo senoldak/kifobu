@@ -1,5 +1,5 @@
 ---
-title: "Othello, tohum turunda 8 milyon dolar yatırım aldı"
+title: "Othello, Tohum Turunda 8 Milyon Dolar Yatırım Aldı"
 description: "Satış koçluğu girişimi Othello, Andreessen Horowitz Speedrun ve Owl Capital liderliğinde 8 milyon dolar yatırım topladı."
 date: 2026-10-19T20:20:58+03:00
 category: yatirimlar

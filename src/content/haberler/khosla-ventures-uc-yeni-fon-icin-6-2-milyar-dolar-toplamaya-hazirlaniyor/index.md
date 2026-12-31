@@ -1,5 +1,5 @@
 ---
-title: "Khosla Ventures, üç yeni fon için 6,2 milyar dolar toplamaya hazırlanıyor"
+title: "Khosla Ventures, Üç Yeni Fon İçin 6,2 Milyar Dolar Toplamaya Hazırlanıyor"
 description: "Risk sermayesi şirketi Khosla Ventures, SEC'e yaptığı son başvurulara göre üç yeni fon aracılığıyla toplam 6,2 milyar dolar toplamak için harekete geçti."
 date: 2026-12-01T18:20:58+03:00
 category: yatirimlar

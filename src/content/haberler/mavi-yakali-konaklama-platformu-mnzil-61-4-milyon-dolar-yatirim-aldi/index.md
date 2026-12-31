@@ -1,5 +1,5 @@
 ---
-title: "Mavi yakalı konaklama platformu Mnzil 61,4 milyon dolar yatırım aldı"
+title: "Mavi Yakalı Konaklama Platformu Mnzil 61,4 Milyon Dolar Yatırım Aldı"
 description: "Suudi Arabistan merkezli Mnzil, Seri B turunda 61,4 milyon dolar fon sağladı. Şirket, bu kaynağı ülke genelindeki konaklama kapasitesini artırmak ve teknoloji altyapısını geliştirmek için kullanacak."
 date: 2026-12-17T18:21:01+03:00
 category: yatirimlar

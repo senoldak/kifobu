@@ -1,5 +1,5 @@
 ---
-title: "Eylül ayında 38 girişim unicorn oldu ve dev yatırımlar aldı"
+title: "Eylül Ayında 38 Girişim Unicorn Oldu ve Dev Yatırımlar Aldı"
 description: "Eylül ayında küresel çapta 38 girişim 1 milyar dolar değerleme eşiğini aştı; yarı iletken, finansal hizmetler ve uzay teknolojisi turları öne çıktı."
 date: 2026-10-14T15:21:01+03:00
 category: analiz

@@ -1,5 +1,5 @@
 ---
-title: "Firstclub, 500 milyon doların üzerinde değerlemeyle 100 milyon dolar yatırım almaya hazırlanıyor"
+title: "Firstclub, 500 Milyon Doların Üzerinde Değerlemeyle 100 Milyon Dolar Yatırım Almaya Hazırlanıyor"
 description: "Hızlı ticaret ve premium gıda girişimi Firstclub, değerlemesini 500 milyon doların üzerine çıkaracak yeni yatırım turu için görüşmeler yürütüyor."
 date: 2026-12-08T08:20:59+03:00
 category: yatirimlar

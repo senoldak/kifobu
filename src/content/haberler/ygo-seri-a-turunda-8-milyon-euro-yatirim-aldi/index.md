@@ -1,5 +1,5 @@
 ---
-title: "YGO, Seri A turunda 8 milyon euro yatırım aldı"
+title: "YGO, Seri A Turunda 8 Milyon Euro Yatırım Aldı"
 description: "Seyahat teknolojileri alanında faaliyet gösteren YGO, yapay zekâ altyapısını geliştirmek ve büyümesini hızlandırmak üzere yeni bir finansman turunu tamamladı."
 date: 2026-10-21T10:20:55+03:00
 category: yatirimlar

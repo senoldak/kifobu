@@ -1,5 +1,5 @@
 ---
-title: "Fiziksel yapay zekâ girişimi Artly 8,8 milyon dolar yatırım aldı"
+title: "Fiziksel Yapay Zekâ Girişimi Artly 8,8 Milyon Dolar Yatırım Aldı"
 description: "Fiziksel yapay zekâ ve robotik otomasyon çözümleri geliştiren Artly, kitle fonlama ve stratejik yatırımcıların katılımıyla 8,8 milyon dolar kaynak sağladı."
 date: 2026-12-18T00:21:11+03:00
 category: yatirimlar

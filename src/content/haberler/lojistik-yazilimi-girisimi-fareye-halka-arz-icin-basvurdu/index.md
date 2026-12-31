@@ -1,5 +1,5 @@
 ---
-title: "Lojistik yazılımı girişimi FarEye halka arz için başvurdu"
+title: "Lojistik Yazılımı Girişimi FarEye Halka Arz İçin Başvurdu"
 description: "Hindistan merkezli lojistik SaaS girişimi FarEye, mevcut hissedarların pay satışı için taslak izahname sundu."
 date: 2026-12-29T12:20:58+03:00
 category: girisimler

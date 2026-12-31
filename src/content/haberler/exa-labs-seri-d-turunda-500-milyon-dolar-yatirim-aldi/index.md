@@ -1,5 +1,5 @@
 ---
-title: "Exa Labs, Seri D turunda 500 milyon dolar yatırım aldı"
+title: "Exa Labs, Seri D Turunda 500 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ arama motoru girişimi Exa Labs, yedi ay içinde değerlemesini üç katına çıkararak 7 milyar dolar değerlemeyle 500 milyon dolar yatırım topladı."
 date: 2026-12-09T22:20:50+03:00
 category: yatirimlar

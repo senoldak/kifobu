@@ -1,5 +1,5 @@
 ---
-title: "Hindistan merkezli girişimler son haftada 130,2 milyon dolar yatırım aldı"
+title: "Hindistan Merkezli Girişimler Son Haftada 130,2 Milyon Dolar Yatırım Aldı"
 description: "Hindistan girişim ekosisteminde gerçekleşen yatırım turları, sektör bazlı dağılımlar ve kurumsal gelişmeler."
 date: 2026-10-31T08:20:59+03:00
 category: analiz

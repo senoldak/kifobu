@@ -1,5 +1,5 @@
 ---
-title: "Intero Biosystems, ilaç testi için insan bağırsak organoitleri geliştiriyor"
+title: "Intero Biosystems, İlaç Testi İçin İnsan Bağırsak Organoitleri Geliştiriyor"
 description: "Denver merkezli girişim Intero Biosystems, ilaç geliştirme süreçlerinde hayvan testlerine alternatif olarak laboratuvar ortamında insan bağırsak organoitleri üretiyor."
 date: 2026-10-15T03:21:07+03:00
 category: girisimler

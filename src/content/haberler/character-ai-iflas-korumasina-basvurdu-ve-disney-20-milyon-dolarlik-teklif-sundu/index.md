@@ -1,5 +1,5 @@
 ---
-title: "Character.AI iflas korumasına başvurdu ve Disney 20 milyon dolarlık teklif sundu"
+title: "Character.AI İflas Korumasına Başvurdu ve Disney 20 Milyon Dolarlık Teklif Sundu"
 description: "Yapay zekâ destekli sohbet platformu Character.AI, ABD'de iflas koruması için başvurdu. Şirket varlıklarını satışa çıkarırken Disney, fikri mülkiyet hakları için 20 milyon dolarlık teklif verdi."
 date: 2026-10-13T19:22:37+03:00
 category: yapay-zeka

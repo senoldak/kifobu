@@ -1,5 +1,5 @@
 ---
-title: "Unravel Health, evde hormon takibi teknolojisi için 2,96 milyon euro yatırım aldı"
+title: "Unravel Health, Evde Hormon Takibi Teknolojisi İçin 2,96 Milyon Euro Yatırım Aldı"
 description: "Londra merkezli kadın sağlığı girişimi Unravel Health, evde hormon takibi sağlayan avuç içi büyüklüğündeki Micro Lab cihazını geliştirmek üzere 2,96 milyon euro yatırım topladı."
 date: 2026-10-17T22:21:05+03:00
 category: yatirimlar

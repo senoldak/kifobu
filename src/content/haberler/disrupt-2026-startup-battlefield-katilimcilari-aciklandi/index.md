@@ -1,5 +1,5 @@
 ---
-title: "Disrupt 2026 Startup Battlefield katılımcıları açıklandı"
+title: "Disrupt 2026 Startup Battlefield Katılımcıları Açıklandı"
 description: "Disrupt 2026 kapsamındaki Startup Battlefield programında yarışacak 20 girişim açıklandı."
 date: 2026-10-13T23:21:04+03:00
 category: girisimler

@@ -1,5 +1,5 @@
 ---
-title: "Formation Bio, 600 milyon dolar büyüklüğünde ilaç geliştirme fonu kurdu"
+title: "Formation Bio, 600 Milyon Dolar Büyüklüğünde İlaç Geliştirme Fonu Kurdu"
 description: "Formation Bio, klinik aşamadaki ilaç portföyünü genişletmek amacıyla 600 milyon dolar büyüklüğünde yeni bir fon başlattı."
 date: 2026-10-30T06:20:59+03:00
 category: yatirimlar

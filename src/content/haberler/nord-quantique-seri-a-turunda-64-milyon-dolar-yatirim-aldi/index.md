@@ -1,5 +1,5 @@
 ---
-title: "Nord Quantique, Seri A turunda 64 milyon dolar yatırım aldı"
+title: "Nord Quantique, Seri A Turunda 64 Milyon Dolar Yatırım Aldı"
 description: "Kanadalı kuantum girişimi Nord Quantique, 64 milyon dolar tutarındaki Seri A yatırım turunu tamamlayarak değerlemesini 1,4 milyar dolara çıkırdı."
 date: 2026-12-07T18:20:50+03:00
 category: yatirimlar

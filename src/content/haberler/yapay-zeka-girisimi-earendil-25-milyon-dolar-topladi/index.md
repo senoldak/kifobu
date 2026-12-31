@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ girişimi Earendil 25 milyon dolar topladı"
+title: "Yapay Zekâ Girişimi Earendil 25 Milyon Dolar Topladı"
 description: "Viyana merkezli yapay zekâ girişimi Earendil, Union Square Ventures, Accel ve Balderton Capital öncülüğünde tohum turda 25 milyon dolar yatırım aldı."
 date: 2026-12-21T22:20:57+03:00
 category: yatirimlar

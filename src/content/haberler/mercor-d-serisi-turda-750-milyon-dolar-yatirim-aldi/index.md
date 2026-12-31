@@ -1,5 +1,5 @@
 ---
-title: "Mercor, D serisi turda 750 milyon dolar yatırım aldı"
+title: "Mercor, D Serisi Turda 750 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ modellerinin eğitimi alanında faaliyet gösteren Mercor, tamamladığı 750 milyon dolarlık D serisi yatırım turuyla değerlemesini 20 milyar dolara çıkardı."
 date: 2026-11-10T20:20:52+03:00
 category: yatirimlar

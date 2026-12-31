@@ -1,5 +1,5 @@
 ---
-title: "OpenAI'ın yıllık geliri 50 milyar dolara yaklaştı"
+title: "OpenAI'ın Yıllık Geliri 50 Milyar Dolara Yaklaştı"
 description: "OpenAI'ın yıllıklandırılmış gelirinin 50 milyar dolar seviyesinde olduğu açıklandı. Farklı hesaplama yöntemleri nedeniyle daha önce gündeme gelen 70 milyar dolarlık tahminden düşük kalan bu rakam, teknoloji hisselerinde düşüşe yol açtı."
 date: 2026-10-11T00:44:18+03:00
 category: gundem

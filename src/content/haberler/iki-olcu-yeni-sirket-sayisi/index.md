@@ -2,7 +2,7 @@
 date: 2026-12-31T08:00:00+03:00
 yaziTuru: analiz
 uretim: yazi-isleri
-title: "Aynı yıl, iki resmî veri: Yeni şirket sayısında 5,45 kat fark"
+title: "Aynı Yıl, İki Resmî Veri: Yeni Şirket Sayısında 5,45 Kat Fark"
 description: "2024 yılında Dünya Bankası 115.401 yeni limited şirket kaydı, Eurostat ise 628.495 yeni işletme doğumu sayıyor; iki seri son yıllarda zıt yönde hareket etti."
 category: girisimler
 why_matters: "Aynı soruya iki resmî kaynak farklı büyüklüklerle yanıt veriyor. Farkın nereden geldiğini bilmek, hangi rakamın hangi soruyu karşıladığını ayırt etmeyi sağlar."
@@ -19,7 +19,7 @@ Bir sokaktan geçerken kepenk kapatanların yerine yeni açılan dükkânları s
 
 Bu analizde iki ölçüyü yan yana koyuyoruz: Önce her birinin neyi saydığına, sonra aralarındaki farkın nasıl değiştiğine ve son olarak iki serinin aynı yönde hareket edip etmediğine bakıyoruz. Hangisinin doğru olduğunu değil, hangisinin hangi soruyu yanıtladığını araştırıyoruz.
 
-## Birinci ölçü: Dünya Bankası'nın yeni şirket kaydı
+## Birinci Ölçü: Dünya Bankası'nın Yeni Şirket Kaydı
 
 Dünya Bankası'nın göstergesi, takvim yılında yeni kaydedilen sınırlı sorumlu şirketleri sayıyor. Limited şirket, ortaklarının sorumluluğunu koydukları sermaye ile sınırlayan bir şirket türü. Sayılan birim, kayıt: bir şirketin resmen kaydedilmesi.
 
@@ -27,7 +27,7 @@ Karşılaştırma 2011 yılından başlıyor, çünkü Eurostat serisi o yıl ba
 
 2011 yılından 2024 yılına seri %101,2 arttı; yani yaklaşık iki katına çıktı.
 
-## İkinci ölçü: Eurostat'ın işletme doğumu
+## İkinci Ölçü: Eurostat'ın İşletme Doğumu
 
 Eurostat, iş ve ticaret alanında yeni doğan işletmeleri sayıyor. Eurostat'ın tanımına göre doğum, sıfırdan yeni bir faaliyetin başlamasıdır; yeniden faaliyete geçen uyuyan işletmeler, birleşme, bölünme ya da yeniden yapılanmayla ortaya çıkan birimler doğum sayılmıyor. Tanım işletmeyi sayıyor; örnek olarak şirket veriyor, ama sınırlı sorumlu şirketle kısıtlamıyor. Veri, ulusal istatistiksel işletme kayıtlarından geliyor.
 
@@ -37,7 +37,7 @@ Seri 2011 yılında 406.487 doğumla başlıyor. 2012 yılında 408.112'ye çık
 
 ![Çizgi grafik: Dünya Bankası serisi daha hızlı yükseldi ve son iki yılda ayrıştı: Dünya Bankası: 2011 yılında 100,0, 2012 yılında 73,9, 2013 yılında 91,5, 2014 yılında 106,1, 2015 yılında 118,2, 2016 yılında 113,1, 2017 yılında 130,6, 2018 yılında 150,3, 2019 yılında 148,9, 2020 yılında 176,9, 2021 yılında 193,4, 2022 yılında 248,0, 2023 yılında 224,0, 2024 yılında 201,2; Eurostat: 2011 yılında 100,0, 2012 yılında 100,4, 2013 yılında 98,5, 2014 yılında 96,6, 2015 yılında 96,7, 2016 yılında 97,7, 2017 yılında 109,6, 2018 yılında 108,4, 2019 yılında 105,1, 2020 yılında 121,7, 2021 yılında 142,1, 2022 yılında 149,1, 2023 yılında 144,0, 2024 yılında 154,6.](./graf-1.svg)
 *Endeks, 2011 yılı değeri yüz. Kaynak: Dünya Bankası, Eurostat.*
-## Büyüklük farkı: 4,26 ile 9,62 kat arasında
+## Büyüklük Farkı: 4,26 ile 9,62 Kat Arasında
 
 Eurostat doğum sayısı, Dünya Bankası kayıt sayısından her yıl büyük. Oran 2011 yılında 7,09 kat, 2012 yılında 9,62 kat; 2022 yılında 4,26 kat, 2024 yılında 5,45 kat. İki ölçü arasındaki mesafe on üç yıl boyunca sabit kalmadı.
 
@@ -51,7 +51,7 @@ Burada iki ayrı büyüklük var ve ters yönde okunuyor. Doğum sayısının ka
 
 ![Eğim grafiği: Son yılda kayıt sayısı azalırken doğum sayısı arttı: 2023 yılı: Dünya Bankası: %−9,7, Eurostat: %−3,4; 2024 yılı: Dünya Bankası: %−10,2, Eurostat: %7,3.](./graf-3.svg)
 *Bir önceki yıla göre değişim. Kaynak: Dünya Bankası, Eurostat.*
-## İki ölçü aynı yönde mi hareket ediyor?
+## İki Ölçü Aynı Yönde mi Hareket Ediyor?
 
 2012 yılından 2024 yılına on üç yıllık değişim var. Bunların yedisinde iki ölçü aynı yönde, altısında zıt yönde hareket etti.
 
@@ -61,7 +61,7 @@ Zıt yönlü yıllar dışında kalan her yıl iki ölçü aynı yönde hareket 
 
 Aynı yöndeki yılların bir bölümünde hareket güçlü: 2020 yılında kayıt %18,8, doğum %15,9 arttı. 2022 yılında kayıt %28,2, doğum %4,9 arttı. Yani aynı yönde olmak aynı büyüklükte olmak anlamına gelmiyor.
 
-## Üç dönemde ve son yılda iki seri
+## Üç Dönemde ve Son Yılda İki Seri
 
 Yıllık hareketlerin ötesinde, dönemlere bakınca farkın nerede açıldığı görülüyor. 2011–2019 arasında Dünya Bankası kaydı %48,9 arttı, Eurostat doğumu yalnızca %5,1. Yani ilk sekiz yılda biri neredeyse yarı yarıya büyürken öteki yerinde saydı.
 
@@ -77,7 +77,7 @@ En son yıl, ayrışmanın en net olduğu yer. 2023 yılında kayıt %9,7 azald�
 *Eurostat işletme doğumlarının çalışan sınıfına göre dağılımı, 2024 yılı. Kaynak: Eurostat.*
 Yani 2024 yılında iki ölçüden ancak biri yeni iş kurulduğu yönünde işaret veriyor. Hangisinin hangi soruyu yanıtladığını bilmeden, bu yılın yeni iş kurma eğilimi hakkında tek cümle kurmak mümkün değil. Bu yazı da kurmuyor: iki ölçü zıt yönü gösteriyor ve nedeni tablolardan okunamıyor.
 
-## Çalışanı olmayan işletmeler
+## Çalışanı Olmayan İşletmeler
 
 İki ölçü arasındaki büyüklük farkının bir ipucu Eurostat verisinin kendi içinde. 2024 yılında doğan işletmelerin %68,72'si çalışanı olmayan işletme: 431.882 işletme. Bir ila dört çalışanlı işletmeler %29,21, beş ila dokuz çalışanlı olanlar %1,21, on ve üzeri çalışanlı olanlar %0,87.
 
@@ -85,7 +85,7 @@ Yani 2024 yılında iki ölçüden ancak biri yeni iş kurulduğu yönünde işa
 *Eurostat doğum sayısının Dünya Bankası kayıt sayısına oranı, seçilmiş yıllar. Kaynak: Eurostat, Dünya Bankası.*
 Dağılım, farkın kaynağını kanıtlamıyor. Dünya Bankası'nın saydığı limited şirketlerin hangi çalışan sınıfında yer aldığı ayrı bir tabloda yok; Eurostat'ın çalışanı olmayan doğumlarının ne kadarının limited şirket olduğunu da bilmiyoruz. Yalnızca şunu söyleyebiliyoruz: Eurostat'ın doğum sayısının büyük bölümü ücretli çalışanı olmayan işletmelerden oluşuyor, Dünya Bankası'nın göstergesi ise yalnızca sınırlı sorumlu şirketleri sayıyor. İki tanım aynı kümeyi seçmiyor.
 
-## Karşı okuma: İki ölçü gerçekten ayrı bir şey mi ölçüyor?
+## Karşı Okuma: İki Ölçü Gerçekten Ayrı Bir Şey mi Ölçüyor?
 
 Farkın tamamını tanıma bağlamak kolay görünüyor, ama veri bunu doğrulamıyor. On üç değişimin yedisinde iki seri aynı yönde hareket etti ve ikisi de 2011 yılından 2024 yılına arttı.
 
@@ -95,7 +95,7 @@ Bu yüzden iki rakamı birbirine çevirmek, örneğin Dünya Bankası kaydını 
 
 Peki hangi ölçü hangi soruya cevap veriyor? Kaç sınırlı sorumlu şirketin kaydedildiğini soran biri için birinci ölçü, kaç yeni faaliyetin başladığını soran biri için ikinci ölçü doğrudan yanıt. Soru Türkiye'de kaç yeni iş doğduğuysa, ikisi de tek başına eksik bir resim çiziyor. Ölçülerden birini seçmek, hangi tanımın sorulan soruya yaklaştığına bağlı bir karar; bu yazı o kararı vermiyor.
 
-## İki ölçünün de göremediği
+## İki Ölçünün de Göremediği
 
 Birinci seri kaydı sayıyor; kaydın ardından şirketin faaliyete geçip geçmediğini ölçmüyor. Eurostat serisi ise yeni faaliyetin başlamasını sayıyor; faaliyetin büyüklüğünü ya da kalıcılığını ölçmüyor. İkisi de kapsamlarının dışındaki yeni işleri, örneğin Eurostat iş ve ticaret alanı dışındaki faaliyetleri, görmüyor.
 
@@ -105,7 +105,7 @@ Yön sayımı da kırılgandır. 2012 yılında Eurostat doğumu yalnızca %0,4,
 
 Son olarak, iki seri ayrı kurumların ayrı yöntemleriyle hazırlanıyor ve yenilenebiliyor. Bu yazıdaki değerler 23 Ekim 2026 tarihinde çekildi.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Dünya Bankası serisi, yeni kaydedilen işletme sayısı göstergesi (IC.BUS.NREG), Türkiye, 2011–2024. Eurostat serisi, bd_size tablosunda doğum sayısı (ENT_BRTH_NR), Türkiye, toplam iş ve ticaret alanı, toplam büyüklük sınıfı, 2011–2024. İki seri yalnızca ortak yıllarda, 2011 yılından itibaren karşılaştırıldı; çünkü Eurostat serisi o yıl başlıyor.
 

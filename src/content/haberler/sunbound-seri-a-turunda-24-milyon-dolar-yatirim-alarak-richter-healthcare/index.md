@@ -1,5 +1,5 @@
 ---
-title: "Sunbound, Seri A turunda 24 milyon dolar yatırım alarak Richter Healthcare Consultants şirketini satın aldı"
+title: "Sunbound, Seri A Turunda 24 Milyon Dolar Yatırım Alarak Richter Healthcare Consultants Şirketini Satın Aldı"
 description: "Yapay zekâ destekli gelir işletim sistemi sunan Sunbound, TTV Capital liderliğinde 24 milyon dolar Seri A yatırımı alırken Richter Healthcare Consultants şirketini bünyesine kattı."
 date: 2026-10-19T14:20:56+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Gudea 7 milyon dolar tohum yatırım aldı"
+title: "Gudea 7 Milyon Dolar Tohum Yatırım Aldı"
 description: "Yapay zekâ tabanlı kriz takip girişimi Gudea, Mudita Venture Partners ve Silicon Road Ventures liderliğinde 7 milyon dolar yatırım aldı."
 date: 2026-10-15T03:21:07+03:00
 category: yatirimlar

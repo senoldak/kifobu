@@ -1,5 +1,5 @@
 ---
-title: "General Compute, A serisi turda 100 milyon dolar yatırım aldı"
+title: "General Compute, A Serisi Turda 100 Milyon Dolar Yatırım Aldı"
 description: "Yapay zeka odaklı bulut altyapı girişimi General Compute, Blackbird Ventures ve Abstract Ventures ortak liderliğinde gerçekleştirilen A serisi turda 100 milyon dolar finansman sağladı."
 date: 2026-10-28T14:21:00+03:00
 category: yatirimlar

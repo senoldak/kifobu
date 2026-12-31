@@ -1,5 +1,5 @@
 ---
-title: "Mecka, Seri C turunda 126 milyon dolar yatırım alarak 1,4 milyar dolar değerlemeye ulaştı"
+title: "Mecka, Seri C Turunda 126 Milyon Dolar Yatırım Alarak 1,4 Milyar Dolar Değerlemeye Ulaştı"
 description: "Yapay zekâ robotik veri girişimi Mecka, duyurulan Seri C turunda Lightspeed Ventures liderliğinde 126 milyon dolar yatırım topladı."
 date: 2026-12-09T06:20:50+03:00
 category: yatirimlar

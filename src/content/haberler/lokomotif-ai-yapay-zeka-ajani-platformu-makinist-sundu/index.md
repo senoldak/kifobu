@@ -1,5 +1,5 @@
 ---
-title: "Lokomotif AI yapay zekâ ajanı platformu Makinist'i sundu"
+title: "Lokomotif AI Yapay Zekâ Ajanı Platformu Makinist'i Sundu"
 description: "Kurumlara özel yapay zekâ çözümleri sunan Lokomotif AI, Slack platformu üzerinden çalışan yeni yapay zekâ ajanı Makinist'i piyasaya sürdü."
 date: 2026-12-21T10:20:57+03:00
 category: girisimler

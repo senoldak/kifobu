@@ -1,5 +1,5 @@
 ---
-title: "Egaranti, Seri A öncesi turda 1,1 milyon dolar yatırım aldı"
+title: "Egaranti, Seri A Öncesi Turda 1,1 Milyon Dolar Yatırım Aldı"
 description: "Garanti süreçlerini dijitalleştiren yerli girişim egaranti, Seri A öncesi yatırım turunda 1,1 milyon dolar yatırım topladı."
 date: 2026-10-11T03:06:03+03:00
 category: yatirimlar

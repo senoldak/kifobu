@@ -1,5 +1,5 @@
 ---
-title: "Cognition, 75 milyar dolar değerlemeyle 2 milyar dolar yatırım görüşmeleri yürütüyor"
+title: "Cognition, 75 Milyar Dolar Değerlemeyle 2 Milyar Dolar Yatırım Görüşmeleri Yürütüyor"
 description: "Yapay zekâ yazılım mühendisliği ajanı Devin'in üreticisi Cognition, iki ay önceki turun ardından 75 milyar dolar değerlemeyle yeni bir yatırım turuna hazırlanıyor."
 date: 2026-11-23T14:20:49+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Sprints 725 milyon euro büyüklüğündeki fonunu kapattı"
+title: "Sprints 725 Milyon Euro Büyüklüğündeki Fonunu Kapattı"
 description: "Revolut ve Vinted yatırımcısı Sprints, 725 milyon euro tavan tutarla fonunu kapattı. Fonun yarısından fazlası şimdiden yatırıma aktarıldı."
 date: 2026-10-15T15:21:00+03:00
 category: yatirimlar

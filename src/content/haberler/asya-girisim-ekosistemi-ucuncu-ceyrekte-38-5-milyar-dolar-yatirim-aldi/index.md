@@ -1,5 +1,5 @@
 ---
-title: "Asya girişim ekosistemi üçüncü çeyrekte 38,5 milyar dolar yatırım aldı"
+title: "Asya Girişim Ekosistemi Üçüncü Çeyrekte 38,5 Milyar Dolar Yatırım Aldı"
 description: "Asya'daki girişimler üçüncü çeyrekte 38,5 milyar dolar yatırım toplarken, fonların çoğunluğunu yapay zekâ odaklı şirketler oluşturdu."
 date: 2026-10-17T20:20:55+03:00
 category: analiz

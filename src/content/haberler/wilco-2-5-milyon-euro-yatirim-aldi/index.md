@@ -1,5 +1,5 @@
 ---
-title: "Wilco, 2,5 milyon euro yatırım aldı"
+title: "Wilco, 2,5 Milyon Euro Yatırım Aldı"
 description: "Madrid merkezli sağlık teknolojileri girişimi Wilco, klinik grupları için geliştirdiği yapay zekâ tabanlı hasta takip platformunu büyütmek amacıyla 2,5 milyon euro yatırım topladı."
 date: 2026-11-22T06:20:51+03:00
 category: yatirimlar

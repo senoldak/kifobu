@@ -1,5 +1,5 @@
 ---
-title: "Bankaların miras kalan varlıkları tutmasını sağlayan girişim Prismm sahneye çıktı"
+title: "Bankaların Miras Kalan Varlıkları Tutmasını Sağlayan Girişim Prismm Sahneye Çıktı"
 description: "2020 yılında kurulan Prismm, hesap sahiplerinin vefatı sonrasında miras varlıklarının bankalarda kalmasını sağlayan altyapı çözümleri geliştiriyor."
 date: 2026-10-14T19:21:06+03:00
 category: girisimler

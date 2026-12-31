@@ -1,5 +1,5 @@
 ---
-title: "Each::labs videolarda 8 karakteri değiştiren Lockstep 2.0'ı sundu"
+title: "Each::labs Videolarda 8 Karakteri Değiştiren Lockstep 2.0'ı Sundu"
 description: "Türk kurucuların ABD'de hayata geçirdiği each::labs, videolardaki kişi ve hayvanları farklı karakterlerle değiştirmeyi sağlayan yeni yapay zekâ modelini duyurdu."
 date: 2026-12-21T20:20:57+03:00
 category: girisimler

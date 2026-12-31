@@ -1,5 +1,5 @@
 ---
-title: "Flæ robotics tohum yatırım turunda 1 milyon avrodan fazla fon aldı"
+title: "Flæ Robotics Tohum Yatırım Turunda 1 Milyon Avrodan Fazla Fon Aldı"
 description: "Çekya merkezli FLÆ Robotics, oteller için yapay zekâ asistanı geliştirmek amacıyla tohum yatırım turunda 1 milyon avrodan fazla fon topladı."
 date: 2026-10-14T15:21:01+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "ABD girişimleri yılın üçüncü çeyreğinde 272 Seri A turu kapattı"
+title: "ABD Girişimleri Yılın Üçüncü Çeyreğinde 272 Seri A Turu Kapattı"
 description: "Küresel girişim ekosisteminde tohum turlarının büyüklüğü artarken, Seri A aşamasına geçebilen şirketlerin oranı geriliyor."
 date: 2026-10-29T14:21:00+03:00
 category: analiz

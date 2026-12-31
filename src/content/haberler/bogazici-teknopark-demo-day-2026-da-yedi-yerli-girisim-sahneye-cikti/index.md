@@ -1,5 +1,5 @@
 ---
-title: "Boğaziçi Teknopark Demo Day 2026'da yedi yerli girişim sahneye çıktı"
+title: "Boğaziçi Teknopark Demo Day 2026'da Yedi Yerli Girişim Sahneye Çıktı"
 description: "Boğaziçi Girişimcilik Programı kapsamında düzenlenen etkinlikte, farklı sektörlere teknoloji odaklı çözümler geliştiren yedi yerli girişimin kurucuları projelerini tanıttı."
 date: 2026-12-21T14:20:58+03:00
 category: girisimler

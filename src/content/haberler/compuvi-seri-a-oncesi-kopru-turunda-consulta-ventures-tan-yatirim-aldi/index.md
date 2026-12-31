@@ -1,5 +1,5 @@
 ---
-title: "Compuvi, Seri A öncesi köprü turunda Consulta Ventures'tan yatırım aldı"
+title: "Compuvi, Seri A Öncesi Köprü Turunda Consulta Ventures'tan Yatırım Aldı"
 description: "Yapay zekâ odaklı kurumsal uyum teknolojileri geliştiren Compuvi, Consulta Ventures'tan yatırım alarak %50 milyon dolar değerlemeye ulaştı."
 date: 2026-11-23T10:20:50+03:00
 category: yatirimlar

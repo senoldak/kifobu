@@ -1,5 +1,5 @@
 ---
-title: "XLIO Ventures, 100 milyon dolar ek finansmanla toplam kapasitesini 150 milyon dolara çıkardı"
+title: "XLIO Ventures, 100 Milyon Dolar Ek Finansmanla Toplam Kapasitesini 150 Milyon Dolara Çıkardı"
 description: "XLIO Ventures, kurumsal alıcılara yönelik teknoloji girişimleri inşa etmek amacıyla mevcut finansman kapasitesini 150 milyon dolara yükseltti."
 date: 2026-11-11T06:20:51+03:00
 category: yatirimlar

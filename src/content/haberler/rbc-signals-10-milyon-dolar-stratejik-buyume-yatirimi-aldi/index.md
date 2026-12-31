@@ -1,5 +1,5 @@
 ---
-title: "RBC Signals, 10 milyon dolar stratejik büyüme yatırımı aldı"
+title: "RBC Signals, 10 Milyon Dolar Stratejik Büyüme Yatırımı Aldı"
 description: "RBC Signals, Washington Harbour Partners liderliğindeki yatırım turunda 10 milyon dolar kaynak sağladı. Şirket, bu sermayeyi devlet hizmetlerini genişletmek ve yeni iletişim teknolojilerini ticarileştirmek için kullanacak."
 date: 2026-11-20T00:20:53+03:00
 category: yatirimlar

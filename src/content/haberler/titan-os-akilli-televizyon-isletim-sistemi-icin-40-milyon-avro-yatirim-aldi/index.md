@@ -1,5 +1,5 @@
 ---
-title: "Titan OS, akıllı televizyon işletim sistemi için 40 milyon avro yatırım aldı"
+title: "Titan OS, Akıllı Televizyon İşletim Sistemi İçin 40 Milyon Avro Yatırım Aldı"
 description: "Barselona merkezli teknoloji ve reklam girişimi Titan OS, BlackRock, Highland Europe ve Mangrove Capital Partners'ın katıldığı turda 40 milyon avro finansman sağladı."
 date: 2026-11-04T20:20:53+03:00
 category: yatirimlar

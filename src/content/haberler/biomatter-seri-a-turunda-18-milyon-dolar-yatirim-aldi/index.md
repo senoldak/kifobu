@@ -1,5 +1,5 @@
 ---
-title: "Biomatter, Seri A turunda 18 milyon dolar yatırım aldı"
+title: "Biomatter, Seri A Turunda 18 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ destekli enzim tasarımı girişimi Biomatter, Astanor liderliğinde gerçekleşen Seri A yatırım turunda 18 milyon dolar yatırım topladı."
 date: 2026-11-12T16:20:55+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Karta, Seri B turunda 50 milyon dolar yatırım aldı"
+title: "Karta, Seri B Turunda 50 Milyon Dolar Yatırım Aldı"
 description: "Miami merkezli finansal teknoloji girişimi Karta, Norwest liderliğindeki Seri B yatırım turunda 50 milyon dolar fon sağladı."
 date: 2026-12-10T00:20:54+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Monopulse, elektronik harbe dayanıklı dronlar için 2 milyon eurodan fazla yatırım aldı"
+title: "Monopulse, Elektronik Harbe Dayanıklı Dronlar İçin 2 Milyon Eurodan Fazla Yatırım Aldı"
 description: "Danimarka-Litvanya ortaklı insansız hava aracı üreticisi Monopulse, Coinvest Capital, Plug and Play ve NGL Ventures'ın katıldığı turda 2 milyon eurodan fazla fon topladı."
 date: 2026-10-12T17:21:58+03:00
 category: yatirimlar

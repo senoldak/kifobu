@@ -1,5 +1,5 @@
 ---
-title: "QIZ Security, Seri A turunda toplam finansmanını 36 milyon dolara çıkardı"
+title: "QIZ Security, Seri A Turunda Toplam Finansmanını 36 Milyon Dolara Çıkardı"
 description: "Kriptografi güvenliği alanında faaliyet gösteren QIZ Security, Team8 liderliğinde gerçekleşen Seri A turuyla toplam fonlamasını 36 milyon dolara ulaştırdı."
 date: 2026-12-07T23:20:52+03:00
 category: yatirimlar

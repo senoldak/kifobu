@@ -1,5 +1,5 @@
 ---
-title: "Fifth Wall kurucu ortağı Brendan Wallace gayrimenkul sektöründeki dönüşümü anlattı"
+title: "Fifth Wall Kurucu Ortağı Brendan Wallace Gayrimenkul Sektöründeki Dönüşümü Anlattı"
 description: "Fifth Wall kurucu ortağı Brendan Wallace, yapay zekânın sektörü ve yatırım tercihlerini nasıl yeniden şekillendirdiğini paylaştı."
 date: 2026-10-13T15:23:42+03:00
 category: analiz

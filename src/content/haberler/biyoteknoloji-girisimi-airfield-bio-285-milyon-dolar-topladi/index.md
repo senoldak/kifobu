@@ -1,5 +1,5 @@
 ---
-title: "Biyoteknoloji girişimi Airfield Bio 285 milyon dolar topladı"
+title: "Biyoteknoloji Girişimi Airfield Bio 285 Milyon Dolar Topladı"
 description: "Klinik aşamadaki biyoteknoloji girişimi Airfield Bio, 285 milyon dolarlık Seri A turuyla gizlilik sürecini sonlandırdı."
 date: 2026-12-17T22:20:55+03:00
 category: yatirimlar

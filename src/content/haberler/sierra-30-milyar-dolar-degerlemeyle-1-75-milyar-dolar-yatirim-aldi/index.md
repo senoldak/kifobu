@@ -1,5 +1,5 @@
 ---
-title: "Sierra, 30 milyar dolar değerlemeyle 1,75 milyar dolar yatırım aldı"
+title: "Sierra, 30 Milyar Dolar Değerlemeyle 1,75 Milyar Dolar Yatırım Aldı"
 description: "Yapay zekâ odaklı müşteri hizmetleri girişimi Sierra, Greenoaks ve Lightspeed Venture Partners liderliğinde 1,75 milyar dolar yatırım alarak değerlemesini 30 milyar dolara çıkardı."
 date: 2026-11-24T06:20:52+03:00
 category: yatirimlar

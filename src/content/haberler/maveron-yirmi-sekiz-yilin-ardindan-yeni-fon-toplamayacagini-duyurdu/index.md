@@ -1,5 +1,5 @@
 ---
-title: "Maveron, yirmi sekiz yılın ardından yeni fon toplamayacağını duyurdu"
+title: "Maveron, Yirmi Sekiz Yılın Ardından Yeni Fon Toplamayacağını Duyurdu"
 description: "Tüketici odaklı girişim sermayesi şirketi Maveron, sekiz fon ve 1,3 milyar dolarlık toplam hacmin ardından yeni fon arayışına son verdiğini açıkladı."
 date: 2026-12-04T22:20:48+03:00
 category: analiz

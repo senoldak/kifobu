@@ -1,5 +1,5 @@
 ---
-title: "Tim Cook'tan Apple'ın yeni CEO'su John Ternus açıklaması"
+title: "Tim Cook'tan Apple'ın Yeni CEO'su John Ternus Açıklaması"
 description: "Apple Yönetim Kurulu Başkanı Tim Cook, CEO'luk görevini John Ternus'a devrettikten sonra günlük kararlara karışmadığını ve küresel politikalara odaklandığını söyledi."
 date: 2026-10-11T04:01:33+03:00
 category: gundem

@@ -1,5 +1,5 @@
 ---
-title: "Toutix, tohum yatırım turunda 3 milyon dolar fon sağladı"
+title: "Toutix, Tohum Yatırım Turunda 3 Milyon Dolar Fon Sağladı"
 description: "Canlı etkinliklerde taraftar verilerini analiz eden platform Toutix, Evolution Equity Partners liderliğindeki tohum yatırım turunda 3 milyon dolar topladı."
 date: 2026-11-11T10:20:48+03:00
 category: yatirimlar

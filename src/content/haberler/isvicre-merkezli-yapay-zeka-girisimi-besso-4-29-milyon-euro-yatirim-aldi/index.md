@@ -1,5 +1,5 @@
 ---
-title: "İsviçre merkezli yapay zekâ girişimi Besso 4,29 milyon euro yatırım aldı"
+title: "İsviçre Merkezli Yapay Zekâ Girişimi Besso 4,29 Milyon Euro Yatırım Aldı"
 description: "Uluslararası ticaret düzenlemelerini yöneten yapay zekâ girişimi Besso, bir aile ofisinden 4,29 milyon euro yatırım topladı."
 date: 2026-10-12T01:21:05+03:00
 category: yatirimlar

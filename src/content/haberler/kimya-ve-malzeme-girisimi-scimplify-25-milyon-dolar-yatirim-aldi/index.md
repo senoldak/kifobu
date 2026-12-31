@@ -1,5 +1,5 @@
 ---
-title: "Kimya ve malzeme girişimi Scimplify 25 milyon dolar yatırım aldı"
+title: "Kimya ve Malzeme Girişimi Scimplify 25 Milyon Dolar Yatırım Aldı"
 description: "Hindistan merkezli kimya ve malzeme girişimi Scimplify, yapay zekâ destekli üretim süreçlerini genişletmek amacıyla 25 milyon dolar yatırım topladı."
 date: 2026-10-14T15:21:01+03:00
 category: yatirimlar

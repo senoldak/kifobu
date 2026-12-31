@@ -1,5 +1,5 @@
 ---
-title: "Different, tohum turunda 48 milyon dolar yatırım aldı"
+title: "Different, Tohum Turunda 48 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ destekli B2B pazarlama otomasyonu geliştiren Different, General Catalyst liderliğinde 48 milyon dolar tutarında tohum yatırımı topladı."
 date: 2026-10-21T00:20:56+03:00
 category: yatirimlar

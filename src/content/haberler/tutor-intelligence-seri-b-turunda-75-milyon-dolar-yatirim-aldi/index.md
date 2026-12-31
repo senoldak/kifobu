@@ -1,5 +1,5 @@
 ---
-title: "Tutor Intelligence, Seri B turunda 75 milyon dolar yatırım aldı"
+title: "Tutor Intelligence, Seri B Turunda 75 Milyon Dolar Yatırım Aldı"
 description: "MIT CSAIL çıkışlı robotik girişimi Tutor Intelligence, Andreessen Horowitz liderliğinde gerçekleşen Seri B turunda 75 milyon dolar topladı."
 date: 2026-11-03T16:20:58+03:00
 category: yatirimlar

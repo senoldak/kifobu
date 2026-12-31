@@ -1,5 +1,5 @@
 ---
-title: "OneCourt, NHL ile iş birliği yaparak görme engelli taraftarlar için tablet sunuyor"
+title: "OneCourt, NHL ile İş Birliği Yaparak Görme Engelli Taraftarlar İçin Tablet Sunuyor"
 description: "Seattle merkezli girişim OneCourt, görme engelli ve az gören spor taraftarları için geliştirdiği haptik tablet teknolojisini NHL maçlarına taşıyor."
 date: 2026-11-06T06:20:48+03:00
 category: girisimler

@@ -1,5 +1,5 @@
 ---
-title: "Alterome Therapeutics, Seri C turunda 140 milyon dolara kadar yatırım aldı"
+title: "Alterome Therapeutics, Seri C Turunda 140 Milyon Dolara Kadar Yatırım Aldı"
 description: "Hassas onkoloji girişimi Alterome Therapeutics, KRAS mutasyonlu kanser tedavilerini geliştirmek amacıyla 140 milyon dolara kadar Seri C finansmanı sağladı."
 date: 2026-12-04T16:20:49+03:00
 category: yatirimlar

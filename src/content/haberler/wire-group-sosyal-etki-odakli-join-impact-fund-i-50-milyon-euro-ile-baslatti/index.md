@@ -1,5 +1,5 @@
 ---
-title: "Wire Group, sosyal etki odaklı JOIN Impact Fund'ı 50 milyon euro ile başlattı"
+title: "Wire Group, Sosyal Etki Odaklı JOIN Impact Fund'ı 50 Milyon Euro ile Başlattı"
 description: "Hollandalı etki yatırımcısı Wire Group, sosyal etki odaklı fon sepeti fonu JOIN Impact Fund'ı 50 milyon euro başlangıç büyüklüğüyle duyurdu."
 date: 2026-12-03T16:20:49+03:00
 category: yatirimlar

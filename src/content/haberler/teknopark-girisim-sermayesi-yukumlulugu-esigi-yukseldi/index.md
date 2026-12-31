@@ -3,7 +3,7 @@ date: 2026-12-28T08:00:00+03:00
 yaziTuru: aciklayici
 kjede: {"runder":{"redaksiyon":1,"yazim":1},"kontrollert":74,"hentet":0}
 uretim: yazi-isleri
-title: "Teknopark girişim sermayesi yükümlülüğünde eşik yükseldi"
+title: "Teknopark Girişim Sermayesi Yükümlülüğünde Eşik Yükseldi"
 description: "1 Ocak 2026'dan bu yana yükümlülük 5 milyon TL'lik istisna ya da indirimle başlıyor. Oran %3'te, yıllık üst sınır 100 milyon TL'de kaldı."
 category: mevzuat
 why_matters: "Yükümlülük, teknopark istisnasından ya da Ar-Ge indiriminden yararlanan şirketlerin kaynağının bir bölümünü girişim sermayesine yönlendiriyor. Eşik, hangi şirketin bu kapsama girdiğini belirliyor."
@@ -16,7 +16,7 @@ key_points:
 
 Teknopark kazanç istisnası ya da Ar-Ge indirimi yıllık beyannamede 5 milyon TL'ye ulaşan şirket, bu tutarın %3'ünü girişim sermayesine ayırmak zorunda. 1 Ocak 2026'da yürürlüğe giren bu eşikte ayrılacak kaynak 150 bin TL. Ayrılan paranın, alındığı geçici hesabın oluştuğu yılın sonuna kadar aktarılması gerekiyor; 2026'da oluşan hesaplar için bu tarih 31 Aralık 2026.
 
-## Eşik, oran ve üst sınır üç dönemde nasıl değişti?
+## Eşik, Oran ve Üst Sınır Üç Dönemde Nasıl Değişti?
 
 Yükümlülük, teknopark istisnası ve Ar-Ge indirimi için iki ayrı kanunda aynı değerlerle yer alıyor. İlk değerler 1 Ocak 2022'den itibaren uygulandı; ardından iki Cumhurbaşkanı Kararı geldi ve ikisi de eşiği yükseltti.
 
@@ -35,7 +35,7 @@ Yükümlülük, teknopark istisnası ve Ar-Ge indirimi için iki ayrı kanunda a
 
 Kanun, Cumhurbaşkanı'na bu tutar ve oranları sıfıra kadar indirme ve “beş katına kadar” artırma yetkisi veriyor. Bugünkü eşik de üst sınır da 2022'deki ilk değerinin 5 katı. Eşiğin neden 5 milyon TL olarak belirlendiği, kaynaklar bölümündeki belgelerde yer almıyor.
 
-## Aynı istisna için ne kadar kaynak ayrılıyor?
+## Aynı İstisna İçin Ne Kadar Kaynak Ayrılıyor?
 
 Oran, eşiği aşan kısma değil istisnanın ya da indirimin tamamına uygulanıyor. Bu yüzden eşiğin hemen altındaki şirket hiç kaynak ayırmazken eşiğe ulaşan şirket 150 bin TL ayırıyor.
 
@@ -51,13 +51,13 @@ Oran, eşiği aşan kısma değil istisnanın ya da indirimin tamamına uygulan�
 
 Üst sınır ancak çok büyük tutarlarda devreye giriyor. İlk dönemde 20 milyon TL'lik sınıra 1 milyar TL'lik istisnada ulaşılıyordu; bugünkü 100 milyon TL'lik sınırın karşılığı yaklaşık 3,33 milyar TL.
 
-## 2026'da kimler kapsam dışında kaldı?
+## 2026'da Kimler Kapsam Dışında Kaldı?
 
 İstisnası ya da indirimi 2 milyon TL'ye ulaşan ama 5 milyon TL'nin altında kalan şirketler önceki eşiğe göre yükümlüydü, yeni eşiğe göre yükümlü değil. Eşiğe ulaşan şirketin hesabı ise değişmedi, çünkü oran ve üst sınır aynı kaldı.
 
 Değişen bir oranın hangi yılın beyannamesine uygulandığı konusunda Gelir İdaresi Başkanlığı'nın yayımladığı bir özelge var. 21 Temmuz 2025 tarihli bu özelge, 1 Ocak 2024'te yürürlüğe giren %3 oranını 2023 yılının kurumlar vergisi beyannamesindeki teknopark istisnasına uyguluyor; 2026'da yürürlüğe giren Karar hakkında ise bir şey söylemiyor.
 
-## Para nereye aktarılabiliyor?
+## Para Nereye Aktarılabiliyor?
 
 Şirket önce hesapladığı tutarı bilançosunun pasifinde geçici bir hesaba alıyor. Teknopark istisnasına ilişkin hükme göre bu tutarın yıl sonuna kadar gidebileceği üç yer var:
 
@@ -67,7 +67,7 @@ Değişen bir oranın hangi yılın beyannamesine uygulandığı konusunda Gelir
 
 İlk yolda fon payı satın alınıyor, öteki ikisinde sermaye konuyor. Sermaye Piyasası Kurulu'nun (SPK) tanımına göre girişim sermayesi yatırım fonu, [portföy yönetim şirketinin kurduğu süreli fon](/haber/gsyf-nedir-portfoy-yonetim-sirketinin-kurdugu-sureli-fon/). Nitelikli yatırımcılardan toplanan parayı işleten bu yapının tüzel kişiliği bulunmuyor. [Girişim sermayesi yatırım ortaklığı](/haber/gsyo-nedir-girisim-sermayesi-yatirim-ortakligi/) ise SPK'ya göre aktif toplamının en az %51'ini girişim sermayesi yatırımlarına ayırıyor.
 
-## Aktarılmazsa istisnanın ne kadarı kullanılamıyor?
+## Aktarılmazsa İstisnanın Ne Kadarı Kullanılamıyor?
 
 Süre içinde aktarım yapılmazsa teknopark istisnasına konu kazancın %20'si o yıl istisnadan yararlanamıyor; aynı oran Ar-Ge indiriminde de geçerli. 5 milyon TL'lik istisnada bu, 1 milyon TL demek, yani aktarılması gereken 150 bin TL'nin yaklaşık 6,7 katı. İstisna 100 milyon TL ise 3 milyon TL'lik kaynağın aktarılmaması 20 milyon TL'yi istisna dışında bırakıyor.
 
@@ -76,7 +76,7 @@ Süre içinde aktarım yapılmazsa teknopark istisnasına konu kazancın %20'si 
 
 Teknopark istisnasına ilişkin hükme göre, bu durum nedeniyle zamanında alınmayan vergiler “vergi ziyaı cezası uygulanmaksızın” tarh ediliyor, yani cezasız hesaplanıp isteniyor.
 
-## Rakamlar neyi ölçüyor?
+## Rakamlar Neyi Ölçüyor?
 
 Eşik, beyannamede istisna edilen kazancı ya da yararlanılan indirimi ölçüyor; şirketin cirosu ya da toplam kârı bu ölçüye dahil değil. İstisna dışında kalan tutar, istisnadan yararlanamayan kazancı gösteriyor ve ödenecek verginin kendisi değil. Ayrılan kaynak da şirketin girişim sermayesine aktarması gereken para; bir vergi ödemesi değil.
 

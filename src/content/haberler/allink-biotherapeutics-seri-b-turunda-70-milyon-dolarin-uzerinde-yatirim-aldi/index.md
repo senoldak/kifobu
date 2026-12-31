@@ -1,5 +1,5 @@
 ---
-title: "Allink Biotherapeutics, Seri B turunda 70 milyon doların üzerinde yatırım aldı"
+title: "Allink Biotherapeutics, Seri B Turunda 70 Milyon Doların Üzerinde Yatırım Aldı"
 description: "Şanghay merkezli biyoteknoloji girişimi Allink Biotherapeutics, klinik aşamadaki antikor-ilaç konjugat projelerini ve yeni tedavi programlarını geliştirmek amacıyla Seri B finansman turunu tamamladı."
 date: 2026-12-01T06:20:52+03:00
 category: yatirimlar

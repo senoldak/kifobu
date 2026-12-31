@@ -1,5 +1,5 @@
 ---
-title: "Ulaşım platformu Karşıya İstanbul ve İzmir için yayına girdi"
+title: "Ulaşım Platformu Karşıya İstanbul ve İzmir İçin Yayına Girdi"
 description: "İstanbul ve İzmir'deki toplu taşıma ağlarını üç boyutlu haritada birleştiren Karşıya, 23 Aralık'ta kullanıma sunuldu. Girişim, alternatif güzergah ve ücret karşılaştırması gibi özellikler sunuyor."
 date: 2026-12-29T12:20:58+03:00
 category: girisimler

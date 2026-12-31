@@ -1,5 +1,5 @@
 ---
-title: "Quandela, hata toleranslı kuantum bilgisayar geliştirme hedefiyle 130 milyon euro yatırım aldı"
+title: "Quandela, Hata Toleranslı Kuantum Bilgisayar Geliştirme Hedefiyle 130 Milyon Euro Yatırım Aldı"
 description: "Paris merkezli kuantum teknolojileri girişimi Quandela, hata toleranslı sistemler geliştirmek ve üretim kapasitesini artırmak amacıyla 130 milyon euro yatırım topladı."
 date: 2026-12-01T10:20:54+03:00
 category: yatirimlar

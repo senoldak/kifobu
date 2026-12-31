@@ -1,5 +1,5 @@
 ---
-title: "Fabric, sanal birinci basamak sağlık platformu PlushCare'i satın aldı"
+title: "Fabric, Sanal Birinci Basamak Sağlık Platformu PlushCare'i Satın Aldı"
 description: "Fabric, yapay zekâ destekli sağlık dağıtım platformunu genişletmek amacıyla PlushCare'i bünyesine kattığını duyurdu."
 date: 2026-12-05T08:21:02+03:00
 category: girisimler

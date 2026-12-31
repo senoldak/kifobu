@@ -1,5 +1,5 @@
 ---
-title: "Bites, tohum yatırım turunda 6 milyon dolar yatırım aldı"
+title: "Bites, Tohum Yatırım Turunda 6 Milyon Dolar Yatırım Aldı"
 description: "Grubhub kurucu ortağının yapay zekâ tabanlı yemek sipariş girişimi Bites, Google Ventures liderliğindeki tohum yatırım turunda 6 milyon dolar topladı."
 date: 2026-12-09T00:20:50+03:00
 category: yatirimlar

@@ -1,5 +1,5 @@
 ---
-title: "Coding Giants, uluslararası büyüme için 6 milyon euroya kadar borç finansmanı aldı"
+title: "Coding Giants, Uluslararası Büyüme İçin 6 Milyon Euroya Kadar Borç Finansmanı Aldı"
 description: "Çocuklar ve gençler için STEM eğitimi sunan Coding Giants, uluslararası pazarlardaki büyümesini hızlandırmak amacıyla Orbit Capital'den 6 milyon euroya kadar risk borcu finansmanı sağladı."
 date: 2026-10-14T09:20:24+03:00
 category: yatirimlar

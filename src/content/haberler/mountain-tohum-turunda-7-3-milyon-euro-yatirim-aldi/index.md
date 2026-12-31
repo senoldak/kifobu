@@ -1,5 +1,5 @@
 ---
-title: "MountAIn, tohum turunda 7,3 milyon euro yatırım aldı"
+title: "MountAIn, Tohum Turunda 7,3 Milyon Euro Yatırım Aldı"
 description: "Yapay zekâ platformu MountAIn, düşük maliyetli çipler üzerinde görüntü işleme uygulamaları çalıştırmak amacıyla 7,3 milyon euro tohum yatırımı topladı."
 date: 2026-11-19T16:20:59+03:00
 category: yatirimlar

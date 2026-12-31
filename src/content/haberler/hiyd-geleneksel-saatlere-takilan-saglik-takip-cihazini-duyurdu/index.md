@@ -1,5 +1,5 @@
 ---
-title: "Hiyd, geleneksel saatlere takılan sağlık takip cihazını duyurdu"
+title: "Hiyd, Geleneksel Saatlere Takılan Sağlık Takip Cihazını Duyurdu"
 description: "Eski Apple mühendisi Salah Batroukh tarafından kurulan Hiyd, klasik kol saatleriyle kullanılabilen ince bir sağlık takip cihazı geliştirdi."
 date: 2026-10-14T23:20:17+03:00
 category: girisimler

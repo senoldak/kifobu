@@ -1,5 +1,5 @@
 ---
-title: "Masia, 18 milyon euro büyüklüğündeki ilk fonunu kapattı ve yeni merkezini açtı"
+title: "Masia, 18 Milyon Euro Büyüklüğündeki İlk Fonunu Kapattı ve Yeni Merkezini Açtı"
 description: "Barselona merkezli girişim sermayesi platformu Masia, yapay zekâ ve ileri teknolojilere odaklanan 18 milyon euroluk ilk fonunu kapattı."
 date: 2026-10-22T10:20:56+03:00
 category: yatirimlar

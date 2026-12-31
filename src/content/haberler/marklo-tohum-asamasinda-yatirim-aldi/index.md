@@ -1,5 +1,5 @@
 ---
-title: "Marklo, tohum aşamasında yatırım aldı"
+title: "Marklo, Tohum Aşamasında Yatırım Aldı"
 description: "Stella & Dot’un kurucusu Jessica Herrin’in kurduğu Marklo, tohum aşamasında fon aldı."
 date: 2026-10-14T15:21:01+03:00
 category: yatirimlar

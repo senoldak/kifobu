@@ -1,5 +1,5 @@
 ---
-title: "Yellow Card, GoMoney şirketini satın aldı"
+title: "Yellow Card, GoMoney Şirketini Satın Aldı"
 description: "Stablecoin ödeme altyapısı şirketi Yellow Card, ekim 2026 tarihinde GoMoney'yi bünyesine katarak Latin Amerika pazarındaki faaliyetlerini genişletti."
 date: 2026-11-09T18:20:51+03:00
 category: girisimler

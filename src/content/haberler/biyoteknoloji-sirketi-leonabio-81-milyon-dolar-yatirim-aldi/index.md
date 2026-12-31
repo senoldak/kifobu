@@ -1,5 +1,5 @@
 ---
-title: "Biyoteknoloji şirketi LeonaBio 81 milyon dolar yatırım aldı"
+title: "Biyoteknoloji Şirketi LeonaBio 81 Milyon Dolar Yatırım Aldı"
 description: "LeonaBio, hisse ve varant satışıyla 81 milyon dolar fon sağlarken CEO koltuğuna Dawn Carter Bir oturdu."
 date: 2026-12-23T22:20:58+03:00
 category: girisimler

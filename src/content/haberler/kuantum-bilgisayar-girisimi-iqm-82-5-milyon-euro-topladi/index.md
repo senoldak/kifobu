@@ -1,5 +1,5 @@
 ---
-title: "Kuantum bilgisayar girişimi IQM 82,5 milyon euro topladı"
+title: "Kuantum Bilgisayar Girişimi IQM 82,5 Milyon Euro Topladı"
 description: "Finlandiya merkezli IQM, Nasdaq Helsinki borsasında gerçekleştirdiği hisse arzıyla 82,5 milyon euro brüt gelir elde etti."
 date: 2026-12-14T14:20:48+03:00
 category: yatirimlar

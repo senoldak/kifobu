@@ -1,5 +1,5 @@
 ---
-title: "Aikido Security, yapay zeka odaklı siber güvenlik girişimi Cyberly'yi satın aldı"
+title: "Aikido Security, Yapay Zeka Odaklı Siber Güvenlik Girişimi Cyberly'yi Satın Aldı"
 description: "Belçika merkezli siber güvenlik şirketi Aikido Security, çalışanların yapay zeka saldırılarını tanımasını sağlayan Cyberly'yi bünyesine kattı."
 date: 2026-10-22T15:34:28+03:00
 category: girisimler

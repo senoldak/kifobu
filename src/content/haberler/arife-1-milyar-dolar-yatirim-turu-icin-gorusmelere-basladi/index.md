@@ -1,5 +1,5 @@
 ---
-title: "Arife, 1 milyar dolar yatırım turu için görüşmelere başladı"
+title: "Arife, 1 Milyar Dolar Yatırım Turu İçin Görüşmelere Başladı"
 description: "BioNTech kurucuları Uğur Şahin ve Özlem Türeci tarafından kurulan Arife, mRNA tabanlı kanser tedavileri geliştirmek üzere 1 milyar dolarlık finansman arayışında."
 date: 2026-11-25T12:20:57+03:00
 category: girisimler

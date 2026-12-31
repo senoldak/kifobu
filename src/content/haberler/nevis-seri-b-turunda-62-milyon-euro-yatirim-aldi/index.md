@@ -1,5 +1,5 @@
 ---
-title: "Nevis, seri b turunda 62 milyon euro yatırım aldı"
+title: "Nevis, Seri B Turunda 62 Milyon Euro Yatırım Aldı"
 description: "Yapay zekâ tabanlı finansal danışmanlık otomasyonu sunan Nevis, Seri B turunda 62 milyon euro yatırım topladı."
 date: 2026-10-26T18:21:02+03:00
 category: yatirimlar

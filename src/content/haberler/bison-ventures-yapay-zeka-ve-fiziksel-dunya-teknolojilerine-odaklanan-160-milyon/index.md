@@ -1,5 +1,5 @@
 ---
-title: "Bison Ventures, yapay zekâ ve fiziksel dünya teknolojilerine odaklanan 160 milyon dolarlık ikinci fonunu tamamladı"
+title: "Bison Ventures, Yapay Zekâ ve Fiziksel Dünya Teknolojilerine Odaklanan 160 Milyon Dolarlık İkinci Fonunu Tamamladı"
 description: "Erken aşama girişim sermayesi fonu Bison Ventures, yapay zekâ, robotik, enerji ve fiziksel dünya teknolojilerini desteklemek amacıyla oluşturduğu 160 milyon dolarlık ikinci fonunu kapattı."
 date: 2026-10-21T00:20:56+03:00
 category: yatirimlar

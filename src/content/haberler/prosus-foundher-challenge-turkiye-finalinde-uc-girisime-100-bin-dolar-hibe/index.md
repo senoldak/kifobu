@@ -1,5 +1,5 @@
 ---
-title: "Prosus FoundHER Challenge Türkiye finalinde üç girişime 100 bin dolar hibe verildi"
+title: "Prosus FoundHER Challenge Türkiye Finalinde Üç Girişime 100 Bin Dolar Hibe Verildi"
 description: "Kadın kurucuların liderliğindeki teknoloji girişimlerini destekleyen Prosus FoundHER Challenge Türkiye finalinde Cubtale, Usersdot ve Vispera toplam 100 bin dolar hibe kazandı."
 date: 2026-11-26T12:20:51+03:00
 category: girisimler

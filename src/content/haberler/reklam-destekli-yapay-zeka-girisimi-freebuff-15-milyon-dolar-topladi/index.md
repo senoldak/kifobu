@@ -1,5 +1,5 @@
 ---
-title: "Reklam destekli yapay zekâ girişimi Freebuff 15 milyon dolar topladı"
+title: "Reklam Destekli Yapay Zekâ Girişimi Freebuff 15 Milyon Dolar Topladı"
 description: "Y Combinator destekli Freebuff, Seri A turunda 15 milyon dolar yatırım aldı. Girişim, abonelik ücreti yerine reklam modelleriyle ücretsiz kodlama ve yapay zekâ araçları sunuyor."
 date: 2026-12-15T20:20:50+03:00
 category: yatirimlar

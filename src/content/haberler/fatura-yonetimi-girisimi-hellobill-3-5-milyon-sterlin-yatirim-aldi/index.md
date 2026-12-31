@@ -1,5 +1,5 @@
 ---
-title: "Fatura yönetimi girişimi helloBill 3,5 milyon sterlin yatırım aldı"
+title: "Fatura Yönetimi Girişimi helloBill 3,5 Milyon Sterlin Yatırım Aldı"
 description: "İngiliz girişim helloBill, hane halkı faturalarını takip edip yöneten yapay zekâ asistanı Bill'i geliştirmek için 3,5 milyon sterlinlik erken aşama yatırım topladı."
 date: 2026-12-14T22:21:03+03:00
 category: yatirimlar

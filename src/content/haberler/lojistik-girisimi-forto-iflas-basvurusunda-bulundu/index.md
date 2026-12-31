@@ -1,5 +1,5 @@
 ---
-title: "Lojistik girişimi Forto iflas başvurusunda bulundu"
+title: "Lojistik Girişimi Forto İflas Başvurusunda Bulundu"
 description: "Bir dönem 2,1 milyar dolar değerlemeye ulaşan Berlin merkezli lojistik girişimi Forto, kârlılığa ulaşmak için gereken ek finansmanı sağlayamayınca iflas sürecini başlattı."
 date: 2026-12-16T20:20:49+03:00
 category: girisimler

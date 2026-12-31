@@ -1,5 +1,5 @@
 ---
-title: "Sermaye Piyasası Kurulu, takas kesinliği ve pay blokajı düzenlemesine açıklık getirdi"
+title: "Sermaye Piyasası Kurulu, Takas Kesinliği ve Pay Blokajı Düzenlemesine Açıklık Getirdi"
 description: "Sermaye Piyasası Kurulu, Meclis'te görüşülen kanun teklifinin takas kesinliği ve pay blokajı hükümlerine açıklık getirdi."
 date: 2026-10-22T16:21:02+03:00
 category: mevzuat

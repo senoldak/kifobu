@@ -1,5 +1,5 @@
 ---
-title: "Rivan Industries, Seri B turunda 100 milyon dolar yatırım aldı"
+title: "Rivan Industries, Seri B Turunda 100 Milyon Dolar Yatırım Aldı"
 description: "Londra merkezli sentetik yakıt girişimi Rivan Industries, Ribbit Capital liderliğindeki Seri B yatırım turunda 100 milyon dolar fon sağladı."
 date: 2026-12-09T18:20:51+03:00
 category: yatirimlar

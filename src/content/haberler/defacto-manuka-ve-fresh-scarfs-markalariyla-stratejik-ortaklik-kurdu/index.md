@@ -1,5 +1,5 @@
 ---
-title: "Defacto, Manuka ve Fresh Scarfs markalarıyla stratejik ortaklık kurdu"
+title: "Defacto, Manuka ve Fresh Scarfs Markalarıyla Stratejik Ortaklık Kurdu"
 description: "DeFacto, büyüme stratejisi kapsamında kadın giyim ve aksesuar alanındaki Manuka ve Fresh Scarfs ile stratejik ortaklık yaptı."
 date: 2026-10-17T00:41:24+03:00
 category: girisimler

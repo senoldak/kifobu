@@ -1,5 +1,5 @@
 ---
-title: "Soket AI, 27 milyon dolar tohum yatırım aldı"
+title: "Soket AI, 27 Milyon Dolar Tohum Yatırım Aldı"
 description: "Bengaluru merkezli yapay zekâ girişimi Soket AI, IndiaAI Mission desteği ve özel yatırımcıların katılımıyla 27 milyon dolarlık tohum yatırım turunu tamamladı."
 date: 2026-12-01T14:20:53+03:00
 category: yatirimlar

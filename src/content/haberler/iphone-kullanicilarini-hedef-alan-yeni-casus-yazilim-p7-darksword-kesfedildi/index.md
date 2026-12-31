@@ -1,5 +1,5 @@
 ---
-title: "iPhone kullanıcılarını hedef alan yeni casus yazılım P7 DarkSword keşfedildi"
+title: "iPhone Kullanıcılarını Hedef Alan Yeni Casus Yazılım P7 DarkSword Keşfedildi"
 description: "Siber güvenlik araştırmacıları, iPhone'ları hedef alan DarkSword casus yazılımının yeni sürümü P7 DarkSword'u ortaya çıkardı."
 date: 2026-10-11T00:39:23+03:00
 category: gundem

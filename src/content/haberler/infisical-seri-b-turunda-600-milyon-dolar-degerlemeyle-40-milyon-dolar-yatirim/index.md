@@ -1,5 +1,5 @@
 ---
-title: "Infisical, Seri B turunda 600 milyon dolar değerlemeyle 40 milyon dolar yatırım aldı"
+title: "Infisical, Seri B Turunda 600 Milyon Dolar Değerlemeyle 40 Milyon Dolar Yatırım Aldı"
 description: "Siber güvenlik girişimi Infisical, Elad Gil liderliğindeki Seri B turunda 40 milyon dolar yatırım topladı."
 date: 2026-10-30T00:21:01+03:00
 category: yatirimlar

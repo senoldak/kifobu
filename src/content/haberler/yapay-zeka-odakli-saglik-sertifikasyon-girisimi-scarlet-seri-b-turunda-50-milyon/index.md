@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ odaklı sağlık sertifikasyon girişimi Scarlet, Seri B turunda 50 milyon dolar aldı"
+title: "Yapay Zekâ Odaklı Sağlık Sertifikasyon Girişimi Scarlet, Seri B Turunda 50 Milyon Dolar Aldı"
 description: "Yapay zekâ ve yazılım tabanlı tıbbi cihazların sertifikasyon süreçlerini hızlandıran Scarlet, Headline liderliğinde 50 milyon dolar yatırım topladı."
 date: 2026-10-12T15:20:55+03:00
 category: yatirimlar

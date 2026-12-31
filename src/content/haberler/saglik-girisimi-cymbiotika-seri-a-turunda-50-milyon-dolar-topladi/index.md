@@ -1,5 +1,5 @@
 ---
-title: "Sağlık girişimi Cymbiotika Seri A turunda 50 milyon dolar topladı"
+title: "Sağlık Girişimi Cymbiotika Seri A Turunda 50 Milyon Dolar Topladı"
 description: "Sıvı takviye ürünleri geliştiren Cymbiotika, Cambridge Companies SPG liderliğinde gerçekleşen Seri A turunda 50 milyon dolar yatırım aldı."
 date: 2026-12-13T16:20:48+03:00
 category: yatirimlar

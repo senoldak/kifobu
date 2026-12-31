@@ -1,5 +1,5 @@
 ---
-title: "Z_One Fund, yapay zekâ ve akıllı şehir girişimleri için 35 milyon avrodan fazla topladı"
+title: "Z_One Fund, Yapay Zekâ ve Akıllı Şehir Girişimleri İçin 35 Milyon Avrodan Fazla Topladı"
 description: "Eureka! Venture yönetimindeki Z_One Fund, yapay zekâ ve akıllı şehir teknolojilerine odaklanan erken aşama girişimleri desteklemek üzere 35 milyon avroyu aşkın kaynakla ilk kapanışını yaptı."
 date: 2026-10-26T14:20:59+03:00
 category: yatirimlar

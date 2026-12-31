@@ -1,5 +1,5 @@
 ---
-title: "Mint Security, yapay zekâ ajanlarını korumak için 35 milyon dolar yatırım aldı"
+title: "Mint Security, Yapay Zekâ Ajanlarını Korumak İçin 35 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ ajanlarının güvenliğini sağlamaya yönelik çözümler sunan Mint Security, 35 milyon dolarlık yatırım alarak gizlilik sürecinden çıktığını duyurdu."
 date: 2026-12-04T16:20:49+03:00
 category: yatirimlar

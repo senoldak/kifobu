@@ -1,5 +1,5 @@
 ---
-title: "Nanomalzeme geliştiricisi Elephantech 68 milyon dolar topladı"
+title: "Nanomalzeme Geliştiricisi Elephantech 68 Milyon Dolar Topladı"
 description: "Japonya merkezli Elephantech, yapay zekâ sunucu donanımlarına odaklandığı Seri F turunda 68 milyon dolar yatırım aldı."
 date: 2026-12-26T06:20:54+03:00
 category: yatirimlar

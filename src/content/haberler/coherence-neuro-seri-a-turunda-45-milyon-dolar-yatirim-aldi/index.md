@@ -1,5 +1,5 @@
 ---
-title: "Coherence Neuro, Seri A turunda 45 milyon dolar yatırım aldı"
+title: "Coherence Neuro, Seri A Turunda 45 Milyon Dolar Yatırım Aldı"
 description: "Kanser takibi ve tedavisi için teknoloji geliştiren Coherence Neuro, Founders Fund ve The OpenAI Startup Fund liderliğinde 45 milyon dolar Seri A yatırım topladı."
 date: 2026-10-28T16:21:01+03:00
 category: yatirimlar

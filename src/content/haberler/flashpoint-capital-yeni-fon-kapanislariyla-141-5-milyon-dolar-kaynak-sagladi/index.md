@@ -1,5 +1,5 @@
 ---
-title: "Flashpoint Capital, yeni fon kapanışlarıyla 141,5 milyon dolar kaynak sağladı"
+title: "Flashpoint Capital, Yeni Fon Kapanışlarıyla 141,5 Milyon Dolar Kaynak Sağladı"
 description: "Uluslararası teknoloji yatırım firması Flashpoint Capital, girişim büyüme ve büyüme borcu stratejileri kapsamında yeni fon kapanışları duyurdu."
 date: 2026-11-09T18:20:51+03:00
 category: yatirimlar
