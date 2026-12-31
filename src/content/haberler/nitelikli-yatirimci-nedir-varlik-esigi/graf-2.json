@@ -1,0 +1,51 @@
+{
+ "tittel": "Nitelikli olmayan gerçek kişinin iki azami yatırım tutarı da her yıl yükseldi",
+ "under": "Kitle fonlamasında yıllık azami yatırım tutarı, genel sınır ve net gelir beyanı",
+ "enhet": "Kitle fonlamasında yıllık azami yatırım tutarı, genel sınır ve net gelir beyanı",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SPK"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Genel sınır",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 250000
+    },
+    {
+     "x": "2025",
+     "y": 400000
+    },
+    {
+     "x": "2026",
+     "y": 500000
+    }
+   ]
+  },
+  {
+   "navn": "Gelir beyanıyla",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 1000000
+    },
+    {
+     "x": "2025",
+     "y": 1500000
+    },
+    {
+     "x": "2026",
+     "y": 2000000
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2026"
+  ]
+ }
+}

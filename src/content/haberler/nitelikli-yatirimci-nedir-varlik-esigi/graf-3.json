@@ -1,0 +1,38 @@
+{
+ "tittel": "Girişim sermayesi fonlarında asgari taahhüt tutarı her adımda yükseldi",
+ "under": "Nitelikli yatırımcılardan alınacak toplam asgari kaynak taahhüdü",
+ "enhet": "Nitelikli yatırımcılardan alınacak toplam asgari kaynak taahhüdü",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SPK"
+ },
+ "form": "sylinder",
+ "serier": [
+  {
+   "navn": "Asgari taahhüt",
+   "punkter": [
+    {
+     "x": "2014",
+     "y": 5000000
+    },
+    {
+     "x": "2024",
+     "y": 50000000
+    },
+    {
+     "x": "2025",
+     "y": 75000000
+    },
+    {
+     "x": "2026",
+     "y": 95000000
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2026"
+  ]
+ }
+}
