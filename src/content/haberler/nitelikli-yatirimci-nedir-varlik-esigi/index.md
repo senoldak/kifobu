@@ -4,19 +4,20 @@ yaziTuru: referans
 kjede: {"runder":{"redaksiyon":1,"son-dogrulama":1},"kontrollert":89,"hentet":0}
 uretim: yazi-isleri
 title: "Nitelikli Yatırımcı Nedir: Varlık Eşiği İki Adımda Yükseldi"
-description: "Gerçek kişi, 26 Ekim 2026'dan bu yana 50 milyon TL'yi aşan finansal varlıkla nitelikli yatırımcı sayılabiliyor. Kitle fonlamasında 2026 için konan 500.000 TL'lik yıllık yatırım sınırı nitelikli yatırımcı olmayan gerçek kişiler için geçerli."
+description: "Gerçek kişi, 26 Ekim 2026'dan bu yana 50 milyon TL'yi aşan finansal varlıkla nitelikli yatırımcı sayılabiliyor. Kitle fonlamasında 2026'da 500.000 TL, 2027'de 640.000 TL olan yıllık yatırım sınırı nitelikli yatırımcı olmayan gerçek kişiler için geçerli."
 category: analiz
 why_matters: "Nitelikli yatırımcı statüsü, kitle fonlamasındaki yıllık yatırım sınırının kime uygulandığını ve girişim sermayesi yatırım fonlarının taahhüdü kimden topladığını belirliyor. Statünün eşikleri 19 Aralık 2025'te ve 26 Ekim 2026'da yükseltildi."
 key_points:
   - "Gerçek kişi için finansal varlık eşiği 19 Aralık 2025'ten önce 1 milyon TL idi; 26 Ekim 2026'dan bu yana 50 milyon TL, eski tutarın 50 katı."
-  - "Nitelikli yatırımcı olmayan gerçek kişinin kitle fonlamasındaki yıllık azami yatırım sınırı 2026 yılında 500.000 TL; yıllık net gelirini beyan edenler için azami tutar 2.000.000 TL."
+  - "Nitelikli yatırımcı olmayan gerçek kişinin kitle fonlamasındaki yıllık azami yatırım sınırı 2026'da 500.000 TL, 2027'de 640.000 TL; yıllık net gelirini beyan edenler için 2027'deki azami tutar 2.600.000 TL."
   - "25 Kasım 2026 ilke kararıyla, kanundan doğan girişim sermayesi yatırım yükümlülüğü olan şirketlere bu yükümlülük için finansal varlık eşiği 1 milyon TL olarak uygulanıyor."
-  - "Girişim sermayesi yatırım fonlarında nitelikli yatırımcılardan alınacak toplam asgari kaynak taahhüdü 2026'da 95 milyon TL."
+  - "Girişim sermayesi yatırım fonlarında nitelikli yatırımcılardan alınacak toplam asgari kaynak taahhüdü 2026'da 95 milyon TL, 2027'de 120 milyon TL."
+updated: 2026-12-31T21:05:35+03:00
 ---
 
 Sermaye Piyasası Kurulu (SPK) düzenlemelerinde nitelikli yatırımcı tanımı, “talebe dayalı olarak profesyonel kabul edilenler de dahil profesyonel müşterileri” kapsıyor. Gerçek kişi için statüye tek başına yeten şart finansal varlık tutarıdır ve bu eşik 26 Ekim 2026'dan bu yana 50 milyon TL. Eşik 19 Aralık 2025'ten önce 1 milyon TL idi; yeni tutar bunun 50 katı.
 
-Statü kitle fonlamasında ve girişim sermayesi yatırım fonlarında da sonuç doğuruyor. Kitle fonlamasında 2026 için konan 500.000 TL'lik yıllık yatırım sınırı nitelikli yatırımcı olmayan gerçek kişiler içindir. Girişim sermayesi yatırım fonlarında nitelikli yatırımcılardan alınacak toplam asgari kaynak taahhüdü ise 2026'da 95 milyon TL.
+Statü kitle fonlamasında ve girişim sermayesi yatırım fonlarında da sonuç doğuruyor. Kitle fonlamasında 2026'da 500.000 TL, 2027'de 640.000 TL olan yıllık yatırım sınırı nitelikli yatırımcı olmayan gerçek kişiler içindir. Girişim sermayesi yatırım fonlarında nitelikli yatırımcılardan alınacak toplam asgari kaynak taahhüdü ise 2026'da 95 milyon TL, 2027'de 120 milyon TL.
 
 ## Kim Nitelikli Yatırımcı Sayılır?
 
@@ -65,16 +66,18 @@ Yatırım sınırı statünün kitle fonlamasındaki ilk sonucudur. Nitelikli ya
 
 Yıllık net gelirini platforma beyan eden yatırımcı için Tebliğ, beyan edilen yıllık net gelirin %10'unu ölçü olarak koyuyor. Bu yatırımcılar için ayrıca bir azami tutar var: 2026 yılında 2.000.000 TL olan tutar, 2025 yılındaki 1.500.000 TL'ye göre %33,3 arttı. Nitelikli yatırımcı olmayan gerçek kişinin borçlanmaya dayalı kitle fonlamasında bir projeye yapabileceği azami yatırım tutarı ise 2026 yılında 200.000 TL, 2025 yılındaki 150.000 TL'den %33,3 yüksek.
 
+1 Ocak 2027'den itibaren yıllık sınır 640.000 TL, gelir beyanındaki azami tutar 2.600.000 TL, borçlanmaya dayalı modelde proje başına sınır 260.000 TL. Artışların ayrıntısı [2027 tutarlarını anlatan haberde](/haber/spk-2027-kitle-fonlamasi-yatirim-sinirini-640-bin-tl-cikardi/).
+
 ![Tablo: Nitelikli olmayan gerçek kişinin iki azami yatırım tutarı da her yıl yükseldi: Genel sınır: 2024 yılında 250.000, 2025 yılında 400.000, 2026 yılında 500.000; Gelir beyanıyla: 2024 yılında 1.000.000, 2025 yılında 1.500.000, 2026 yılında 2.000.000.](./graf-2.svg)
 *Kitle fonlamasında yıllık azami yatırım tutarı, genel sınır ve net gelir beyanı. Kaynak: SPK.*
 
-İkinci sonuç kampanyanın kendisiyle ilgili. Nitelikli yatırımcı tarafından yatırım yapma yükümlülüğünün oluştuğu asgari fon talep tutarı 2026 yılında 9.000.000 TL. Tutar 27 Ekim 2021 tarihli metinde 1.000.000 TL idi; 2025 yılındaki 7.000.000 TL'den 2026'da %28,6 arttı. Tebliğ'e göre bu durumda “hedeflenen fonun en az %5’ine tekabül eden tutarın kampanya süresi içinde nitelikli yatırımcılar tarafından karşılanmış olması zorunludur”. Bu şart, [paya dayalı kampanyanın işleyişinde](/haber/paya-dayali-kitle-fonlamasi-nasil-isler/) hedeflenen tutarın toplanmış sayılması için aranıyor.
+İkinci sonuç kampanyanın kendisiyle ilgili. Nitelikli yatırımcı tarafından yatırım yapma yükümlülüğünün oluştuğu asgari fon talep tutarı 2026 yılında 9.000.000 TL. Tutar 27 Ekim 2021 tarihli metinde 1.000.000 TL idi; 2025 yılındaki 7.000.000 TL'den 2026'da %28,6 arttı, 2027'de ise 12.000.000 TL oldu. Tebliğ'e göre bu durumda “hedeflenen fonun en az %5’ine tekabül eden tutarın kampanya süresi içinde nitelikli yatırımcılar tarafından karşılanmış olması zorunludur”. Bu şart, [paya dayalı kampanyanın işleyişinde](/haber/paya-dayali-kitle-fonlamasi-nasil-isler/) hedeflenen tutarın toplanmış sayılması için aranıyor.
 
 Paylarda da statü farkı var. Tebliğ'e göre “Nitelikli yatırımcılar hariç olmak üzere yatırımcılara verilecek paylar arasında imtiyaz farkı yaratılamaz.”
 
 ## Girişim Sermayesi Yatırım Fonlarında Ne Değişir?
 
-[Girişim sermayesi yatırım fonlarında](/haber/gsyf-nedir-portfoy-yonetim-sirketinin-kurdugu-sureli-fon/) nitelikli yatırımcılardan alınacak toplam asgari kaynak taahhüdü 2026'da 95 milyon TL. Düzenlemenin 2 Ocak 2014 tarihli ilk metninde 5 milyon TL olan tutar 2024'te 50 milyon TL, 2025'te 75 milyon TL idi; 2026'da %26,7 artan tutar ilk metindekinin 19 katı.
+[Girişim sermayesi yatırım fonlarında](/haber/gsyf-nedir-portfoy-yonetim-sirketinin-kurdugu-sureli-fon/) nitelikli yatırımcılardan alınacak toplam asgari kaynak taahhüdü 2026'da 95 milyon TL. Düzenlemenin 2 Ocak 2014 tarihli ilk metninde 5 milyon TL olan tutar 2024'te 50 milyon TL, 2025'te 75 milyon TL idi; 2026'da %26,7 artan tutar ilk metindekinin 19 katı. 2027'de tutar 120 milyon TL.
 
 Aralık 2025 ilke kararı, gayrimenkul yatırım fonları ile girişim sermayesi yatırım fonlarının katılma paylarının satılacağı nitelikli yatırımcılar için bir istisna getirmişti; 26 Ekim 2026 duyurusuyla bu istisna kaldırıldı. Kanundan doğan girişim sermayesi yatırım yükümlülüğü olan şirketlere ise 25 Kasım 2026 tarihli ilke kararıyla, bu yükümlülük için eski eşikler uygulanıyor.
 
@@ -85,7 +88,7 @@ Aralık 2025 ilke kararı, gayrimenkul yatırım fonları ile girişim sermayesi
 
 Eşikler statüye giriş şartlarıdır; bir yatırımcının servetini, kaç kişinin nitelikli yatırımcı sayıldığını ya da bu kişilerin ne kadar yatırım yaptığını ölçmezler. Yüzde artışlar yalnız TL tutarındaki değişimi gösterir.
 
-Kitle fonlaması ve girişim sermayesi yatırım fonu tutarları Kurul Bülteni'ndeki tabloda yıl yıl yer alıyor; 2026 yılında uygulanan tutarlar yalnız o takvim yılı için geçerli. Profesyonel müşteri ve nitelikli yatırımcı eşikleri ise Kurulun ilke kararlarıyla, kararın yayımı tarihinden itibaren değişiyor.
+Kitle fonlaması ve girişim sermayesi yatırım fonu tutarları Kurul Bülteni'ndeki tabloda yıl yıl yer alıyor; her yılın tutarı yalnız o takvim yılı için geçerli. Profesyonel müşteri ve nitelikli yatırımcı eşikleri ise Kurulun ilke kararlarıyla, kararın yayımı tarihinden itibaren değişiyor.
 
 Paya dayalı kitle fonlamasında girişim başarısız olursa yatırılan sermayenin tamamı kaybedilebilir. Borçlanmaya dayalı kitle fonlamasında borç alan şirket ödeme yapamazsa yatırılan paranın tamamı kaybedilebilir.
 
@@ -96,6 +99,7 @@ Paya dayalı kitle fonlamasında girişim başarısız olursa yatırılan sermay
 - [SPK: Kurul Bülteni, 25 Kasım 2026](https://spk.gov.tr/data/6b074a0b8f95db1270c37ee7/2026-85.pdf)
 - [SPK: Kurul Bülteni, 19 Aralık 2025](https://spk.gov.tr/data/694586788f95db1cf852440a/2025-64.pdf)
 - [SPK: Kurul Bülteni, yeniden değerlenen tutarlar](https://spk.gov.tr/data/695546ca8f95db281807a9c3/2025-68.pdf)
+- [SPK Bülteni: 2027 yılı için yeniden değerlenmiş tutarlar](https://spk.gov.tr/data/6b3670758f95db1510dd8d26/2026-94.pdf)
 - [Resmî Gazete: Yatırım Kuruluşlarının Kuruluş ve Faaliyet Esasları Hakkında Tebliğ](https://resmigazete.gov.tr/eskiler/2013/12/20131217-13.htm)
 - [Resmî Gazete: Sermaye Piyasası Araçlarının Satışı Tebliği](https://www.resmigazete.gov.tr/eskiler/2013/06/20130628-16.htm)
 - [Resmî Gazete: Girişim Sermayesi Yatırım Ortaklıklarına İlişkin Esaslar Tebliği](https://www.resmigazete.gov.tr/eskiler/2013/10/20131009-15.htm)

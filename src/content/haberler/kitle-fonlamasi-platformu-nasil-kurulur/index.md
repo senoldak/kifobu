@@ -4,17 +4,18 @@ yaziTuru: referans
 kjede: {"runder":{},"kontrollert":84,"hentet":0}
 uretim: yazi-isleri
 title: "Kitle Fonlaması Platformu Nasıl Kurulur: Önce İzin, Sonra Liste"
-description: "2026'da kuruluş ve listeye alınma için aranan asgari sermaye 15.000.000 TL, Tebliğ'deki ilk tutarın 15 katı. SPK tablosundaki 18 platformun hepsinin faaliyet türü paya dayalı kitle fonlaması."
+description: "Kuruluş ve listeye alınma için aranan asgari sermaye 2026'da 15.000.000 TL, 2027'de 20.000.000 TL. SPK tablosundaki 18 platformun hepsinin faaliyet türü paya dayalı kitle fonlaması."
 category: platformlar
 why_matters: "Kitle fonlaması kampanyası ancak SPK listesindeki bir platformda yürüyebiliyor. Platformdan beklenen sermaye, yönetim ve altyapı şartları, yatırımcının para yatırdığı aracının hangi denetimden geçtiğini gösteriyor."
 key_points:
   - "Kuruluş izni için anonim ortaklık, nakden ödenmiş asgari sermaye ve en az 3 kişilik yönetim kurulu aranıyor."
-  - "Tebliğ'deki 1.000.000 TL'lik asgari sermaye, SPK'nın 2026 tablosunda 15.000.000 TL; ilk tutarın 15 katı."
+  - "Tebliğ'deki 1.000.000 TL'lik asgari sermaye, 2026'da 15.000.000 TL, 2027'de 20.000.000 TL olarak uygulanıyor."
   - "SPK'nın listeye alınan platformlar tablosunda bugün 18 platform var; bunların 5'inin listeye alınma tarihi 2023 yılı, 5'inin 2024 yılı."
   - "Listeye alınan platform 6 ay içinde kampanya yürütebilecek biçimde faaliyete geçmezse Kurul onu resen listeden çıkarıyor."
+updated: 2026-12-31T21:05:35+03:00
 ---
 
-Bir şirket kitle fonlaması platformu olmak için Sermaye Piyasası Kurulu'ndan (SPK) iki ayrı onay alıyor: önce kuruluş izni, sonra listeye alınma. Kuruluş izni için şirketin anonim ortaklık olması, 2026'da asgari 15.000.000 TL tutarında ve tamamı nakden ödenmiş sermayesi ve en az 3 kişilik yönetim kurulu bulunması gerekiyor. SPK'nın listeye alınan platformlar tablosunda bugün 18 platform var; hepsinin faaliyet türü paya dayalı kitle fonlaması ve tabloda listeye alınma tarihi 2026 olan satır yok.
+Bir şirket kitle fonlaması platformu olmak için Sermaye Piyasası Kurulu'ndan (SPK) iki ayrı onay alıyor: önce kuruluş izni, sonra listeye alınma. Kuruluş izni için şirketin anonim ortaklık olması, 2026'da asgari 15.000.000 TL, 2027'de asgari 20.000.000 TL tutarında ve tamamı nakden ödenmiş sermayesi ve en az 3 kişilik yönetim kurulu bulunması gerekiyor. SPK'nın listeye alınan platformlar tablosunda bugün 18 platform var; hepsinin faaliyet türü paya dayalı kitle fonlaması ve tabloda listeye alınma tarihi 2026 olan satır yok.
 
 Kurallar Kitle Fonlaması Tebliği'nden geliyor. Tebliğ 27 Ekim 2021'de Resmî Gazete'de yayımlandı; platformların kitle fonlaması yapabilmesi için “Kurul tarafından listeye alınmaları zorunludur”. Platform yalnız bu işi yapabiliyor: Tebliğ'e göre platformlar münhasıran paya ve/veya borçlanmaya dayalı kitle fonlaması faaliyeti yürütüyor. Bu faaliyetin kampanya tarafı, yani bir kampanyanın baştan sona yürüyüşü, [paya dayalı kitle fonlamasının nasıl işlediği](/haber/paya-dayali-kitle-fonlamasi-nasil-isler/) yazısında anlatılıyor.
 
@@ -40,9 +41,11 @@ Aynı kurumlar kendileri platform olmak istediğinde şart listesi kısalıyor. 
 
 Süre listeye girdikten sonra da işliyor. Platform listeye alındıktan sonra 6 ay içinde kampanya sürecini fiilen yürütebilecek biçimde faaliyete geçmezse Kurul onu resen listeden çıkarıyor. Şartlardan birini kaybeden platform bunu 2 iş günü içinde SPK'ya bildiriyor; Kurulun verdiği sürede şartı yeniden sağlayamazsa listeden çıkarılıyor. Listeden çıkarılan platform, karar tarihinden itibaren 1 yıl yeniden başvuramıyor.
 
-## Asgari Sermaye 2026'da Ne Kadar?
+## Asgari Sermaye 2026 ve 2027'de Ne Kadar?
 
 Tebliğ metnindeki asgari sermaye 1.000.000 TL. Tebliğ, tutarların her yıl Hazine ve Maliye Bakanlığı'nın ilan ettiği yeniden değerleme oranı dikkate alınarak “yeniden belirlenebilir” olduğunu söylüyor. SPK'nın 31 Aralık 2025 tarihli bülteni, kuruluş ve listeye alınma için gerekli asgari sermayeyi 2024 yılı, 2025 yılı ve 2026 yılı için 15.000.000 TL olarak veriyor; bu tutar Tebliğ'deki ilk tutarın 15 katı. Aynı bülten 2026 yılı için yeniden değerleme oranını %25,49 olarak gösteriyor.
+
+2027 için tutar 20.000.000 TL. Üç yıl değişmeyen asgari sermaye böylece %33,3 arttı ve Tebliğ'deki ilk tutarın 20 katına çıktı. Kurul, 2027 tutarlarını 31 Aralık 2026 tarihli bülteninde yayımladı; bültene göre 31 Aralık 2026'ya kadar yapılan başvurulara başvuru tarihindeki tutarlar uygulanıyor. Öteki sınırlar [2027 tutarlarını anlatan haberde](/haber/spk-2027-kitle-fonlamasi-yatirim-sinirini-640-bin-tl-cikardi/) yer alıyor.
 
 ![Çubuk grafik: Platform kuruluşu için aranan asgari sermaye 2026'da Tebliğ'deki tutarın katı oldu: Asgari sermaye: 2021 yılında 1.000.000, 2026 yılında 15.000.000.](./graf-1.svg)
 *Kuruluş ve listeye alınma için asgari sermaye. Kaynak: Sermaye Piyasası Kurulu.*
@@ -91,6 +94,7 @@ Listede olmak, platformun kampanya yürütme yetkisini gösteriyor; platformun k
 - [Resmî Gazete: Kitle Fonlaması Tebliği](https://www.resmigazete.gov.tr/eskiler/2021/10/20211027-3.htm)
 - [SPK: Listeye alınan platformlar](https://spk.gov.tr/sirketler/kitle-fonlama-platformlari/listeye-alinan-platformlar)
 - [SPK Bülteni, 31 Aralık 2025: yeniden değerlenen tutarlar](https://spk.gov.tr/data/695546ca8f95db281807a9c3/2025-68.pdf)
+- [SPK Bülteni: 2027 yılı için yeniden değerlenmiş tutarlar](https://spk.gov.tr/data/6b3670758f95db1510dd8d26/2026-94.pdf)
 - [SPK Bülteni, 18 Ocak 2024: platform listesine alınma kararı](https://spk.gov.tr/data/65a96e278f95db1afc122721/2024-4.pdf)
 - [SPK Bülteni, 29 Nisan 2026: platform listesinden çıkarma kararı](https://spk.gov.tr/data/69f264b28f95db0454b03c8b/2026-28.pdf)
 - [SPK: İdare faaliyet raporu, 2023 yılı](https://spk.gov.tr/data/61e48f651b41c60d1404d687/2023%20Y%C4%B1l%C4%B1%20SPK%20%C4%B0dare%20Faaliyet%20Raporu.pdf)

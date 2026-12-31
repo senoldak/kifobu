@@ -8,13 +8,14 @@ description: "Kampanya en çok 60 gün sürer, yatırımcı ödeme emrinden sonr
 category: analiz
 why_matters: "Kitle Fonlaması Tebliği yatırımcının parasının kampanya boyunca nerede tutulduğunu, hangi durumda şirkete aktarıldığını ve hangi durumda geri döndüğünü ayrı maddelerde düzenler. Kurulun Mayıs 2026 tarihli listesindeki 18 platformun tamamı paya dayalı kitle fonlaması faaliyet türüyle yer alıyor."
 key_points:
-  - "Nitelikli yatırımcı sayılmayan bir kişi 2026'da paya dayalı kitle fonlamasına bir takvim yılında en çok 500.000 TL yatırabiliyor; sınır 2021 yılında 50.000 TL'ydi."
+  - "Nitelikli yatırımcı sayılmayan bir kişi paya dayalı kitle fonlamasına bir takvim yılında 2026'da en çok 500.000 TL, 2027'de en çok 640.000 TL yatırabiliyor."
   - "Kampanya süresi 60 günü geçemez; yatırımcı ödeme emrini verdiği andan itibaren 48 saat içinde gerekçe göstermeden cayabilir."
   - "Hedef toplanamazsa platformun bildirimi üzerine emanet yetkilisinde bloke tutulan para, varsa nemasıyla, yatırımcılara iade edilir."
-  - "2026 yılında 9.000.000 TL'yi aşan fon taleplerinde hedefin en az %5'ini nitelikli yatırımcıların karşılaması gerekir."
+  - "2026'da 9.000.000 TL'yi, 2027'de 12.000.000 TL'yi aşan fon taleplerinde hedefin en az %5'ini nitelikli yatırımcıların karşılaması gerekir."
+updated: 2026-12-31T21:05:35+03:00
 ---
 
-Paya dayalı kitle fonlaması, Sermaye Piyasası Kurulu (SPK) Kitle Fonlaması Tebliği'ne göre pay karşılığında platformlar aracılığıyla halktan para toplanmasıdır. Bir kampanya en çok 60 gün sürer, yatırımcı ödeme emrinden sonra 48 saat içinde cayabilir ve nitelikli yatırımcı sayılmayan bir kişinin paya dayalı kitle fonlamasındaki yıllık yatırım sınırı 2026 yılı için 500.000 TL'dir. Toplanan para kampanya boyunca emanet yetkilisinde bloke tutulur; hedef toplanamazsa bu para, varsa nemasıyla, yatırımcılara iade edilir.
+Paya dayalı kitle fonlaması, Sermaye Piyasası Kurulu (SPK) Kitle Fonlaması Tebliği'ne göre pay karşılığında platformlar aracılığıyla halktan para toplanmasıdır. Bir kampanya en çok 60 gün sürer, yatırımcı ödeme emrinden sonra 48 saat içinde cayabilir ve nitelikli yatırımcı sayılmayan bir kişinin paya dayalı kitle fonlamasındaki yıllık yatırım sınırı 2026 yılı için 500.000 TL, 2027 yılı için 640.000 TL'dir. Toplanan para kampanya boyunca emanet yetkilisinde bloke tutulur; hedef toplanamazsa bu para, varsa nemasıyla, yatırımcılara iade edilir.
 
 ## Paya Dayalı Kitle Fonlaması Nedir?
 
@@ -24,7 +25,7 @@ Borçlanmaya dayalı modelde ise yatırımcı kitle fonlaması borçlanma aracı
 
 Platform, bu iki modelden birine ya da ikisine aracılık eden ve elektronik ortamda hizmet veren kuruluştur. Platformlar yalnız kitle fonlaması faaliyeti yürütebilir. Yalnız paya dayalı faaliyet yürüten platform kredi ya da ödünç para verme işine aracılık edemez, pay dışında bir sermaye piyasası aracıyla kitle fonlaması yapamaz. Tebliğ platformların projeler hakkında yatırımcılara yönelik tavsiye niteliğinde değerlendirme, analiz ve yorum yapmasını da yasaklar.
 
-Kurulun listesi, kitle fonlamasına aracılık etmesi Kurulca uygun görülen platformlardan oluşur. Platformun asgari sermayesi tebliğin ilk metninde 1.000.000 TL idi; Kurul bülteni kuruluş ve listeye alınma için gereken asgari sermayeyi 2026 yılı için 15.000.000 TL olarak gösteriyor. Bu, ilk tutarın 15 katı.
+Kurulun listesi, kitle fonlamasına aracılık etmesi Kurulca uygun görülen platformlardan oluşur. Platformun asgari sermayesi tebliğin ilk metninde 1.000.000 TL idi; Kurul bülteni kuruluş ve listeye alınma için gereken asgari sermayeyi 2026 yılı için 15.000.000 TL, 2027 yılı için 20.000.000 TL olarak gösteriyor.
 
 ![Rakam kutusu: Kurul listesindeki platformların tamamı paya dayalı faaliyet türüyle yer alıyor: Listedeki platformlar: Mayıs 2026: 18; Faaliyet türü: Paya dayalı kitle fonlaması: 18.](./graf-1.svg)
 *SPK listesindeki kitle fonlaması platformları, Mayıs 2026. Kaynak: Sermaye Piyasası Kurulu (SPK).*
@@ -82,11 +83,11 @@ Platform, fonlama gerçekleşsin ya da gerçekleşmesin, her kampanyanın sonucu
 
 ## Yatırımcıyı Hangi Sınırlar Bağlar?
 
-Nitelikli yatırımcı sayılmayan gerçek kişi, 2026'da paya dayalı kitle fonlamasına bir takvim yılında en çok 500.000 TL yatırabilir. Yatırımcı yıllık net gelirini platforma beyan ederse sınır, gelirinin %10'u olarak uygulanabilir; bu tutar 2026 yılında 2.000.000 TL'yi aşamaz. Gelir beyanındaki üst tutar, yıllık sınırın 4 katı. Sınırın kontrolünü, platformların her üye için MKK'ya ilettiği en son beyana bakarak MKK yapar.
+Nitelikli yatırımcı sayılmayan gerçek kişi, 2026'da paya dayalı kitle fonlamasına bir takvim yılında en çok 500.000 TL, 2027'de en çok 640.000 TL yatırabilir. Yatırımcı yıllık net gelirini platforma beyan ederse sınır, gelirinin %10'u olarak uygulanabilir; bu tutar 2026 yılında 2.000.000 TL'yi, 2027 yılında 2.600.000 TL'yi aşamaz. Sınırın kontrolünü, platformların her üye için MKK'ya ilettiği en son beyana bakarak MKK yapar.
 
 Tebliğde geçen nitelikli yatırımcı terimi, Kurulun girişim sermayesi yatırım ortaklıklarına ilişkin düzenlemelerinde tanımlanan nitelikli yatırımcıları kapsar; tebliğ ayrı bir tanım yapmaz, bu düzenlemelere atıf yapar. Bu ortaklıkların [piyasa değeri ve portföyündeki girişim payı](/haber/girisim-sermayesi-yatirim-ortakliklari-piyasa-degeri-ve-portfoy/) ayrı bir yazının konusu; girişim sermayesi yatırımlarına ilişkin [OECD tablosu](/haber/oecd-girisim-sermayesi-siralamasi/) da başka bir yazıda ele alınıyor.
 
-Terim, kampanyanın başarılı sayılmasında da rol oynar. Kurul bülteni bu eşiği 2026 yılı için 9.000.000 TL olarak gösteriyor: bu tutarı aşan fon taleplerinde hedefin toplanmış sayılması için hedefin en az %5'ini kampanya süresi içinde nitelikli yatırımcıların karşılaması gerekir. Ek fon için bu şart aranmaz. Eşik tebliğin ilk metninde 1.000.000 TL idi; 2026 yılı tutarı bunun 9 katı. Bültene göre eşik 2024 yılında 5.000.000 TL, 2025 yılında 7.000.000 TL'ydi.
+Terim, kampanyanın başarılı sayılmasında da rol oynar. Kurul bülteni bu eşiği 2026 yılı için 9.000.000 TL olarak gösteriyor: bu tutarı aşan fon taleplerinde hedefin toplanmış sayılması için hedefin en az %5'ini kampanya süresi içinde nitelikli yatırımcıların karşılaması gerekir. Ek fon için bu şart aranmaz. Eşik tebliğin ilk metninde 1.000.000 TL idi; 2026 yılı tutarı bunun 9 katı. Bültene göre eşik 2024 yılında 5.000.000 TL, 2025 yılında 7.000.000 TL'ydi; 2027 yılında 12.000.000 TL.
 
 Şirket tarafında da sınır var. Bir girişimci ya da girişim şirketi on iki aylık bir dönemde paya dayalı en fazla 2 kampanyayla fon toplayabilir. Bu dönemde toplanabilecek tutar, Kurulun her yıl bültenle ilan ettiği ihraç sınırını geçemez. Fonların tamamı nakit ödenmek zorundadır.
 
@@ -101,16 +102,17 @@ Terim, kampanyanın başarılı sayılmasında da rol oynar. Kurul bülteni bu e
 | 2024 yılı | ₺250.000 | ₺1.000.000 | ₺100.000 |
 | 2025 yılı | ₺400.000 | ₺1.500.000 | ₺150.000 |
 | 2026 yılı | ₺500.000 | ₺2.000.000 | ₺200.000 |
+| 2027 yılı | ₺640.000 | ₺2.600.000 | ₺260.000 |
 
 *Nitelikli yatırımcı sayılmayan gerçek kişi için sınırlar, TL. 2021 yılı tebliğin ilk metni, sonraki yıllar Kurul bültenlerindeki yeniden değerlenmiş tutarlar. Kaynak: SPK.*
 
-Borçlanmaya dayalı modelde sınır proje başınadır: nitelikli yatırımcı sayılmayan gerçek kişi bir projeye 2026'da en çok 200.000 TL yatırabilir. Sınır 2021 yılında 20.000 TL idi; 2026 yılı tutarı bunun 10 katı.
+Borçlanmaya dayalı modelde sınır proje başınadır: nitelikli yatırımcı sayılmayan gerçek kişi bir projeye 2026'da en çok 200.000 TL, 2027'de en çok 260.000 TL yatırabilir. Sınır 2021 yılında 20.000 TL idi; 2026 yılı tutarı bunun 10 katı.
 
 ## Neden Tutarlar Her Yıl Değişiyor?
 
-Kitle Fonlaması Tebliği'ne göre tebliğdeki tutarlar her yıl, Hazine ve Maliye Bakanlığının bir önceki yıl için ilan ettiği yeniden değerleme oranı dikkate alınarak yeniden belirlenebilir. Kurul bülteni 2026 yılı için yeniden değerleme oranını %25,49 olarak veriyor.
+Kitle Fonlaması Tebliği'ne göre tebliğdeki tutarlar her yıl, Hazine ve Maliye Bakanlığının bir önceki yıl için ilan ettiği yeniden değerleme oranı dikkate alınarak yeniden belirlenebilir. Kurul bülteni 2026 yılı için yeniden değerleme oranını %25,49, 2027 yılı için %27,83 olarak veriyor. 2027'deki bütün tutarlar [ayrı bir haberde](/haber/spk-2027-kitle-fonlamasi-yatirim-sinirini-640-bin-tl-cikardi/) yer alıyor.
 
-Yıllık yatırım sınırı 2021 yılında 50.000 TL idi, 2026 yılında 500.000 TL'ye çıktı; bu ilk tutarın 10 katı. Gelir beyanındaki üst tutar da aynı dönemde 200.000 TL'den 2.000.000 TL'ye yükseldi ve 10 katına çıktı. Artış her yıl aynı oranda olmadı. Yıllık sınır 2022'de %36,2, 2023'te %120,3, 2024'te %66,7, 2025'te %60 ve 2026'da %25 arttı.
+Yıllık yatırım sınırı 2021 yılında 50.000 TL idi, 2026 yılında 500.000 TL'ye çıktı; bu ilk tutarın 10 katı. Gelir beyanındaki üst tutar da aynı dönemde 200.000 TL'den 2.000.000 TL'ye yükseldi ve 10 katına çıktı. Artış her yıl aynı oranda olmadı. Yıllık sınır 2022'de %36,2, 2023'te %120,3, 2024'te %66,7, 2025'te %60, 2026'da %25 ve 2027'de %28 arttı.
 
 ## Rakamlar Neyi Ölçüyor?
 
@@ -124,5 +126,6 @@ Bu yazı, on iki aylık dönemde toplanabilecek fonun tabi olduğu ihraç sını
 
 - [Resmî Gazete: Kitle Fonlaması Tebliği](https://resmigazete.gov.tr/eskiler/2021/10/20211027-3.htm)
 - [SPK Bülteni: 2026 yılı için yeniden değerlenmiş tutarlar](https://spk.gov.tr/data/695546ca8f95db281807a9c3/2025-68.pdf)
+- [SPK Bülteni: 2027 yılı için yeniden değerlenmiş tutarlar](https://spk.gov.tr/data/6b3670758f95db1510dd8d26/2026-94.pdf)
 - [SPK Bülteni: 2022–2023 yılları için yeniden değerlenmiş tutarlar](https://spk.gov.tr/data/63af25758f95db18145fe033/74-2022-SY.pdf)
 - [SPK: Listeye alınan kitle fonlaması platformları](https://spk.gov.tr/sirketler/kitle-fonlama-platformlari/listeye-alinan-platformlar)

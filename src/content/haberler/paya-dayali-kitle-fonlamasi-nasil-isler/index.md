@@ -4,14 +4,15 @@ yaziTuru: referans
 kjede: {"runder":{},"kontrollert":92,"hentet":0}
 uretim: yazi-isleri
 title: "Paya Dayalı Kitle Fonlaması Nasıl İşler: Fon Bloke Hesapta Bekler"
-description: "Kampanya süresi, onaylı bilgi formunun yayımlanmasıyla başlar ve 60 günü geçemez. Hedef toplanamazsa bloke tutarlar ve varsa neması yatırımcılara iade edilir; nitelikli yatırımcı olmayan gerçek kişinin yıllık sınırı 2026'da en çok 500.000 TL."
+description: "Kampanya süresi, onaylı bilgi formunun yayımlanmasıyla başlar ve 60 günü geçemez. Hedef toplanamazsa bloke tutarlar ve varsa neması yatırımcılara iade edilir; nitelikli yatırımcı olmayan gerçek kişinin yıllık sınırı 2026'da 500.000 TL, 2027'de 640.000 TL."
 category: analiz
 why_matters: "SPK Kitle Fonlaması Tebliği bir kampanyanın adımlarını farklı maddelerde düzenliyor. Bu adımlar, yatırımcının parasının hangi aşamada nerede durduğunu ve hangi durumda iade edildiğini belirliyor."
 key_points:
   - "Kampanya süresi, yatırım komitesinin onayladığı bilgi formunun kampanya sayfasında yayımlandığı tarihte başlar ve 60 günü geçemez."
   - "Yatırımcı, ödeme emrini verdiği andan itibaren 48 saat içinde hiçbir sebep göstermeden cayma hakkını kullanabilir."
   - "Hedeflenen fon toplanamazsa emanet yetkilisi bloke tutarları ve varsa nemasını yatırımcılara iade eder."
-  - "Nitelikli yatırımcı olmayan gerçek kişinin bir takvim yılındaki yatırım sınırı 2026'da en çok 500.000 TL; Tebliğ metninde bu sınır 50.000 TL."
+  - "Nitelikli yatırımcı olmayan gerçek kişinin bir takvim yılındaki yatırım sınırı 2026'da 500.000 TL, 2027'de 640.000 TL; Tebliğ metninde bu sınır 50.000 TL."
+updated: 2026-12-31T21:05:35+03:00
 ---
 
 Paya dayalı kitle fonlamasında kampanya süreci, girişimci ya da girişim şirketi bir platforma pay karşılığında fon toplama talebiyle başvurduğu anda başlar. Kampanya süresi ise yatırım komitesinin onayladığı bilgi formu kampanya sayfasında yayımlandığında işlemeye başlar ve 60 günü geçemez. Bu süre boyunca yatırımcıların parası emanet yetkilisi nezdinde bloke tutulur. Hedeflenen fon toplanamazsa bloke tutarlar ve varsa neması yatırımcılara iade edilir, kampanya süreci de bu iadeyle sona erer.
@@ -38,7 +39,7 @@ Yatırım sınırının aşılıp aşılmadığını MKK denetler. Kontrol, plat
 
 Yatırımcı talebinden vazgeçebilir. Ödeme emrini verdiği andan itibaren 48 saat içinde platforma bildirerek, hiçbir sebep göstermeden cayma hakkını kullanabilir.
 
-Büyük kampanyalarda ayrı bir şart var. Hedeflenen fon 2026'da 9 milyon TL'yi aşıyorsa, hedefin toplanmış sayılması için hedeflenen fonun en az %5'inin kampanya süresi içinde nitelikli yatırımcılarca karşılanmış olması gerekir. Tebliğ metninde bu eşik 1 milyon TL olarak yazılı. Tebliğ nitelikli yatırımcıyı kendisi tanımlamıyor; Kurul'un [girişim sermayesi yatırım ortaklıklarına](/haber/girisim-sermayesi-yatirim-ortakliklari-piyasa-degeri-ve-portfoy/) ilişkin düzenlemelerindeki tanıma atıf yapıyor.
+Büyük kampanyalarda ayrı bir şart var. Hedeflenen fon 2026'da 9 milyon TL'yi, 2027'de 12 milyon TL'yi aşıyorsa, hedefin toplanmış sayılması için hedeflenen fonun en az %5'inin kampanya süresi içinde nitelikli yatırımcılarca karşılanmış olması gerekir. Tebliğ metninde bu eşik 1 milyon TL olarak yazılı. Tebliğ nitelikli yatırımcıyı kendisi tanımlamıyor; Kurul'un [girişim sermayesi yatırım ortaklıklarına](/haber/girisim-sermayesi-yatirim-ortakliklari-piyasa-degeri-ve-portfoy/) ilişkin düzenlemelerindeki tanıma atıf yapıyor.
 
 ## Kampanya Sonunda Ne Olur?
 
@@ -63,9 +64,9 @@ Hedeflenen fon toplanamazsa yol daha kısadır. Kampanya süresinin bitiminde ya
 
 ## Yatırımcı Ne Kadar Yatırabilir?
 
-Nitelikli yatırımcı olmayan gerçek kişi, bir takvim yılı içinde paya dayalı kitle fonlaması yoluyla 2026'da en çok 500.000 TL yatırım yapabilir.
+Nitelikli yatırımcı olmayan gerçek kişi, bir takvim yılı içinde paya dayalı kitle fonlaması yoluyla 2026'da en çok 500.000 TL, 2027'de en çok 640.000 TL yatırım yapabilir.
 
-Yatırımcı yıllık net gelirini platforma beyan ederse sınır, bu gelirin %10'u olarak uygulanabilir. Bu yolla uygulanan sınır 2026'da 2 milyon TL'yi aşamaz. Bu üst tutar, genel sınırın 4 katıdır.
+Yatırımcı yıllık net gelirini platforma beyan ederse sınır, bu gelirin %10'u olarak uygulanabilir. Bu yolla uygulanan sınır 2026'da 2 milyon TL'yi, 2027'de 2,6 milyon TL'yi aşamaz.
 
 ## Neden Tutarlar Her Yıl Değişiyor?
 
@@ -80,9 +81,11 @@ Gelir beyanıyla uygulanan üst tutar Tebliğ metninde 200.000 TL'ydi. 2024'te 1
 
 Nitelikli yatırımcı şartının başladığı eşik de Tebliğ metnindeki 1 milyon TL'den 2024'te 5 milyon TL'ye, 2025'te 7 milyon TL'ye, 2026'da 9 milyon TL'ye yükseldi. Tebliğ metnindeki tutara göre artış %800 oldu.
 
+1 Ocak 2027'den itibaren genel sınır 640.000 TL, gelir beyanındaki üst tutar 2,6 milyon TL, nitelikli yatırımcı eşiği 12 milyon TL olarak uygulanıyor. Genel sınır 2026'ya göre %28 arttı. SPK'nın yayımladığı öteki tutarlar [2027 sınırlarını anlatan haberde](/haber/spk-2027-kitle-fonlamasi-yatirim-sinirini-640-bin-tl-cikardi/).
+
 ## Rakamlar Neyi Ölçüyor?
 
-Bu yazıdaki süreler ve tutarlar, Tebliğ'in ve SPK bülteninin koyduğu kurallardır. Süreler, bir adımın en geç ne zamana kadar yapılacağını gösterir. 500.000 TL ve 2 milyon TL yatırım için üst sınırdır; 9 milyon TL ise nitelikli yatırımcı şartının başladığı eşiktir.
+Bu yazıdaki süreler ve tutarlar, Tebliğ'in ve SPK bülteninin koyduğu kurallardır. Süreler, bir adımın en geç ne zamana kadar yapılacağını gösterir. 2026 için 500.000 TL ve 2 milyon TL, 2027 için 640.000 TL ve 2,6 milyon TL yatırımın üst sınırıdır; 9 milyon TL (2027'de 12 milyon TL) ise nitelikli yatırımcı şartının başladığı eşiktir.
 
 Kaç kampanyanın fonlandığını, kampanyalarda ne kadar para toplandığını ya da fonlanan şirketlerin sonraki durumunu bu rakamlar göstermez. 18, SPK listesindeki platform sayısıdır; bu platformlarda yürüyen kampanyaların sayısı değildir.
 
@@ -92,5 +95,6 @@ Paya dayalı kitle fonlamasında girişim başarısız olursa yatırılan sermay
 
 - [SPK: Kitle Fonlaması Tebliği metni](https://mevzuat.spk.gov.tr/)
 - [SPK Bülteni: yeniden değerlenen tutarlar tablosu](https://spk.gov.tr/data/695546ca8f95db281807a9c3/2025-68.pdf)
+- [SPK Bülteni: 2027 yılı için yeniden değerlenmiş tutarlar](https://spk.gov.tr/data/6b3670758f95db1510dd8d26/2026-94.pdf)
 - [SPK: Listeye alınan kitle fonlama platformları](https://spk.gov.tr/sirketler/kitle-fonlama-platformlari/listeye-alinan-platformlar)
 - [SPK: Kitle fonlaması bilgi formları](https://spk.gov.tr/sirketler/kitle-fonlama-platformlari/bilgi-formlari)
