@@ -1,0 +1,43 @@
+{
+ "tittel": "Karşılık gelen şirket değeri iki aşamada da yükseldi",
+ "under": "Yatırım tutarının paya bölünmesiyle bulunan şirket değeri; tohumda üst sınırlar, milyon TL",
+ "enhet": "milyon TL",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "TÜBİTAK"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Tohum öncesi, 2024–2026",
+   "punkter": [
+    {
+     "x": "Eski çağrı",
+     "y": 30
+    },
+    {
+     "x": "Yeni çağrı",
+     "y": 45
+    }
+   ]
+  },
+  {
+   "navn": "Tohum üst sınırı, 2025–2026",
+   "punkter": [
+    {
+     "x": "Eski çağrı",
+     "y": 70
+    },
+    {
+     "x": "Yeni çağrı",
+     "y": 80
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Tohum öncesi, 2024–2026"
+  ]
+ }
+}

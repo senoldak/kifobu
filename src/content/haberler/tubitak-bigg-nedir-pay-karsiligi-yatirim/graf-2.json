@@ -1,0 +1,38 @@
+{
+ "tittel": "Mühür sayısı iş fikri sayısının çok altında kalıyor",
+ "under": "2026'nın ilk çağrısı, aşamalara göre sayı; basamaklar farklı birimleri sayar",
+ "enhet": "2026'nın ilk çağrısı, aşamalara göre sayı; basamaklar farklı birimleri sayar",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "TÜBİTAK"
+ },
+ "form": "prisme",
+ "serier": [
+  {
+   "navn": "Sayı",
+   "punkter": [
+    {
+     "x": "İş fikri",
+     "y": 2844
+    },
+    {
+     "x": "Hızlandırıcıya alınan girişimci",
+     "y": 1291
+    },
+    {
+     "x": "Değerlendirilen iş planı",
+     "y": 436
+    },
+    {
+     "x": "Mükemmeliyet Mührü",
+     "y": 91
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Mükemmeliyet Mührü"
+  ]
+ }
+}
