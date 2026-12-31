@@ -122,3 +122,83 @@ test('acil durdurma: açıksa tur sessizce biter, saate ulaşılamazsa iş kırm
     assert.equal(existsSync(o.durumDosyasi), false);
   }
 });
+
+// ── Ortak motor modu (MOTOR_TUR=1, KAPI_MOD=acik: canlıdaki ayar) ─────────
+// Motor kodu bu depoda yoktur; yan yana duran mecmua klasöründen alınır, yoksa (GitHub) testler atlanır.
+// Motor değişince mecmua bu testleri MOTOR_SINAMA_DIZIN ile kendisi koşar (motor/site-turu.test.mjs).
+const MOTOR = [process.env.MOTOR_SINAMA_DIZIN, path.join(SITE, '../mecmua/motor'), path.join(SITE, '../../mecmua/motor')].find((d) => d && existsSync(path.join(d, 'tur.mjs')));
+const motorTesti = (ad, f) => test(`ortak motor: ${ad}`, { skip: MOTOR ? false : 'motor klasörü yok' }, f);
+const MOTOR_ORTAMI = { MOTOR_TUR: '1', MOTOR_DIZIN: MOTOR, KAPI_MOD: 'acik', MOTOR_URL: 'https://saat.example.com', MOTOR_ANAHTARI: 'sahte' };
+const motorla = (o, ek = {}) => tur(o, { ...ek, env: MOTOR_ORTAMI });
+const defterDokumu = (o) => Object.values(JSON.parse(readFileSync(path.join(o.kok, 'defter.json'), 'utf8')));
+const sayim = (o) => defterDokumu(o).map((k) => k.durum).sort();
+const ilkler = (o) => haberler(o.kok).map((x) => x.split('-')[0]);
+
+motorTesti('biri yazılır, uydurma rakamlı elenir, model hatası alan akıştan düşse de defterden yazılır', async () => {
+  const o = kur({ haberler: [ORION, UYDURMA, VERDA], bozuk: ['Verdasoft'] });
+  const ilk = await motorla(o);
+  assert.equal(ilk.kod, 0, ilk.cikti);
+  assert.deepEqual(ilkler(o), ['orionlab'], ilk.cikti);
+  assert.deepEqual(sayim(o), ['bekliyor', 'elendi', 'yazildi']);
+  assert.doesNotMatch(readFileSync(path.join(o.kok, 'defter.json'), 'utf8'), /example\.com|Deneme Kaynağı|fırıncılara/, 'deftere kaynak izi açık yazılmaz');
+
+  const once = o.taslaklar().length;
+  o.senaryo({ haberler: [ORION, UYDURMA, VERDA], akistaYok: ['Verdasoft'] });
+  const ikinci = await motorla(o);
+  assert.equal(ikinci.kod, 0, ikinci.cikti);
+  assert.deepEqual(ilkler(o), ['orionlab', 'verdasoft'], ikinci.cikti);
+  assert.deepEqual(sayim(o), ['elendi', 'yazildi', 'yazildi']);
+  assert.deepEqual([...new Set(o.taslaklar().slice(once))], ['Verdasoft']);
+});
+
+motorTesti('süreç ilk haberden sonra öldürülür: haber ikinci kez yazılmaz, defterde bekleyen kalmaz', async () => {
+  const o = kur({ haberler: [ORION, VERDA], asili: ['Verdasoft'] });
+  const ilk = await motorla(o, { oldur: () => o.taslaklar().includes('Verdasoft') });
+  assert.notEqual(ilk.kod, 0);
+  assert.deepEqual(ilkler(o), ['orionlab'], ilk.cikti);
+  assert.deepEqual(sayim(o), ['bekliyor', 'yazildi'], 'adaylar yazımdan önce, yazılan haber tur sonu beklenmeden deftere girer');
+
+  o.senaryo({ haberler: [ORION, VERDA] });
+  const ikinci = await motorla(o);
+  assert.equal(ikinci.kod, 0, ikinci.cikti);
+  assert.deepEqual(ilkler(o), ['orionlab', 'verdasoft'], ikinci.cikti);
+  assert.equal(o.taslaklar().filter((x) => x === 'Orionlab').length, 1);
+  assert.equal(sayim(o).includes('bekliyor'), false, ikinci.cikti);
+});
+
+motorTesti('sonuçlar deftere yazılamazsa iş kırmızı biter; sonraki turda haber ikinci kez yazılmaz', async () => {
+  const o = kur({ haberler: [ORION], defterKesik: true });
+  const ilk = await motorla(o);
+  assert.equal(ilk.kod, 1, ilk.cikti);
+  assert.deepEqual(ilkler(o), ['orionlab'], ilk.cikti);
+  assert.equal(Object.keys(o.durum().gorulen).length, 1, 'yerel durum yine yazılır');
+
+  o.senaryo({ haberler: [ORION] });
+  const ikinci = await motorla(o);
+  assert.equal(ikinci.kod, 0, ikinci.cikti);
+  assert.deepEqual(ilkler(o), ['orionlab']);
+  assert.equal(o.taslaklar().length, 1, ikinci.cikti);
+});
+
+motorTesti('yayın kapısı: kırmızı haber elenir; kota dolunca haber deneme sayılmadan bekler, sonra yazılır', async () => {
+  const o = kur({ haberler: [ORION, VERDA], kapi: { Orionlab: 'kirmizi', Verdasoft: 'kota' } });
+  const ilk = await motorla(o);
+  assert.equal(ilk.kod, 0, ilk.cikti);
+  assert.deepEqual(ilkler(o), [], ilk.cikti);
+  assert.deepEqual(sayim(o), ['bekliyor', 'elendi']);
+  const [bekleyen] = defterDokumu(o).filter((k) => k.durum === 'bekliyor');
+  assert.equal(bekleyen.deneme, 0);
+  assert.match(defterDokumu(o).find((k) => k.durum === 'elendi').gerekce, /^standart:kirmizi:/);
+
+  o.senaryo({ haberler: [ORION, VERDA] });
+  const ikinci = await motorla(o);
+  assert.deepEqual(ilkler(o), ['verdasoft'], ikinci.cikti);
+});
+
+motorTesti('defter açılmıyorsa hiçbir haber yazılmaz, iş kırmızı biter', async () => {
+  const o = kur({ haberler: [ORION], defterYok: true });
+  const r = await motorla(o);
+  assert.equal(r.kod, 1, r.cikti);
+  assert.deepEqual(ilkler(o), []);
+  assert.deepEqual(o.taslaklar(), []);
+});

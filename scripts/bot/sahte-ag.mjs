@@ -2,7 +2,8 @@
 // ağa hiçbir istek çıkmaz (tanınmayan adres hata verir ve cagrilar.jsonl'ye "bilinmeyen" düşer).
 // Senaryo her istekte SAHTE_AG klasöründeki senaryo.json'dan okunur:
 //   haberler: [{ ad, baslik, kaynakBaslik, uydurmaRakam? }], bozuk/asili: [ad], kesinti: bool, saat: { durdu } | 'yok'
-import { appendFileSync, readFileSync } from 'node:fs';
+//   ortak motor: akistaYok: [ad], kapi: { ad: 'kirmizi' | 'kota' }, defterYok: bool, defterKesik: bool (sonuç kaydı 400 alır)
+import { appendFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 
 const DIZIN = process.env.SAHTE_AG;
@@ -80,14 +81,57 @@ async function model(govde) {
   throw new Error('sahte model: tanınmayan şema');
 }
 
+// Saatin atlamama defteri (mecmua saat/src/haberler.js kurallarıyla): yazildi/elendi kalıcıdır, sayılmaz hata deneme saymaz.
+// Dosyada durur, böylece turlar ve öldürülen süreçler arasında yaşar.
+const DEFTER = path.join(DIZIN, 'defter.json');
+const defterOku = () => (existsSync(DEFTER) ? JSON.parse(readFileSync(DEFTER, 'utf8')) : {});
+function defter(islem, govde) {
+  const d = defterOku();
+  if (islem === 'butce') return { gun: '2026-01-01', cagri: 0, token: 0 };
+  if (islem === 'durumlar') return { durumlar: Object.fromEntries(govde.kimlikler.filter((k) => d[k]).map((k) => [k, { durum: d[k].durum, deneme: d[k].deneme }])) };
+  if (islem === 'bekleyenler') {
+    const acik = Object.entries(d).filter(([, v]) => v.durum === 'bekliyor').slice(0, govde.limit);
+    return { haberler: acik.map(([kimlik, v]) => ({ kimlik, yuk: v.yuk, deneme: v.deneme })) };
+  }
+  for (const k of govde.haberler) {
+    if (k.durum === 'yazildi' && !k.slug) throw new Error('yazildi kaydında slug gerekli');
+    const o = d[k.kimlik] ?? { deneme: 0 };
+    if (o.durum === 'yazildi' || o.durum === 'elendi') continue;
+    d[k.kimlik] = { ...o, ...k, yuk: k.yuk ?? o.yuk, deneme: o.deneme + (k.hata && !k.sayilmaz ? 1 : 0) };
+  }
+  writeFileSync(DEFTER, JSON.stringify(d));
+  return { haberler: govde.haberler.length, dagitim: govde.yazilar.length };
+}
+
+// Yayın kapısının ikinci okuması (Decisions API): kapi { ad: 'kirmizi' | 'kota' }, ötekiler temiz.
+function ikinciOkuma({ input, questions }) {
+  const s = senaryo();
+  const h = s.haberler.find((x) => input.includes(x.ad));
+  kaydet('kapi', h.ad);
+  if (s.kapi?.[h.ad] === 'kota') return new Response('{}', { status: 429 });
+  const p = s.kapi?.[h.ad] === 'kirmizi' ? 0.97 : 0.01;
+  return Response.json({ answers: Object.fromEntries(Object.keys(questions).map((k) => [k, { noul: p }])) });
+}
+
 globalThis.fetch = async (adres, secenek = {}) => {
   const url = String(adres?.url ?? adres);
-  if (url === 'https://haber.example.com/akis.xml') return new Response(akis(senaryo().haberler));
+  if (url === 'https://haber.example.com/akis.xml') {
+    const { haberler, akistaYok = [] } = senaryo();
+    return new Response(akis(haberler.filter((h) => !akistaYok.includes(h.ad))));
+  }
   if (url.startsWith('https://generativelanguage.googleapis.com/') && url.endsWith(':generateContent')) return model(JSON.parse(secenek.body));
   if (url === 'https://saat.example.com/motor/kifobu/durum') {
     const { saat } = senaryo();
     if (saat === 'yok') throw new TypeError('fetch failed');
     return Response.json({ durdu: false, ...saat });
+  }
+  if (url === 'https://generativelanguage.googleapis.com/v1beta/decisions') return ikinciOkuma(JSON.parse(secenek.body));
+  const islem = /^https:\/\/saat\.example\.com\/motor\/kifobu\/(butce|durumlar|bekleyenler|kaydet)$/.exec(url)?.[1];
+  if (islem) {
+    const s = senaryo();
+    const govde = secenek.body && JSON.parse(secenek.body);
+    if (s.defterYok || (s.defterKesik && govde?.haberler?.some((k) => k.durum !== 'bekliyor'))) return Response.json({ hata: 'sahte' }, { status: 400 });
+    return Response.json(defter(islem, govde));
   }
   if (url.startsWith('https://saat.example.com/')) return Response.json({});
   kaydet('bilinmeyen', url);
