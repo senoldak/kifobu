@@ -132,14 +132,15 @@ const cubukRengi = (y: number) => {
   return '#6366f1';               // İndigo
 };
 
-// Metin tonları. Her kartta yalnız ana ton (ad, alınan tutar, yüzde) öne çıkar; diğer değerler ikincil,
-// etiketler en soluk tonda durur. Etiket tonu daha açılmaz: görsel telefonda küçülünce okunmaz olur.
+// Metin tonları. Her kartta yalnız ana ton (ad, alınan tutar, yüzde) öne çıkar; alt bölümlerin
+// ad ve değerleri orta, kartın diğer değerleri ikincil, etiketler en soluk tonda durur.
 const TON = {
   ana: { agirlik: 'kalin', renk: '#09090b' },
-  ikincil: { agirlik: 'orta', renk: '#475569' },
-  etiket: { agirlik: 'normal', renk: '#718096' },
+  orta: { agirlik: 'orta', renk: '#475569' },
+  ikincil: { agirlik: 'normal', renk: '#64748b' },
+  etiket: { agirlik: 'normal', renk: '#94a3b8' },
   artis: { agirlik: 'kalin', renk: '#10b981' },
-  talep: { agirlik: 'orta', renk: '#b45309' },
+  talep: { agirlik: 'normal', renk: '#b45309' },
 } as const satisfies Record<string, { agirlik: Agirlik; renk: string }>;
 type Ton = (typeof TON)[keyof typeof TON];
 
@@ -521,7 +522,7 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
         const centerX = yx + yakindaW / 2;
         const kanca = y.arti ? `data-yakinda-arti="${y.arti}"` : `data-yakinda="${y.ad.replace(/[&"<>]/g, '')}"`;
         ic += `<rect ${kanca} x="${yaz(yx)}" y="${yaz(currentY)}" width="${yaz(yakindaW)}" height="${O.kutuH}" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />`;
-        ic += metin(y.ad, centerX, adY, { agirlik: 'kalin', boyut: sigdir(y.ad, 'kalin', T.ad), renk: '#09090b', hiza: 'center' });
+        ic += metin(y.ad, centerX, adY, { ...TON.orta, boyut: sigdir(y.ad, TON.orta.agirlik, T.ad), hiza: 'center' });
         ic += metin(y.platform, centerX, adY + T.kutuSatir, { ...TON.etiket, boyut: sigdir(y.platform, TON.etiket.agirlik, T.etiket), hiza: 'center' });
       });
       currentY += O.kutuH;
@@ -543,7 +544,7 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
   ];
   const mkkGenislikler = mkkOgeler.map((it) => {
     const lG = genislik(it.label, { ...TON.etiket, boyut: T.etiket });
-    const vG = genislik(it.val, { ...TON.ana, boyut: T.deger });
+    const vG = genislik(it.val, { ...TON.orta, boyut: T.deger });
     return { lG, total: lG + vG };
   });
   const toplamMetinGenisligi = mkkGenislikler.reduce((s, g) => s + g.total, 0);
@@ -552,7 +553,7 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
   mkkOgeler.forEach((item, idx) => {
     const { lG, total } = mkkGenislikler[idx];
     ic += metin(item.label, mkkCurX, mkkY, { ...TON.etiket, boyut: T.etiket });
-    ic += metin(item.val, mkkCurX + lG, mkkY, { ...TON.ana, boyut: T.deger });
+    ic += metin(item.val, mkkCurX + lG, mkkY, { ...TON.orta, boyut: T.deger });
     mkkCurX += total + esitBosluk;
   });
   currentY += O.mkkH;
