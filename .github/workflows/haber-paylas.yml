@@ -1,0 +1,53 @@
+name: Haber Paylaş
+
+# Hazırlanmış bir haber paketini (paylasim/<ad>, public/paylasim/<ad>) seçilen kanallarda paylaşır. Yalnız elle başlatılır.
+on:
+  workflow_dispatch:
+    inputs:
+      ad:
+        description: 'Paket adı (paylasim/ altındaki klasör)'
+        required: true
+        type: string
+      kanallar:
+        description: 'telegram,linkedin,instagram,hikaye'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: haber-paylas
+  cancel-in-progress: false
+
+jobs:
+  paylas:
+    # "Re-run" aynı gönderiyi iki kez atmasın; düşen kanal yeni bir çalışmayla, yalnız o kanal yazılarak gönderilir.
+    if: github.run_attempt == 1 && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+      - name: Acil durdurma kontrolü
+        id: dur
+        env:
+          MOTOR_URL: ${{ vars.MOTOR_URL }}
+          MOTOR_ANAHTARI: ${{ secrets.MOTOR_ANAHTARI }}
+        run: node scripts/bot/durdu.mjs
+      - name: Paylaş
+        if: steps.dur.outputs.durdu != '1'
+        env:
+          AD: ${{ inputs.ad }}
+          KANAL_LISTESI: ${{ inputs.kanallar }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_ORGANIZATION_URN: ${{ secrets.LINKEDIN_ORGANIZATION_URN }}
+          LINKEDIN_REFRESH_TOKEN: ${{ secrets.LINKEDIN_REFRESH_TOKEN }}
+          LINKEDIN_CLIENT_SECRET: ${{ secrets.LINKEDIN_CLIENT_SECRET }}
+          INSTAGRAM_USER_ID: '17841456470366778'
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: node scripts/haber-paylas.mjs "$AD" "$KANAL_LISTESI"
