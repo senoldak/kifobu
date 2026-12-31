@@ -137,8 +137,8 @@ const cubukRengi = (y: number) => {
 const TON = {
   ana: { agirlik: 'kalin', renk: '#09090b' },
   orta: { agirlik: 'orta', renk: '#475569' },
-  ikincil: { agirlik: 'normal', renk: '#64748b' },
-  etiket: { agirlik: 'normal', renk: '#94a3b8' },
+  ikincil: { agirlik: 'normal', renk: '#56657a' },
+  etiket: { agirlik: 'normal', renk: '#7b8aa0' },
   artis: { agirlik: 'kalin', renk: '#10b981' },
   talep: { agirlik: 'normal', renk: '#b45309' },
 } as const satisfies Record<string, Ton>;
