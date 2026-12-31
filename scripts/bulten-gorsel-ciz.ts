@@ -132,6 +132,17 @@ const cubukRengi = (y: number) => {
   return '#6366f1';               // İndigo
 };
 
+// Metin tonları. Her kartta yalnız ana ton (ad, alınan tutar, yüzde) öne çıkar; diğer değerler ikincil,
+// etiketler en soluk tonda durur. Etiket tonu daha açılmaz: görsel telefonda küçülünce okunmaz olur.
+const TON = {
+  ana: { agirlik: 'kalin', renk: '#09090b' },
+  ikincil: { agirlik: 'orta', renk: '#475569' },
+  etiket: { agirlik: 'normal', renk: '#718096' },
+  artis: { agirlik: 'kalin', renk: '#10b981' },
+  talep: { agirlik: 'orta', renk: '#b45309' },
+} as const satisfies Record<string, { agirlik: Agirlik; renk: string }>;
+type Ton = (typeof TON)[keyof typeof TON];
+
 // SVG'ye yazılan konumlar: bir ondalık.
 const yaz = (v: number) => String(Math.round(v * 10) / 10);
 
@@ -325,22 +336,15 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
     currentY += baslikH + ara(A.baslikAlti);
   };
 
-  // Etiket | değer çifti; ayraç tam eksende, iki yanda eşit pay.
-  const ayracPay = 10;
-  const ayrac = (x: number, y: number) => metin('|', x, y, { agirlik: 'orta', boyut: T.etiket, renk: '#cbd5e1', hiza: 'center' });
-  const etiketli = (deger: string | null, etiket: string, x: number, y: number, degerRenk = '#09090b', degerSolda = false) => {
-    let s = '';
+  // Etiket–değer çifti: eksenin iki yanında eşit pay; ayrımı çizgi değil ton farkı verir.
+  const eksenPay = 6;
+  const etiketli = (deger: string | null, etiket: string, x: number, y: number, ton: Ton = TON.ikincil, degerSolda = false) => {
     const d = deger ?? '—'; // okunamayan değer uydurulmaz
-    if (degerSolda) {
-      s += metin(d, x - ayracPay, y, { agirlik: 'kalin', boyut: T.deger, renk: degerRenk, hiza: 'end' });
-      s += ayrac(x, y);
-      s += metin(etiket, x + ayracPay, y, { agirlik: 'orta', boyut: T.etiket, renk: '#64748b' });
-    } else {
-      s += metin(etiket, x - ayracPay, y, { agirlik: 'orta', boyut: T.etiket, renk: '#64748b', hiza: 'end' });
-      s += ayrac(x, y);
-      s += metin(d, x + ayracPay, y, { agirlik: 'kalin', boyut: T.deger, renk: degerRenk });
-    }
-    return s;
+    const yon = degerSolda ? -1 : 1;
+    return (
+      metin(d, x + yon * eksenPay, y, { ...ton, boyut: T.deger, hiza: degerSolda ? 'end' : 'start' }) +
+      metin(etiket, x - yon * eksenPay, y, { ...TON.etiket, boyut: T.etiket, hiza: degerSolda ? 'start' : 'end' })
+    );
   };
   const tlMetni = (n?: number | null) => (n ? '₺' + n.toLocaleString('tr-TR') : null);
 
@@ -383,8 +387,8 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
 
     // ── SATIR 1: ad · bugün | ₺ · ₺ | alınan · yüzde
     ic += metin(g.ad, c1X, r1Y, { agirlik: 'ekstra', boyut: T.ad, renk: '#09090b' });
-    ic += etiketli('₺' + g.bugun.toLocaleString('tr-TR'), 'bugün', pipe2X, r1Y, g.bugun > 0 ? '#10b981' : '#09090b');
-    ic += etiketli('₺' + g.alinan.toLocaleString('tr-TR'), 'alınan', pipe3X, r1Y, '#09090b', true);
+    ic += etiketli('₺' + g.bugun.toLocaleString('tr-TR'), 'bugün', pipe2X, r1Y, g.bugun > 0 ? TON.artis : TON.etiket);
+    ic += etiketli('₺' + g.alinan.toLocaleString('tr-TR'), 'alınan', pipe3X, r1Y, TON.ana, true);
     ic += metin(yuzdeSonda(g.yuzde), c4RightX, r1Y, { agirlik: 'ekstra', boyut: T.ad, renk: cRengi, hiza: 'end' });
 
     // İlerleme çubuğu: dolgu, zeminin genişliğiyle orantılı.
@@ -395,18 +399,18 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
     }
 
     // ── SATIR 2: platform · değerleme | ₺ · ₺/FONLANDI | kalan · durum
-    ic += metin(g.platform, c1X, r2Y, { agirlik: 'kalin', boyut: T.ad, renk: platRenk });
+    ic += metin(g.platform, c1X, r2Y, { ...TON.ikincil, boyut: T.ad });
     // Değerleme okunamadıysa 0 yazılmaz, "—" çizilir.
     ic += `<g data-degerleme="${g.degerleme > 0 ? g.degerleme : '—'}">`;
     ic += etiketli(g.degerleme > 0 ? tlMetni(g.degerleme) : '—', 'değerleme', pipe2X, r2Y);
     ic += '</g>';
     if (g.kalan === null) {
-      ic += etiketli('FONLANDI', 'kalan', pipe3X, r2Y, '#10b981', true);
+      ic += etiketli('FONLANDI', 'kalan', pipe3X, r2Y, TON.artis, true);
     } else {
-      ic += etiketli('₺' + g.kalan.toLocaleString('tr-TR'), 'kalan', pipe3X, r2Y, '#09090b', true);
+      ic += etiketli('₺' + g.kalan.toLocaleString('tr-TR'), 'kalan', pipe3X, r2Y, TON.ikincil, true);
     }
-    const durumRenk = kapandiMi(g.durum) ? '#64748b' : (g.durum.includes('GÜN') ? '#e11d48' : '#09090b');
-    ic += metin(g.durum, c4RightX, r2Y, { agirlik: 'kalin', boyut: T.ad, renk: durumRenk, hiza: 'end' });
+    const durumTon = kapandiMi(g.durum) ? TON.etiket : g.durum.includes('GÜN') ? { agirlik: 'kalin' as const, renk: '#e11d48' } : TON.ikincil;
+    ic += metin(g.durum, c4RightX, r2Y, { ...durumTon, boyut: T.ad, hiza: 'end' });
 
     currentY += kartH;
   });
@@ -426,20 +430,20 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
     const s2 = s1 + T.seritSatir;
     ic += metin(y.ad, c1X, s1, { agirlik: 'ekstra', boyut: T.ad, renk: '#09090b' });
     ic += etiketli(tlMetni(y.hedef), 'hedef', pipe2X, s1);
-    ic += etiketli(tlMetni(y.onTalep), 'talep tutarı', pipe3X, s1, '#b45309', true);
-    ic += metin(y.platform, c1X, s2, { agirlik: 'kalin', boyut: T.ad, renk });
+    ic += etiketli(tlMetni(y.onTalep), 'talep tutarı', pipe3X, s1, TON.talep, true);
+    ic += metin(y.platform, c1X, s2, { ...TON.ikincil, boyut: T.ad });
     ic += etiketli(tlMetni(y.degerleme), 'değerleme', pipe2X, s2);
-    ic += etiketli(y.onTalepKisi ? y.onTalepKisi.toLocaleString('tr-TR') : null, 'talep sayısı', pipe3X, s2, '#09090b', true);
+    ic += etiketli(y.onTalepKisi ? y.onTalepKisi.toLocaleString('tr-TR') : null, 'talep sayısı', pipe3X, s2, TON.ikincil, true);
     // Sağ sütun: kampanya kartının durum yazısı gibi "ön talep", şeridin dikey ortasında (büyük harf yüksekliğinin ortası).
     const durumY = currentY + O.seritH / 2 + buyuk(T.ad) / 2;
-    ic += `<g data-serit-durum="ön talep">${metin('ön talep', c4RightX, durumY, { agirlik: 'kalin', boyut: T.ad, renk: '#b45309', hiza: 'end' })}</g>`;
+    ic += `<g data-serit-durum="ön talep">${metin('ön talep', c4RightX, durumY, { ...TON.talep, boyut: T.ad, hiza: 'end' })}</g>`;
     currentY += O.seritH;
   });
   // Sığmayan şeritler tek satırda sayılır (kart ızgarasının ilk sütunu hizasında).
   if (gizliSerit && !seritKutuda) {
     if (nGirisim > 0 || gosterilenSerit.length) currentY += ara(A.serit);
     blok('serit-tasma', currentY, tasmaSatirH);
-    ic += `<g data-serit-tasma="${gizliSerit}">${metin(`+${gizliSerit} ön talep daha`, c1X, currentY + buyuk(T.etiket), { agirlik: 'orta', boyut: T.etiket, renk: '#b45309' })}</g>`;
+    ic += `<g data-serit-tasma="${gizliSerit}">${metin(`+${gizliSerit} ön talep daha`, c1X, currentY + buyuk(T.etiket), { ...TON.talep, boyut: T.etiket })}</g>`;
     currentY += tasmaSatirH;
   }
 
@@ -450,9 +454,9 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
   blok('sayac', currentY, sayacH);
   const sayacEtiketY = currentY + buyuk(T.etiket);
   const sayacDegerY = sayacEtiketY + T.sayacSatir;
-  ic += metin('bugün', paddingX, sayacEtiketY, { agirlik: 'orta', boyut: T.etiket, renk: '#64748b' });
+  ic += metin('bugün', paddingX, sayacEtiketY, { ...TON.etiket, boyut: T.etiket });
   ic += paraMetin(b.platformlar.bugun, paddingX, sayacDegerY, { agirlik: 'ekstra', boyut: T.ad, renk: '#10b981' });
-  ic += metin('toplam', w - paddingX, sayacEtiketY, { agirlik: 'orta', boyut: T.etiket, renk: '#64748b', hiza: 'end' });
+  ic += metin('toplam', w - paddingX, sayacEtiketY, { ...TON.etiket, boyut: T.etiket, hiza: 'end' });
   ic += paraMetin(b.platformlar.toplam, w - paddingX, sayacDegerY, { agirlik: 'ekstra', boyut: T.ad, renk: '#09090b', hiza: 'end' });
   currentY += sayacH + ara(A.ic);
 
@@ -480,16 +484,16 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
     const adY = currentY + platPay + buyuk(T.ad);
 
     // 1. satır: renkli nokta + ad, birlikte ortalı
-    const adGen = genislik(p.ad, { agirlik: 'kalin', boyut: T.ad });
+    const adGen = genislik(p.ad, { ...TON.ikincil, boyut: T.ad });
     const noktaR = 4.5;
     const baslikBlokW = noktaR * 2 + 8 + adGen;
     const noktaX = centerX - baslikBlokW / 2 + noktaR;
     ic += `<circle cx="${yaz(noktaX)}" cy="${yaz(adY - buyuk(T.ad) / 2)}" r="${noktaR}" fill="${p.renk}" />`;
-    ic += metin(p.ad, noktaX + noktaR + 8, adY, { agirlik: 'kalin', boyut: T.ad, renk: '#09090b' });
+    ic += metin(p.ad, noktaX + noktaR + 8, adY, { ...TON.ikincil, boyut: T.ad });
     // 2. satır: toplam yatırım
     ic += metin('₺' + p.toplam.toLocaleString('tr-TR'), centerX, adY + T.platSatir, { agirlik: 'ekstra', boyut: T.ad, renk: '#09090b', hiza: 'center' });
     // 3. satır: girişim sayısı
-    ic += metin(`${p.girisim} girişim`, centerX, adY + 2 * T.platSatir, { agirlik: 'orta', boyut: T.etiket, renk: '#64748b', hiza: 'center' });
+    ic += metin(`${p.girisim} girişim`, centerX, adY + 2 * T.platSatir, { ...TON.etiket, boyut: T.etiket, hiza: 'center' });
   });
   currentY += O.platKartH;
 
@@ -518,7 +522,7 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
         const kanca = y.arti ? `data-yakinda-arti="${y.arti}"` : `data-yakinda="${y.ad.replace(/[&"<>]/g, '')}"`;
         ic += `<rect ${kanca} x="${yaz(yx)}" y="${yaz(currentY)}" width="${yaz(yakindaW)}" height="${O.kutuH}" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />`;
         ic += metin(y.ad, centerX, adY, { agirlik: 'kalin', boyut: sigdir(y.ad, 'kalin', T.ad), renk: '#09090b', hiza: 'center' });
-        ic += metin(y.platform, centerX, adY + T.kutuSatir, { agirlik: 'orta', boyut: sigdir(y.platform, 'orta', T.etiket), renk: '#64748b', hiza: 'center' });
+        ic += metin(y.platform, centerX, adY + T.kutuSatir, { ...TON.etiket, boyut: sigdir(y.platform, TON.etiket.agirlik, T.etiket), hiza: 'center' });
       });
       currentY += O.kutuH;
     }
@@ -532,14 +536,14 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
 
   // Dört öğe, aralarında ve kenarlarda eşit boşluk.
   const mkkOgeler = [
-    { label: 'platform: ', val: String(b.mkk.platform), agirlik: 'kalin' as const },
-    { label: 'yatırımcı sayısı: ', val: b.mkk.yatirimci.toLocaleString('tr-TR'), agirlik: 'kalin' as const },
-    { label: 'kaydileşen şirket: ', val: String(b.mkk.sirket), agirlik: 'kalin' as const },
-    { label: 'toplanan fon: ', val: b.mkk.fon, agirlik: 'ekstra' as const },
+    { label: 'platform: ', val: String(b.mkk.platform) },
+    { label: 'yatırımcı sayısı: ', val: b.mkk.yatirimci.toLocaleString('tr-TR') },
+    { label: 'kaydileşen şirket: ', val: String(b.mkk.sirket) },
+    { label: 'toplanan fon: ', val: b.mkk.fon },
   ];
   const mkkGenislikler = mkkOgeler.map((it) => {
-    const lG = genislik(it.label, { agirlik: 'orta', boyut: T.etiket });
-    const vG = genislik(it.val, { agirlik: it.agirlik, boyut: T.deger });
+    const lG = genislik(it.label, { ...TON.etiket, boyut: T.etiket });
+    const vG = genislik(it.val, { ...TON.ana, boyut: T.deger });
     return { lG, total: lG + vG };
   });
   const toplamMetinGenisligi = mkkGenislikler.reduce((s, g) => s + g.total, 0);
@@ -547,8 +551,8 @@ export function bultenSvgCiz(mod: GorselModu = 'post', veri: typeof BULTEN = BUL
   let mkkCurX = paddingX + esitBosluk;
   mkkOgeler.forEach((item, idx) => {
     const { lG, total } = mkkGenislikler[idx];
-    ic += metin(item.label, mkkCurX, mkkY, { agirlik: 'orta', boyut: T.etiket, renk: '#64748b' });
-    ic += metin(item.val, mkkCurX + lG, mkkY, { agirlik: item.agirlik, boyut: T.deger, renk: '#09090b' });
+    ic += metin(item.label, mkkCurX, mkkY, { ...TON.etiket, boyut: T.etiket });
+    ic += metin(item.val, mkkCurX + lG, mkkY, { ...TON.ana, boyut: T.deger });
     mkkCurX += total + esitBosluk;
   });
   currentY += O.mkkH;
