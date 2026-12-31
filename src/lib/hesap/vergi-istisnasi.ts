@@ -8,37 +8,64 @@
 //  - Hazine ve Maliye Bakanlığı, BKS Sistemi Eğitim Sunumu, 11.05.2026: yıllık vergi indirim tutarı 2.500.000 TL'yi
 //    aşamaz; şirket başına yatırım 2026 için en az 250.980 TL.
 //  - 2026 gelir vergisi tarifesi: 332 Seri No.lu GVK Genel Tebliği (GİB rehberi s. 48).
+// 31 Aralık 2026'da eklendi:
+//  - 2027 gelir vergisi tarifesi: 337 Seri No.lu GVK Genel Tebliği, md. 3/3 (Resmî Gazete 31.12.2026, 33477 5. mükerrer).
+//  - 2027 asgari yatırımı: Bireysel Katılım Sermayesi Hakkında Yönetmelik md. 32 tutarları her yıl yeniden değerleme oranı
+//    kadar artırır; 200.000 × 1,2549 × 1,2783 = 320.827,73. Hazine'nin yayımladığı rakam değil, hesap; ilan edilince karşılaştır.
 
 export const YILLIK_AZAMI_TAVAN = 2_500_000; // TL, yıllık indirim tavanı
-export const ASGARI_YATIRIM_2026 = 250_980; // TL, girişim şirketi başına
+export const VERGI_YILLARI = [2026, 2027] as const;
+export type VergiYili = (typeof VERGI_YILLARI)[number];
+export const ASGARI_YATIRIM: Record<VergiYili, number> = { 2026: 250_980, 2027: 320_827.73 }; // TL, girişim şirketi başına
 export const ORANLAR = { standart: 0.75, arge: 1.0 } as const;
 
 export type GelirTuru = 'ucretDisi' | 'ucret';
 export type OranTuru = keyof typeof ORANLAR;
 
-// 2026 tarifesi: [üst sınır, oran]; ücret gelirlerinde %27 dilimi 1.500.000 TL'ye kadar uzar.
-const TARIFE_2026: Record<GelirTuru, [number, number][]> = {
-  ucretDisi: [
-    [190_000, 0.15],
-    [400_000, 0.2],
-    [1_000_000, 0.27],
-    [5_300_000, 0.35],
-    [Infinity, 0.4],
-  ],
-  ucret: [
-    [190_000, 0.15],
-    [400_000, 0.2],
-    [1_500_000, 0.27],
-    [5_300_000, 0.35],
-    [Infinity, 0.4],
-  ],
+// [üst sınır, oran]; %27 dilimi ücret gelirlerinde daha yukarı uzar (UCRET_DILIMI).
+const TARIFE: Record<VergiYili, Record<GelirTuru, [number, number][]>> = {
+  2026: {
+    ucretDisi: [
+      [190_000, 0.15],
+      [400_000, 0.2],
+      [1_000_000, 0.27],
+      [5_300_000, 0.35],
+      [Infinity, 0.4],
+    ],
+    ucret: [
+      [190_000, 0.15],
+      [400_000, 0.2],
+      [1_500_000, 0.27],
+      [5_300_000, 0.35],
+      [Infinity, 0.4],
+    ],
+  },
+  2027: {
+    ucretDisi: [
+      [240_000, 0.15],
+      [500_000, 0.2],
+      [1_270_000, 0.27],
+      [6_700_000, 0.35],
+      [Infinity, 0.4],
+    ],
+    ucret: [
+      [240_000, 0.15],
+      [500_000, 0.2],
+      [1_900_000, 0.27],
+      [6_700_000, 0.35],
+      [Infinity, 0.4],
+    ],
+  },
 };
 
-/** 2026 tarifesine göre gelir vergisi (kademeli). */
-export function gelirVergisi2026(matrah: number, tur: GelirTuru = 'ucretDisi'): number {
+/** Ücret gelirinde %27 diliminin üst sınırı. */
+export const UCRET_DILIMI: Record<VergiYili, number> = { 2026: TARIFE[2026].ucret[2][0], 2027: TARIFE[2027].ucret[2][0] };
+
+/** Yılın tarifesine göre gelir vergisi (kademeli). */
+export function gelirVergisi(matrah: number, yil: VergiYili, tur: GelirTuru = 'ucretDisi'): number {
   let vergi = 0;
   let alt = 0;
-  for (const [ust, oran] of TARIFE_2026[tur]) {
+  for (const [ust, oran] of TARIFE[yil][tur]) {
     if (matrah <= alt) break;
     vergi += (Math.min(matrah, ust) - alt) * oran;
     alt = ust;
@@ -47,6 +74,7 @@ export function gelirVergisi2026(matrah: number, tur: GelirTuru = 'ucretDisi'): 
 }
 
 export interface BkyGirdisi {
+  yil: VergiYili; // gelirin elde edildiği ve yatırımın yapıldığı yıl
   yatirimTutari: number;
   beyanMatrahi: number; // yıllık beyannamedeki gelir vergisi matrahı (indirimden önce)
   oranTuru: OranTuru;
@@ -73,8 +101,8 @@ export function bkyIndirimiHesapla(g: BkyGirdisi): BkySonucu {
   const uygulananOran = ORANLAR[g.oranTuru] ?? ORANLAR.standart;
   const hamIndirim = yatirim * uygulananOran;
   const indirim = Math.min(hamIndirim, YILLIK_AZAMI_TAVAN, matrah);
-  const vergiOnce = gelirVergisi2026(matrah, tur);
-  const vergiSonra = gelirVergisi2026(matrah - indirim, tur);
+  const vergiOnce = gelirVergisi(matrah, g.yil, tur);
+  const vergiSonra = gelirVergisi(matrah - indirim, g.yil, tur);
   const vergiFarki = Math.round((vergiOnce - vergiSonra) * 100) / 100;
   return {
     uygulananOran,
@@ -82,7 +110,7 @@ export function bkyIndirimiHesapla(g: BkyGirdisi): BkySonucu {
     indirim,
     tavanaTakildi: hamIndirim > YILLIK_AZAMI_TAVAN && YILLIK_AZAMI_TAVAN <= matrah,
     matrahaTakildi: hamIndirim > matrah && matrah < YILLIK_AZAMI_TAVAN,
-    asgariAltinda: yatirim > 0 && yatirim < ASGARI_YATIRIM_2026,
+    asgariAltinda: yatirim > 0 && yatirim < ASGARI_YATIRIM[g.yil],
     vergiOnce,
     vergiSonra,
     vergiFarki,

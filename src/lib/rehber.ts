@@ -25,8 +25,8 @@ export const REHBERLER = [
   {
     slug: 'kitle-fonlamasi-vergi-istisnasi',
     baslik: 'Bireysel Katılım Yatırımcısı (BKY) Vergi İndirimi Hesaplayıcı',
-    aciklama: "Lisanslı bireysel katılım yatırımcılarının girişim şirketi paylarında yararlanabildiği gelir vergisi indirimi: %75 ve %100 oranları, 2.500.000 TL yıllık sınır, iki yıl elde tutma şartı ve 2026 tarifesiyle hesaplama.",
+    aciklama: "Lisanslı bireysel katılım yatırımcılarının girişim şirketi paylarında yararlanabildiği gelir vergisi indirimi: %75 ve %100 oranları, 2.500.000 TL yıllık sınır, iki yıl elde tutma şartı, 2026 ve 2027 tarifeleriyle hesaplama.",
     yayin: '2026-11-09',
-    gozdenGecirme: '2026-11-26',
+    gozdenGecirme: '2026-12-31',
   },
 ] as const;

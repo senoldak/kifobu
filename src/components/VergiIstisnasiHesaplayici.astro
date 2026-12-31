@@ -1,7 +1,7 @@
 ---
-// Bireysel katılım yatırımcısı (BKY) vergi indirimi hesaplayıcısı (GVK geçici 82; 2026 tarifesi).
+// Bireysel katılım yatırımcısı (BKY) vergi indirimi hesaplayıcısı (GVK geçici 82; 2026 ve 2027 tarifesi).
 // Hesap src/lib/hesap/vergi-istisnasi.ts'te; kaynaklar orada ve rehber sayfasında.
-import { ASGARI_YATIRIM_2026, YILLIK_AZAMI_TAVAN } from '../lib/hesap/vergi-istisnasi.ts';
+import { ASGARI_YATIRIM, UCRET_DILIMI, VERGI_YILLARI, YILLIK_AZAMI_TAVAN } from '../lib/hesap/vergi-istisnasi.ts';
 
 interface Props {
   varsayilanYatirim?: number;
@@ -9,16 +9,28 @@ interface Props {
 }
 
 const { varsayilanYatirim = 500000, varsayilanMatrah = 3000000 } = Astro.props;
-const tl = (n: number) => `${n.toLocaleString('tr-TR')} TL`;
+// Asgari tutar yukarı yuvarlanır: düğmedeki rakam sınırın altında kalmasın.
+const tl = (n: number) => `${Math.ceil(n).toLocaleString('tr-TR')} TL`;
+const YIL = VERGI_YILLARI[0]; // Mart 2027 beyannamesi 2026 gelirini kapsar
 ---
 
 <div class="vergi-hesaplayici" id="vergi-hesaplayici-koku">
   <p class="yil-notu">
-    Tutarlar 2026 içindir: 2026'da elde edilen gelir ve 2026'da yapılan yatırım. Sonraki yılların gelir vergisi dilimleri ve asgari
-    yatırım tutarı farklı olabilir.
+    Gelirin elde edildiği ve yatırımın yapıldığı yılı seçin; vergi dilimleri ve asgari yatırım tutarı yıla göre değişir. 2027'nin
+    asgari yatırım tutarı yönetmelikteki yeniden değerleme kuralıyla hesaplandı.
   </p>
   <div class="hesap-grid">
     <div class="girdi-paneli">
+      <div class="alan-grubu">
+        <label for="vergi-yili">
+          <strong>Yıl</strong>
+          <span class="etiket-aciklama">2026 geliri Mart 2027'de, 2027 geliri Mart 2028'de beyan edilir</span>
+        </label>
+        <select id="vergi-yili">
+          {VERGI_YILLARI.map((y) => <option value={y} selected={y === YIL}>{y}</option>)}
+        </select>
+      </div>
+
       <div class="alan-grubu">
         <label for="yatirim-girdi">
           <strong>Yatırım tutarı</strong>
@@ -29,7 +41,7 @@ const tl = (n: number) => `${n.toLocaleString('tr-TR')} TL`;
           <span class="birim">TL</span>
         </div>
         <div class="hizli-secenekler" role="group" aria-label="Hızlı yatırım tutarları">
-          <button type="button" class="hizli-btn" data-yatirim={ASGARI_YATIRIM_2026}>{ASGARI_YATIRIM_2026.toLocaleString('tr-TR')}</button>
+          <button type="button" class="hizli-btn" id="asgari-btn" data-yatirim={Math.ceil(ASGARI_YATIRIM[YIL])}>{Math.ceil(ASGARI_YATIRIM[YIL]).toLocaleString('tr-TR')}</button>
           <button type="button" class="hizli-btn secili" data-yatirim="500000">500 bin</button>
           <button type="button" class="hizli-btn" data-yatirim="1000000">1 milyon</button>
           <button type="button" class="hizli-btn" data-yatirim="3000000">3 milyon</button>
@@ -78,7 +90,7 @@ const tl = (n: number) => `${n.toLocaleString('tr-TR')} TL`;
       <div class="alan-grubu">
         <label for="gelir-turu">
           <strong>Gelir türü</strong>
-          <span class="etiket-aciklama">2026 tarifesinde ücret gelirinin %27 dilimi 1.500.000 TL'ye kadar uzanır</span>
+          <span class="etiket-aciklama">Ücret gelirinin %27 dilimi <span id="ucret-dilimi">{tl(UCRET_DILIMI[YIL])}</span> sınırına kadar uzanır</span>
         </label>
         <select id="gelir-turu">
           <option value="ucretDisi" selected>Ücret dışı gelir (ticari, serbest meslek, kira vb.)</option>
@@ -92,7 +104,7 @@ const tl = (n: number) => `${n.toLocaleString('tr-TR')} TL`;
         <span class="sonuc-etiket">Gelir vergisindeki tahmini azalma</span>
         <div class="sonuc-buyuk-rakam" id="sonuc-tasarruf">0 TL</div>
         <p class="sonuc-aciklama">
-          Matrahtan düşülen tutar ve 2026 tarifesine göre hesaplanır. Bu bir iade değildir; beyannamede ödenecek vergi azalır.
+          Matrahtan düşülen tutar ve seçilen yılın tarifesine göre hesaplanır. Bu bir iade değildir; beyannamede ödenecek vergi azalır.
         </p>
         <div class="efektif-oran-bandi">
           <span class="efektif-etiket">Vergideki azalmanın yatırıma oranı:</span>
@@ -118,7 +130,7 @@ const tl = (n: number) => `${n.toLocaleString('tr-TR')} TL`;
           İndirim beyandaki matrahtan fazla olamaz; hesap matrah kadar yapıldı.
         </div>
         <div class="uyari-karti" id="uyari-asgari" hidden>
-          2026'da bir girişim şirketine yapılan yatırım en az {tl(ASGARI_YATIRIM_2026)} olmalı.
+          <span id="asgari-yil">{YIL}</span> yılında bir girişim şirketine yapılan yatırım en az <span id="asgari-tutar">{tl(ASGARI_YATIRIM[YIL])}</span> olmalı.
         </div>
 
         <div class="sart-hatirlatmasi">
@@ -138,12 +150,14 @@ const tl = (n: number) => `${n.toLocaleString('tr-TR')} TL`;
 </div>
 
 <script>
-  import { bkyIndirimiHesapla } from '../lib/hesap/vergi-istisnasi.ts';
+  import { ASGARI_YATIRIM, UCRET_DILIMI, bkyIndirimiHesapla, type VergiYili } from '../lib/hesap/vergi-istisnasi.ts';
 
   function init() {
     const yatirimInput = document.getElementById('yatirim-girdi') as HTMLInputElement | null;
     const gelirInput = document.getElementById('gelir-girdi') as HTMLInputElement | null;
     const gelirTuru = document.getElementById('gelir-turu') as HTMLSelectElement | null;
+    const yilSecimi = document.getElementById('vergi-yili') as HTMLSelectElement | null;
+    const asgariBtn = document.getElementById('asgari-btn');
     const radioArge = document.querySelector('input[name="proje-turu"][value="arge"]') as HTMLInputElement | null;
     const radios = document.querySelectorAll('input[name="proje-turu"]');
     const kartStandart = document.getElementById('kart-standart');
@@ -156,14 +170,22 @@ const tl = (n: number) => `${n.toLocaleString('tr-TR')} TL`;
       const e = document.getElementById(id);
       if (e) e.hidden = !acik;
     };
-    if (!yatirimInput || !gelirInput || !gelirTuru) return;
+    if (!yatirimInput || !gelirInput || !gelirTuru || !yilSecimi || !asgariBtn) return;
     const tlYaz = (n: number) => n.toLocaleString('tr-TR', { maximumFractionDigits: 0 }) + ' TL';
 
     function guncelle() {
       const arge = Boolean(radioArge?.checked);
       kartArge?.classList.toggle('secili', arge);
       kartStandart?.classList.toggle('secili', !arge);
+      const yil = Number(yilSecimi!.value) as VergiYili;
+      const asgari = Math.ceil(ASGARI_YATIRIM[yil]);
+      asgariBtn!.dataset.yatirim = String(asgari);
+      asgariBtn!.textContent = asgari.toLocaleString('tr-TR');
+      yaz('ucret-dilimi', tlYaz(UCRET_DILIMI[yil]));
+      yaz('asgari-yil', String(yil));
+      yaz('asgari-tutar', tlYaz(asgari));
       const r = bkyIndirimiHesapla({
+        yil,
         yatirimTutari: parseFloat(yatirimInput!.value) || 0,
         beyanMatrahi: parseFloat(gelirInput!.value) || 0,
         oranTuru: arge ? 'arge' : 'standart',
@@ -184,6 +206,11 @@ const tl = (n: number) => `${n.toLocaleString('tr-TR')} TL`;
     yatirimInput.addEventListener('input', guncelle);
     gelirInput.addEventListener('input', guncelle);
     gelirTuru.addEventListener('change', guncelle);
+    yilSecimi.addEventListener('change', () => {
+      // Asgari tutar seçiliyken yıl değişirse girdi de yeni asgariye geçer.
+      if (asgariBtn.classList.contains('secili')) yatirimInput.value = String(Math.ceil(ASGARI_YATIRIM[Number(yilSecimi.value) as VergiYili]));
+      guncelle();
+    });
     radios.forEach((r) => r.addEventListener('change', guncelle));
     const hizli = (secici: string, alan: HTMLInputElement, veri: string) => {
       const dugmeler = document.querySelectorAll(secici);
@@ -385,6 +412,7 @@ const tl = (n: number) => `${n.toLocaleString('tr-TR')} TL`;
     line-height: 1.3;
   }
 
+  #vergi-yili,
   #gelir-turu {
     width: 100%;
     padding: 0.75rem 0.875rem;
