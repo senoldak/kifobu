@@ -1,8 +1,14 @@
 {
-  "gun": "2026-12-30",
+  "gun": "2026-12-31",
   "kanallar": [
+    "telegram:1",
+    "telegram:2",
     "telegram",
     "linkedin",
+    "meta:Instagram post",
+    "meta:Instagram story",
+    "meta:Facebook post",
+    "meta:Facebook story",
     "meta"
   ]
 }
