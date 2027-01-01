@@ -1,0 +1,32 @@
+{
+  "ceyrek": "2026-c4",
+  "bas": "2026-10-01",
+  "son": "2026-12-31",
+  "defterBaslangici": "2026-10-28",
+  "yazildi": 655,
+  "elendi": 9565,
+  "kirmizi": 77,
+  "sari": 57,
+  "kurallar": {
+    "kirmizi": {
+      "kaynak-benzerligi": 75,
+      "ozel-haber": 2,
+      "turkiye-devlet": 1
+    },
+    "sari": {
+      "secim": 40,
+      "olum-kaza": 3,
+      "savas-konu": 8,
+      "turkiye-resmi": 4,
+      "suc-genel": 2,
+      "grup-konu": 1,
+      "kapi-medya-adi": 1
+    }
+  },
+  "geminiCagri": 15439,
+  "kuralDegisiklikleri": [
+    "2026-10-22",
+    "2026-11-02"
+  ],
+  "uretim": "2027-01-01T03:21:14.713Z"
+}
