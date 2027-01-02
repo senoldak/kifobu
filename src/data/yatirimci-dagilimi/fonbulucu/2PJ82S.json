@@ -3,25 +3,25 @@
  "platform": "fonbulucu",
  "campaignId": 8975,
  "durum": "suruyor",
- "platformToplami": 18622604,
- "platformYatirimci": 1207,
- "platformNitelikli": 18,
+ "platformToplami": 18630104,
+ "platformYatirimci": 1209,
+ "platformNitelikli": 19,
  "hedef": 20000000,
  "bitis": "2027-01-14",
  "onTalep": {
   "kisi": 1838,
   "tutar": 24710500
  },
- "uretildi": "2027-01-01T15:03:36.522Z",
- "yatirimSayisi": 1430,
- "toplam": 18622604,
+ "uretildi": "2027-01-02T15:03:39.199Z",
+ "yatirimSayisi": 1432,
+ "toplam": 18627604,
  "uyari": null,
  "hhi": 40,
- "enBuyukPay": 2.684909,
+ "enBuyukPay": 2.684188,
  "enBuyukKurumsal": false,
- "ilk10Pay": 14.863657,
- "ilk50Pay": 33.442691,
- "yarisiniGetiren": 136,
+ "ilk10Pay": 14.859667,
+ "ilk50Pay": 33.433715,
+ "yarisiniGetiren": 137,
  "dilimler": [
   {
    "alt": 0,
@@ -33,40 +33,40 @@
   {
    "alt": 1000,
    "ust": 5000,
-   "yatirim": 480,
-   "yatirimPay": 33.566434,
-   "tutarPay": 7.314085
+   "yatirim": 482,
+   "yatirimPay": 33.659218,
+   "tutarPay": 7.338963
   },
   {
    "alt": 5000,
    "ust": 10000,
    "yatirim": 327,
-   "yatirimPay": 22.867133,
-   "tutarPay": 9.071492
+   "yatirimPay": 22.835196,
+   "tutarPay": 9.069057
   },
   {
    "alt": 10000,
    "ust": 50000,
    "yatirim": 549,
-   "yatirimPay": 38.391608,
-   "tutarPay": 43.72795
+   "yatirimPay": 38.337989,
+   "tutarPay": 43.716213
   },
   {
    "alt": 50000,
    "ust": 250000,
    "yatirim": 66,
-   "yatirimPay": 4.615385,
-   "tutarPay": 27.492933
+   "yatirimPay": 4.608939,
+   "tutarPay": 27.485553
   },
   {
    "alt": 250000,
    "ust": null,
    "yatirim": 8,
-   "yatirimPay": 0.559441,
-   "tutarPay": 12.393541
+   "yatirimPay": 0.558659,
+   "tutarPay": 12.390214
   }
  ],
- "ortalama": 13023,
+ "ortalama": 13008,
  "ortanca": 5000,
  "kurumsalPay": 0,
  "gunluk": [
@@ -140,7 +140,7 @@
   },
   {
    "tarih": "2027-01-01",
-   "tutar": 15000
+   "tutar": 20000
   }
  ],
  "saatlik": [],
@@ -156,7 +156,7 @@
   },
   {
    "tutar": 2500,
-   "adet": 284
+   "adet": 286
   },
   {
    "tutar": 3000,
@@ -686,7 +686,7 @@
     0,
     0,
     0,
-    0,
+    2,
     0
    ]
   }
