@@ -1,5 +1,5 @@
 {
- "guncellendi": "2027-01-02T17:21:35.298Z",
+ "guncellendi": "2027-01-02T19:21:02.712Z",
  "gunler": {
   "2026-11-02": {
    "tur": 6,
@@ -944,11 +944,11 @@
    "bekleyen": 1
   },
   "2027-01-02": {
-   "tur": 9,
-   "bulunan": 39,
-   "degerlendirilen": 39,
+   "tur": 10,
+   "bulunan": 42,
+   "degerlendirilen": 42,
    "elenen": {
-    "dusuk-haber-degeri": 31,
+    "dusuk-haber-degeri": 34,
     "diger": 2,
     "denetim-durdu": 1,
     "kapsam-disi": 4,
